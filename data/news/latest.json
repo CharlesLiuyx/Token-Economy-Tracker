@@ -1,13 +1,55 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-11-28",
- "fetched_at": "2026-11-28T03:58:39+00:00",
+ "snapshot_date": "2026-11-29",
+ "fetched_at": "2026-11-29T03:46:45+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia in wake of new Dep’t of Commerce export rule - report - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZHNTUGZlMFc4NEoybUxZS0ZQcUtFSGduV1JaTWk4cGJtRXlvRDFCMjdXRUg5TTRrRHVZMkM5U2Q5X0R3LXh2SVBIRmIwZ1RQVHVPSmRCNFhEWkJBS01nZU4zQnktOUJZMEZOcmxuWElKVzhXaWVTMUZtMThWMUlXcmROSEpUdWJPOFBkMUl1YUF2SXl0Y25rU2w2bkI4X0JldXpyc0dEcDFzX256cmVkUXFkYndTNmZaRzZ4cmQxbmdSR2VvMjQxcnd2cXRrZmlyc2k1aGVwU3BRcUZmaHkyVGhIcXExVUZQSWZIR2RxUzRsZXFmVEhodk9rQldXdw?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-29T01:19:41+00:00"
+   },
+   {
+    "title": "The US Army is looking to turn its military bases into sites for AI data centers - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHlpanNpb3N4NEtzcldkMl9IbDNkTTctUjZtMkZySEhnSHQ3SWVGNTAzTTFLOUt1ZGVzX1dRWTZYYWMwV3lmeXd6WW5oWXFwVy1BaFk4dHNwMENCelVYeWJrRmVSSGNsd1lzcHVSaWtzNVFjUkFKaW1yQlBTN3UwamdrQlVTUFVub0tuSWotODdEbjQ?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-11-28T19:23:00+00:00"
+   },
+   {
+    "title": "Construction begins on AI data center for Leipzig University, Germany - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNlJNYk15Y3NpZkw3cFR4ZmhMbWg5eDhSMEpQSWNvQWdZMk9iQXFBbGVtM3JoLU05bnZHaHpaZEx6SlYwSmZIZ0JwQnJnRFREU09oTUhaaVljSm5jS0FaOTRFZC1KbkN2U0FsTXhCNTdGcldYYTM3OWhjQTRid3dxenZFY1J3N3k3YXRrZVFvSFNNZW1uUnBOMmVMb3dVeEtPYUFnRlY3cjRSTkN4Ml9yRTNn?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-28T18:02:33+00:00"
+   },
+   {
+    "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-11-28T15:22:32+00:00"
+   },
+   {
+    "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+    "source_name": "CNBC",
+    "source_url": "https://www.cnbc.com",
+    "published": "2026-11-28T14:00:01+00:00"
+   },
+   {
+    "title": "When batteries fail, can data centers contain the fire? - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbVpVRWZ3TmFaYkxqdWduZ19YeTdXX05Lb1dSVDMtMjFyLU9lNDIwM3FfTDlGRWxMWWFpSzVRbng2UXlCcTd6Rkkzb09oRFZRSXYxZUpPRWc0SXQxaG1sWnM3NUlJdUZqUjZBUE1qQm9IYi10MFEweGgzY1RkMkVhME4zRnRRaVpiWG9FN2Uxa1ZwdTFxRTc2NzlOMkhXYzk2dTNlMmdwWQ?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-28T08:20:46+00:00"
+   },
    {
     "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
@@ -98,6 +140,20 @@
     "source_name": "Financial Times",
     "source_url": "https://www.ft.com",
     "published": "2026-11-26T12:00:10+00:00"
+   },
+   {
+    "title": "US chip curbs will slow Asia data-center investment, Fitch says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelNJWFVtc1BvNXp5TFMzbWtqVTdzc3JVM3pmY1hkR09YMi1WV3k3TzZ4VzFDQUpkcGJHVEZ2R0NqVnRNNmZsTThQZ0V3SlNzUmY1dUFURGtVckNOTXVQamlqSnVxTG5NVy1UVVR1dnlaNFE1MTluNFdUOTZzSHg2eHYzYTF1emwxMjZKUVIxcWhqYzhxTUdYZ0VZU3BsV1UxRHp3RTZnc2lyS2U5SDAydW5vcjVqaFFz?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-11-26T11:19:43+00:00"
+   },
+   {
+    "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzNtOUdnTHJCQ2FCUGIyOXp4STRoQ2p4NTduYVNjYzF6eGFTUTE4LUFTRUZUUjlFZ0cyWVV0enBBNDNHazJIWTdiZUs3VHg3ckw3bjhhYndIN1g2Q21vcUh2RkFKcHp1TW1NQmpPS0VfQy1uMnBRZ1FTMzg1akN2UlVZUkVqRnh5OHFfWElYNWVnazFfSXV0WTlPclFNOUdEcU9Dbmg3c2xacldjNHpZZjFJYWM?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-11-26T01:19:00+00:00"
    },
    {
     "title": "5 Things You Didn't Know About BAAJA and Data Centers - Data Center Frontier",
@@ -2051,62 +2107,6 @@
     "source_name": "TechCrunch",
     "source_url": "https://techcrunch.com",
     "published": "2026-11-05T01:02:14+00:00"
-   },
-   {
-    "title": "Nextdc Surges on Report of Goodman, Digital Realty Buying Stake - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFd1UFlzcVFaaWtQNDJUZjFuek5rWk9QbjdBWDNNN3lWMGNhRUpTVXN2UnhBbExhY0s2UjlQclAyVGw5bGpqUnZ5OVRtdlYyekhWRF85ck1uZ19ySmljMWExRDFGdElPWkJJOHZFQ2dTbzR5QmpYOU5la21pM1JESjVTb192QWphVWFSem1kRlloa2Fsc0VjbmhRMmJYYnlFZ0xKMWp4QzIxZ0F4d1kxNFhJRQ?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-05T00:31:00+00:00"
-   },
-   {
-    "title": "Wall Street ends higher after Democrats win Congress; data center stocks tumble - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWpBY1VHMFd5a2tJXzM1RFFFQTl5Y09aVDgza095UkJKVzNnQ3F4VW1pMzBEazJKMGhlS21zUEdCLXJPOVhWdXRnZmlLRHliMDdqYmt2b2ZWYk5FeW85VnBSalpRd1E5b3BVSUZDU2VLMUNiQm41YWw1SUgxV2dWaUFZUkI2MllhY0Z5ZkZHcWNuQmdCaHBKbVRhck1meTRz?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-04T23:54:37+00:00"
-   },
-   {
-    "title": "This tiny North Dakota town was the only place to vote against restricting data centers - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWs4NUozc3M0cFdWSnE0OGs1TDk4d1R0V0RoXzc5MVQyUjZvOEE4MzMxZnFlbW9mLWxUT3pyYTJlVU9raFVncHBBSXhzSHZjaXBDZzhZdG00S1BnUWs1Q1pJanRyNkxOTUhQYlR3OURXWU1zTVZSNU5tSVZqaHdoTlFELU40RTZRVnNyYk0tQlk5Yi1iTjdmdlgtQ2ZYQkE?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-04T23:09:00+00:00"
-   },
-   {
-    "title": "Texas data centers face uncertain future after Hinojosa wins governor’s race - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUURSU3JiR2xDMkJBZzlqbkgxbER5MjF3aVh1TXZzM2tIbkNVWTVGb3BYZmVzelhxVlRLTEVqRXBoNDBSNlQwSlh2SDJNM29jRWZGRm1mUENidEZVaDhXMFpsZWRQNVFlOHp6VGRPaU9oT3BBdFhweTN1Qk1nSkZaMDg5MkJGTTN2ZmlUYnFTYTllYjFUVlZQNllZUG54TVptcFFSVnlQbEFEbnNQdDNmNEJMbWpLT05GR0dDWg?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-04T22:47:43+00:00"
-   },
-   {
-    "title": "Trump-Linked Tokens, AI Data Center Stocks Suffer on Blue Wave - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVh2bFJ2b21KcTZSQi1EMHBBN3lEYnZfWG1GSzZNdkNOMmQyQnZWVjFLbUZSSmRwYjFHUmtPeUk4RFdwV1Q3YUJRTVNxWDFwc29vaXQ5RHlvQWZKVkE3VWxvV1ppZXZtOXJaMlJ1bWwtTTVUWUVPY0xWZ2xmSTRCRW01V0tXTHkySkQyN2RVQWYzTGNCZzBBZnhjakNyTDFXUkY2LWFrLVVPc0lxMlVfTkZn?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-04T22:34:36+00:00"
-   },
-   {
-    "title": "CoreWeave Bonds Hit New Lows as Texas Data Centers in Crosshairs - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlEyOVh1N1ZONVgyWXFubUw5djZvMmxxTGVSMVE5MHJxY2x3aU81UTZLSklRYVptNVdrWVo1aUJqMUtzM0YtLXl1cjJUSUJvdGFVQ0hoWTE2dXBsT3JoT1dYYUhLUm9kSlEyUDBNRmlsV1NvSzhUNHdLV21jRVdJRFotS2lVOUJFWFhDcl91QXJzeDlITlhHb1RuZjVZMGw4dVdSSF8tYWJFeEF2bGZUZElUeXZUZw?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-04T21:07:02+00:00"
-   },
-   {
-    "title": "Exclusive: Microsoft Lowered Data Center Spending Following Delays By Cloud Firm Iren - The Information",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVJ5WmdRNU81TGVkcGpRby1jRGx5QnV6ZVFUUTgxc1U1Q2JxOUFCYXNrQVhnTlZMRlhGdW80RUZObUVudjl6QTlNVlM4X2t4ek9KNkw1N3dyVG1jUUVuZFlyb0drYm55Z29DNVctWjVYQVJIVDVaeHZXR1Q4SkVHaW9aS2hYWWNEbGhrc1JNcjBQbXVDUjl4MEZIUFFYS1RHOFp1R0FFdDV2NjZJb1lVb05PTDZOTF81RWJhUGFESQ?oc=5",
-    "source_name": "The Information",
-    "source_url": "https://www.theinformation.com",
-    "published": "2026-11-04T21:05:00+00:00"
-   },
-   {
-    "title": "Satellite images reveal trouble brewing at Microsoft's AI data center partners - Business Insider Africa",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNjdkZjZIZVhXczc3RFFrVFZxVVFMWFpxV3djTWZUX1BWMmQ4ZHdJSHR3a2k0LXZTN0Jtbk5kbmJ2SEhySVRQVERsNVQ3T1drTV9WcE5UQnhaMFhEQS1nR0ZMeG44elJSckgxWl9udGVZRDFjVnZLS3dNZksxWG9IMGFYRE1ia2VpTHRJZ0VjbEZyREY0LThMbzdTUm1nLVlWWUFSREhLWXhHMFdaLTlSLTlLX1FGOUp6RjBpVFR1UmI4TTg?oc=5",
-    "source_name": "Business Insider Africa",
-    "source_url": "https://africa.businessinsider.com",
-    "published": "2026-11-04T20:42:05+00:00"
    }
   ],
   "queries": [
