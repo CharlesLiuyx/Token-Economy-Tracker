@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T03:30:15+00:00",
+ "generated_at": "2026-11-30T03:46:12+00:00",
  "build_date": "2026-11-30",
  "half_life_days": 120.0,
  "models": [
@@ -11,7 +11,7 @@
   "anthropic": {
    "fit": {
     "model": "exponential",
-    "k_per_day": 0.006475009926293,
+    "k_per_day": 0.006475009926293003,
     "mom_implied": 0.2179,
     "sigma_log": 0.2427,
     "n_anchors": 17,
@@ -1181,7 +1181,7 @@
   "openai": {
    "fit": {
     "model": "exponential",
-    "k_per_day": 0.0033062117495789105,
+    "k_per_day": 0.0033062117495789123,
     "mom_implied": 0.1059,
     "sigma_log": 0.0431,
     "n_anchors": 17,

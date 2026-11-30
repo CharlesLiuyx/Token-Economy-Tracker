@@ -4,6 +4,33 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-11-30
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 上 DeepSeek V4.1 Flash（1017 版）滚动 7 天用量 11-30 首次突破 100 万亿 token（100.0 万亿），比 11-23 的 65.1 万亿多 54%，约占全平台 252.2 万亿的 40%。
+          en: "On OpenRouter, DeepSeek V4.1 Flash (1017) passed 100T tokens of rolling 7-day usage for the first time on Nov 30 (100.0T), up 54% from 65.1T on Nov 23 and about 40% of the platform's 252.2T."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 11-30 为 252.2 万亿 token，比 7 天前（210.1 万亿）多 20%、比 30 天前多 31%，但仍低于 11-20 的峰值 280.2 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 252.2T tokens on Nov 30, up 20% from seven days earlier (210.1T) and 31% from 30 days earlier, but still below the Nov 20 peak of 280.2T."
+        source_url: "#p-or_weekly_total"
+      - tag: Token
+        text:
+          zh: 腾讯 HY4 Flash 在 OpenRouter 上滚动 7 天用量 11-28 冲到 38.7 万亿 token（11-22 仅 6.5 万亿），之后两天回落到 11-30 的 26.6 万亿，仍是该平台用量第二大的模型。
+          en: "Tencent's HY4 Flash reached 38.7T tokens of rolling 7-day usage on OpenRouter on Nov 28 (from just 6.5T on Nov 22), then eased over two days to 26.6T on Nov 30, still the platform's second most-used model."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: Claude Fable 5.2 与 Gemini 4 Carbon 的差距快速收窄：11-30 两者 OpenRouter 滚动 7 天用量分别为 9720 亿（7 天 +44%）和 1.07 万亿（7 天 −56%）。
+          en: "The gap between Claude Fable 5.2 and Gemini 4 Carbon is closing fast: on Nov 30 their OpenRouter rolling 7-day usage was 972B (+44% over seven days) and 1.07T (-56%) respectively."
+        source_url: "#p-or_tracked"
+      - tag: DC
+        text:
+          zh: GS 集团 11-28 在江原道东海开工 AI 数据中心：总规划 2.4 GW、含 GPU 等设备总投资最高 120 万亿韩元（约 815 亿美元）；一期 1.2 GW 投资 15 万亿韩元（约 102 亿美元），首个 100 MW 于 2028 年 Q2 建成，2029 年前分批上线。
+          en: "GS Group broke ground on Nov 28 on an AI data center in Donghae, Gangwon: 2.4 GW planned in total, with up to 120 trillion won (about $81.5B) including GPUs and other equipment; phase 1 is 1.2 GW for 15 trillion won (about $10.2B), with the first 100 MW due in Q2 2028 and capacity coming online in stages through 2029."
+        source_url: https://en.sedaily.com/business/2026/11/29/gs-breaks-ground-on-asias-largest-ai-data-center-in-donghae
   - date: 2026-11-29
     items:
       - tag: Token
