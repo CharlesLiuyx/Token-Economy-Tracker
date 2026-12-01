@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-01
+    items:
+      - tag: Model
+        text:
+          zh: Google Gemini 4 Carbon 与 Gemini 4 Argon 的首发价今天到期：标准付费档每百万 token 输入从 $2 涨到 $4、输出从 $10 涨到 $20，缓存与 Batch / Flex 档同步翻倍（官方定价页 12-01 起生效）。
+          en: "Introductory pricing for Google's Gemini 4 Carbon and Gemini 4 Argon ended today: the standard paid tier rises from $2 to $4 per million input tokens and from $10 to $20 per million output tokens, with caching and the Batch / Flex tiers also doubling (effective Dec 1 per the official pricing page)."
+        source_url: https://aistudio.google.com/docs/pricing
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Gemini 4 Neon（11-18 上线）滚动 7 天用量 12-01 达 3.47 万亿 token，是 7 天前（6960 亿）的 5 倍、Gemini 4 Carbon（9740 亿）的 3.6 倍；Carbon 自 11-23 峰值 2.43 万亿已回落 60%。Neon 今起加入重点模型对比。
+          en: "On OpenRouter, Gemini 4 Neon (launched Nov 18) reached 3.47T tokens of rolling 7-day usage on Dec 1, 5x its level seven days earlier (696B) and 3.6x Gemini 4 Carbon (974B); Carbon is down 60% from its Nov 23 peak of 2.43T. Neon joins the tracked-model chart from today."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: Claude Fable 5.2 在 OpenRouter 上的滚动 7 天用量 12-01 为 1.09 万亿 token（7 天 +61%），首次超过 Gemini 4 Carbon（9740 亿）。
+          en: "Claude Fable 5.2's rolling 7-day usage on OpenRouter reached 1.09T tokens on Dec 1 (+61% over seven days), overtaking Gemini 4 Carbon (974B) for the first time."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-01 为 257.0 万亿 token（7 天 +16%、30 天 +32%）；DeepSeek V4.1 Flash（1017 版）为 107.4 万亿，约占 42%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 257.0T tokens on Dec 1 (+16% over seven days, +32% over 30 days); DeepSeek V4.1 Flash (1017) accounted for 107.4T, about 42%."
+        source_url: "#p-or_weekly_total"
   - date: 2026-11-30
     items:
       - tag: Token
