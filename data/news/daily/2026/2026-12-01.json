@@ -2,12 +2,33 @@
  "schema_version": 1,
  "source": "news",
  "snapshot_date": "2026-12-01",
- "fetched_at": "2026-12-01T04:38:59+00:00",
+ "fetched_at": "2026-12-01T10:58:48+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlYwcy1vNzRlTmpDSC1rSG91TFhxaWYyRXFSRWRaRDBobzBJa3R4eDlicHllM25pX3pJQUY5UHMyUmd3bS10YjVGbEU0emxpYVRmUDB4OFZWMEZSTmNDSExLbUwyR3kyTUxuMlJhWnJVZEx2Qm44VlN6SWp4aDlSdVVjdGtqWnZWQ3lB?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-12-01T10:04:04+00:00"
+   },
+   {
+    "title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWmJpbkZsWm5ZNUtWcnEydHl3Z2ZES0ZjNllYVWVTNDl1c1p1RVR0d2JFZ05mQ0JtUWtNZ241QWFJZG14WnNPcGNXMTl1Smc5eVJfQ2lDaTFJbkl1Q2pnLWI2QUNvYU5XaU44MUFkMkZCcUxQUWdBbUlCbW1jajIyb3dMaUtTOTVJVUx6LWs4YU5feHpGNUxtTjlHXzZxRzlPdjVTbnMwdzZPQnk4SVlUeTFMS1lHcXB6eG1yYW8yLUhzM29OdHU1VA?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T09:49:29+00:00"
+   },
+   {
+    "title": "Malaysia Asks US for Nvidia Chip Buyer List to Enforce Curbs - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdPQkNJUDFuMTRBY0t1bGhJY2dmblFTaXlqdHRmUkFyYzk4VklXZ1ZkZ0Z6YzU0WWJsREduejYzMGI1SWhVOG9Lb25zb1JlUHJBZ1gyck5MNThYbk85MkU1Zm55d3NCLVMxSEpkVUtybVhyNTdaeE50WURqaC1KanNudDY0YV90UEM3ZHJyWHdtV29RRjk5R1ZFd1BnYUtraHNqOFVGZUhNVWxSWXRpVTZaMA?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-01T05:57:00+00:00"
+   },
    {
     "title": "Australia’s Queensland Pauses Review of Major Anthropic Data Center to Study Impact - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHp6bV9iYmhtVGlwV0g0ZEUwLVpsYkM1VzlNSEtUZDlOX2tIdzN5WDV3d0t2VkxWOEYzQmNtUGFDdEZneTQ0M3A1YnZ6TXVxcXZmYnNVejd6WlQtUlF5WHhPU0EwLWVPaENjVGxSQ1R6b3NLMGlfaWZ0MkFkVXE4aWlMbTNJYU5tNHJ6eXV2LTZwVWJYRzJJVHpPNC1LOC1JRUdET19vOGdTMS13UGdDOWdWd2V0bHc?oc=5",
@@ -2086,27 +2107,6 @@
     "source_name": "CNBC",
     "source_url": "https://www.cnbc.com",
     "published": "2026-11-05T13:00:01+00:00"
-   },
-   {
-    "title": "OpenAI unveils new data center commitments amid growing public backlash - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPejdTWFA0VHpwbzRNNHdERENIN1JXSWtqbEZIa1ZfQW5QNHF5T3Z1ZEpzcFE0TEdsLTlwbXNtSFB5cFptRzY0dzNpcnBBVDhDRkU3ZE9hbjREUm1wTGR0MkQ3NW9TNVdjZ0U1SzduZ0tMYVd1Q0Z1SE85VnZHbUxCMVExeThRaV94VHNjNlZYRHhXUjBBMXlaczRuRFhDcUFaUlJVNEpfSGpiREtNN0tUaEdVNUo?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T12:25:54+00:00"
-   },
-   {
-    "title": "SpaceX plans to build more data center compute than Google's entire lifetime capacity in just 1.5 years — analysts say target is realistic, SpaceX to build staggering 10 gigawatts of compute in 2027 alone - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNeklOLXBSWVZyb2JITFRDS01CU29FdV94VmRwbEQzaE51LUJISHpfZTU3b29IdWowYm5YblJ3dHgwS3ZFanFWU0drcXNMODlYdFRvWWw4bzdhQVNwYndqNFE4OHZoTFA5eUJ0NnQtUHdkd0I5MnN2Vm82NWc2b0wtT1ZrdXZxVGRwMWxELWVYMEdBUVgtYklHdnoyeHBTV2tOZC1tdEs3d3NOaktycFJaZ19GaGo1Z3VmOWI3Vk9EZERueDF5MGRieXdqODduazRsbndXVklTb2FvX21Ta1pwX3FnUEFQbGFkVm1YbmlXWVVoQi14bWxQRmlncEpFT1JQcFlsQWlSMkNlcVFtRmNRNDBoQ21LTmUzYlNYSjBhSU5LeXB1TDd4R3FVak9KMWRiQjBFZmFoZExNVnVjcVFFU1hzU0hPLUZSdXpQVWtQQW43bVhncFRzb3dwUFVzMjl1a25jVUJtMDlQcWI2emtnRVFB?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-05T11:30:00+00:00"
-   },
-   {
-    "title": "Investors wipe $2.5 trillion off Nasdaq as blue tsunami prompts AI fears - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVFVWVUwWmVwQXRLMTV2ZFBIV3dpR1VBUTU4dnhfUW5SN3BwcGZraXF1YTFDMmx2TjZFOTVBTWNqc09zTV9VbE1faDJ5Y294THA0YlFkTlZmX3AzWDJacm96Um1YQ0htd2FLRmJFTlpvLWVhQ0pXdUtyLVh0ZTRESzBJNW1fZ2lrTVBkUEIzejF2VUVLeGdyQWxDazczTmNWQWdOMXIybTR2T0x5OWFGNWMyU256bUhRME54eXBlTQ?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-05T11:23:00+00:00"
    }
   ],
   "queries": [

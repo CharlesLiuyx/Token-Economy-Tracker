@@ -2,7 +2,7 @@
  "schema_version": 1,
  "source": "epoch_datacenters",
  "snapshot_date": "2026-12-01",
- "fetched_at": "2026-12-01T04:38:36+00:00",
+ "fetched_at": "2026-12-01T10:57:28+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -140,6 +140,18 @@
     "country": "United States"
    },
    {
+    "name": "Google Fort Wayne",
+    "h100_equivalents": 383021.72814552806,
+    "power_mw": 173.0,
+    "capital_cost_busd": 6.553585999999999,
+    "owner": "Google",
+    "users": [
+     "Google DeepMind"
+    ],
+    "chip_types": [],
+    "country": "United States"
+   },
+   {
     "name": "Google Columbus",
     "h100_equivalents": 331985.85144012125,
     "power_mw": 303.0,
@@ -200,6 +212,18 @@
     "country": "United States"
    },
    {
+    "name": "Google Red Oak",
+    "h100_equivalents": 279434.0576048509,
+    "power_mw": 154.0,
+    "capital_cost_busd": 5.8338280000000005,
+    "owner": "Google",
+    "users": [],
+    "chip_types": [
+     "TPU v6e"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Colossus 1",
     "h100_equivalents": 275795.85649317835,
     "power_mw": 340.0,
@@ -245,6 +269,20 @@
      "B200"
     ],
     "country": "United States"
+   },
+   {
+    "name": "OpenAI Stargate UAE",
+    "h100_equivalents": 252652.85497726125,
+    "power_mw": 200.0,
+    "capital_cost_busd": 7.5764,
+    "owner": "G42",
+    "users": [
+     "OpenAI"
+    ],
+    "chip_types": [
+     "B300"
+    ],
+    "country": "United Arab Emirates"
    },
    {
     "name": "QTS Richmond 1",
@@ -701,18 +739,6 @@
     "chip_types": [
      "TPU v6e",
      "TPU v7"
-    ],
-    "country": "United States"
-   },
-   {
-    "name": "Google Red Oak",
-    "h100_equivalents": 108135.42193026781,
-    "power_mw": 77.0,
-    "capital_cost_busd": 2.9169140000000002,
-    "owner": "Google",
-    "users": [],
-    "chip_types": [
-     "TPU v6e"
     ],
     "country": "United States"
    },
@@ -1196,18 +1222,6 @@
     "country": "United States"
    },
    {
-    "name": "Google Fort Wayne",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Google",
-    "users": [
-     "Google DeepMind"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
     "name": "Meta Bowling Green",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
@@ -1302,18 +1316,6 @@
     ],
     "chip_types": [],
     "country": "United States"
-   },
-   {
-    "name": "OpenAI Stargate UAE",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "G42",
-    "users": [
-     "OpenAI"
-    ],
-    "chip_types": [],
-    "country": "United Arab Emirates"
    },
    {
     "name": "OpenAI Stargate Wisconsin",
@@ -1893,6 +1895,83 @@
     "h100_equivalents": 4527539.161192521
    },
    {
+    "site": "Google Fort Wayne",
+    "date": "2024-04-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2024-09-13",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2025-06-10",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2025-10-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2026-03-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2026-08-19",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2026-12-01",
+    "it_power_mw": 173.0,
+    "power_mw": 207.0,
+    "h100_equivalents": 383021.72814552806
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2027-03-31",
+    "it_power_mw": 345.0,
+    "power_mw": 414.0,
+    "h100_equivalents": 823648.3072258716
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2027-08-28",
+    "it_power_mw": 518.0,
+    "power_mw": 621.0,
+    "h100_equivalents": 1399696.8165740273
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2028-01-25",
+    "it_power_mw": 690.0,
+    "power_mw": 828.0,
+    "h100_equivalents": 2066700.353713997
+   },
+   {
+    "site": "Google Fort Wayne",
+    "date": "2028-06-23",
+    "it_power_mw": 863.0,
+    "power_mw": 1035.0,
+    "h100_equivalents": 2940879.231935321
+   },
+   {
     "site": "Google Columbus",
     "date": "2021-10-01",
     "it_power_mw": 0.0,
@@ -2089,6 +2168,34 @@
     "h100_equivalents": 289540.17180394137
    },
    {
+    "site": "Google Red Oak",
+    "date": "2023-04-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Red Oak",
+    "date": "2025-08-25",
+    "it_power_mw": 77.0,
+    "power_mw": 93.0,
+    "h100_equivalents": 108135.42193026781
+   },
+   {
+    "site": "Google Red Oak",
+    "date": "2026-02-06",
+    "it_power_mw": 77.0,
+    "power_mw": 93.0,
+    "h100_equivalents": 108135.42193026781
+   },
+   {
+    "site": "Google Red Oak",
+    "date": "2026-12-01",
+    "it_power_mw": 154.0,
+    "power_mw": 185.0,
+    "h100_equivalents": 279434.0576048509
+   },
+   {
     "site": "Colossus 1",
     "date": "2024-04-24",
     "it_power_mw": 0.0,
@@ -2276,6 +2383,34 @@
     "it_power_mw": 282.0,
     "power_mw": 395.0,
     "h100_equivalents": 271854.4719555331
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2025-06-09",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2025-11-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2026-12-01",
+    "it_power_mw": 200.0,
+    "power_mw": 280.0,
+    "h100_equivalents": 252652.85497726125
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2028-01-01",
+    "it_power_mw": 1000.0,
+    "power_mw": 1400.0,
+    "h100_equivalents": 2021222.83981809
    },
    {
     "site": "QTS Richmond 1",
@@ -3599,34 +3734,6 @@
     "it_power_mw": 77.0,
     "power_mw": 93.0,
     "h100_equivalents": 108135.42193026781
-   },
-   {
-    "site": "Google Red Oak",
-    "date": "2023-04-30",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Red Oak",
-    "date": "2025-08-25",
-    "it_power_mw": 77.0,
-    "power_mw": 93.0,
-    "h100_equivalents": 108135.42193026781
-   },
-   {
-    "site": "Google Red Oak",
-    "date": "2026-02-06",
-    "it_power_mw": 77.0,
-    "power_mw": 93.0,
-    "h100_equivalents": 108135.42193026781
-   },
-   {
-    "site": "Google Red Oak",
-    "date": "2026-12-01",
-    "it_power_mw": 154.0,
-    "power_mw": 185.0,
-    "h100_equivalents": 279434.0576048509
    },
    {
     "site": "Google Papillion",
@@ -4959,83 +5066,6 @@
     "h100_equivalents": 670136.4325416877
    },
    {
-    "site": "Google Fort Wayne",
-    "date": "2024-04-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2024-09-13",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2025-06-10",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2025-10-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2026-03-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2026-08-19",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2026-12-01",
-    "it_power_mw": 173.0,
-    "power_mw": 207.0,
-    "h100_equivalents": 383021.72814552806
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2027-03-31",
-    "it_power_mw": 345.0,
-    "power_mw": 414.0,
-    "h100_equivalents": 823648.3072258716
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2027-08-28",
-    "it_power_mw": 518.0,
-    "power_mw": 621.0,
-    "h100_equivalents": 1399696.8165740273
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2028-01-25",
-    "it_power_mw": 690.0,
-    "power_mw": 828.0,
-    "h100_equivalents": 2066700.353713997
-   },
-   {
-    "site": "Google Fort Wayne",
-    "date": "2028-06-23",
-    "it_power_mw": 863.0,
-    "power_mw": 1035.0,
-    "h100_equivalents": 2940879.231935321
-   },
-   {
     "site": "Meta Bowling Green",
     "date": "2024-11-01",
     "it_power_mw": 0.0,
@@ -5372,34 +5402,6 @@
     "h100_equivalents": 4562910.560889338
    },
    {
-    "site": "OpenAI Stargate UAE",
-    "date": "2025-06-09",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2025-11-16",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2026-12-01",
-    "it_power_mw": 200.0,
-    "power_mw": 280.0,
-    "h100_equivalents": 252652.85497726125
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2028-01-01",
-    "it_power_mw": 1000.0,
-    "power_mw": 1400.0,
-    "h100_equivalents": 2021222.83981809
-   },
-   {
     "site": "OpenAI Stargate Wisconsin",
     "date": "2026-01-02",
     "it_power_mw": 0.0,
@@ -5514,9 +5516,9 @@
   ],
   "aggregates": {
    "site_count": 99,
-   "total_power_mw": 15658.0,
-   "total_h100_equivalents": 16400909,
-   "total_capital_cost_busd": 593.16
+   "total_power_mw": 16108.0,
+   "total_h100_equivalents": 17207882,
+   "total_capital_cost_busd": 610.2
   }
  }
 }
