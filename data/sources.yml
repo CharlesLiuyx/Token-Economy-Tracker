@@ -72,13 +72,14 @@ openrouter:
   # 面板 2b 重点模型对比（permaslug，slug 变更时同步更新面板配置）。
   # 颜色跟厂商走（build.py VENDORS），同厂商多条线靠线型区分；前 5 个进「变化雷达」。
   # 历史快照含全部模型，换 slug 后序列自动从该模型上线日起回溯，无需回补。
-  # 换代记录见 docs/sources/openrouter.md「重点模型名单」（最近一次 2026-11-22）。
+  # 换代记录见 docs/sources/openrouter.md「重点模型名单」（最近一次 2026-12-01）。
   models_tracked:
     - anthropic/claude-opus-5.5-20260921
     - openai/gpt-6-luna-20260922
     - anthropic/claude-sonnet-5.5-20260928
     - anthropic/claude-fable-5.2-20261109
     - google/gemini-4-carbon-20261110
+    - google/gemini-4-neon-20261118
     - openai/gpt-6.1-sol-20260929
     - deepseek/deepseek-v4.1-flash-20261017
     - x-ai/grok-4.7-20260916
