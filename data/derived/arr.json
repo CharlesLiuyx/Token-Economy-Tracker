@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T03:46:12+00:00",
- "build_date": "2026-11-30",
+ "generated_at": "2026-12-01T04:39:03+00:00",
+ "build_date": "2026-12-01",
  "half_life_days": 120.0,
  "models": [
   "linear",
@@ -11,7 +11,7 @@
   "anthropic": {
    "fit": {
     "model": "exponential",
-    "k_per_day": 0.006475009926293003,
+    "k_per_day": 0.006475009926292997,
     "mom_implied": 0.2179,
     "sigma_log": 0.2427,
     "n_anchors": 17,
@@ -49,8 +49,8 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 98366416735,
-    "usd_per_hour": 26542060,
+    "arr_at_build": 99005406761,
+    "usd_per_hour": 26714478,
     "mom_implied": 0.2179
    },
    "anchors": [
@@ -1175,13 +1175,20 @@
      "lo": 143442258762,
      "hi": 642116520296,
      "extrapolated": true
+    },
+    {
+     "date": "2027-05-30",
+     "fitted": 317563008026,
+     "lo": 148937418766,
+     "hi": 677104953896,
+     "extrapolated": true
     }
    ]
   },
   "openai": {
    "fit": {
     "model": "exponential",
-    "k_per_day": 0.0033062117495789123,
+    "k_per_day": 0.0033062117495789105,
     "mom_implied": 0.1059,
     "sigma_log": 0.0431,
     "n_anchors": 17,
@@ -1219,8 +1226,8 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 61172755703,
-    "usd_per_hour": 8427667,
+    "arr_at_build": 61375340496,
+    "usd_per_hour": 8455577,
     "mom_implied": 0.1059
    },
    "anchors": [

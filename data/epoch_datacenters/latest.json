@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-11-30",
- "fetched_at": "2026-11-30T03:29:38+00:00",
+ "snapshot_date": "2026-12-01",
+ "fetched_at": "2026-12-01T04:38:36+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -56,6 +56,20 @@
     "country": "United States"
    },
    {
+    "name": "Meta Prometheus",
+    "h100_equivalents": 770145.528044467,
+    "power_mw": 676.0,
+    "capital_cost_busd": 25.608232,
+    "owner": "Meta",
+    "users": [
+     "Meta"
+    ],
+    "chip_types": [
+     "B300"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Microsoft Fairwater Atlanta",
     "h100_equivalents": 768768.7220818596,
     "power_mw": 636.0,
@@ -97,20 +111,6 @@
      "B300"
     ],
     "country": "Malaysia"
-   },
-   {
-    "name": "Meta Prometheus",
-    "h100_equivalents": 536343.0015159171,
-    "power_mw": 471.0,
-    "capital_cost_busd": 17.842422,
-    "owner": "Meta",
-    "users": [
-     "Meta"
-    ],
-    "chip_types": [
-     "B300"
-    ],
-    "country": "United States"
    },
    {
     "name": "DayOne Kempas",
@@ -1592,6 +1592,97 @@
     "h100_equivalents": 1746038.4032339565
    },
    {
+    "site": "Meta Prometheus",
+    "date": "2022-04-14",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-06-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-09-20",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-10-14",
+    "it_power_mw": 76.0,
+    "power_mw": 99.0,
+    "h100_equivalents": 86623.83527033855
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-01-18",
+    "it_power_mw": 368.0,
+    "power_mw": 478.0,
+    "h100_equivalents": 419441.73319858516
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-03-12",
+    "it_power_mw": 368.0,
+    "power_mw": 478.0,
+    "h100_equivalents": 419441.73319858516
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-05-18",
+    "it_power_mw": 368.0,
+    "power_mw": 478.0,
+    "h100_equivalents": 419441.73319858516
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-08-31",
+    "it_power_mw": 471.0,
+    "power_mw": 612.0,
+    "h100_equivalents": 536343.0015159171
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-11-30",
+    "it_power_mw": 676.0,
+    "power_mw": 878.0,
+    "h100_equivalents": 770145.528044467
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-01-15",
+    "it_power_mw": 740.0,
+    "power_mw": 962.0,
+    "h100_equivalents": 843091.9151086408
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-04-15",
+    "it_power_mw": 804.0,
+    "power_mw": 1045.0,
+    "h100_equivalents": 916038.3021728146
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-07-14",
+    "it_power_mw": 868.0,
+    "power_mw": 1128.0,
+    "h100_equivalents": 988984.6892369884
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2028-07-01",
+    "it_power_mw": 1022.0,
+    "power_mw": 1328.0,
+    "h100_equivalents": 1164336.5841334006
+   },
+   {
     "site": "Microsoft Fairwater Atlanta",
     "date": "2023-04-09",
     "it_power_mw": 0.0,
@@ -1702,97 +1793,6 @@
     "it_power_mw": 473.0,
     "power_mw": 662.0,
     "h100_equivalents": 583836.7862556847
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2022-04-14",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-06-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-09-20",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-10-14",
-    "it_power_mw": 76.0,
-    "power_mw": 99.0,
-    "h100_equivalents": 86623.83527033855
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-01-18",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-03-12",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-05-18",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-08-31",
-    "it_power_mw": 471.0,
-    "power_mw": 612.0,
-    "h100_equivalents": 536343.0015159171
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-11-30",
-    "it_power_mw": 676.0,
-    "power_mw": 878.0,
-    "h100_equivalents": 770145.528044467
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-01-15",
-    "it_power_mw": 740.0,
-    "power_mw": 962.0,
-    "h100_equivalents": 843091.9151086408
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-04-15",
-    "it_power_mw": 804.0,
-    "power_mw": 1045.0,
-    "h100_equivalents": 916038.3021728146
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-07-14",
-    "it_power_mw": 868.0,
-    "power_mw": 1128.0,
-    "h100_equivalents": 988984.6892369884
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2028-07-01",
-    "it_power_mw": 1022.0,
-    "power_mw": 1328.0,
-    "h100_equivalents": 1164336.5841334006
    },
    {
     "site": "DayOne Kempas",
@@ -5514,9 +5514,9 @@
   ],
   "aggregates": {
    "site_count": 99,
-   "total_power_mw": 15453.0,
-   "total_h100_equivalents": 16167106,
-   "total_capital_cost_busd": 585.39
+   "total_power_mw": 15658.0,
+   "total_h100_equivalents": 16400909,
+   "total_capital_cost_busd": 593.16
   }
  }
 }

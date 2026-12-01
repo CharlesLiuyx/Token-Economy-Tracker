@@ -1,13 +1,90 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-11-30",
- "fetched_at": "2026-11-30T03:30:09+00:00",
+ "snapshot_date": "2026-12-01",
+ "fetched_at": "2026-12-01T04:38:59+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Australia’s Queensland Pauses Review of Major Anthropic Data Center to Study Impact - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZHp6bV9iYmhtVGlwV0g0ZEUwLVpsYkM1VzlNSEtUZDlOX2tIdzN5WDV3d0t2VkxWOEYzQmNtUGFDdEZneTQ0M3A1YnZ6TXVxcXZmYnNVejd6WlQtUlF5WHhPU0EwLWVPaENjVGxSQ1R6b3NLMGlfaWZ0MkFkVXE4aWlMbTNJYU5tNHJ6eXV2LTZwVWJYRzJJVHpPNC1LOC1JRUdET19vOGdTMS13UGdDOWdWd2V0bHc?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-01T00:44:00+00:00"
+   },
+   {
+    "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdHVDazVlRjVHd1BfTU94d0ZZTGJoQlg1UlZ5aFNkdmtEanZvcUlHNHY0SXRJVVNUR3NNZWt0YUpFVTNVNUhhamxoVjFYUmx5YnNPa0pfRVFsUW9ROEJ1dUJyR1JCRnV3UE1SdmRCdVpSeC1mcVV0OUFUVEViOEh1OVNnTnZ6XzBxb3d1ZUNYSGJNSEhETXF3U1FRLWlubjU1alZ0ZzQtSFpKcjNmRWJsWWpubTk2QUFKaGlfV01wSi0?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-11-30T22:32:13+00:00"
+   },
+   {
+    "title": "Nvidia Enhances National Security, Export Control Compliance - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG1iOWh5YVFLZEVqNk0tcGE0MWduTWxma3hXMDFsVVROME5MQ0xYc3c0VVhkNlhLNnUwZlVSMVhtUjYzaHFOMFdlRWtUa2JNdU13UXl5eHBSbmY4ZHBNcDItUE1fdExZRUZFSjFYZnZMZXRXTG90eGY4NEtNVUE2b29RZlAtcmtOTlZnal83WEtOSEd6bDhkdkhaX0k2M1VOZzQxMER6b3dmai0xY3o5Ng?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-11-30T19:01:10+00:00"
+   },
+   {
+    "title": "Fort Worth's Data Center Test: Engineering the Right to Build - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2xzajR5X0tFX2ItTmRPblJlQU1YZUJvOTUyQWpMNWFybHdtQS15RURXWXluYkE1d2drT0VNa3JWaEZ4cUVIVy1md2Q5Um1yUlhlNzdod2JEb3FZVHNZVnQycDlRUkZBSmkzdjlsYmxJNklsTkV0RlNxZ3F3YTAxVm40VFdJaVNmd1ZmWmZkdTV4SGRrR2pQeE5wQW1iOHMwREc1RDhnRjZscFFtdFlNb1pkSUVnTTB3RE0tM0VkQlBVbzFj?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-11-30T17:06:57+00:00"
+   },
+   {
+    "title": "Latos proposes £120m AI data center in Cumbria, UK - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXJVeC1xT1FSNGJDZVpTUEZaYWJPMURHMXZfb2Y4Mnk1aTJ3NjdhZXllSXo1WUhwcVhaOEJlRG1lVzdMOXB3dndkVUZuRVFxSklwXzFicnJtVGVfZEowUU1ONkJFT0R3RFFkTTkyTFMzSWZETnRjM1o1SFBfUUt1dGttcWU0cGJLOGFkdXNSWTBkUTB3bEhV?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-30T17:03:39+00:00"
+   },
+   {
+    "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-11-30T16:00:23+00:00"
+   },
+   {
+    "title": "Google continues Belgium AI data center construction without a permit; authorities order halt — strike two follows company's illegal tree cutting in Finland - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOV1R3NXNxTXRnZUhiLXZaSm5yeTNYS1pJYkdZODczM2VZYXV3UWdVRGRKbFhEcVJ6SFl5UkV6X1FiLWI0VVFuUlJyZjRPelloYVZQdnRaTW9qYVQtU2lsTG83YXl3YjV3UzAya1VhbzB1M0xMTnhKLVhCQVJGc2U4dHhZSnZSdFdCX0JGeXVtc1VycERXNWZ5WnItMC0yNEV4eGIxSXgtNU82Nkl1c0ZtUGllSDU1dEJ3cWhfTkNPUFZmam01NGRNeUhxeF9YclpJaW5sbHhVYk9Md0V2OG9fRlVIWEk0cW1mUGZkX0V4YjVYa1gzMEUzb3I3X3ltSmE3UzdKWEkzLWhtM1VyUVh2dlZR?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-11-30T13:25:33+00:00"
+   },
+   {
+    "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zWURsZlpNVVhPcXBoSVptMFczN000NWg4RG9nRzc3MkJFWm9KWUlZMVlvcGd3QmpWLUo3V3M2TnBPWTA0NUR0TW1DNGNMekxzSjZ4QkdjVXpLcXlmUTN6NWVLNGxhLXc?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-30T12:23:52+00:00"
+   },
+   {
+    "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWng1WjNOUTAxclRPYl9ycFV5LXlZSFpwNWlMWnNZQ1dvdUFqSlpYVThkdzZkWTJXWW82T3dMLTMwNnprZkM3UlRGTlA3MmdhT05qeWQ5MWR2bU16VlRvNTBYY3NIZkREVUYxZ2dkallNYkt0VkpXbk5mUWNZN1doa1RDakVTTkQ3TUlzaUxLdDl6VFhablZQMFV6REtJY0tBR3NHTWVzcGxVUWxHLXdWTg?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-11-30T11:39:07+00:00"
+   },
+   {
+    "title": "Opinion | You May Not Know It, but You Are Financing the A.I. Boom - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFabTBBRHhfYk9TSTZORnRnakdFT3g0eWNKMWhtTzJUSGNtQ1lPekp1QWZSTnBTYVJhM2hpQmlvTXFsT2F5TGM2ZWh6SzJxREZicE15WFZ6Q1ZpRTBpdks3VHYtX0FCRGtqT2d5SEZfTzR4cVBJUWh1MTlXbXRuc3VsVWFKZFhKejk2akphV1U?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-11-30T10:01:51+00:00"
+   },
+   {
+    "title": "The harder it gets to build AI data centers, the more valuable existing ones become - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWtGMmx4aVU1NUFLYlNyZjJHWm1hVnNIOWRZYWF6VEJLb0FZcnRTSFM1WWpwMTlBeURKM3FYc25zMmdXalRfdWk3QnBDZFk3S25QUzZhOUMyUTdCMkphUVpKblF5NjJraUxFdnR5YzljUHBfbktSLV8yRXZTVDh6WEl6WndPMF9BTXhpN0xmSE12b0xoWTVNUFRtOWpOQW03cDlNMHlR?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-11-30T10:00:00+00:00"
+   },
    {
     "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia in wake of new Dep’t of Commerce export rule - report - Data Center Dynamics",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZHNTUGZlMFc4NEoybUxZS0ZQcUtFSGduV1JaTWk4cGJtRXlvRDFCMjdXRUg5TTRrRHVZMkM5U2Q5X0R3LXh2SVBIRmIwZ1RQVHVPSmRCNFhEWkJBS01nZU4zQnktOUJZMEZOcmxuWElKVzhXaWVTMUZtMThWMUlXcmROSEpUdWJPOFBkMUl1YUF2SXl0Y25rU2w2bkI4X0JldXpyc0dEcDFzX256cmVkUXFkYndTNmZaRzZ4cmQxbmdSR2VvMjQxcnd2cXRrZmlyc2k1aGVwU3BRcUZmaHkyVGhIcXExVUZQSWZIR2RxUzRsZXFmVEhodk9rQldXdw?oc=5",
@@ -2030,83 +2107,6 @@
     "source_name": "Reuters",
     "source_url": "https://www.reuters.com",
     "published": "2026-11-05T11:23:00+00:00"
-   },
-   {
-    "title": "OpenAI is trying to make data centers into Chilean sea bass. Good luck! - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUxxT1lPWVpwYjBxX2cyc3ZHTGNEVXBxTElvMXJJMU9tS2x0WlpaN2dLM09WOEVlc1k0czRPcnIySS1FLUM0cDZ2N1loZ1hQTFUtU2J4SDkwRkI3cU13aHJTM2Vhd0cya3ZvcE9xU3p4bEIxVzlyb19JdXJXSVRxc2FJYzFBbkF0SXp2OTkwTnFLWHY5SkhrMXRWU3pYcVlD?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-05T11:00:00+00:00"
-   },
-   {
-    "title": "Big Tech’s big AI buildout will not end until someone stops it - The Verge",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVV9uYURGWkZyeFRYN2ZMSmx5bVUwZDdFZHY1LVlzYmFkaXR1NGQ1ZUE0eFIxS2ZRWjUxV1BONmlLMUpvcUtGcmFUM1pudU4xRkVtS05fMmhoUTlUT1F6MnZudE5jZWxwMHBMMHJzWWNyZkZXWkpHQ1pUWnk3aTBRMjlmbmJHaDkxNzZmT2Y4Wno0dDlObkd5RHVDOEhlQkVHMW9XR1A0em95QVcwUmRsRzRJbjd2MFlnS2VHeHJxMA?oc=5",
-    "source_name": "The Verge",
-    "source_url": "https://www.theverge.com",
-    "published": "2026-11-05T10:45:00+00:00"
-   },
-   {
-    "title": "How the midterms could fuel the K-shaped AI trade - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85ZjJvMHpqdi03OUdNNnlyV2Y1Zk5pM1ZacjY2ZmJKSmNlTDBhSGw5TzRfZmdpTnFvWndCcFNGOTNxYmpJTHFoaVRHYk5iQkQzTWYyT2lQcmVETE5zdXZNZ21BNWMtY09NbVpEdzlxRnNGYjdxTUJmY29n0gF_QVVfeXFMT3NSbkhmRHFQTGdOZTBuMk13VkVVT2ZiT0lZMjhUcVJ5TGVCbk83cHBNS0hwcUZqajNULUF5RjJTUHlMVWRCYWVKc2FYbDdtNUJzY0FWYURKVExhaEhoOGNCa1B6VWE1QThMdlpDTzZBaEFLQTNSWWIxMGVBNS1RVQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T10:34:38+00:00"
-   },
-   {
-    "title": "Midterm AI data center backlash could help Amazon, Microsoft, Google - Business Insider Africa",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSElTbllzM3JGc0VOVGhBT1JHWWJRYmJvTDJieFNVbjA0V0tacl92cHFzVUwxQnNhQm05RnVCeVhObVVBTVRPWG5LdDZycklOYUdjM0JULUFGV0ZUdU50WjVBV2pEVjZnQzdpQkRfOWNpUUFFd3RERG02djZsSWtQNk0yX1lxeHJQQ3ZlVEtibzY3bThPRjlyTTlEZ092SzhId2g3ZzFNSFhuOUlUbnBoNnlDNks?oc=5",
-    "source_name": "Business Insider Africa",
-    "source_url": "https://africa.businessinsider.com",
-    "published": "2026-11-05T10:00:06+00:00"
-   },
-   {
-    "title": "OpenAI pledges to halt NDAs in new data center policy proposal after election rebuke - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZThLcjRmNUduOEJ4aUt0bmF0OXI4T0xhb0hQMk9BMjlYb3YzYWx1V05CaFRjR2xuMTROU1l3NUd6M0phTWE4ZG9hSHEzS21KTGVrUGxBWVBsRFA4UWtZVEtxVjM1V2x4NGFzY01UVkMzcEQzSW9pc013MDc3RXZRSFM4TENWcmxRbGExTHAwQzRHYlE3UEZlaHZvWldTTUVyNEZkWWZ5VdIBrAFBVV95cUxNb0ZKaGw3Qmh1WEFRTHV1Tk9RNDd5bnVudHhrR0pCQVJXUG5TUDdrXy1kXzA1Z2s2MFpSSlNzVEl0TFh2RURiejFETVZVZkNkSzhVZ1JFa3hPRHFFcUFOWFpWSE1EOTUwSDF6dEFCZU01Z2JMV3JKRjJ3ZkQ0Wkc2VHFwdzhkd1VodEtPdUg4REItby15c3d5azQ0MGdLbExuaEdxdjhlTS16MlhP?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T10:00:01+00:00"
-   },
-   {
-    "title": "OpenAI pledges to halt NDAs in new data center policy proposal after election rebuke - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZThLcjRmNUduOEJ4aUt0bmF0OXI4T0xhb0hQMk9BMjlYb3YzYWx1V05CaFRjR2xuMTROU1l3NUd6M0phTWE4ZG9hSHEzS21KTGVrUGxBWVBsRFA4UWtZVEtxVjM1V2x4NGFzY01UVkMzcEQzSW9pc013MDc3RXZRSFM4TENWcmxRbGExTHAwQzRHYlE3UEZlaHZvWldTTUVyNEZkWWZ5VQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T10:00:01+00:00"
-   },
-   {
-    "title": "The midterm AI backlash could strengthen Amazon, Microsoft, and Google while squeezing smaller rivals - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEItNWZHVjR5M3lydTNEUF9BYkRKckFSQXYzZEVkMldiNXFKc2RzZUxrNzZQV3JxRU4ydy1kY2NHM29CWWljbzdNdnFTcnpHajNONWZWZHJxMXpJNkFKUlpnVTZsTF9Ma2xuSms1eHFtbDJNWFVwZndsYUdzMWprOGhoXzNac191dmFYbEdaVGx4eWdOdUMyWThxSlE?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-05T10:00:00+00:00"
-   },
-   {
-    "title": "Powering the AI data center - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLWxGS29ISHM5QmpsdTEyZEZTQzlGZXBaNHpqTXBldktxWmtzbzJVeTZSRTcwcnQzWmFjV096Nl9ac0R5RGVzb1pGcHNwd2R3MjF5c3RHVnc5MUxsdGNreWtlODRZNEpENWZGbkozbEpCRm8tTjR2MFV3Q2wwLTZfMUxB?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-05T09:43:05+00:00"
-   },
-   {
-    "title": "Meta President Says Midterm Results Will Make Building Data Centers Harder - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzg5N3pSbjNkUnV0NW5ZanYzTUlvN29XaERjb1dXelFEYjBNOFRLQ29idVBCRnZHMUZQdXRLYy1MQlh0Nzd1NDJzNWtwOWNRY0VvaDl0ZDMxOUZwOWktaC14MkctZlZ5ZENQMUtEdUphWTd2MmV2R0diM2NTQTlCdlR5QVVnR0R2aEsxMVRnd05uZW1RWXp0emc4aU5YOWlyQVZZUVVLdkZ1Nk84MUlxZQ?oc=5",
-    "source_name": "WSJ",
-    "source_url": "https://www.wsj.com",
-    "published": "2026-11-05T03:11:00+00:00"
-   },
-   {
-    "title": "A nationwide backlash against data centers erupts at the polls - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1dtLXh4bkZMU0R3X1ZqXzVKNXBjRE1JbkNuQUg5R3o2VEE4SUVEM3lqUFZZOHlKTVkyN2tYUEZIdXJTOWZuVWRlQXY1dl9vVkdTVHZFWkpuajdIX2U5UEtjQ2wwQkx4MnM1SnhpeVZCVU96cXc3U1pBekJXWlAya05CN1Q5QTNmQ2Zyc0Y4WDFLWndvQS1tdHM2eHA5R3pUdW9RUU9UcG5mSk13dUhTQ2t2V1JMWmdLU3c?oc=5",
-    "source_name": "The Washington Post",
-    "source_url": "https://www.washingtonpost.com",
-    "published": "2026-11-05T02:09:26+00:00"
-   },
-   {
-    "title": "After the midterms, a bigger clash over data centers could be coming - TechCrunch",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2N3b0VOOTZnaW5wdEc4eGJBY2hMeC1FWUV6ajhwRkNGbmpZUzRZN2JJUFJFZG1qOVFMbGNqLThTdjdId05Yb25OUUFnVmRzVnZLUV9TYnZGakdBTGU0cmp2NXBsWVhrclZEZ21hSldGdWpHVjB5RkJXV2phdHpabTg5bGJ1MDdKMWg3YmhtclN2dU1nTDZuZ1JJcDhvY3hSSGFtag?oc=5",
-    "source_name": "TechCrunch",
-    "source_url": "https://techcrunch.com",
-    "published": "2026-11-05T01:02:14+00:00"
    }
   ],
   "queries": [
