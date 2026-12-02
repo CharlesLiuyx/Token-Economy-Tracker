@@ -1,0 +1,31 @@
+{
+ "_readme": "2026-12-02 每日跟进（云端）：GLM-5.4 开 API、GPT-6.2 Cyber 宣布。构建不读。另记本周查过但不进表的项。",
+ "checked_window": "2026-11-25 至 2026-12-02",
+ "glm-5-4-api": {
+  "vendor": "zhipu",
+  "api_open": {"date": "2026-12-02", "detail": "@Zai_org X 帖：GLM-5.4 API is now available on Z.ai API Platform (api.z.ai) and across partner ecosystems … Pricing remains the same as GLM-5.3.", "src": "Equal Experts AI Wiki 转录 Z.ai X 帖（2026-12-02）、AlphaSignal、Longbridge（12-02 04:15 UTC）、wpnews", "cf": "高"},
+  "price": {"in": 1.4, "out": 4.4, "cached_in": 0.26,
+            "src": ["Z.ai X 帖「价格与 GLM-5.3 相同」（GLM-5.3 官方价 $1.40 / $4.40，docs.z.ai 价格页）", "OpenRouter z-ai/glm-5.4 的 Z.AI 端点 $1.40 / $4.40，缓存 $0.26（API 2026-12-02 查，created 2026-12-02 04:47 UTC）"],
+            "caveats": "docs.z.ai 价格页 12-02 还没有 GLM-5.4 这一行；OpenRouter 上 Prime Intellect 端点 $0.40 / $2.464 是第三方价，不算官方价。", "cf": "中"},
+  "weights": {"status": "仍未放出", "checked": "2026-12-02：Hugging Face API 列 zai-org 最新仍是 GLM-5.3（8-25）；zai-org/GLM-5.4 返回 401（不存在或私有）。OpenRouter 记 hugging_face_id=zai-org/GLM-5.4，有 Baseten、Crusoe 等 fp8 端点，推测是合作方拿到权重，不算公开。", "cf": "中"},
+  "context": {"value": "1,048,576 / 最大输出 131,072", "src": "OpenRouter 端点列表", "cf": "中"},
+  "scores": {"aa": "AA 12-02 榜单前 25 无 GLM-5.4；传闻 58（KuCoin 转 X 帖）不采用", "vals": "Vals Index（11-25 版）无 GLM-5.4", "vendor_table": "Z.ai 开 API 时仍未发分数表"},
+  "not_in_table": ["Z.ai 内部对比：对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%（AlphaSignal 转述，〔低〕）", "KingBench 4：33.2 / 60（AICodeKing，私有榜）"]
+ },
+ "gpt-6-2-cyber": {
+  "vendor": "openai",
+  "announced": {"date": "2026-12-01", "detail": "OpenAI 博客 OpenAI at AWS re:Invent 2026（12-01）：GPT-6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use。OpenAI X 帖（12-02 00:23 UTC）：Eligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock。", "src": "openai.com/index/openai-aws-reinvent-2026/；X 帖经 Digit、CellCog 转录", "cf": "高"},
+  "availability": "宣布时还没开放；符合条件的客户将获早期访问，没给日期",
+  "price": null,
+  "scores": "没有分数、没有 System Card（12-02 查）",
+  "other": "OpenAI 出资最多 2,500 万美元 AWS 额度（每家 5 万美元，2027-03-31 到期），给关键基础设施行业的安全团队用于 Daybreak 模型。"
+ },
+ "checked_not_added": {
+  "anthropic": "11-30 Dario Amodei《We Must Pace the Frontier, Part 2》：下一代模型预训练推迟至少六周（11 月→1 月），不是发布；Opus 5.6 仍只是测试传闻。",
+  "xai": "Grok 4.8 仍未发布（nextaimodel 12-01 查）。",
+  "google_meta_deepseek_moonshot_tm": "无新模型。",
+  "aa": "榜单分数与表内一致，无新版本号。",
+  "vals": "Vals Index 仍为 11-25 版。",
+  "compute": "Epoch AI Chip Sales 11-24 版：与 11-19 版相比只改了 Nvidia 2025 Q1/Q2（H100e -0.6% / -0.1%），2025 下半年起不变，不影响模型，不更新。re:Invent 未给 Trainium 出货数。"
+ }
+}

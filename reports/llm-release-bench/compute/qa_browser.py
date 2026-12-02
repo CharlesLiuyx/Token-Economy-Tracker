@@ -98,8 +98,10 @@ MAG_JS = r'''async ()=>{
  await mv(cx-3, dot.top+dot.height/2, hl); R.near=st(); R.dotx=cx;
  // 3 other lane, same x (internal lane bottom)
  await mv(cx-3, otr.top+otr.height-3, hl); R.other=st();
- // 4 move away 20px
- await mv(cx+20, otr.top+otr.height-3, hl); R.away=st();
+ // 4 move away ≥20px, to the nearest x that is >10px from every node (fixed +20px landed on later nodes as the axis filled up)
+ const pxs=[...hl.querySelectorAll('.pin .pd')].map(d=>{const r=d.getBoundingClientRect();return r.left+r.width/2;});
+ let ax=cx+20; for(let d=20;d<200;d++){ const c=[cx+d,cx-d].find(x=>pxs.every(p=>Math.abs(p-x)>10)); if(c!==undefined){ax=c;break;} }
+ await mv(ax, otr.top+otr.height-3, hl); R.away=st(); R.awayx=ax-cx;
  // 5 direct hover on the pin label (far right of dot)
  const pl=pin.querySelector('.pl').getBoundingClientRect(); const px=pl.left+pl.width*0.7, py=pl.top+pl.height/2;
  pin.querySelector('.pl').dispatchEvent(new PointerEvent('pointerover',{clientX:px,clientY:py,bubbles:true}));
