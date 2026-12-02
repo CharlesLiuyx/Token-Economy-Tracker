@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-02
+    items:
+      - tag: DC
+        text:
+          zh: Hut 8 12-01 公告与一家未具名的前沿模型开发商签下 18 年、总额 72 亿美元的三净租约（含年 3% 租金递增；两次 10 年续约全行使则约 213 亿），对应约 200 MW 已通电电力容量，自建目标 2027 年 Q2 完工，预计年均 NOI 4 亿美元。
+          en: "Hut 8 announced on Dec 1 an 18-year, $7.2B triple-net lease with an unnamed developer of frontier AI models (3% annual rent escalator; about $21.3B if both 10-year renewals are exercised), covering about 200 MW of energized utility capacity, with the self-performed build-out targeted for Q2 2027 and expected average annual NOI of $400M."
+        source_url: https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm
+      - tag: DC
+        text:
+          zh: Epoch AI 数据中心库 12-02 新增两座内蒙古站点：中国联通呼和浩特（105 MW，约 7.1 万 H100 当量，昇腾 910B / 910C）与中国移动和林格尔（72 MW，约 3.5 万 H100 当量）；收录站点增至 101 个，总功率 16.3 GW。
+          en: "Epoch AI's data center database added two Inner Mongolia sites on Dec 2: China Unicom Hohhot (105 MW, about 71K H100-equivalents, Ascend 910B / 910C) and China Mobile Horinger (72 MW, about 35K H100-equivalents), bringing the tally to 101 sites and 16.3 GW of power."
+        source_url: "#p-epoch_sites"
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-02 为 7.11 万亿 token（7 天 +10%），与 GPT-6 Luna 的 7.24 万亿（7 天 −12%）只差不到 2%，有望近日反超。
+          en: "On OpenRouter, Claude Opus 5.5 reached 7.11T tokens of rolling 7-day usage on Dec 2 (+10% over seven days), less than 2% behind GPT-6 Luna at 7.24T (-12%), and could overtake it within days."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: Claude Fable 5.2 滚动 7 天用量 12-02 升至 1.19 万亿 token（7 天 +73%），Gemini 4 Carbon 降到 9520 亿（7 天 −51%）；OpenRouter 全平台持平于 257.0 万亿。
+          en: "Claude Fable 5.2's rolling 7-day usage rose to 1.19T tokens on Dec 2 (+73% over seven days), while Gemini 4 Carbon slipped to 952B (-51%); OpenRouter's platform-wide total was flat at 257.0T."
+        source_url: "#p-or_tracked"
   - date: 2026-12-01
     items:
       - tag: Model
