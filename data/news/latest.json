@@ -1,13 +1,90 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-01",
- "fetched_at": "2026-12-01T10:58:48+00:00",
+ "snapshot_date": "2026-12-02",
+ "fetched_at": "2026-12-02T03:46:50+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-12-02T01:09:00+00:00"
+   },
+   {
+    "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center - The Information",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
+    "source_name": "The Information",
+    "source_url": "https://www.theinformation.com",
+    "published": "2026-12-02T00:53:00+00:00"
+   },
+   {
+    "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-12-01T21:02:11+00:00"
+   },
+   {
+    "title": "When the Grid Becomes Optional: ECL's Yuval Bachar on the Next Phase of AI Infrastructure - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeDdBWnBwZ2VIWDN2N29xa0NpOFNhSk12VS1mcWJiM2dWX3Nial9fLTRrMXBkMldtMXB6YnVkT2M3Z3ZZQUxzQmxVZ3lua0JRSWxNS0JpdDJISlBjQXJWWDhPSEVMYVJXa1RyalN0TU13T1NRZ1p1ZjY0OGtHUXM2eWZ3OFpUSmRaVWg4cmY2d1gyaU9UVFVoNUJmQWZhQXZXclZHcXpLdURPdUR3VTlvaHlhMXlqMDRFLUdwVkl1MzdKNzRoNlNpWWZqZ2hla09iclRfV3VlZEJLQlFrTmpJ?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-01T20:56:43+00:00"
+   },
+   {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations - TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNREZQM2VSU1h6WFZraWV2NjlUZnFOc0dydWpteW5sUGVEcXdEcFVVNkxpb1htbGxfRW1vQ1NINlVKZEltOFNNSDE1S0RvMmlPVkszNmY3T1hxMXN4SER6ZHFpSUhQRWV0R3JOZVNDWW5HNllpWEY0Rk1uQWhmUGdSUmRJdnB6X2tDU3d6WnNfajhObWZvRkk3cHB5Q1RaTDhTMkpGOFdpVjU0TFNpd08yMExUbXdBMk9IRk1sdk9PWFJmb1dLQlR3?oc=5",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com",
+    "published": "2026-12-01T20:16:23+00:00"
+   },
+   {
+    "title": "AWS to deploy two million additional Nvidia GPUs in next two years - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdmI2S3FqMnp5M2x2VlN2OVdUVkl5ektWLXpfWWhabVdLOHZzZ3JyZk1VR3ZVcUg0ZG1LVlZUQWs5SERxUEtoOEVZdEhHa2ZmYVNWYjBvV1RpU041dndTYXFJNVpSZW80TDF5cHhaUWN6WHhCeDk1N19HQkZRaUZ1ejIyUlZLWnQ3OG1MOGJIbHR3VFB1QTNuWGhaODBYXzZIaGJ1OGdaeHFtSmhGSHBj?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T18:34:17+00:00"
+   },
+   {
+    "title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaDVaR2t5ajBLZmU3bU0xNTI1Qk5QLUZtVnJSc0JCLXJ6Y1NGYUViTkJpeUdXdVNfTjdQb3plZjJVTDl0V2xlYWlOUWpXbVY4LVA1Yzg2YVV6MWM5bzZ3SHYwZ3hBUzBkOXRfcnU1V0RGaHI0RVAtQVJsVUwyZHVuUWJmVk41UUZfMFdhWVNrN2RzTlQ5UUhHUzhubll6cFFsVWxSZ3FtdENlQzBpNExhSV9nbXFxR0NEQkRRSXo4ZUxyM1dBQlU2WjA3RS15RkcxcHJ5QWh5Q1BKajk5TF9kTHE4MFE?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T17:34:16+00:00"
+   },
+   {
+    "title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYjZoNVRfRXg5Y2lSM255bjRCQmw2STVxUk5FNnJaRjdvU0NnQ1hzVkRrZzFmV0JfZFIwMFNZQ0ZTVzdwa3QwLVozRHhwN1czQkVWMTlMY0h4MzdMbU0zdjltcHpUZS1VWUV0WFRvdkd4V2pLU183QktUSWxfUWNKamdoWUdnMmdOUDdTUTFFMDFMbUdKUDNQekZzaDVMVngzVFBtUVJicEMzdC1WWllhYU50RHBNTG1hV3kxNE5GaG0xTmIwZUxpemo4c01ERFpXdmE2UXBqQlpfMEdsb29oMjYxbXN5X2Yt?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T17:05:45+00:00"
+   },
+   {
+    "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUW9FaEx3NV90U0N1a2tmb0loTG9iNGtLVTg0NlFmUVJVTmJsb19HeTE5NzZIelBNNmtBc2dxRGdQOUJGTUJCbWVUb0lJMGVSRWRmcjZyclM5TGJDMEdycnp5TGZTWVk1LW5naTkwTGl6TjEwN19QRnA1dXFXeXB2eWNCNXNKVDZRdWxYR1p3bWhYLUNwSXhxOFAxZDFzSUdMNEZmS0JPLVJ5NEZaY1JhanItSnpxSVpVMzBGUk1kT2MyMTVPeUFfXzY3ZG9oQmhidWc?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T17:05:45+00:00"
+   },
+   {
+    "title": "Beyond AI load smoothing: Why the industry is missing the real grid threat - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHl5eWk1dXZWUmt3N05YYmd0czVpbEZkNm5jUENSb29wSFlzU0dsTmQ3QVg4NlVtUEJqQjdKcXdvd09nZWwxVHJhSTJYTXhtN1N6YVdET0xMMDhFNjhrcEc1ZllEc0VLdzhxVGhnUzRFSFZ1VzBzR1o2R2xCZEpWdnEtenoycjl0bHJNcUl3LXpYXzBFcmdEckhyTHVSd2lCX19UclhvVnJwMDRuaEZsUl94YVpCdGpQay16NjZ3?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T16:09:15+00:00"
+   },
+   {
+    "title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWUprY1FQY3BYaXF3RFJOUzNfZW9RTmQzU2MyWGd3ZXRBTWs1OHdwSnlnR2k2bGQyMFB5cTZzbUlLdmdWdFgyOFlwbHFVVFRMME4zb0xDcFRGaHdHUnJndWhEQnlQVGlKQTJBcWNBVGlDNkZuVUw2Y2lQT3BEYkpBVldPRUlxYWo0eGQ4Wk9lVkdjdERlc25HcW1MT3NXQUd6S1BtcWdR?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-01T14:49:14+00:00"
+   },
    {
     "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose - The New York Times",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlYwcy1vNzRlTmpDSC1rSG91TFhxaWYyRXFSRWRaRDBobzBJa3R4eDlicHllM25pX3pJQUY5UHMyUmd3bS10YjVGbEU0emxpYVRmUDB4OFZWMEZSTmNDSExLbUwyR3kyTUxuMlJhWnJVZEx2Qm44VlN6SWp4aDlSdVVjdGtqWnZWQ3lB?oc=5",
@@ -2030,83 +2107,6 @@
     "source_name": "The Information",
     "source_url": "https://www.theinformation.com",
     "published": "2026-11-05T19:47:00+00:00"
-   },
-   {
-    "title": "Meta warns that election backlash against data centers could make AI expansion harder - TechCrunch",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY21mOFBzQUMwT294N0tJbjFRLTloX05WNmtsRlV5NWJHekZTSElCRG9fandsM3VyTktxNlZ4bzY3T29qemJnZlBnbjBrVkZITUdWclFWVmhLSnpkLUtWNk5Sd1ZNWnpia1NiZHJ0QURyZFYyU0ZDMnBsenhZUWFTTkV2QUd5TU85SVRZOElzTXVPV1N4OWZzeEtraEFkZEUwR3NNOF9Lc1pLQjBNbVRTUmpoaWkwZmh4dTdmX3h3?oc=5",
-    "source_name": "TechCrunch",
-    "source_url": "https://techcrunch.com",
-    "published": "2026-11-05T19:12:39+00:00"
-   },
-   {
-    "title": "US Data-Center Backlash May Lower Odds of AI Investment Bust - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONXdJeVVCZFdJSzE2c0RoNExhSzlsbVhSbktaS3ZKMlBSanBvM2xPelYtVGV4RW9wby1MR3p2Q0V2b3J1SlJpcUkwdlVWczVfY01oR3RsTkc3RXJVRTNYdzJpZ1JhTW4wWWZfWEVLUUZaZ1BIOFNidDhnVmw2SktleDlfZHZRZHZ2emVfRDF6dW1sU0Z6dTBZNk1vS0Vib2IzeGNSb25HcXlUNUNlc250S05R?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-05T17:48:47+00:00"
-   },
-   {
-    "title": "How nickel-zinc is advancing in-rack energy storage for the AI era - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnFRaEY3RVBOUnh4S013c2FDSzJEQXVzbTNhQkFvSGxnOE83TFY4VHo4SEJaWTZ2bDZ5N1p3eTdmUXdUV2x5OU5tOFpLNk43elVyTEJsdjVCRlE5aWpFRFdJWWRTS2NQN0I3RFhsM016Y3d0MkRlUTN0NUFrdW5TUm56blJGSTBRM205eXVLWkJLekNmcGhJX2pwZXFVX002aDRqMExTVUhQbndna1lHTzBvZHA?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-05T16:03:29+00:00"
-   },
-   {
-    "title": "What smart people are saying about the midterm's impact on data centers and the AI trade - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzc4c1FaZHIxM2tkQWhfX21QQzJjQmFVemZ0VV9wQjQ5TW5wZm1YeTVGdkR4MGl6N21qMjFLSlV3UDJacWhkVEpwcXBXMkZFVTBZTktFdkFIdUoxRXoxbTlaOGJPazdhSmZzdFRabVJFLVdBblZhTkt6cnBCREdwaFM2ZHd1eXFpdVJBTkRpMExqcE0?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-05T15:54:00+00:00"
-   },
-   {
-    "title": "Microsoft Declined to Expand Texas Data Center Offer With Nscale Before IPO - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3RubWFETU1KTTUzTjBEbFBmNkxGMVZudnZWRDhnNnlXdlFXUHN4Rlg1MExaa2JzdGFwbEFoOWlsMjM5YmZOdnpFT1dBV2VlMEpqaFNERVZSM0hQLWo5NmU0YlF6X1RoTDhidl9yMHYxVVB1QzRpSXp2WGpDR214M1pOTldHQ083Y2FacktrV0gzWjBOQ2VhN2lxdXJoZi1qNDBOcUZiU2lfMnpEdnJaeHotd3RGbGE4NWk3WURGcGJQNzRN?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-05T15:34:36+00:00"
-   },
-   {
-    "title": "Microsoft declined option for expanded compute contract in Texas with Nscale - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUd2QTZva0EwLTNfX000OWtZZW5ZQTJBNERpSmhmZGFNWktkZ2hYZ0REcmxwY2tiTTlGTy1HaWxuUnUtTHJpZS1jald2cEpmZ2tpS2IzQkdDNGpzU01jeUVjMGkwTGxDOVJobllXSWR1aWFFYnVpTUxVeGhCVmlfZHJLZm1TbjRBSDNHTGIxTjFMQkxYUlExcjRwNUFJQWlBYzl5ZzVwV0cybC1YMFJUZDJ1czU2UGIyaWgzZA?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-05T15:33:27+00:00"
-   },
-   {
-    "title": "AI meltdown: Nvidia and Qualcomm drop more than 9%, pushing Nasdaq to worst day since April 2025 - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGR6VGxMQVNKdUF0R21NRjNRYzB1MlJMRzZFVVViM0tLZXpMM3BOc210T2FGZ0RMcEVWOTRXeGx3dHJNd2JlOHh4Z05BREdvSmVGdjdHWlptek45UEc1UGU1eDFYdVdRczVheTJCcE93S2E4d0dULWI0NUtVXzNiQtIBhgFBVV95cUxPU1pQS0l2NFdxYnpCWkV0d1lrSzFVQU45NVJWOEhlQTZfdTFoaVVwbUNsMXBNZVJ5aFAtMFRhbUhIZ0VNbG16YklqODNsekdieHY4M2ZGNzlXemtZTHYxOHYyM096QWVyVkllTFhjTHZUYmpWeEpMUEJBaHdTbXBTTkp2VG5TUQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T15:18:46+00:00"
-   },
-   {
-    "title": "OpenAI Lays Out New Policy Framework for Data Centers - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWhDLVVNX0JqVzE1Y0FvYTE0OWZxaGtHbjY5LVhZUzJrX3YyRDM3QnBlNlFnbmp6SXpiZ0lScW5nMjE4MGRJQzlXZ3djV0NfLW9tTzdtUEw5V1Q2THptVUFUQlkxRzJXWXUtQ2ZTWUNsZ3BKV194dFkxMk9lS0NPMDNRTkJXZUZZS1RXbk9iN2FkZ1RfQkJlZA?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-05T14:06:00+00:00"
-   },
-   {
-    "title": "OpenAI promises to drop NDAs and increase community transparency, following anti-data center wave - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1BEczVaeVZ6SW1mYUQwRFpleE1yTEdmUHhHUTBtNXZvSlptdWIxZTJiZXZtdmU1X05NTHM2UEdYejhBbUlZZF8tUTA4WXN2cS1FQ1JtWFY4UXRaSzdXakRTNURsRWNxM1hSYXhpd29fUWE0OFFlcjNkTWZIM0ZHb25FaW9HdDg1T1hxMHg2b0M2RGFxeVpEZHJMM1k2VTRQaHoyU29HX3hsWTYtcm9wT2diZE5aeW9DZGpNcFg2RmR1MWVCSmdsZzZ4NHU5N3dMQnFLeXpmOA?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-05T13:08:17+00:00"
-   },
-   {
-    "title": "Voters rejected AI data centers over resource concerns. Here's why measuring water usage is hard - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSElxVG9yQnBRbVdSTkxabDRKWUFDb2d4STE0ZElpaEZEd1dUS3RLLUdaN1NRN3paOFV1NjAzaWUtSEJERUx5MGgzS2NnbW01aGZXa0I0RnhWVG5yNHBmLXVaN2tHc25CNW1pdVBrNzlvWGZxcnV1bTNOTzN5RXhpX0xHQzdNZE5oeG85dU50OUpwX0szMHF3WEQ5dnQ2cndNeXRiS2tB0gGrAUFVX3lxTE5xRXQwaXRkaUt3UFoxZmZJSllEUFllY1loWjBvNkNJcEQ4Mm5QZlZuOUJsS3dNWUY5MldSMUwwNWN0Y2otZ3RmaWw3V0dvUUZnbGdqVjVwSGRjU2EzUS1vX3ZKQk0tbkFkNEphSklLWFcwYXZHRFJGUEczcEhxcXJmYkFISDFMLWZoNGZ0SHZGTEIwODVrMGlWTWZueVRqemEzZUxJcjhmaVJlNA?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T13:00:01+00:00"
-   },
-   {
-    "title": "Voters rejected AI data centers over resource concerns. Here's why measuring water usage is hard - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSElxVG9yQnBRbVdSTkxabDRKWUFDb2d4STE0ZElpaEZEd1dUS3RLLUdaN1NRN3paOFV1NjAzaWUtSEJERUx5MGgzS2NnbW01aGZXa0I0RnhWVG5yNHBmLXVaN2tHc25CNW1pdVBrNzlvWGZxcnV1bTNOTzN5RXhpX0xHQzdNZE5oeG85dU50OUpwX0szMHF3WEQ5dnQ2cndNeXRiS2tB?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-05T13:00:01+00:00"
    }
   ],
   "queries": [

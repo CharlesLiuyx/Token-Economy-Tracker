@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-01",
- "fetched_at": "2026-12-01T10:57:28+00:00",
+ "snapshot_date": "2026-12-02",
+ "fetched_at": "2026-12-02T03:46:19+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -886,6 +886,19 @@
     "country": "United States"
    },
    {
+    "name": "China Unicom Hohhot",
+    "h100_equivalents": 70976.84133400707,
+    "power_mw": 105.0,
+    "capital_cost_busd": 3.9776099999999994,
+    "owner": "China Unicom",
+    "users": [],
+    "chip_types": [
+     "Ascend 910B",
+     "Ascend 910C"
+    ],
+    "country": "China"
+   },
+   {
     "name": "Microsoft SAT40",
     "h100_equivalents": 64679.13087417888,
     "power_mw": 75.0,
@@ -1029,6 +1042,16 @@
      "B200"
     ],
     "country": "United States"
+   },
+   {
+    "name": "China Mobile Horinger",
+    "h100_equivalents": 34916.6245578575,
+    "power_mw": 72.0,
+    "capital_cost_busd": 2.7275039999999997,
+    "owner": "China Mobile",
+    "users": [],
+    "chip_types": [],
+    "country": "China"
    },
    {
     "name": "Mistral BruyÃ¨res-le-ChÃ¢tel",
@@ -4184,6 +4207,69 @@
     "h100_equivalents": 71753.4108135422
    },
    {
+    "site": "China Unicom Hohhot",
+    "date": "2023-03-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2024-07-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2024-12-31",
+    "it_power_mw": 4.0,
+    "power_mw": 6.0,
+    "h100_equivalents": 22378.97928246589
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2025-08-31",
+    "it_power_mw": 20.0,
+    "power_mw": 25.0,
+    "h100_equivalents": 29978.77716018191
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2025-10-06",
+    "it_power_mw": 21.0,
+    "power_mw": 26.0,
+    "h100_equivalents": 30108.135421930267
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-07-31",
+    "it_power_mw": 105.0,
+    "power_mw": 131.0,
+    "h100_equivalents": 70976.84133400707
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-09-18",
+    "it_power_mw": 105.0,
+    "power_mw": 131.0,
+    "h100_equivalents": 70976.84133400707
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-12-31",
+    "it_power_mw": 147.0,
+    "power_mw": 184.0,
+    "h100_equivalents": 91411.19403739262
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2027-08-15",
+    "it_power_mw": 413.0,
+    "power_mw": 542.0,
+    "h100_equivalents": 143803.18494188983
+   },
+   {
     "site": "Microsoft SAT40",
     "date": "2018-12-28",
     "it_power_mw": 0.0,
@@ -4560,6 +4646,97 @@
     "it_power_mw": 128.0,
     "power_mw": 179.2,
     "h100_equivalents": 154623.54724608388
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2023-03-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2024-08-19",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-02-24",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-06-11",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-08-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-03-05",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-06-07",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-08-18",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-01-01",
+    "it_power_mw": 216.0,
+    "power_mw": 281.0,
+    "h100_equivalents": 82870.1364325417
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-04-01",
+    "it_power_mw": 269.0,
+    "power_mw": 350.0,
+    "h100_equivalents": 100555.83628094998
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-07-01",
+    "it_power_mw": 360.0,
+    "power_mw": 468.3,
+    "h100_equivalents": 130368.8731682668
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2028-01-01",
+    "it_power_mw": 451.0,
+    "power_mw": 586.5,
+    "h100_equivalents": 160687.21576553816
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2029-07-01",
+    "it_power_mw": 754.0,
+    "power_mw": 980.7,
+    "h100_equivalents": 283981.80899444164
    },
    {
     "site": "Mistral BruyÃ¨res-le-ChÃ¢tel",
@@ -5515,10 +5692,10 @@
    }
   ],
   "aggregates": {
-   "site_count": 99,
-   "total_power_mw": 16108.0,
-   "total_h100_equivalents": 17207882,
-   "total_capital_cost_busd": 610.2
+   "site_count": 101,
+   "total_power_mw": 16285.0,
+   "total_h100_equivalents": 17313775,
+   "total_capital_cost_busd": 616.91
   }
  }
 }
