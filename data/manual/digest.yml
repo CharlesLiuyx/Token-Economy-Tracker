@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-03
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-03 为 7.32 万亿 token（7 天 +13%），首次超过 GPT-6 Luna 的 7.23 万亿（7 天 −8%），在本站跟踪的闭源模型中用量居首。
+          en: "On OpenRouter, Claude Opus 5.5 reached 7.32T tokens of rolling 7-day usage on Dec 3 (+13% over seven days), overtaking GPT-6 Luna at 7.23T (-8%) for the first time and leading all closed models tracked on this site."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: Gemini 4 Neon 滚动 7 天用量 12-03 升至 4.40 万亿 token，是 7 天前（1.22 万亿）的 3.6 倍，与 Kimi K3.1 Pro（4.49 万亿）仅差约 2%；OpenRouter 全平台为 256.1 万亿（7 天 +10%）。
+          en: "Gemini 4 Neon's rolling 7-day usage rose to 4.40T tokens on Dec 3, 3.6x the 1.22T of seven days earlier and about 2% behind Kimi K3.1 Pro (4.49T); OpenRouter's platform-wide total was 256.1T (+10% over seven days)."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: B200 租价中位数 12-03 为 $8.75/小时，比前一天的 $10.00 低 12.5%、比 7 天前的 $10.63 低 18%；B300 同日为 $11.88，比 B200 贵约 36%（11-22 首日读数时只贵 24%）。
+          en: "The B200 median rental price was $8.75/hr on Dec 3, 12.5% below the previous day's $10.00 and 18% below $10.63 seven days earlier; B300 stood at $11.88, about 36% above B200 (versus 24% on its first reading on Nov 22)."
+        source_url: "#p-gpu_table"
   - date: 2026-12-02
     items:
       - tag: DC
