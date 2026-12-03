@@ -2,7 +2,7 @@
  "schema_version": 1,
  "source": "openrouter",
  "snapshot_date": "2026-12-03",
- "fetched_at": "2026-12-03T03:46:37+00:00",
+ "fetched_at": "2026-12-03T21:35:46+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
@@ -791,16 +791,16 @@
    {
     "x": "2026-11-30",
     "ys": {
-     "deepseek/deepseek-v4.1-flash-20261017": 48577495133685,
-     "tencent/hy4-flash-20261116": 6778308233128,
-     "deepseek/deepseek-v4.1-flash-20260910": 6497577148349,
-     "z-ai/glm-5.3-flash-20260826": 5362870062283,
-     "anthropic/claude-opus-5.5-20260921": 4153575609615,
-     "openai/gpt-6-luna-20260922": 3530379873909,
-     "minimax/minimax-m3.1-flash-20261019": 2308961096723,
-     "z-ai/glm-5.3-20260816": 2100201075081,
-     "google/gemini-4-neon-20261118": 2021707280876,
-     "Others": 36824856967936
+     "deepseek/deepseek-v4.1-flash-20261017": 59843260164484,
+     "deepseek/deepseek-v4.1-flash-20260910": 8128161304577,
+     "tencent/hy4-flash-20261116": 7802326985509,
+     "z-ai/glm-5.3-flash-20260826": 7368102444963,
+     "anthropic/claude-opus-5.5-20260921": 5419322764454,
+     "openai/gpt-6-luna-20260922": 4508575943428,
+     "minimax/minimax-m3.1-flash-20261019": 2829569919781,
+     "moonshotai/kimi-k3.1-pro-20261023": 2571954331608,
+     "nvidia/nemotron-3-ultra-550b-a55b-20260604:free": 2524102097396,
+     "Others": 47226154972542
     }
    }
   ],
@@ -1419,11 +1419,11 @@
     "date": "2026-12-02",
     "permaslug": "openai/gpt-6.1-terra-20261026",
     "variant": "batch",
-    "prompt_tokens": 3346764534,
-    "completion_tokens": 613837344,
+    "prompt_tokens": 3365347255,
+    "completion_tokens": 620110163,
     "reasoning_tokens": 0,
-    "requests": 957383,
-    "change": 1.6597110628427214
+    "requests": 959955,
+    "change": 1.6764026053777445
    },
    {
     "date": "2026-12-02",
@@ -1729,11 +1729,11 @@
     "date": "2026-12-02",
     "permaslug": "openai/gpt-6-luna-pro-20260922",
     "variant": "batch",
-    "prompt_tokens": 2184713074,
-    "completion_tokens": 303650293,
+    "prompt_tokens": 2192431893,
+    "completion_tokens": 305315109,
     "reasoning_tokens": 0,
-    "requests": 142451,
-    "change": 0.7709490716427881
+    "requests": 143013,
+    "change": 0.7776273325078481
    },
    {
     "date": "2026-12-02",
@@ -5857,6 +5857,16 @@
    },
    {
     "date": "2026-12-02",
+    "permaslug": "openai/gpt-6-luna-20260922",
+    "variant": "batch",
+    "prompt_tokens": 41215660432,
+    "completion_tokens": 4506042420,
+    "reasoning_tokens": 0,
+    "requests": 8780249,
+    "change": -0.28266385030616487
+   },
+   {
+    "date": "2026-12-02",
     "permaslug": "mistralai/ministral-14b-2512",
     "variant": "standard",
     "prompt_tokens": 2084805305,
@@ -6114,16 +6124,6 @@
     "reasoning_tokens": 0,
     "requests": 133364,
     "change": -0.33711400172044026
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "openai/gpt-6-luna-20260922",
-    "variant": "batch",
-    "prompt_tokens": 37742428164,
-    "completion_tokens": 4125529824,
-    "reasoning_tokens": 0,
-    "requests": 7995658,
-    "change": -0.3431259575814023
    },
    {
     "date": "2026-12-02",
@@ -6587,6 +6587,16 @@
    },
    {
     "date": "2026-12-02",
+    "permaslug": "anthropic/claude-opus-5.5-20260921",
+    "variant": "batch",
+    "prompt_tokens": 9904543444,
+    "completion_tokens": 290600451,
+    "reasoning_tokens": 0,
+    "requests": 326926,
+    "change": -0.49994779766573955
+   },
+   {
+    "date": "2026-12-02",
     "permaslug": "thenlper/gte-large-20251117",
     "variant": "standard",
     "prompt_tokens": 5135129,
@@ -6614,16 +6624,6 @@
     "reasoning_tokens": 0,
     "requests": 12270268,
     "change": -0.5050212003076463
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "anthropic/claude-opus-5.5-20260921",
-    "variant": "batch",
-    "prompt_tokens": 9790065214,
-    "completion_tokens": 290028737,
-    "reasoning_tokens": 0,
-    "requests": 326303,
-    "change": -0.5055907761727765
    },
    {
     "date": "2026-12-02",
@@ -7337,102 +7337,22 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "openai/whisper-large-v3-turbo",
+    "permaslug": "openai/whisper-1",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 15175535,
+    "requests": 658285,
     "change": null
    },
    {
     "date": "2026-12-02",
-    "permaslug": "nvidia/nemotron-3.5-transcribe-20261028",
+    "permaslug": "runway/gen-4.5-20260729",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 976032,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "cohere/rerank-4-pro",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 591843,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "meta/muse-voice-transcribe-1.0-20260903",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 165085,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "bytedance/seedance-2.5-flash-20261115",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 11229,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "minimax/hailuo-2.3-20260420",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 8,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "assemblyai/universal-3-6-pro-20261014",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 178588,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "microsoft/mai-transcribe-2-20260903",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 9759004,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "microsoft/azure-llm-speech-20261202",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 37600,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "alibaba/happyhorse-1.0-20260624",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 110,
+    "requests": 643,
     "change": null
    },
    {
@@ -7447,12 +7367,62 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "mistralai/voxtral-mini-3b-2507-20260813",
+    "permaslug": "runway/aleph-2-20260729",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 6573,
+    "requests": 833,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "x-ai/grok-imagine-video-1.5-20260719",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 12234,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "cohere/rerank-4-pro",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 591843,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "nvidia/nemotron-3.5-transcribe-20261028",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 976032,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "microsoft/mai-transcribe-2-20260903",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 9759004,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "alibaba/happyhorse-1.0-20260624",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 110,
     "change": null
    },
    {
@@ -7463,6 +7433,86 @@
     "completion_tokens": 0,
     "reasoning_tokens": 0,
     "requests": 2954,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "openai/whisper-large-v3",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 10635906,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "microsoft/azure-llm-speech-20261202",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 37600,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "black-forest-labs/flux-3-video-20260804",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 1292,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "mistralai/voxtral-mini-3b-2507-20260813",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 6573,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "cohere/rerank-v3.5",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 1016941,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "qwen/qwen3-asr-1.7b-20260813",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 899472,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "black-forest-labs/flux-video-upscale-20260819",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 2352,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "x-ai/grok-imagine-video-20260512",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 11399,
     "change": null
    },
    {
@@ -7497,72 +7547,12 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "mistralai/voxtral-small-24b-2507-stt-20260813",
+    "permaslug": "moondream/parakeet-ultra-20261102",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 32542,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "bytedance/seedance-2.0-fast-20260414",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 17138,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "elevenlabs/scribe-v2-20260929",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 2071612,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 84108,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "black-forest-labs/flux-video-upscale-20260819",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 2352,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "minimax/hailuo-03-20260730",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 955,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "x-ai/grok-stt-2.0-20260918",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 876563,
+    "requests": 15473,
     "change": null
    },
    {
@@ -7587,242 +7577,12 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "cohere/rerank-v3.5",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 1016941,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "qwen/qwen3-asr-1.7b-20260813",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 899472,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
     "permaslug": "heygen/heygen-avatar-6-turbo-20261117",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
     "requests": 8522,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "moondream/parakeet-ultra-20261102",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 15473,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "bytedance/seedance-2.0-mini-20260811",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 17489,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "black-forest-labs/flux-3-video-20260804",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 1292,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "google/veo-3.1-fast-20260320",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 28458,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "cohere/rerank-4-fast",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 366292,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "fish-audio/transcribe-1-pro-20260924",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 44398,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "nvidia/parakeet-tdt-0.6b-v3",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 524622,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "x-ai/grok-imagine-video-20260512",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 11399,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "bytedance/seedance-2.0-20260414",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 13572,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "minimax/hailuo-3-max-20260901",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 1417,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "qwen/qwen3-asr-0.6b-20260813",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 98861,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "alibaba/wan-3.0-20260824",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 63987,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "elevenlabs/scribe-v2-medical-20260929",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 103190,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "microsoft/mai-transcribe-1.5",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 15786,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "heygen/heygen-video-1-20260930",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 55718,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "runway/aleph-2-20260729",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 833,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "google/chirp-3",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 92668,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "openai/whisper-1",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 658285,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "runway/gen-4.5-20260729",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 643,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "openai/gpt-transcribe-20260805",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 1648633,
-    "change": null
-   },
-   {
-    "date": "2026-12-02",
-    "permaslug": "google/veo-3.1-20260320",
-    "variant": "standard",
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "reasoning_tokens": 0,
-    "requests": 8818,
     "change": null
    },
    {
@@ -7837,12 +7597,192 @@
    },
    {
     "date": "2026-12-02",
+    "permaslug": "fish-audio/transcribe-1-20260729",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 20627,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "bytedance/seedance-2.0-mini-20260811",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 17489,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "fish-audio/transcribe-1-pro-20260924",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 44398,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "elevenlabs/scribe-v2-20260929",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 2071612,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 84108,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "alibaba/wan-3.0-20260824",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 63987,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "minimax/hailuo-3-max-20260901",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 1417,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "google/chirp-3",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 92668,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "bytedance/seedance-2.0-20260414",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 13572,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "openai/gpt-transcribe-20260805",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 1648633,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "minimax/hailuo-2.3-20260420",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 8,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "bytedance/seedance-2.0-fast-20260414",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 17138,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "nvidia/parakeet-tdt-0.6b-v3",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 524622,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "google/veo-3.1-fast-20260320",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 28458,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "microsoft/mai-transcribe-1.5",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 15786,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "bytedance/seedance-2.5-flash-20261115",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 11229,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
     "permaslug": "deepgram/nova-3-20260714",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
     "requests": 574853,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "bytedance/seedance-2.5-20260807",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 35482,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "qwen/qwen3-asr-0.6b-20260813",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 98861,
     "change": null
    },
    {
@@ -7857,22 +7797,22 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "fish-audio/transcribe-1-20260729",
+    "permaslug": "google/veo-3.1-20260320",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 20627,
+    "requests": 8818,
     "change": null
    },
    {
     "date": "2026-12-02",
-    "permaslug": "openai/whisper-large-v3",
+    "permaslug": "assemblyai/universal-3-6-pro-20261014",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 10635906,
+    "requests": 178588,
     "change": null
    },
    {
@@ -7887,22 +7827,82 @@
    },
    {
     "date": "2026-12-02",
-    "permaslug": "x-ai/grok-imagine-video-1.5-20260719",
+    "permaslug": "openai/whisper-large-v3-turbo",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 12234,
+    "requests": 15175535,
     "change": null
    },
    {
     "date": "2026-12-02",
-    "permaslug": "bytedance/seedance-2.5-20260807",
+    "permaslug": "x-ai/grok-stt-2.0-20260918",
     "variant": "standard",
     "prompt_tokens": 0,
     "completion_tokens": 0,
     "reasoning_tokens": 0,
-    "requests": 35482,
+    "requests": 876563,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "meta/muse-voice-transcribe-1.0-20260903",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 165085,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "heygen/heygen-video-1-20260930",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 55718,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "mistralai/voxtral-small-24b-2507-stt-20260813",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 32542,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "elevenlabs/scribe-v2-medical-20260929",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 103190,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "cohere/rerank-4-fast",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 366292,
+    "change": null
+   },
+   {
+    "date": "2026-12-02",
+    "permaslug": "minimax/hailuo-03-20260730",
+    "variant": "standard",
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0,
+    "requests": 955,
     "change": null
    },
    {
@@ -8022,103 +8022,103 @@
    "week": [
     {
      "title": "Hermes Agent",
-     "total_tokens": 12884643519980,
+     "total_tokens": 14025374073962,
      "rank": 4
     },
     {
      "title": "Claude Code",
-     "total_tokens": 12392762328097,
+     "total_tokens": 13973286145611,
      "rank": 3
     },
     {
      "title": "Kilo Code",
-     "total_tokens": 7684752693727,
+     "total_tokens": 8613065509652,
      "rank": 5
     },
     {
      "title": "pi",
-     "total_tokens": 6528497362842,
+     "total_tokens": 7417972052644,
      "rank": 6
     },
     {
      "title": "Codex",
-     "total_tokens": 2821219735620,
+     "total_tokens": 3147657550073,
      "rank": 8
     },
     {
      "title": "Strix",
-     "total_tokens": 2523132659762,
+     "total_tokens": 2869637022918,
      "rank": 9
     },
     {
      "title": "DeepSeek Harness",
-     "total_tokens": 2335990281289,
+     "total_tokens": 2593364493201,
      "rank": 10
     },
     {
      "title": "omp",
-     "total_tokens": 2140490647011,
+     "total_tokens": 2429521550675,
      "rank": 11
     },
     {
      "title": "OpenClaw",
-     "total_tokens": 1661864745820,
+     "total_tokens": 1848091157909,
      "rank": 12
     },
     {
      "title": "OpenHands",
-     "total_tokens": 1179123910476,
+     "total_tokens": 1335513084467,
      "rank": 13
     },
     {
      "title": "Portkey AI",
-     "total_tokens": 963963976537,
+     "total_tokens": 1046412865358,
      "rank": 14
     },
     {
      "title": "ISEKAI ZERO",
-     "total_tokens": 901359842808,
+     "total_tokens": 985643897693,
      "rank": 15
     },
     {
      "title": "HighLevel",
-     "total_tokens": 556872232992,
+     "total_tokens": 620820132991,
      "rank": 20
     },
     {
      "title": "Freebuff",
-     "total_tokens": 513127110355,
+     "total_tokens": 562333097183,
      "rank": 22
     },
     {
      "title": "Hello Minds, powered by Ethoswarm",
-     "total_tokens": 438445785367,
+     "total_tokens": 491395467554,
      "rank": 23
     },
     {
      "title": "Descript",
-     "total_tokens": 382902424545,
-     "rank": 24
-    },
-    {
-     "title": "Nous Research API",
-     "total_tokens": 351344657707,
+     "total_tokens": 429052491600,
      "rank": 25
     },
     {
-     "title": "Aura",
-     "total_tokens": 345271239880,
+     "title": "HackerAI",
+     "total_tokens": 384690044727,
      "rank": 26
     },
     {
-     "title": "HackerAI",
-     "total_tokens": 344141389774,
+     "title": "Aura",
+     "total_tokens": 380519982139,
      "rank": 27
     },
     {
-     "title": "nymbo NYM-4 P6 judge",
-     "total_tokens": 324700344745,
+     "title": "Nous Research API",
+     "total_tokens": 371391546073,
      "rank": 28
+    },
+    {
+     "title": "CodeGPT",
+     "total_tokens": 336299505864,
+     "rank": 29
     }
    ]
   }
