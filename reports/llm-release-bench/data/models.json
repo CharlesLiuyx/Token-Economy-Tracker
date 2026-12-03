@@ -1,7 +1,7 @@
 {
  "_readme": "表 2-1（全部模型）、表 2-2、图 2-1 模型泳道、图 3-1~3-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-02",
+  "snapshot": "2026-12-03",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -1060,8 +1060,8 @@
      "d": "69.23",
      "v": 69.23,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 3。每题成本 $7.40。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #3 of 43 on the full Vals leaderboard. Cost per task $7.40. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 3。每题成本 $7.40。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #3 of 44 on the full Vals leaderboard. Cost per task $7.40. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1159,8 +1159,8 @@
      "d": "67.07",
      "v": 67.07,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 7。每题成本 $7.75。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #7 of 43 on the full Vals leaderboard. Cost per task $7.75. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 7。每题成本 $7.75。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #7 of 44 on the full Vals leaderboard. Cost per task $7.75. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1253,8 +1253,8 @@
      "d": "68.83",
      "v": 68.83,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 4。每题成本 $10.51。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #4 of 43 on the full Vals leaderboard. Cost per task $10.51. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 4。每题成本 $10.51。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #4 of 44 on the full Vals leaderboard. Cost per task $10.51. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1387,8 +1387,8 @@
      "d": "67.37",
      "v": 67.37,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 6。每题成本 $10.58。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #6 of 43 on the full Vals leaderboard. Cost per task $10.58. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 6。每题成本 $10.58。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #6 of 44 on the full Vals leaderboard. Cost per task $10.58. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1496,8 +1496,8 @@
      "d": "70.06",
      "v": 70.06,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 1。每题成本 $17.94。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #1 of 43 on the full Vals leaderboard. Cost per task $17.94. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 1。每题成本 $17.94。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #1 of 44 on the full Vals leaderboard. Cost per task $17.94. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1836,8 +1836,8 @@
      "d": "57.04",
      "v": 57.04,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 22。每题成本 $3.17。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #22 of 43 on the full Vals leaderboard. Cost per task $3.17. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 22。每题成本 $3.17。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #22 of 44 on the full Vals leaderboard. Cost per task $3.17. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1911,8 +1911,8 @@
      "d": "69.45",
      "v": 69.45,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 2。每题成本 $16.18。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #2 of 43 on the full Vals leaderboard. Cost per task $16.18. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 2。每题成本 $16.18。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #2 of 44 on the full Vals leaderboard. Cost per task $16.18. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2106,8 +2106,8 @@
      "d": "68.70",
      "v": 68.7,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 5。每题成本 $24.77。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #5 of 43 on the full Vals leaderboard. Cost per task $24.77. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 5。每题成本 $24.77。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #5 of 44 on the full Vals leaderboard. Cost per task $24.77. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2740,8 +2740,8 @@
      "d": "66.36",
      "v": 66.36,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 8。每题成本 $10.68。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #8 of 43 on the full Vals leaderboard. Cost per task $10.68. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 8。每题成本 $10.68。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #8 of 44 on the full Vals leaderboard. Cost per task $10.68. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2859,8 +2859,8 @@
      "d": "65.07",
      "v": 65.07,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 9。每题成本 $3.18。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #9 of 43 on the full Vals leaderboard. Cost per task $3.18. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 9。每题成本 $3.18。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #9 of 44 on the full Vals leaderboard. Cost per task $3.18. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3061,8 +3061,8 @@
      "d": "59.50",
      "v": 59.5,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 17。每题成本 $2.94。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #17 of 43 on the full Vals leaderboard. Cost per task $2.94. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 17。每题成本 $2.94。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #17 of 44 on the full Vals leaderboard. Cost per task $2.94. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3166,8 +3166,8 @@
      "d": "62.26",
      "v": 62.26,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 13。每题成本 $3.61。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #13 of 43 on the full Vals leaderboard. Cost per task $3.61. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 13。每题成本 $3.61。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #13 of 44 on the full Vals leaderboard. Cost per task $3.61. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3291,8 +3291,8 @@
      "d": "50.33",
      "v": 50.33,
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 34。每题成本 $0.45。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #34 of 43 on the full Vals leaderboard. Cost per task $0.45. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 35。每题成本 $0.45。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #35 of 44 on the full Vals leaderboard. Cost per task $0.45. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3452,8 +3452,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 23。每题成本 $11.63。发布当天 Vals 在旧版指数上测得 60.22%。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #23 of 43 on the full Vals leaderboard. Cost per task $11.63. On launch day Vals measured 60.22% on the older index. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 23。每题成本 $11.63。发布当天 Vals 在旧版指数上测得 60.22%。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #23 of 44 on the full Vals leaderboard. Cost per task $11.63. On launch day Vals measured 60.22% on the older index. [high]"
      }
     },
     "tb4_vals": {
@@ -3462,8 +3462,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 32。每题成本 $18.01。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #32 of 70 on the full Vals leaderboard. Cost per task $18.01. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 33。每题成本 $18.01。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #33 of 71 on the full Vals leaderboard. Cost per task $18.01. [high]"
      }
     },
     "tb4_vendor": {
@@ -3542,8 +3542,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 44。每题成本 $5.06。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #44 of 70 on the full Vals leaderboard. Cost per task $5.06. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 45。每题成本 $5.06。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #45 of 71 on the full Vals leaderboard. Cost per task $5.06. [high]"
      }
     },
     "tb4_vendor": {
@@ -3659,8 +3659,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 55。每题成本 $5.52。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #55 of 70 on the full Vals leaderboard. Cost per task $5.52. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 56。每题成本 $5.52。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #56 of 71 on the full Vals leaderboard. Cost per task $5.52. [high]"
      }
     },
     "deepswe": {
@@ -3773,8 +3773,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 10。每题成本 $6.81。Vals 按 $4 / $20 算成本。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #10 of 43 on the full Vals leaderboard. Cost per task $6.81. Vals prices it at $4 / $20. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 10。每题成本 $6.81。Vals 按 $4 / $20 算成本。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #10 of 44 on the full Vals leaderboard. Cost per task $6.81. Vals prices it at $4 / $20. [high]"
      }
     },
     "tb4_vals": {
@@ -3783,8 +3783,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 11。每题成本 $10.53。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #11 of 70 on the full Vals leaderboard. Cost per task $10.53. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 11。每题成本 $10.53。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #11 of 71 on the full Vals leaderboard. Cost per task $10.53. [high]"
      }
     },
     "tb4_vendor": {
@@ -3905,8 +3905,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 12。每题成本 $10.65。发布当天旧版指数是 61.06%。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #12 of 43 on the full Vals leaderboard. Cost per task $10.65. 61.06% on the older index at launch. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 12。每题成本 $10.65。发布当天旧版指数是 61.06%。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #12 of 44 on the full Vals leaderboard. Cost per task $10.65. 61.06% on the older index at launch. [high]"
      }
     },
     "tb4_vals": {
@@ -3915,8 +3915,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 17。每题成本 $14.66。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #17 of 70 on the full Vals leaderboard. Cost per task $14.66. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 17。每题成本 $14.66。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #17 of 71 on the full Vals leaderboard. Cost per task $14.66. [high]"
      }
     },
     "tb4_vendor": {
@@ -4005,8 +4005,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 19。每题成本 $0.15。11-19 版里它每题成本最低；11-21 版里更低的只有 Hy4 Flash（$0.07）。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #19 of 43 on the full Vals leaderboard. Cost per task $0.15. It was the cheapest per test in the Nov 19 release; in the Nov 21 release only Hy4 Flash ($0.07) is cheaper. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 19。每题成本 $0.15。11-19 版里它每题成本最低；11-21 版里更低的只有 Hy4 Flash（$0.07）。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #19 of 44 on the full Vals leaderboard. Cost per task $0.15. It was the cheapest per test in the Nov 19 release; in the Nov 21 release only Hy4 Flash ($0.07) is cheaper. [high]"
      }
     },
     "tb4_vals": {
@@ -4015,8 +4015,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 21。每题成本 $0.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #21 of 70 on the full Vals leaderboard. Cost per task $0.22. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 22。每题成本 $0.22。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #22 of 71 on the full Vals leaderboard. Cost per task $0.22. [high]"
      }
     },
     "tb4_vendor": {
@@ -4095,8 +4095,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 37。每题成本 $4.72。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #37 of 43 on the full Vals leaderboard. Cost per task $4.72. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 38。每题成本 $4.72。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #38 of 44 on the full Vals leaderboard. Cost per task $4.72. [high]"
      }
     },
     "tb4_vals": {
@@ -4105,8 +4105,8 @@
      "src": "vals_ai",
      "cf": "低",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 58。每题成本 $7.26。远低于同家其他型号（Ember 39.39%），可能是第三方托管或接入问题。〔低〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #58 of 70 on the full Vals leaderboard. Cost per task $7.26. Far below the rest of the family (Ember scores 39.39%); possibly a third-party hosting or integration issue. [low]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 59。每题成本 $7.26。远低于同家其他型号（Ember 39.39%），可能是第三方托管或接入问题。〔低〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #59 of 71 on the full Vals leaderboard. Cost per task $7.26. Far below the rest of the family (Ember scores 39.39%); possibly a third-party hosting or integration issue. [low]"
      }
     },
     "deepswe": {
@@ -4195,8 +4195,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 16。每题成本 $0.66。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #16 of 43 on the full Vals leaderboard. Cost per task $0.66. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 16。每题成本 $0.66。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #16 of 44 on the full Vals leaderboard. Cost per task $0.66. [high]"
      }
     },
     "tb4_vals": {
@@ -4205,8 +4205,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 29。每题成本 $0.54。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #29 of 70 on the full Vals leaderboard. Cost per task $0.54. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 30。每题成本 $0.54。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #30 of 71 on the full Vals leaderboard. Cost per task $0.54. [high]"
      }
     },
     "tb4_vendor": {
@@ -4365,8 +4365,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 41。每题成本 $0.50。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #41 of 70 on the full Vals leaderboard. Cost per task $0.50. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 42。每题成本 $0.50。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #42 of 71 on the full Vals leaderboard. Cost per task $0.50. [high]"
      }
     },
     "tb4_vendor": {
@@ -4517,8 +4517,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 33。每题成本 $2.50。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #33 of 43 on the full Vals leaderboard. Cost per task $2.50. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 34。每题成本 $2.50。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #34 of 44 on the full Vals leaderboard. Cost per task $2.50. [high]"
      }
     },
     "tb4_vals": {
@@ -4527,8 +4527,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 47。每题成本 $3.31。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #47 of 70 on the full Vals leaderboard. Cost per task $3.31. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 48。每题成本 $3.31。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #48 of 71 on the full Vals leaderboard. Cost per task $3.31. [high]"
      }
     },
     "tb4_vendor": {
@@ -4671,8 +4671,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 15。每题成本 $6.44。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #15 of 43 on the full Vals leaderboard. Cost per task $6.44. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 15。每题成本 $6.44。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #15 of 44 on the full Vals leaderboard. Cost per task $6.44. [high]"
      }
     },
     "tb4_vals": {
@@ -4681,8 +4681,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 4。每题成本 $4.57。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #4 of 70 on the full Vals leaderboard. Cost per task $4.57. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 4。每题成本 $4.57。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #4 of 71 on the full Vals leaderboard. Cost per task $4.57. [high]"
      }
     },
     "tb4_vendor": {
@@ -4825,8 +4825,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 32。每题成本 $7.17。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #32 of 43 on the full Vals leaderboard. Cost per task $7.17. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 33。每题成本 $7.17。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #33 of 44 on the full Vals leaderboard. Cost per task $7.17. [high]"
      }
     },
     "tb4_vals": {
@@ -4835,8 +4835,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 45。每题成本 $12.48。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #45 of 70 on the full Vals leaderboard. Cost per task $12.48. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 46。每题成本 $12.48。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #46 of 71 on the full Vals leaderboard. Cost per task $12.48. [high]"
      }
     },
     "tb4_vendor": {
@@ -5064,8 +5064,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "Artificial Analysis 还没有 GLM-5.4 的结果（12 月 2 日查）。",
-      "en": "No Artificial Analysis result for GLM-5.4 yet (checked Dec 2)."
+      "zh": "Artificial Analysis 还没有 GLM-5.4 的结果（12 月 3 日查）。",
+      "en": "No Artificial Analysis result for GLM-5.4 yet (checked Dec 3)."
      }
     },
     "vals": {
@@ -5074,8 +5074,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上（11 月 25 日版）。",
-      "en": "Not on the Vals Index v2.2 leaderboard (Nov 25 update)."
+      "zh": "不在 Vals Index v2.2 榜上（12 月 2 日版）。",
+      "en": "Not on the Vals Index v2.2 leaderboard (Dec 2 update)."
      }
     },
     "tb4_vals": {
@@ -5084,8 +5084,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上。",
-      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard."
+      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上（12 月 2 日版）。",
+      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard (Dec 2 update)."
      }
     }
    }
@@ -5149,8 +5149,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 18。每题成本 $8.52。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #18 of 43 on the full Vals leaderboard. Cost per task $8.52. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 18。每题成本 $8.52。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #18 of 44 on the full Vals leaderboard. Cost per task $8.52. [high]"
      }
     },
     "tb4_vals": {
@@ -5159,8 +5159,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 23。每题成本 $9.37。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #23 of 70 on the full Vals leaderboard. Cost per task $9.37. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 24。每题成本 $9.37。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #24 of 71 on the full Vals leaderboard. Cost per task $9.37. [high]"
      }
     },
     "tb4_vendor": {
@@ -5329,8 +5329,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 35。每题成本 $2.05。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #35 of 43 on the full Vals leaderboard. Cost per task $2.05. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 36。每题成本 $2.05。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #36 of 44 on the full Vals leaderboard. Cost per task $2.05. [high]"
      }
     },
     "tb4_vals": {
@@ -5339,8 +5339,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 26。每题成本 $1.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #26 of 70 on the full Vals leaderboard. Cost per task $1.22. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 27。每题成本 $1.22。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #27 of 71 on the full Vals leaderboard. Cost per task $1.22. [high]"
      }
     },
     "auto": {
@@ -5623,8 +5623,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 26。每题成本 $3.51。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #26 of 43 on the full Vals leaderboard. Cost per task $3.51. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 27。每题成本 $3.51。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #27 of 44 on the full Vals leaderboard. Cost per task $3.51. [high]"
      }
     },
     "tb4_vals": {
@@ -5633,8 +5633,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 49。每题成本 $8.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #49 of 70 on the full Vals leaderboard. Cost per task $8.22. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 50。每题成本 $8.22。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #50 of 71 on the full Vals leaderboard. Cost per task $8.22. [high]"
      }
     },
     "tb4_vendor": {
@@ -5770,8 +5770,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals Index v2.2（2026-11-25 更新），Vals 全榜 43 个模型里排第 38。每题成本 $3.20。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-11-25), #38 of 43 on the full Vals leaderboard. Cost per task $3.20. [high]"
+      "zh": "Vals Index v2.2（2026-12-02 更新），Vals 全榜 44 个模型里排第 39。每题成本 $3.20。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-02), #39 of 44 on the full Vals leaderboard. Cost per task $3.20. [high]"
      }
     },
     "tb4_vals": {
@@ -5780,8 +5780,8 @@
      "src": "vals_ai",
      "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-11-19 更新），Vals 全榜 70 个模型里排第 57。每题成本 $3.46。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-11-19), #57 of 70 on the full Vals leaderboard. Cost per task $3.46. [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 更新），Vals 全榜 71 个模型里排第 58。每题成本 $3.46。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-02), #58 of 71 on the full Vals leaderboard. Cost per task $3.46. [high]"
      }
     },
     "fc2": {
@@ -7939,8 +7939,8 @@
     "en": "Fig 3-2 Vals Index (independent, all models)"
    },
    "source_tip": {
-    "zh": "<b>来源</b>Vals AI 榜单，v2.2，全部模型取 2026-11-25 版。<br>横轴从 {min}% 起，所以用点不用条。〔高〕",
-    "en": "<b>Source</b>Vals AI leaderboard, v2.2; every model from the 2026-11-25 release.<br>The axis starts at {min}%, so dots rather than bars. [high]"
+    "zh": "<b>来源</b>Vals AI 榜单，v2.2，全部模型取 2026-12-02 版（与 11-25 版分数相同，新上榜的 Amazon Ergo 1.0 不在本报告范围）。<br>横轴从 {min}% 起，所以用点不用条。〔高〕",
+    "en": "<b>Source</b>Vals AI leaderboard, v2.2; every model from the 2026-12-02 release (same scores as the 11-25 release; the newly listed Amazon Ergo 1.0 is outside this report's scope).<br>The axis starts at {min}%, so dots rather than bars. [high]"
    },
    "label": {
     "zh": "Vals Index",
@@ -7983,8 +7983,8 @@
     "en": "Fig 3-3 Terminal-Bench 4.0 (independent, Vals; all models)"
    },
    "source_tip": {
-    "zh": "<b>来源</b>Vals AI 的 Terminal-Bench 4.0 榜，所有模型用同一个工具 mini-SWE-agent 测：前沿取 2026-11-18 版，大厂与开源取 11-19 版。<br>厂商自报的 TB 4.0 各用各的工具，不在这张图里。〔高〕",
-    "en": "<b>Source</b>Vals AI's Terminal-Bench 4.0 leaderboard, every model run with the same mini-SWE-agent harness: frontier models from the 2026-11-18 release, Big Tech and open-weight from 11-19.<br>Vendor-reported TB 4.0 scores use each vendor's own harness and are not in this chart. [high]"
+    "zh": "<b>来源</b>Vals AI 的 Terminal-Bench 4.0 榜，所有模型用同一个工具 mini-SWE-agent 测，全部取 2026-12-02 版（分数与 11-18 / 11-19 版相同）。<br>厂商自报的 TB 4.0 各用各的工具，不在这张图里。〔高〕",
+    "en": "<b>Source</b>Vals AI's Terminal-Bench 4.0 leaderboard, every model run with the same mini-SWE-agent harness, all from the 2026-12-02 release (same scores as the 11-18 / 11-19 releases).<br>Vendor-reported TB 4.0 scores use each vendor's own harness and are not in this chart. [high]"
    },
    "label": {
     "zh": "Terminal-Bench 4.0",

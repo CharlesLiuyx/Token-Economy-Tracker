@@ -1,0 +1,17 @@
+{
+  "checked": "2026-12-03",
+  "summary": "No new frontier / Big Tech / open-weight model from the tracked vendors between 2026-11-26 and 2026-12-03. Vals re-published Vals Index v2.2 and Terminal-Bench 4.0 on 2026-12-02: every tracked model's score and cost per task is unchanged; the only addition is Amazon Ergo 1.0 (Vals Index #24, 56.24%, $2.18; TB 4.0 #20, 42.93%, $2.49), which pushes later ranks down by one. Totals: Vals Index 43 -> 44, TB 4.0 70 -> 71.",
+  "sources": [
+    {"title": "Vals AI: Vals Index", "url": "https://vals.ai/benchmarks/vals_index", "page_date": "2026-12-02", "accessed": "2026-12-03"},
+    {"title": "Vals AI: Terminal-Bench 4.0", "url": "https://www.vals.ai/benchmarks/terminal-bench-4", "page_date": "2026-12-02", "accessed": "2026-12-03"},
+    {"title": "Artificial Analysis leaderboard", "url": "https://artificialanalysis.ai/leaderboards/models", "accessed": "2026-12-03", "note": "All tracked integer scores unchanged; GLM-5.4 still absent; Amazon Ergo listed at 38."},
+    {"title": "OpenAI at AWS re:Invent 2026", "url": "https://openai.com/index/openai-aws-reinvent-2026/", "page_date": "2026-12-01", "accessed": "2026-12-03", "note": "GPT-6.2 Cyber 'coming soon to Bedrock'; no price, scores or system card."},
+    {"title": "xAI release notes", "url": "https://docs.grok.com/developers/release-notes", "accessed": "2026-12-03", "note": "Latest model entry still grok-4.7 (2026-09-21)."}
+  ],
+  "rank_rule": {
+    "vals_index": "old rank >= 24 -> +1 (Ergo 1.0 inserted at #24)",
+    "tb4_vals": "old rank >= 20 -> +1 (Ergo 1.0 inserted at #20)"
+  },
+  "out_of_scope_seen": ["Amazon Ergo (open weights, 2026-12-01)", "Gemini 4 Live (real-time voice model, 2026-12-02)", "NVIDIA Nemotron 4 (2026-12-01)"],
+  "caveats": ["Vals pages show 'Updated 12/2/2026' with no changelog entry; ranks are as printed on the page."]
+}
