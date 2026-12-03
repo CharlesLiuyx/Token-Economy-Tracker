@@ -1,13 +1,27 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-02",
- "fetched_at": "2026-12-02T17:32:47+00:00",
+ "snapshot_date": "2026-12-03",
+ "fetched_at": "2026-12-03T03:46:37+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRVUzMm9wbDUtVDQ4MGJoN3ZmUlVJTlczYngwb0ZZS2VadzZaZ1lkaW95R3lCLXFmYWJKUFNIWjhERTJBdXdETmh5clNha3NyN1RjejVwcU0wOEt5MmhQSE5fYU10YkdFWTY1VFRDZVVFS0hZeFJlNC15REoxT2RWUUlFaWJoVm9FbWtIMkVpbDN2R0Fna2d2NXZnZndkQW9fU2RqUjlWNlA5MzdoWUV5aW01U0hycENzaE9mYkxENUZYdVpIVURnMDJNODh4R2tfWDQ1cC1qVUcxcFpCTmZYMEVuNHdFVm9uMWlRcA?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-02T17:44:55+00:00"
+   },
+   {
+    "title": "Vertical Data announces Swedish data center sale and planned expansion into Canada - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDJscl9aUWZnbDZhLVRobU9fWDQ2Rlh6VVB5dnIzWGdGRG56Mm5NdDVycW5OTnQyWXdTOXBZb0t3MjVYSzhtZGlZVVV1aC0tZDV6YU9vZUttUmlNQ3l1UjI3U3VLT2VjVDRBak5sM0lfNG1FQWNYc1ZGLXZqMmtWdFlMc2FDRGFVbkpONjhWSjlhNl8xbF9vNTNBbE1UZldkWnhLbE1VQ2VjclZteFFhQTdvU0NHb2FNODlZZ0pBNHNJbXBn?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-02T17:34:55+00:00"
+   },
    {
     "title": "Land & Expand: Not All Megawatts Are Created Equal - Data Center Frontier",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNl9lZlZzUklWaXJPU252ZTdDWE1zcml0cG5jNDJucGFRbWhONWdjOWxrdmM1RlpiSlBZUFAtblcyZlFJZGdRS2Q3UFNZR0UtWVdBTTI2T0I1enpjTll3NnZwWGtwNHlzWkJtb0hhQkN6WHhhZDQ2TmxrTEMxdmVhSXQ4Tmt4MFZQX3piUmpJNjd1S1Z2cDVjel9EaHNDNEhESFVPTWhOYkM0dw?oc=5",
@@ -182,6 +196,13 @@
     "source_name": "Bloomberg.com",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-12-01T05:57:00+00:00"
+   },
+   {
+    "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0dHMFFmZkQwZmllTHllZXVDd1RsZ2FmWXFQVFdpZFE1NzVoS0VYS28zbFlPb0tMQnV1VGJhVTFmekFSTmJfVzVtNEItSW1BVVVURXY1Q3NoTHRKcUw4akJmYTY1cDlUZy1iaGo5cTJRanpOekoxTkV6Qmk5LW4yMEtqWGVOWGhQMWZLNWRqYy1tcFdkdVJwbkVScGxoV0ZoU2c?oc=5",
+    "source_name": "WSJ",
+    "source_url": "https://www.wsj.com",
+    "published": "2026-12-01T01:00:00+00:00"
    },
    {
     "title": "Australia’s Queensland Pauses Review of Major Anthropic Data Center to Study Impact - Bloomberg.com",
@@ -2086,27 +2107,6 @@
     "source_name": "CNBC",
     "source_url": "https://www.cnbc.com",
     "published": "2026-11-06T11:24:52+00:00"
-   },
-   {
-    "title": "Old, Polluting Jet Engines Are Being Scavenged to Power Data Centers - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORWRxdDc4X2F6OW5Na0M4STlYdlYwR3V2RFMtMUZmcHZGaWhXUEdiY0xjT2gzV2tSZlJIVzlwTWlWZnRiMnpua0RLYnlFQ21wV2V4ZVNydmlubHVqTUJtM3FINHRYV2cwa0t0RjFpQmctUHlXVGp1NUVpVjQxQlNTX0hGbXl1MndMYWktOGljYjVHRTN4VUJwSmp3?oc=5",
-    "source_name": "The New York Times",
-    "source_url": "https://www.nytimes.com",
-    "published": "2026-11-06T08:00:00+00:00"
-   },
-   {
-    "title": "Opinion | Voters want to feel like they’re getting a better deal from data centers - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVg4NUdjRXFqV0N3cWFQWjV0QW5KTDFwN0pTazZuMEVOcmNSRVRlMS1XZ2o2N3BVV3F1Nm1tc0NLVzJDVEZLTUxzbV9MdDA5eVptdFVycXVxcC1mUEtPMGZ1YUVKb3FlMnlLd3NrcDQxRzB1X1JLa0ZMS2syN2FQNTNCTE1zOXZ1dE94ZXlvSElaX1pOQVM5c2ZGV05BV2U3THRYazVEbHhNMm5NVWo5Qy1HZUtxdVFU?oc=5",
-    "source_name": "The Washington Post",
-    "source_url": "https://www.washingtonpost.com",
-    "published": "2026-11-06T06:52:15+00:00"
-   },
-   {
-    "title": "Macquarie Sees Australia Gaining From US Data Center Woes - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaENFdlREUHVOV3lSRW9EU0NkRHd4c1JvWkYxMHRPU19HQlBzbkZFeGM5dF9fTUgtYWgtYURuS050aFI5aUZuMlJVSEk5SnN2MEJGc3d1U0dSREUxYW53ZkZDS3lEUzhuRE5ndV83cjd3RDZvNTV6OExJWG5ZeGhrTzRsYXRBUUswdzd5WEpsbmMwUTI4Szk5UlMzWHQ2bXJkX083ZXp5R2Z6SkVs?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-06T05:26:00+00:00"
    }
   ],
   "queries": [

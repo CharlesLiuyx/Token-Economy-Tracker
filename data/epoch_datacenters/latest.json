@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-02",
- "fetched_at": "2026-12-02T17:32:23+00:00",
+ "snapshot_date": "2026-12-03",
+ "fetched_at": "2026-12-03T03:46:14+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -5223,24 +5223,45 @@
    },
    {
     "site": "Google Cedar Rapids",
+    "date": "2026-08-31",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2026-10-23",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
     "date": "2026-12-31",
-    "it_power_mw": 87.0,
-    "power_mw": 105.0,
-    "h100_equivalents": 193466.39717028802
+    "it_power_mw": 145.0,
+    "power_mw": 175.0,
+    "h100_equivalents": 323001.5159171299
    },
    {
     "site": "Google Cedar Rapids",
-    "date": "2027-02-22",
-    "it_power_mw": 174.0,
-    "power_mw": 209.0,
-    "h100_equivalents": 415447.1955533097
+    "date": "2027-08-28",
+    "it_power_mw": 291.0,
+    "power_mw": 349.0,
+    "h100_equivalents": 810914.6033350177
    },
    {
     "site": "Google Cedar Rapids",
-    "date": "2027-05-23",
-    "it_power_mw": 261.0,
-    "power_mw": 314.0,
-    "h100_equivalents": 670136.4325416877
+    "date": "2027-12-26",
+    "it_power_mw": 436.0,
+    "power_mw": 524.0,
+    "h100_equivalents": 1370742.7993936331
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2029-03-23",
+    "it_power_mw": 582.0,
+    "power_mw": 698.0,
+    "h100_equivalents": 2484032.339565437
    },
    {
     "site": "Meta Bowling Green",

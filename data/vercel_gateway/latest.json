@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-02",
- "fetched_at": "2026-12-02T17:32:47+00:00",
+ "snapshot_date": "2026-12-03",
+ "fetched_at": "2026-12-03T03:46:38+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -9907,6 +9907,10 @@
      [
       "Claude Sonnet 5.5",
       2.0735
+     ],
+     [
+      "Claude Haiku 5.5",
+      0.3418
      ]
     ],
     "others_share": 0
@@ -10000,6 +10004,10 @@
      [
       "Claude Sonnet 5.5",
       2.1295
+     ],
+     [
+      "Claude Haiku 5.5",
+      0.8971
      ]
     ],
     "others_share": 0
@@ -10093,6 +10101,10 @@
      [
       "Claude Sonnet 5.5",
       2.1246
+     ],
+     [
+      "Claude Haiku 5.5",
+      0.883
      ]
     ],
     "others_share": 0
@@ -10186,6 +10198,10 @@
      [
       "Claude Sonnet 5.5",
       1.8513
+     ],
+     [
+      "Claude Haiku 5.5",
+      0.9254
      ]
     ],
     "others_share": 0
@@ -10279,6 +10295,10 @@
      [
       "Claude Sonnet 5.5",
       1.6505
+     ],
+     [
+      "Claude Haiku 5.5",
+      0.6789
      ]
     ],
     "others_share": 0
@@ -10372,6 +10392,10 @@
      [
       "Claude Sonnet 5.5",
       2.4185
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.2408
      ]
     ],
     "others_share": 0
@@ -10465,6 +10489,10 @@
      [
       "Claude Sonnet 5.5",
       2.7177
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.0281
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10562,6 +10590,10 @@
      [
       "Claude Sonnet 5.5",
       3.1434
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.1031
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10669,6 +10701,10 @@
       3.089
      ],
      [
+      "Claude Haiku 5.5",
+      1.2467
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       0.5694
      ]
@@ -10774,12 +10810,12 @@
       2.6164
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      0.4178
+      "Claude Haiku 5.5",
+      1.1741
      ],
      [
-      "Beam 1.0",
-      0.1003
+      "Nemotron 3.5 Lightning Free",
+      0.4178
      ]
     ],
     "others_share": 0
@@ -10883,10 +10919,6 @@
       4.8259
      ],
      [
-      "Beam 1.0",
-      3.1991
-     ],
-     [
       "Jev",
       2.6461
      ],
@@ -10897,6 +10929,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.9844
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.6792
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11000,10 +11036,6 @@
       7.2012
      ],
      [
-      "Beam 1.0",
-      5.0383
-     ],
-     [
       "Claude Opus 5.5",
       4.4745
      ],
@@ -11018,6 +11050,10 @@
      [
       "Claude Sonnet 5.5",
       1.9024
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.0722
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11129,16 +11165,16 @@
       5.4757
      ],
      [
-      "Beam 1.0",
-      3.7139
-     ],
-     [
       "Jev",
       2.7004
      ],
      [
       "Claude Sonnet 5.5",
       2.664
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.2651
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11238,10 +11274,6 @@
       12.6728
      ],
      [
-      "Beam 1.0",
-      6.1414
-     ],
-     [
       "Claude Opus 5.5",
       5.0054
      ],
@@ -11260,6 +11292,10 @@
      [
       "Jev",
       2.0863
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.0172
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11359,10 +11395,6 @@
       12.4471
      ],
      [
-      "Beam 1.0",
-      7.4184
-     ],
-     [
       "GPT-6 Luna",
       5.0065
      ],
@@ -11381,6 +11413,10 @@
      [
       "Claude Sonnet 5.5",
       2.2144
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.2711
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11484,10 +11520,6 @@
       8.1757
      ],
      [
-      "Beam 1.0",
-      7.5539
-     ],
-     [
       "Claude Opus 5.5",
       5.8889
      ],
@@ -11506,6 +11538,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.3635
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.2502
      ]
     ],
     "others_share": 0
@@ -11605,10 +11641,6 @@
       11.5039
      ],
      [
-      "Beam 1.0",
-      7.9502
-     ],
-     [
       "Claude Opus 5.5",
       6.5767
      ],
@@ -11627,6 +11659,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7957
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.4874
      ]
     ],
     "others_share": 0
@@ -11726,10 +11762,6 @@
       13.1971
      ],
      [
-      "Beam 1.0",
-      8.2804
-     ],
-     [
       "Claude Opus 5.5",
       4.2192
      ],
@@ -11748,6 +11780,10 @@
      [
       "Claude Sonnet 5.5",
       1.7218
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.3021
      ]
     ],
     "others_share": 0
@@ -11843,10 +11879,6 @@
       14.8723
      ],
      [
-      "Beam 1.0",
-      10.6125
-     ],
-     [
       "Claude Opus 5.5",
       4.3539
      ],
@@ -11865,6 +11897,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.3786
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.7204
      ],
      [
       "Claude Sonnet 5.5",
@@ -11964,10 +12000,6 @@
       13.8855
      ],
      [
-      "Beam 1.0",
-      8.8812
-     ],
-     [
       "Claude Opus 5.5",
       6.3442
      ],
@@ -11986,6 +12018,10 @@
      [
       "Claude Sonnet 5.5",
       2.529
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.3516
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12081,10 +12117,6 @@
       16.4297
      ],
      [
-      "Beam 1.0",
-      12.1104
-     ],
-     [
       "GLM 5.3 Flash",
       10.9624
      ],
@@ -12107,6 +12139,10 @@
      [
       "Claude Sonnet 5.5",
       2.4216
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.2739
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12198,10 +12234,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      16.389
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       13.206
      ],
@@ -12232,6 +12264,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.5016
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.363
      ]
     ],
     "others_share": 0
@@ -12319,10 +12355,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      18.6686
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       13.9983
      ],
@@ -12353,6 +12385,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7909
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.3808
      ]
     ],
     "others_share": 0
@@ -12440,10 +12476,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.0229
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       14.7855
      ],
@@ -12470,6 +12502,10 @@
      [
       "Claude Sonnet 5.5",
       1.973
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.4569
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12561,10 +12597,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      21.2161
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       16.7442
      ],
@@ -12595,6 +12627,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.5452
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.2897
      ]
     ],
     "others_share": 0
@@ -12682,10 +12718,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.9258
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.67
      ],
@@ -12716,6 +12748,10 @@
      [
       "Claude Sonnet 5.5",
       1.6633
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.5029
      ]
     ],
     "others_share": 0
@@ -12807,10 +12843,6 @@
       15.0894
      ],
      [
-      "Beam 1.0",
-      14.6677
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       14.4307
      ],
@@ -12833,6 +12865,10 @@
      [
       "Claude Sonnet 5.5",
       2.1235
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.7699
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12924,10 +12960,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      15.3899
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       14.2154
      ],
@@ -12954,6 +12986,10 @@
      [
       "Claude Sonnet 5.5",
       2.6693
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.8946
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13045,10 +13081,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.5849
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.4518
      ],
@@ -13075,6 +13107,10 @@
      [
       "Claude Sonnet 5.5",
       3.2501
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.4477
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13166,10 +13202,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.3645
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       17.8139
      ],
@@ -13196,6 +13228,10 @@
      [
       "Claude Sonnet 5.5",
       2.6587
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.1573
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13287,10 +13323,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.3721
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       16.5319
      ],
@@ -13317,6 +13349,10 @@
      [
       "Claude Sonnet 5.5",
       2.6712
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.3454
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13408,10 +13444,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      23.1937
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       20.4426
      ],
@@ -13442,6 +13474,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7803
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.4873
      ]
     ],
     "others_share": 0
@@ -13529,10 +13565,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      35.8623
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       13.6703
      ],
@@ -13559,6 +13591,10 @@
      [
       "Claude Sonnet 5.5",
       2.1663
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.0632
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13654,10 +13690,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      26.2051
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.6788
      ],
@@ -13688,6 +13720,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.9255
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.4314
      ]
     ],
     "others_share": 0
@@ -13779,10 +13815,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      24.6839
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       13.3272
      ],
@@ -13813,6 +13845,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.4078
+     ],
+     [
+      "Claude Haiku 5.5",
+      1.7426
      ]
     ],
     "others_share": 0
@@ -13904,10 +13940,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      21.51
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       13.5
      ],
@@ -13934,6 +13966,10 @@
      [
       "Claude Sonnet 5.5",
       2.5187
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.2773
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -14029,10 +14065,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      19.7448
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.2508
      ],
@@ -14061,12 +14093,12 @@
       2.4292
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.1909
+      "Claude Haiku 5.5",
+      2.25
      ],
      [
-      "Inkling 2 Small",
-      0.0
+      "Nemotron 3.5 Lightning Free",
+      1.1909
      ]
     ],
     "others_share": 0
@@ -14158,10 +14190,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      20.3291
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.9742
      ],
@@ -14182,6 +14210,10 @@
       3.8871
      ],
      [
+      "Claude Haiku 5.5",
+      2.4938
+     ],
+     [
       "DeepSeek V4.1 Flash",
       2.483
      ],
@@ -14192,10 +14224,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.2703
-     ],
-     [
-      "Inkling 2 Small",
-      0.0054
      ]
     ],
     "others_share": 0
@@ -14287,10 +14315,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      22.9967
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       16.8973
      ],
@@ -14319,12 +14343,12 @@
       1.8631
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.3016
+      "Claude Haiku 5.5",
+      1.3832
      ],
      [
-      "Inkling 2 Small",
-      0.0031
+      "Nemotron 3.5 Lightning Free",
+      1.3016
      ]
     ],
     "others_share": 0
@@ -14416,10 +14440,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      26.4446
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       17.6121
      ],
@@ -14452,8 +14472,8 @@
       1.5071
      ],
      [
-      "Inkling 2 Small",
-      0.012
+      "Claude Haiku 5.5",
+      1.1321
      ]
     ],
     "others_share": 0
@@ -14545,10 +14565,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      23.5784
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       20.5916
      ],
@@ -14577,12 +14593,12 @@
       2.7632
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.3699
+      "Claude Haiku 5.5",
+      1.8397
      ],
      [
-      "Inkling 2 Small",
-      0.0047
+      "Nemotron 3.5 Lightning Free",
+      1.3699
      ]
     ],
     "others_share": 0
@@ -14686,10 +14702,6 @@
       21.5985
      ],
      [
-      "Beam 1.0",
-      20.9779
-     ],
-     [
       "GLM 5.3 Flash",
       8.3244
      ],
@@ -14714,12 +14726,12 @@
       2.279
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.4132
+      "Claude Haiku 5.5",
+      2.1012
      ],
      [
-      "Inkling 2 Small",
-      0.0084
+      "Nemotron 3.5 Lightning Free",
+      1.4132
      ]
     ],
     "others_share": 0
@@ -14823,10 +14835,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      20.1377
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       18.1773
      ],
@@ -14855,12 +14863,12 @@
       1.991
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.3651
+      "Claude Haiku 5.5",
+      1.7303
      ],
      [
-      "Inkling 2 Small",
-      0.0095
+      "Nemotron 3.5 Lightning Free",
+      1.3651
      ]
     ],
     "others_share": 0
@@ -14964,10 +14972,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      20.3994
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       12.6566
      ],
@@ -14996,12 +15000,12 @@
       1.9596
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.3308
+      "Claude Haiku 5.5",
+      1.4916
      ],
      [
-      "Inkling 2 Small",
-      0.0798
+      "Nemotron 3.5 Lightning Free",
+      1.3308
      ]
     ],
     "others_share": 0
@@ -15105,10 +15109,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      21.773
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.4896
      ],
@@ -15137,12 +15137,12 @@
       1.8541
      ],
      [
-      "Nemotron 3.5 Lightning Free",
-      1.3332
+      "Claude Haiku 5.5",
+      1.5748
      ],
      [
-      "Inkling 2 Small",
-      0.1188
+      "Nemotron 3.5 Lightning Free",
+      1.3332
      ]
     ],
     "others_share": 0
@@ -15246,10 +15246,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "Beam 1.0",
-      21.0372
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       19.8764
      ],
@@ -15282,8 +15278,8 @@
       1.8349
      ],
      [
-      "Inkling 2 Small",
-      0.0229
+      "Claude Haiku 5.5",
+      1.2497
      ]
     ],
     "others_share": 0
@@ -15391,10 +15387,6 @@
       29.989
      ],
      [
-      "Beam 1.0",
-      16.1112
-     ],
-     [
       "GLM 5.3 Flash",
       8.1
      ],
@@ -15423,8 +15415,8 @@
       1.9263
      ],
      [
-      "Inkling 2 Small",
-      0.0117
+      "Claude Haiku 5.5",
+      1.1861
      ]
     ],
     "others_share": 0
@@ -15532,10 +15524,6 @@
       28.5635
      ],
      [
-      "Beam 1.0",
-      11.1461
-     ],
-     [
       "GLM 5.3 Flash",
       8.4074
      ],
@@ -15564,8 +15552,8 @@
       2.4871
      ],
      [
-      "Inkling 2 Small",
-      0.799
+      "Claude Haiku 5.5",
+      1.509
      ]
     ],
     "others_share": 0
@@ -15673,10 +15661,6 @@
       26.5375
      ],
      [
-      "Beam 1.0",
-      10.5008
-     ],
-     [
       "GLM 5.3 Flash",
       8.9542
      ],
@@ -15705,8 +15689,8 @@
       2.6634
      ],
      [
-      "Inkling 2 Small",
-      0.519
+      "Claude Haiku 5.5",
+      1.4894
      ]
     ],
     "others_share": 0
@@ -15814,10 +15798,6 @@
       25.5538
      ],
      [
-      "Beam 1.0",
-      11.5486
-     ],
-     [
       "GLM 5.3 Flash",
       9.2789
      ],
@@ -15846,8 +15826,8 @@
       2.1327
      ],
      [
-      "Inkling 2 Small",
-      0.3773
+      "Claude Haiku 5.5",
+      1.5171
      ]
     ],
     "others_share": 0
@@ -15959,10 +15939,6 @@
       12.7372
      ],
      [
-      "Beam 1.0",
-      12.5621
-     ],
-     [
       "Claude Opus 5.5",
       7.4128
      ],
@@ -15987,8 +15963,8 @@
       2.2383
      ],
      [
-      "Inkling 2 Small",
-      0.7038
+      "Claude Haiku 5.5",
+      1.6744
      ]
     ],
     "others_share": 0
@@ -16096,10 +16072,6 @@
       26.8735
      ],
      [
-      "Beam 1.0",
-      12.0657
-     ],
-     [
       "GLM 5.3 Flash",
       11.6952
      ],
@@ -16128,8 +16100,8 @@
       1.9158
      ],
      [
-      "Inkling 2 Small",
-      0.3497
+      "Claude Haiku 5.5",
+      1.5538
      ]
     ],
     "others_share": 0
@@ -16237,10 +16209,6 @@
       20.8431
      ],
      [
-      "Beam 1.0",
-      15.2088
-     ],
-     [
       "GLM 5.3 Flash",
       12.7513
      ],
@@ -16269,8 +16237,8 @@
       2.6727
      ],
      [
-      "Inkling 2 Small",
-      0.02
+      "Claude Haiku 5.5",
+      1.5983
      ]
     ],
     "others_share": 0
@@ -16378,10 +16346,6 @@
       17.893
      ],
      [
-      "Beam 1.0",
-      17.3257
-     ],
-     [
       "GLM 5.3 Flash",
       10.9141
      ],
@@ -16410,8 +16374,8 @@
       2.2865
      ],
      [
-      "Inkling 2 Small",
-      0.0219
+      "Claude Haiku 5.5",
+      1.7192
      ]
     ],
     "others_share": 0
@@ -16519,10 +16483,6 @@
       16.612
      ],
      [
-      "Beam 1.0",
-      13.3495
-     ],
-     [
       "Claude Opus 5.5",
       13.1141
      ],
@@ -16551,8 +16511,8 @@
       2.5342
      ],
      [
-      "Inkling 2 Small",
-      0.3981
+      "Claude Haiku 5.5",
+      2.2195
      ]
     ],
     "others_share": 0
@@ -16664,10 +16624,6 @@
       13.6286
      ],
      [
-      "Beam 1.0",
-      13.5522
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       7.0703
      ],
@@ -16680,10 +16636,6 @@
       4.2329
      ],
      [
-      "Inkling 2 Small",
-      3.3483
-     ],
-     [
       "GLM 5.3 Flash",
       3.1148
      ],
@@ -16694,6 +16646,155 @@
      [
       "DeepSeek V4.1 Flash",
       2.3347
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.1721
+     ],
+     [
+      "Beam 1.0 Contributor",
+      0.0218
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-02",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      34.6737
+     ],
+     [
+      "Claude Sonnet 5.5",
+      11.1759
+     ],
+     [
+      "Claude Fable 5.2",
+      6.1211
+     ],
+     [
+      "GPT-6.1 Sol",
+      4.9684
+     ],
+     [
+      "Gemini 4 Neon",
+      3.6119
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.8332
+     ],
+     [
+      "Gemini 3.8 Flash",
+      2.3591
+     ],
+     [
+      "GPT-6.2 Sol",
+      2.3258
+     ],
+     [
+      "GPT-6 Luna",
+      2.1408
+     ],
+     [
+      "GPT-6.2 Astra",
+      1.7466
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-02",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      20.5379
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      11.0932
+     ],
+     [
+      "GPT-6 Luna",
+      10.3319
+     ],
+     [
+      "Jev 1.14.0",
+      5.3766
+     ],
+     [
+      "Claude Opus 5.5",
+      3.6726
+     ],
+     [
+      "Jev 1.13.0",
+      3.4461
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.1466
+     ],
+     [
+      "Claude Haiku 5.5",
+      3.0241
+     ],
+     [
+      "text-embedding-3-small",
+      2.715
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.5006
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-02",
+    "metric": "tokens",
+    "shares": [
+     [
+      "DeepSeek V4.1 Flash 1017",
+      29.6717
+     ],
+     [
+      "Beam 1.0 Contributor",
+      13.0862
+     ],
+     [
+      "Claude Opus 5.5",
+      9.8978
+     ],
+     [
+      "GPT-6 Luna",
+      7.7518
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.8408
+     ],
+     [
+      "Claude Sonnet 5.5",
+      4.1272
+     ],
+     [
+      "Jev",
+      2.4773
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.4356
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.03
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.0026
      ]
     ],
     "others_share": 0
