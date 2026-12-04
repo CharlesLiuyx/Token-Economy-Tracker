@@ -29,6 +29,7 @@ push 到 main（deploy.yml）：只 build + 部署，不抓数、不提交
 - `scripts/build.py`：读 data/ + 模板渲染单文件 HTML；唯一允许写 site/index.html 的代码。
   另把附属报告 `reports/llm-release-bench/` 里唯一的 .html 原样复制成 `site/llm-release-bench/index.html`
   （不入库，随 Pages 发布；报告自己的构建见该目录 MAINTAIN.md）。deploy.yml 的 paths 含 `reports/**`。
+  因为不入库，**任何上传 Pages 的 job 都必须先 `make build`**：daily.yml 的 upload-pages 也重建一次（2026-12-04 起；之前只传 checkout 的 site/，每日部署后 /llm-release-bench/ 404）。
   「较 N 天前」的变化量都在这里由每日快照现算（`series_delta`），不落盘。
 
 ## 关键机制

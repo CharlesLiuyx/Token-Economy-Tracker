@@ -80,6 +80,18 @@ jobs:
         with:
           ref: main   # 取 update job 刚推送的最新提交
       - run: git pull --ff-only
+      # 必须重新 make build：附属报告 site/llm-release-bench/ 不入库（.gitignore），只由 build 从 reports/ 复制生成；
+      # 只上传 checkout 下来的 site/ 会把线上 /llm-release-bench/ 部署成 404（2026-12-04 事故）。
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Build site (adds companion reports)
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q -r requirements.txt
+          make build
+          test -f site/llm-release-bench/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
