@@ -1,0 +1,83 @@
+{
+  "_about": "MiniMax M4 加入报告前的调研底稿（2026-12-04，用户要求：开源类新增厂商 MiniMax，只加 M4）。构建不读本文件。",
+  "model": "MiniMax-M4",
+  "vendor": "MiniMax",
+  "release": {
+    "date": "2026-12-03",
+    "detail": "官方 X 帖 2026-12-03 23:15 北京时间；MiniMax Code 约 21:26 先上线；平台 release notes 记 Dec. 3, 2026；Vals 模型页 Release date Dec 3, 2026。",
+    "sources": [
+      "https://x.com/MiniMax_AI/status/2128508504067436763",
+      "https://www.minimax.io/blog/m4",
+      "https://platform.minimax.io/docs/release-notes/models",
+      "https://www.vals.ai/models/minimax_MiniMax-M4"
+    ],
+    "confidence": "高"
+  },
+  "price": {
+    "usd_per_mtok": {"in": 0.80, "out": 3.10, "cache_read": 0.05},
+    "cny_per_mtok": {"in": 5.0, "out": 20.0, "cache_read": 0.3},
+    "sources": [
+      "https://www.minimax.io/blog/m4（官方博客：$0.80 / $3.10，缓存 $0.05）",
+      "https://www.vals.ai/models/minimax_MiniMax-M4（$0.80 / $3.10）",
+      "https://blog.sandbase.ai/minimax-m4-official-launch/（转述官方价格页 platform.minimax.io / platform.minimax.cn：¥5 / ¥20 / ¥0.3）"
+    ],
+    "caveats": "12-04 WebFetch 读到的 platform.minimax.io 价格页还没有 M4 行（可能是缓存旧页），国际价以官方博客与 Vals 两处一致为准；人民币价只见于转述。",
+    "confidence": "高"
+  },
+  "params": {"total": "2.74T", "active": "66B", "context": "1M", "source": "MiniMax-M4 技术报告摘要 / GitHub README", "confidence": "高"},
+  "open_weights": {
+    "released": false,
+    "statement": "官方称 open-weight；GitHub README（2026-12-04）：“We will release the weights soon.”；官方博客：安全评估后放出，希望在未来几周内。许可证未公布。",
+    "table_value": "未放出（同 GLM-5.4 的处理：open_weights=false）",
+    "confidence": "高"
+  },
+  "scores_in_table": {
+    "vals": {"v": 61.65, "rank": "15/45", "cost_per_task": 2.35, "setting": "max", "source": "https://www.vals.ai/benchmarks/vals_index（2026-12-03 版）", "confidence": "高"},
+    "tb4_vals": {"v": 44.95, "rank": "19/72", "cost_per_task": 3.65, "harness": "mini-SWE-agent", "source": "https://www.vals.ai/benchmarks/terminal-bench-4（页面标 12-02，表内已有 M4）", "confidence": "高"},
+    "fc2": {"v": 33.0, "source": "MiniMax 技术报告表 2，附录 B：Evaluated by Artificial Analysis using Stirrup", "caveats": "12-04 AA 站上还没有 M4 页面，无法直接核对；同表 Kimi K3.1 Pro 25.5、GLM-5.3 21.6 与本报告 AA 值一致，DeepSeek-V4.1-Flash-1017 28.2（本报告 AA 页 28.5）。", "confidence": "中"},
+    "tbsci": {"v": 42.9, "source": "MiniMax 技术报告表 2（max 档，未写版本）", "caveats": "同表 Kimi 38.1、GLM-5.3 8.1、Fable 5.2 74.6、Opus 5.5 58.7、GPT-6.2 Sol 68.0、Neon 70.5 与本列一致；DeepSeek 1017 用 AA 的 12.9（本列 9.3）。Vals 测 M4 40.00%（第 10 / 50）。", "confidence": "中"},
+    "progb": {"v": 40.0, "source": "MiniMax 技术报告表 2，内部评测，OpenCode v2.2.7，max 档", "caveats": "同表 Kimi 31.5、DS 1017 29.1、GLM-5.3 19.0 与本列「几乎做对」口径的值一致。", "confidence": "中"}
+  },
+  "not_in_table": {
+    "aa": "Artificial Analysis 12-04 仍无 M4（MiniMax 供应商页只有 M3.1-Flash 29、M3 19）",
+    "Terminal Bench 4.1": "56.6（AA 口径，版本与 TB 4.0 两列不同）",
+    "SWE-Marathon v1.2": "44.0（本表列为 v1.1）",
+    "OSWorld v2.1 Full Set": "80.0（本表列为离线子集；报告自己写明 Fable 5.2 的离线子集分数不能直接比）",
+    "Code Arena WebDev": "1725（M4 用 AutoEval）",
+    "DesignArena HTML": 1440,
+    "Agent Arena": 1194,
+    "Frontier SWE-v2": 38.8,
+    "NL2Repo-Pro": 44.3,
+    "Vibe Code Bench v1.1.1": "76.4（Vals 76.43%，第 10 / 53）",
+    "Posttrain Bench v1.2": 38.2,
+    "FrontierCS 2": 46.6,
+    "Finance Agent v2.1": "66.7（Vals 66.67%）",
+    "Vals Finance Index": "63.7（Vals 63.74%）",
+    "GDPx v1.0": 5.3,
+    "Razavi-Bench": 94.3
+  },
+  "brand_color": {
+    "chosen": "#E9296F（浅 / 深同色）",
+    "from": "官方 Logo（minimax.io favicon 与 og 图）是品红 #E3197D → 橙 #FE603D 的渐变；#E9296F 是渐变品红段上的一点。",
+    "rejected": {
+      "#FE603D / #FF7045（橙端 / M4 首页渐变）": "与 Anthropic #D97757 撞色（正常 ΔE ≈7）",
+      "#F34357 / #FE3666（渐变中段 / 站点 --col-accent01）": "与 Anthropic 撞色（CVD ΔE ≈2）",
+      "#E3197D（品红端点）": "浅色与智谱 CVD 5.7、深色与 xAI CVD 3.8",
+      "#1456F0（站点 --brand-6 蓝）": "与 Meta 撞色",
+      "#181E25（站点 --brand-1 / theme-color 近黑）": "深色底上看不见，浅色与 Moonshot 撞色",
+      "#EA5EC1（站点 --col-brand02）": "与 DeepSeek CVD 3.3"
+    },
+    "confidence": "中"
+  },
+  "sources_read": [
+    "https://www.minimax.io/blog/m4",
+    "https://github.com/MiniMax-AI/MiniMax-M4（README、figures/M4.png、docs/MiniMax_M4_Technical_Report.pdf 表 2 与附录 B）",
+    "https://www.vals.ai/benchmarks/vals_index",
+    "https://www.vals.ai/benchmarks/terminal-bench-4",
+    "https://www.vals.ai/models/minimax_MiniMax-M4",
+    "https://artificialanalysis.ai/providers/minimax",
+    "https://blog.sandbase.ai/minimax-m4-official-launch/",
+    "https://apimaster.ai/blog/minimax-m4-api",
+    "https://www.winzheng.com/article/minimax-m4-open-weight-multimodal-moe-model"
+  ]
+}

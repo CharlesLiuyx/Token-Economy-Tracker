@@ -109,6 +109,18 @@
       "source_url": "https://thinkingmachines.ai",
       "confidence": "高",
       "note": "No public brand kit (/brand, /press, /media-kit/ 404). The site itself is monochrome; blues collide with Google/Meta, emerald collides with Anthropic under CVD (ΔE 3.9), amber sits close to Anthropic clay; lime #9CC355 is the official color with the best worst-pair distance in both themes (added 2026-11-24)."
+    },
+    {
+      "key": "minimax",
+      "company_primary": ["#E3197D", "#FE603D"],
+      "company_secondary": ["#181E25", "#1456F0", "#EA5EC1", "#FE3666", "#F52C6B", "#FF7045", "#6F2CF5", "#B778F7", "#16A9F3", "#75D9F0"],
+      "product": "MiniMax M4",
+      "product_primary": "#F52C6B",
+      "product_secondary": ["#FF7045"],
+      "source_title": "Logo: minimax.io favicon.ico and og:image (filecdn.minimax.chat/public/58eca777-….png) — a magenta #E3197D to orange #FE603D gradient waveform; site CSS (file.cdn.minimax.io _next/static/css): --brand-1 #181e25 (also meta theme-color), --brand-6 #1456f0, --col-brand02 #ea5ec1, --col-accent01 #fe3666; home hero gradients: M4 stage #F52C6B→#FF7045, others #6F2CF5→#B778F7 and #16A9F3→#75D9F0. Read 2026-12-04.",
+      "source_url": "https://www.minimax.io",
+      "confidence": "中",
+      "note": "No public brand kit found. The orange end of the logo gradient and its midpoint collide with Anthropic clay (normal ΔE ≈7, CVD ≈2–3); the magenta end point #E3197D collides with Zhipu (light, CVD 5.7) and xAI (dark, CVD 3.8); #1456F0 collides with Meta; #181E25 vanishes on the dark surface. #E9296F, sampled from the magenta stretch of the official logo gradient, clears every vendor pair in both themes (worst: Zhipu light CVD 6.0, xAI dark CVD 6.7) and the compute magenta (normal ΔE 13.1). Added 2026-12-04."
     }
   ],
   "lookalike_groups": [

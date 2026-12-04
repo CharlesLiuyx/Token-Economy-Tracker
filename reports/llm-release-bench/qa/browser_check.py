@@ -92,8 +92,8 @@ with sync_playwright() as p:
                 pg.click('#lang [data-set="lang:%s"]' % lang); pg.wait_for_timeout(120)
                 r['switch_back'] = pg.evaluate("document.documentElement.getAttribute('data-lang')")
                 st_bad = [t for t, v in r['sticky'].items() if not v.get('visible') or v['maxdx'] > 0.5 or abs(v['top'] - v['bar']) > 1]
-                fl, fb = r['flt'], r['flt_back']
-                flt_bad = (fl['off'] != 'frontier bigtech' or set(fl['t21']) != OPEN or set(fl['lanes']) - OPEN or set(fl['f41']) != OPEN
+                fl, fb = r['flt'], r['flt_back']   # 图 3-1 只画有 AA 分数的模型：只要求「全开时图 3-1 里有的开源厂商」都还在（2026-12-04：MiniMax M4 还没有 AA）
+                flt_bad = (fl['off'] != 'frontier bigtech' or set(fl['t21']) != OPEN or set(fl['lanes']) - OPEN or set(fl['f41']) != OPEN & set(fb['f41'])
                            or fb['off'] is not None or fb['nrows'] != r['t21_rows'] or fb['err'] or fl['err'])
                 ok = not (r['errors'] or r['errors_layout'] or st_bad or flt_bad or r['switch'][1] != other or r['switch_back'] != lang)
                 bad += not ok

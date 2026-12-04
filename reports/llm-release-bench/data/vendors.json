@@ -33,8 +33,8 @@
     "en": "Open-weight"
    },
    "tip": {
-    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines。",
-    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines."
+    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines、MiniMax。",
+    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax."
    }
   }
  ],
@@ -300,6 +300,35 @@
    "tags": [
     "open"
    ]
+  },
+  {
+   "key": "minimax",
+   "name": "MiniMax",
+   "product": "MiniMax",
+   "group": "open",
+   "css_var": "--mm",
+   "light": "#E9296F",
+   "dark": "#E9296F",
+   "legend_tip": {
+    "zh": "MiniMax 的 M 系列。悬停只看这一家。",
+    "en": "MiniMax M family. Hover to show this vendor only."
+   },
+   "t22_class": "vmx",
+   "builtin_css": false,
+   "color_src": {
+    "light": {
+     "zh": "官方 Logo 渐变（品红 #E3197D → 橙 #FE603D，取自 minimax.io 的图标）品红段上的一点。橙端和渐变中段与 Anthropic 撞色，品红端点在色盲模拟下与智谱 / xAI 撞色，站点蓝 --brand-6 与 Meta 撞色，近黑 --brand-1 在深色底上看不见",
+     "en": "A point on the magenta stretch of the official logo gradient (magenta #E3197D to orange #FE603D, from the minimax.io icon). The orange end and the middle of the gradient collide with Anthropic, the magenta end point collides with Zhipu / xAI under color-blindness simulation, the site blue --brand-6 collides with Meta, and the near-black --brand-1 disappears on the dark background"
+    },
+    "dark": {
+     "zh": "官方 Logo 渐变（品红 #E3197D → 橙 #FE603D，取自 minimax.io 的图标）品红段上的一点。橙端和渐变中段与 Anthropic 撞色，品红端点在色盲模拟下与智谱 / xAI 撞色，站点蓝 --brand-6 与 Meta 撞色，近黑 --brand-1 在深色底上看不见",
+     "en": "A point on the magenta stretch of the official logo gradient (magenta #E3197D to orange #FE603D, from the minimax.io icon). The orange end and the middle of the gradient collide with Anthropic, the magenta end point collides with Zhipu / xAI under color-blindness simulation, the site blue --brand-6 collides with Meta, and the near-black --brand-1 disappears on the dark background"
+    }
+   },
+   "derived": false,
+   "tags": [
+    "open"
+   ]
   }
  ],
  "timeline_lanes": [
@@ -347,6 +376,10 @@
   {
    "lane": "thinkingmachines",
    "vendor": "thinkingmachines"
+  },
+  {
+   "lane": "minimax",
+   "vendor": "minimax"
   }
  ],
  "reference_colors": [
