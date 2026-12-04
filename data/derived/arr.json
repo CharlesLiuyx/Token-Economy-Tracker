@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T21:35:52+00:00",
- "build_date": "2026-12-03",
+ "generated_at": "2026-12-04T11:05:46+00:00",
+ "build_date": "2026-12-04",
  "half_life_days": 120.0,
  "models": [
   "linear",
@@ -11,7 +11,7 @@
   "anthropic": {
    "fit": {
     "model": "exponential",
-    "k_per_day": 0.006475009926292997,
+    "k_per_day": 0.006475009926293,
     "mom_implied": 0.2179,
     "sigma_log": 0.2427,
     "n_anchors": 17,
@@ -49,8 +49,8 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 100295866449,
-    "usd_per_hour": 27062681,
+    "arr_at_build": 100947390215,
+    "usd_per_hour": 27238481,
     "mom_implied": 0.2179
    },
    "anchors": [
@@ -1226,8 +1226,8 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 61782524995,
-    "usd_per_hour": 8511674,
+    "arr_at_build": 61987129151,
+    "usd_per_hour": 8539862,
     "mom_implied": 0.1059
    },
    "anchors": [
@@ -2946,6 +2946,13 @@
      "fitted": 109826451014,
      "lo": 94692615353,
      "hi": 127378986179,
+     "extrapolated": true
+    },
+    {
+     "date": "2027-06-02",
+     "fitted": 112397858420,
+     "lo": 96760506923,
+     "hi": 130562343864,
      "extrapolated": true
     }
    ]

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "sdk_downloads",
- "snapshot_date": "2026-12-03",
- "fetched_at": "2026-12-03T21:35:44+00:00",
+ "snapshot_date": "2026-12-04",
+ "fetched_at": "2026-12-04T11:05:42+00:00",
  "source_meta": {
   "kind": "official-api"
  },
@@ -47,19 +47,19 @@
   },
   "pypi": {
    "openai": {
-    "last_day": 16625032,
-    "last_month": 396740854,
-    "last_week": 91177867
+    "last_day": 16400378,
+    "last_month": 398235985,
+    "last_week": 94502589
    },
    "anthropic": {
-    "last_day": 8991297,
-    "last_month": 217069173,
-    "last_week": 47941062
+    "last_day": 8682064,
+    "last_month": 217151852,
+    "last_week": 49529627
    },
    "google-genai": {
-    "last_day": 6636865,
-    "last_month": 169314496,
-    "last_week": 37441664
+    "last_day": 6670992,
+    "last_month": 169504652,
+    "last_week": 38647138
    }
   }
  }
