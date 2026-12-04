@@ -173,6 +173,8 @@ main > * { max-width: var(--page-w); margin-left: auto; margin-right: auto; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
 .cards-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 10px; }
 :root[data-width="normal"] .grid2 { grid-template-columns: 1fr; }
+/* 窄档（880px）正文列和 ≤1320px 视口一样窄：同样藏表格次要列，否则大字号下 GPU 表溢出 */
+:root[data-width="normal"] .data-table .opt { display: none; }
 
 /* ---- 面板 ---- */
 .panel {

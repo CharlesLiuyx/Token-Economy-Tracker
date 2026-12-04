@@ -20,7 +20,8 @@
       <tbody>
       {% for r in radar %}
         <tr data-i18n-tip="ui.data_asof" data-i18n-args='{{ {"date": r.asof} | tojson }}'>
-          <td class="nowrap"><a href="{{ r.href }}">{% if r.subject %}<b>{{ r.subject | e }}</b> · {% endif %}<span data-i18n="{{ kind_keys[r.kind] }}">{{ t(kind_keys[r.kind]) | e }}</span></a></td>
+          {#- 指标格允许在「 · 」处折行（主体、类型各自不断行）：两栏并排时面板只有约 570px，整格不折行会把表格撑出面板 #}
+          <td><a href="{{ r.href }}">{% if r.subject %}<b class="nowrap">{{ r.subject | e }}</b> · {% endif %}<span class="nowrap" data-i18n="{{ kind_keys[r.kind] }}">{{ t(kind_keys[r.kind]) | e }}</span></a></td>
           <td class="num strong">{{ r.value }}</td>
           {{ dcell(r.d1) }}{{ dcell(r.d7) }}{{ dcell(r.d30) }}
         </tr>
