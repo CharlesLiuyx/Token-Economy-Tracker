@@ -4,6 +4,18 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-04
+    items:
+      - tag: ARR
+        text:
+          zh: 据 DigitalToday 转述《华尔街日报》12 月初报道，OpenAI 11 月底年化收入约 500 亿美元，与两个月前（9 月底约 500 亿）基本持平，比公司内部第四季度预期低近 20%，报道归因于 GPT-6.2 反响平淡。WSJ 原文在付费墙后未能核对、OpenAI 未证实，暂不收为 ARR 锚点。
+          en: "According to DigitalToday, citing an early-December Wall Street Journal report, OpenAI's annualized revenue was about $50B at the end of November, roughly flat from two months earlier (about $50B at end-September) and nearly 20% below its internal fourth-quarter outlook, which the report blames on a lukewarm reception for GPT-6.2. The paywalled WSJ original could not be checked and OpenAI has not confirmed the figure, so it is not used as an ARR anchor."
+        source_url: https://www.digitaltoday.co.kr/en/view/135165/openai-set-to-miss-internal-q4-revenue-target-as-growth-stalls-on-weak-gpt-62-response
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Fable 5.2 滚动 7 天用量 12-03 为 1.27 万亿 token，是 7 天前（0.69 万亿）的 1.85 倍；同期 Gemini 4 Carbon 从 1.87 万亿降到 0.93 万亿（−51%），被 Fable 5.2 反超。
+          en: "On OpenRouter, Claude Fable 5.2 reached 1.27T tokens of rolling 7-day usage on Dec 3, 1.85x the 0.69T of seven days earlier; over the same period Gemini 4 Carbon fell from 1.87T to 0.93T (-51%) and was overtaken by Fable 5.2."
+        source_url: "#p-or_tracked"
   - date: 2026-12-03
     items:
       - tag: Token
