@@ -1,7 +1,7 @@
 {
  "_readme": "表 2-1（全部模型）、表 2-2、图 2-1 模型泳道、图 3-1~3-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-04",
+  "snapshot": "2026-12-05",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -5844,10 +5844,20 @@
     }
    },
    "row_tip": {
-    "zh": "MiniMax 的新旗舰，主打长程编码和智能体任务，推理一直开着（low 到 max 五档，默认 max），在华为昇腾 950DT 上部署。AA 还没测。没填进表的（都来自 MiniMax 技术报告表 2，max 档）：Terminal-Bench 4.1 是 56.6%（和表里两列 TB 4.0 版本不同）；SWE-Marathon v1.2 是 44.0%（本列只收 v1.1）；OSWorld v2.1 全集 80.0%（本列是离线子集）；Agent Arena 1194、Code Arena WebDev 1725（M4 用 AutoEval）、DesignArena HTML 1440；Vibe Code Bench v1.1.1 76.4%（Vals 测 76.43%）、Finance Agent v2.1 66.7%、Posttrain Bench v1.2 38.2%、Frontier SWE-v2 38.8%——本表没有这几列。",
-    "en": "MiniMax's new flagship, aimed at long-horizon coding and agentic work. Reasoning is always on (five settings, low to max, default max), and it is served on Huawei Ascend 950DT chips. Not yet tested by AA. Not in the table (all from Table 2 of MiniMax's technical report, max setting): Terminal-Bench 4.1 at 56.6% (a different version from the two TB 4.0 columns); SWE-Marathon v1.2 at 44.0% (this column takes v1.1 only); OSWorld v2.1 full set at 80.0% (this column is the offline subset); Agent Arena 1194, Code Arena WebDev 1725 (M4 rated by AutoEval) and DesignArena HTML 1440; Vibe Code Bench v1.1.1 76.4% (Vals measured 76.43%), Finance Agent v2.1 66.7%, Posttrain Bench v1.2 38.2% and Frontier SWE-v2 38.8% have no column here."
+    "zh": "MiniMax 的新旗舰，主打长程编码和智能体任务，推理一直开着（low 到 max 五档，默认 max），在华为昇腾 950DT 上部署。AA 12 月 4 日上榜：指数 47，和 Kimi K3.1 Pro 持平，每题成本不到它的一半。没填进表的（除注明外都来自 MiniMax 技术报告表 2，max 档）：Terminal-Bench 4.1 是 56.6%，AA 独立测 56.1%（和表里两列 TB 4.0 版本不同）；SWE-Marathon v1.2 是 44.0%（本列只收 v1.1）；OSWorld v2.1 全集 80.0%（本列是离线子集）；Agent Arena 1194、Code Arena WebDev 1725（M4 用 AutoEval）、DesignArena HTML 1440；Vibe Code Bench v1.1.1 76.4%（Vals 测 76.43%）、Finance Agent v2.1 66.7%、Posttrain Bench v1.2 38.2%、Frontier SWE-v2 38.8%——本表没有这几列。",
+    "en": "MiniMax's new flagship, aimed at long-horizon coding and agentic work. Reasoning is always on (five settings, low to max, default max), and it is served on Huawei Ascend 950DT chips. Listed by AA on Dec 4 at Index 47, level with Kimi K3.1 Pro at less than half the cost per task. Not in the table (from Table 2 of MiniMax's technical report, max setting, unless noted): Terminal-Bench 4.1 at 56.6%, 56.1% in AA's own run (a different version from the two TB 4.0 columns); SWE-Marathon v1.2 at 44.0% (this column takes v1.1 only); OSWorld v2.1 full set at 80.0% (this column is the offline subset); Agent Arena 1194, Code Arena WebDev 1725 (M4 rated by AutoEval) and DesignArena HTML 1440; Vibe Code Bench v1.1.1 76.4% (Vals measured 76.43%), Finance Agent v2.1 66.7%, Posttrain Bench v1.2 38.2% and Frontier SWE-v2 38.8% have no column here."
    },
    "scores": {
+    "aa": {
+     "d": "47",
+     "v": 47,
+     "src": "artificial_analysis",
+     "cf": "高",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2 模型页（12 月 4 日上榜，12 月 5 日读），只有一个档位（默认 max）。跑完整个指数每题 $1.74，Kimi K3.1 Pro 同为 47、每题约 $3.68。AA 按闭源（权重未放出）归类，所以开放权重第一仍是 Kimi K3.1 Pro。只测了文字和图片输入。〔高〕",
+      "en": "Artificial Analysis v5.0.2 model page (listed Dec 4, read Dec 5), single setting (default max). $1.74 per task over the full index; Kimi K3.1 Pro also scores 47 at about $3.68 per task. AA classes M4 as proprietary because the weights are not out, so Kimi K3.1 Pro stays the top open-weight model. Only text and image input were tested. [high]"
+     }
+    },
     "vals": {
      "d": "61.65",
      "v": 61.65,
@@ -5869,13 +5879,13 @@
      }
     },
     "fc2": {
-     "d": "33.0<sup>AA</sup>",
-     "v": 33.0,
-     "src": "release_table",
+     "d": "32.9<sup>AA</sup>",
+     "v": 32.9,
+     "src": "artificial_analysis",
      "cf": "中",
      "note": {
-      "zh": "MiniMax 技术报告表 2，注明由 Artificial Analysis 用 Stirrup 测（FrontierCode-AA 2.0，132 题私有集）。12 月 4 日 AA 网站还查不到 M4，没能直接核对；同表 Kimi K3.1 Pro 25.5、GLM-5.3 21.6 和本列 AA 值一致，DeepSeek-V4.1-Flash-1017 写 28.2（本列 28.5）。〔中〕",
-      "en": "Table 2 of MiniMax's technical report, which says Artificial Analysis ran it with Stirrup (FrontierCode-AA 2.0, 132-task private set). AA's site had no M4 page on Dec 4, so this could not be checked directly; the same table's Kimi K3.1 Pro 25.5 and GLM-5.3 21.6 match this column's AA values, while DeepSeek-V4.1-Flash-1017 shows 28.2 (28.5 here). [medium]"
+      "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），max 档，12 月 5 日读。MiniMax 技术报告表 2 引 AA 写的是 33.0（同表 Kimi K3.1 Pro 25.5、GLM-5.3 21.6 和本列一致，DeepSeek-V4.1-Flash-1017 写 28.2，本列 28.5）。〔中〕",
+      "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), max setting, read Dec 5. Table 2 of MiniMax's technical report cites AA at 33.0 (that table's Kimi K3.1 Pro 25.5 and GLM-5.3 21.6 match this column; DeepSeek-V4.1-Flash-1017 shows 28.2 there, 28.5 here). [medium]"
      }
     },
     "tbsci": {
@@ -5884,8 +5894,8 @@
      "src": "release_table",
      "cf": "中",
      "note": {
-      "zh": "MiniMax 技术报告表 2，max 档，没写版本；同表 Kimi K3.1 Pro、GLM-5.3、Fable 5.2、Opus 5.5、GPT-6.2 Sol、Gemini 4 Neon 的分数和本列一致。Vals 测 M4 是 40.00%。〔中〕",
-      "en": "Table 2 of MiniMax's technical report, max setting, version not stated; the same table's scores for Kimi K3.1 Pro, GLM-5.3, Fable 5.2, Opus 5.5, GPT-6.2 Sol and Gemini 4 Neon match this column. Vals measured M4 at 40.00%. [medium]"
+      "zh": "MiniMax 技术报告表 2，max 档，没写版本；同表 Kimi K3.1 Pro、GLM-5.3、Fable 5.2、Opus 5.5、GPT-6.2 Sol、Gemini 4 Neon 的分数和本列一致。Vals 测 M4 是 40.00%，AA 模型页（Terminal-Bench-Science 0.1）是 43.3%。〔中〕",
+      "en": "Table 2 of MiniMax's technical report, max setting, version not stated; the same table's scores for Kimi K3.1 Pro, GLM-5.3, Fable 5.2, Opus 5.5, GPT-6.2 Sol and Gemini 4 Neon match this column. Vals measured M4 at 40.00%, and the AA model page (Terminal-Bench-Science 0.1) shows 43.3%. [medium]"
      }
     },
     "progb": {
@@ -5896,18 +5906,6 @@
      "note": {
       "zh": "MiniMax 技术报告表 2，内部评测，OpenCode v2.2.7 工具，max 档。同表 Kimi K3.1 Pro 31.5、DeepSeek-V4.1-Flash-1017 29.1、GLM-5.3 19.0 和本列「几乎做对」口径一致。〔中〕",
       "en": "Table 2 of MiniMax's technical report, run in-house with the OpenCode v2.2.7 harness, max setting. The same table's Kimi K3.1 Pro 31.5, DeepSeek-V4.1-Flash-1017 29.1 and GLM-5.3 19.0 match this column's \"almost resolved\" metric. [medium]"
-     }
-    }
-   },
-   "blank": {
-    "aa": {
-     "d": {
-      "zh": "—",
-      "en": "—"
-     },
-     "tip": {
-      "zh": "Artificial Analysis 还没有 MiniMax M4 的结果（12 月 4 日查，MiniMax 只有 M3.1-Flash 和 M3）。",
-      "en": "No Artificial Analysis result for MiniMax M4 yet (checked Dec 4; AA lists only M3.1-Flash and M3 for MiniMax)."
      }
     }
    }

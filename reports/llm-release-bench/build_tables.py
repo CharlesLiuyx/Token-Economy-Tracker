@@ -523,7 +523,7 @@ def f44():
     for m in pts:
         c = m['scores'][k]; grp = same[(m['price']['out'], c['v'])]; j = grp.index(m)
         dx = '' if len(grp) == 1 else ';--dx:%dpx' % round((j - (len(grp) - 1) / 2) * 12)
-        ow = m.get('license') and bi(m['license']['d']).en != 'No'
+        ow = bool(ow_of(m))                                         # 2026-12-05 起按 open_weights（与模型名后的开源 / 闭源小标签一致）；权重「未放出」的算闭源
         pi, po = price_pair(m['price'])
         tip = subst(F['tip'], {'name': m['name'], 'pout': po, 'pin': pi, 'aa': dplain(c['d']),
                                'ow': subst(F['ow_yes'], {'lic': m['license']['d']}) if ow else F['ow_no']})
@@ -871,7 +871,7 @@ def check_ch1():
     has = lambda ms: [m for m in ms if 'aa' in m.get('scores', {})]
     top2 = max(has(MODELS), key=aa); top3 = max(has(M3), key=aa)
     api3 = max([m for m in has(M3) if m.get('price')], key=aa)
-    ow = sorted([m for m in has(M3) if m.get('license') and bi(m['license']['d']).en != 'No'], key=lambda m: -aa(m))
+    ow = sorted([m for m in has(M3) if ow_of(m)], key=lambda m: -aa(m))      # 开放权重：按 open_weights，权重未放出的（GLM-5.4、MiniMax M4）不算
     mit = max([m for m in ow if bi(m['license']['d']).en == 'MIT'], key=aa)
     tier = [m for m in has(ALLM) if m.get('price') and (m['price']['in'], m['price']['out']) == (0.1, 0.5)]     # 最便宜一档 $0.10 / $0.50
     cheap = sorted(tier, key=lambda m: (-aa(m), m['name']))[:2]                                          # 这一档 AA 最高的两个（2026-11-25 起 Haiku 37 > Ember 36，不再打平）

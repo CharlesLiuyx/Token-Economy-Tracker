@@ -1,0 +1,29 @@
+{
+  "checked": "2026-12-05",
+  "summary": "No new model from the tracked vendors between 2026-11-28 and 2026-12-05. New data: Artificial Analysis listed MiniMax M4 on 2026-12-04 at Intelligence Index v5.0.2 = 47 (default max, single setting), level with Kimi K3.1 Pro, at $1.74 per index task (Kimi about $3.68). AA classes M4 as proprietary because the weights are not out. AA's FrontierCode-AA 2.0 component for M4 is 32.9 (MiniMax's technical report cited AA at 33.0); AA's Terminal-Bench-Science 0.1 is 43.3 and Terminal-Bench 4.1 is 56.1 (vendor 56.6).",
+  "scores": {
+    "minimax-m4": {
+      "aa": {"value": 47, "version": "v5.0.2", "setting": "max (default, only setting)", "cost_per_task": 1.74, "source": "https://artificialanalysis.ai/models/minimax-m4", "confidence": "high"},
+      "fc2": {"value": 32.9, "label": "FrontierCode-AA 2.0", "source": "https://artificialanalysis.ai/models/minimax-m4", "vendor_cited": 33.0, "confidence": "medium"},
+      "not_in_table": {"Terminal-Bench 4.1 (AA)": 56.1, "Terminal-Bench-Science 0.1 (AA)": 43.3, "HLE-Diamond (AA)": 43.7, "AutomationBench-AA": 70.6, "AA-Briefcase v1.1 (Elo)": 1629, "CritPt v2 hard": 49.0, "MMMU-Pro": 81}
+    }
+  },
+  "sources": [
+    {"title": "Artificial Analysis: MiniMax-M4 model page", "url": "https://artificialanalysis.ai/models/minimax-m4", "accessed": "2026-12-05"},
+    {"title": "OrcaRouter: MiniMax M4 scores 47, matching Kimi K3.1 Pro (transcription of AA, published 2026-12-04)", "url": "https://www.orcarouter.ai/blog/minimax-m4-artificial-analysis-47", "accessed": "2026-12-05", "note": "Used only to cross-check the AA date, Kimi's $3.68 per task and the 56.6 vendor TB 4.1 figure."},
+    {"title": "Vals AI benchmarks overview", "url": "https://www.vals.ai/benchmarks", "accessed": "2026-12-05", "note": "Vals Index still dated 12/3, TB 4.0 12/2; GLM-5.4 not listed."},
+    {"title": "Epoch AI: AI Chip Sales (Updated Dec 2, 2026)", "url": "https://epoch.ai/data/ai-chip-sales", "accessed": "2026-12-05", "note": "Diffed against the committed 2026-11-19 CSVs: only 2024 Q1 to 2025 Q2 H100/H200 and H20 rows and the Ascend 910B 16-bit spec changed (estimates regenerated 2026-11-24). Every row in the compute model's window (2025 Q3 onward) is unchanged, so the compute model and report stay as they are."}
+  ],
+  "checked_no_change": [
+    "OpenAI GPT-6.2 Cyber: early access only (announced 2026-12-01), no list price, scores or system card.",
+    "Google: Gemini 4 Live / Live Translate (2026-12-02 preview) are real-time voice models, out of scope; no Gemini list-price change; Carbon / Argon already $4 / $20.",
+    "Anthropic: no new model; Opus 5.6 still unconfirmed reports only.",
+    "xAI: Grok 4.8 still in beta, unreleased as of 2026-12-03 reports.",
+    "Meta: Muse Charm (2026-12-01) is a hardware device, not a model.",
+    "Zhipu GLM-5.4: still no weights, not on AA or Vals.",
+    "MiniMax M4: weights still not released.",
+    "DeepSeek, Moonshot, Thinking Machines: no new model found."
+  ],
+  "code_change": "build_tables.py: Fig 3-4 hollow/solid and check_ch1()'s open-weight ranking now use models[].open_weights (same as the open/closed tag) instead of license.d != 'No'; the two only differ for GLM-5.4 and MiniMax M4, whose license cell reads 'Not yet'.",
+  "caveats": ["AA lists M4 as proprietary while Vals groups it with open-weight models; this report follows open_weights=false until weights ship."]
+}
