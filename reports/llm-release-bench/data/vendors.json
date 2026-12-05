@@ -22,8 +22,8 @@
     "en": "Big Tech"
    },
    "tip": {
-    "zh": "自研大模型的大公司：Google、xAI、Meta、Amazon、Nvidia。Google 同时是前沿；Amazon、Nvidia 的模型开放权重，同时算开源。",
-    "en": "Large companies with their own models: Google, xAI, Meta, Amazon, Nvidia. Google is also frontier; Amazon and Nvidia release weights, so they also count as open-weight."
+    "zh": "自研大模型的大公司：Google、xAI、Meta、Amazon、Nvidia、Alibaba。Google 同时是前沿；Amazon、Nvidia、Alibaba 放出模型权重，同时算开源。",
+    "en": "Large companies with their own models: Google, xAI, Meta, Amazon, Nvidia, Alibaba. Google is also frontier; Amazon, Nvidia and Alibaba release model weights, so they also count as open-weight."
    }
   },
   {
@@ -33,8 +33,8 @@
     "en": "Open-weight"
    },
    "tip": {
-    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines、MiniMax，以及大厂里的 Amazon、Nvidia。",
-    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax, plus Amazon and Nvidia from Big Tech."
+    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines、MiniMax，以及大厂里的 Amazon、Nvidia、Alibaba（Qwen）。",
+    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax, plus Amazon, Nvidia and Alibaba (Qwen) from Big Tech."
    }
   }
  ],
@@ -246,6 +246,36 @@
    ]
   },
   {
+   "key": "alibaba",
+   "name": "Alibaba",
+   "product": "Qwen",
+   "group": "bigtech",
+   "css_var": "--qw",
+   "light": "#0008C9",
+   "dark": "#A9C3FF",
+   "legend_tip": {
+    "zh": "Alibaba 的 Qwen 系列（旗舰闭源，小模型开放权重）。悬停只看这一家。",
+    "en": "Alibaba Qwen family (closed flagship, open-weight smaller models). Hover to show this vendor only."
+   },
+   "t22_class": "vqw",
+   "builtin_css": false,
+   "color_src": {
+    "light": {
+     "zh": "Qwen 官网（qwen.ai）站点 CSS 的品牌深蓝 --btn-brandprimary-fill-hover #0008C9。Logo 纯蓝 #082DFF 和 Meta 撞色（ΔE 10.8）；Alibaba 集团橙 #FF6600 和 Anthropic、Amazon 撞色；阿里云蓝 #1354EE、紫 #615CED 和 Meta 撞色",
+     "en": "Qwen's brand deep blue from the qwen.ai site CSS (--btn-brandprimary-fill-hover #0008C9). The pure logo blue #082DFF collides with Meta (ΔE 10.8); Alibaba Group orange #FF6600 collides with Anthropic and Amazon; Alibaba Cloud blue #1354EE and violet #615CED collide with Meta"
+    },
+    "dark": {
+     "zh": "Qwen 官网深色主题里的品牌浅蓝（站点 CSS --btn-brandghost-fill-hover 的深色值 #A9C3FF）：深色底上 #0008C9 看不清（对比度 1.6），Logo 蓝 #082DFF 只有 2.4 且和 Meta 撞色",
+     "en": "Qwen's light brand blue from the qwen.ai dark theme (dark value of --btn-brandghost-fill-hover, #A9C3FF): #0008C9 is unreadable on the dark background (1.6:1), and the logo blue #082DFF manages only 2.4:1 and collides with Meta"
+    }
+   },
+   "derived": false,
+   "tags": [
+    "bigtech",
+    "open"
+   ]
+  },
+  {
    "key": "deepseek",
    "name": "DeepSeek",
    "product": "DeepSeek",
@@ -428,6 +458,10 @@
   {
    "lane": "nemotron",
    "vendor": "nemotron"
+  },
+  {
+   "lane": "alibaba",
+   "vendor": "alibaba"
   },
   {
    "lane": "deepseek",

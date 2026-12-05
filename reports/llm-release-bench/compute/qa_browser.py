@@ -94,12 +94,15 @@ MAG_JS = r'''async ()=>{
  const otr=hl.querySelector('.hl-track[data-lane=internal]').getBoundingClientRect();
  // 1 empty spot (6/20 area, internal lane)
  const tr0=tracks[0].getBoundingClientRect(); await mv(tr0.left+tr0.width*0.10, otr.top+otr.height-3); R.empty=st();
- // 2 3px left of the node (11/18 sits 1 day to the right), in its own lane row
- await mv(cx-3, dot.top+dot.height/2, hl); R.near=st(); R.dotx=cx;
- // 3 other lane, same x (internal lane bottom)
- await mv(cx-3, otr.top+otr.height-3, hl); R.other=st();
- // 4 move away ≥20px, to the nearest x that is >10px from every node (fixed +20px landed on later nodes as the axis filled up)
+ // 2 up to 3px off the node, in its own lane row. 2026-12-05: 11/16 (Qwen4-Max) now sits 1 day to the left and 11/18 1 day to the right,
+ //   so step toward the side with more room and stay under half the gap to the nearest other-date node (otherwise snapping to it is correct)
  const pxs=[...hl.querySelectorAll('.pin .pd')].map(d=>{const r=d.getBoundingClientRect();return r.left+r.width/2;});
+ const gl=Math.min(...pxs.filter(p=>p<cx-0.5).map(p=>cx-p),1e9), gr=Math.min(...pxs.filter(p=>p>cx+0.5).map(p=>p-cx),1e9);
+ const off=(gr>gl?1:-1)*Math.min(3,Math.max(gl,gr)/2-0.5); R.off=off;
+ await mv(cx+off, dot.top+dot.height/2, hl); R.near=st(); R.dotx=cx;
+ // 3 other lane, same x (internal lane bottom)
+ await mv(cx+off, otr.top+otr.height-3, hl); R.other=st();
+ // 4 move away ≥20px, to the nearest x that is >10px from every node (fixed +20px landed on later nodes as the axis filled up)
  let ax=cx+20; for(let d=20;d<200;d++){ const c=[cx+d,cx-d].find(x=>pxs.every(p=>Math.abs(p-x)>10)); if(c!==undefined){ax=c;break;} }
  await mv(ax, otr.top+otr.height-3, hl); R.away=st(); R.awayx=ax-cx;
  // 5 direct hover on the pin label (far right of dot)
@@ -121,7 +124,7 @@ def mag_check(pg):
     if R['empty']['snap'] or R['empty']['nsnap']: bad.append('空位误吸')
     if not (R['empty']['row']['left'] - 1 <= R['empty']['lr']['left'] and R['empty']['lr']['right'] <= R['empty']['row']['right'] + 1): bad.append('空位：日期不在刻度行内')
     n = R['near']
-    if not (n['snap'] and abs(n['cur'] - R['dotx']) <= 1 and n['lab'] == '2026-11-17' and n['nsnap'] >= 2 and n['tip'] == 'none'): bad.append(('离节点 3px 未吸上', n, R['dotx']))
+    if not (n['snap'] and abs(n['cur'] - R['dotx']) <= 1 and n['lab'] == '2026-11-17' and n['nsnap'] >= 2 and n['tip'] == 'none'): bad.append(('离节点 %.1fpx 未吸上' % R['off'], n, R['dotx']))
     o = R['other']
     if not (o['snap'] and abs(o['cur'] - R['dotx']) <= 1 and o['lab'] == '2026-11-17'): bad.append(('别的泳道未吸上', o))
     if R['away']['snap'] or R['away']['nsnap']: bad.append('移开后未松开')

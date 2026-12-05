@@ -1,0 +1,129 @@
+{
+  "_about": "Alibaba（Qwen）加入报告前的调研底稿（2026-12-05，用户要求：再加上 Qwen 系列模型和背后的 Alibaba 公司）。构建不读本文件。",
+  "window": "2026-09-05 to 2026-12-05",
+  "family_map": {
+    "Qwen4-Max": "closed; preview 2026-11-11, API 2026-11-16, US region 11-20, preview retired 11-25 (QwenCloud changelog)",
+    "Qwen4-35B-A3B": "open weights Apache-2.0 + API, 2026-12-04",
+    "Qwen3.8-Max-0902": "closed, 2026-09-02, just outside window; $2/$6, AA 34, Vals Index 57.47% #22, Vals TB4 38.89% #26 — mentioned in row_tip only",
+    "out_of_scope": "decision-model, qwen-audio-3.1*, qwen-image-2.1*, qwen3.8-omni-flash; August open models Qwen3.8-27B / Qwen3.8-Flash-Next / Qwen3.8 2.4T open weights"
+  },
+  "vals_totals_note": "Qwen 4 Max, Qwen 3.8 Max 0902 and Qwen 3.8 Max are already counted in Vals Index 45 / TB 4.0 72, so no other model's rank changes.",
+  "qwen4-max": {
+    "price": {
+      "in": 1.5,
+      "out": 4.5,
+      "cache_read": 0.075,
+      "region": "Singapore / international",
+      "sources": [
+        "AA model page",
+        "Vals model page",
+        "OpenRouter (Alibaba Cloud Int.)",
+        "LLM Stats"
+      ]
+    },
+    "params": "2.4T total / ~71B active + 328B n-gram embedding (Alibaba Cloud blog via LLM Stats); AA: not disclosed",
+    "scores_in_table": {
+      "aa": {
+        "v": 43,
+        "version": "v5.0.2",
+        "setting": "xhigh",
+        "cost_per_task": 3.27,
+        "confidence": "高"
+      },
+      "vals": {
+        "v": 61.66,
+        "rank": "14/45",
+        "cost": 9.33,
+        "setting": "xhigh",
+        "note": "launch-day 63.20% #11/38 superseded",
+        "confidence": "高"
+      },
+      "tb4_vals": {
+        "v": 48.48,
+        "rank": "18/72",
+        "cost": 3.9,
+        "confidence": "高"
+      },
+      "tb4_vendor": {
+        "v": 48.5,
+        "note": "Qwen table; equals AA TB 4.0 48.5; Kimi 67.2 in same row is AA's value",
+        "confidence": "中"
+      },
+      "fc2": {
+        "v": 26.5,
+        "label": "FrontierCode-AA 2.0 (AA page)",
+        "confidence": "中"
+      },
+      "ale": {
+        "v": 46.7,
+        "version": "v1.1",
+        "note": "Qwen table citing ALE leaderboard; Kimi 43.4 vs 43.2 in column",
+        "confidence": "中"
+      },
+      "deepswe": {
+        "v": 75.7,
+        "version": "v1.1",
+        "note": "Qwen table; Kimi 75.5 matches column",
+        "confidence": "中"
+      },
+      "gdpval": {
+        "v": 1810,
+        "label": "GDPval-AA v2.1 on AA page",
+        "confidence": "中"
+      }
+    },
+    "not_in_table": {
+      "ProgramBench (metric unstated; Kimi 25.0 vs 31.5 in column)": 31.5,
+      "HLE (tools unstated)": 51.7,
+      "Chartography (higher image resolution)": 54.2,
+      "APEX-Agents v1.1": 72.1,
+      "JobBench": 68.5,
+      "HLAB-Vals-1.1": 21.3,
+      "Video-Index": 68.1,
+      "AA TB-Science 0.1": 23.3,
+      "AA TB 4.1": 47.5,
+      "AA HLE-Diamond": 44.9,
+      "AutomationBench-AA (AA variant)": 72.6
+    },
+    "source_caveat": "qwen.ai/blog?id=qwen4-max body did not render; launch table taken from LLM Stats' transcription; official Alibaba Cloud pricing page could not be fetched."
+  },
+  "qwen4-35b-a3b": {
+    "price": {
+      "in": 0.06,
+      "out": 0.36,
+      "sources": [
+        "AA model page",
+        "help.aliyun yuan ¥0.438/¥2.625 (Singapore) per research agent"
+      ],
+      "third_party": "OpenRouter $0.04/$0.30"
+    },
+    "license": "Apache-2.0",
+    "params": "35B total / 3B active + 20B n-gram embedding + 2B MTP (HF and AA show 57B)",
+    "scores_in_table": {
+      "aa": {
+        "v": 25,
+        "version": "v5.0.2",
+        "setting": "xhigh",
+        "cost_per_task": 0.55,
+        "confidence": "高"
+      },
+      "fc2": {
+        "v": 16.1,
+        "label": "FrontierCode-AA 2.0",
+        "confidence": "中"
+      }
+    },
+    "not_in_table": {
+      "DeepSWE (version unstated)": 61.8,
+      "Chartography (higher image resolution)": 27.8,
+      "GPQA Diamond": 86.9,
+      "APEX-Agents v1.1": 59.0,
+      "AA TB 4.1": 21.2,
+      "AA TB-Science 0.1": 5.2,
+      "AutomationBench-AA (AA variant)": 57.9
+    },
+    "vals": "not tested"
+  },
+  "brand_colors": "see research/2026-11-22-brand-colors.json entry 'alibaba'",
+  "fig_3_4": "x-axis min lowered 0.4 -> 0.3 for Qwen4-35B-A3B's $0.36 output price"
+}

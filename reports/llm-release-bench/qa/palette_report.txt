@@ -1,6 +1,6 @@
 规则：官方色优先，撞了取官方辅色，最后才派生（research/2026-11-22-brand-colors.json）。撞色判定：正常视力 ΔE <12 或 CVD ΔE <6。
 
-1 最终 12 色
+1 最终 13 色
    厂商        浅色        深色        出处（浅 / 深）
    google    #4285F4   #4285F4   ［官方］官方公司主色（Google 蓝，Gemini 同色）
    anthropic #D97757   #D97757   ［官方］官方公司主色（clay）
@@ -9,6 +9,7 @@
    meta      #0064E0   #0064E0   ［官方］官方公司主色（Meta 蓝）。辅色 #0040DC 能和 Google 拉开一点，但它只出自第三方图标、未经 Meta 核实，深色底上对比度也只有 2.3，所以不用
    amazon    #FF9900   #FF9900   ［官方］官方 Amazon 橙（aboutamazon.com 站点 CSS 与 amazon.com 都用 #FF9900）。aboutamazon.com 现行品牌令牌 --color-brand-500 #FF6200 和 Anthropic 撞色（正常视力 ΔE 7.9），近黑 #161D26 / #232F3E 和 Moonshot 撞色、深色底上看不清，所以不用
    nemotron  #327100   #CFFF40   ［官方］NVIDIA 官方设计系统 Kaizen（nvidia.com 站点 CSS）绿色阶 --color-green-600。品牌主绿 #76B900（--color-brand＝green-300）和 Thinking Machines 撞色（ΔE 7.4），色盲模拟下和 Amazon 橙也分不开（CVD 2.4），所以取同色阶里更深的一级 ／ 深色：同一套 Kaizen 绿色阶的 --color-green-050：深色底上 green-600 太暗，取同色阶里最亮、和各家拉得最开的一级（品牌主绿 #76B900 撞色原因同浅色）
+   alibaba   #0008C9   #A9C3FF   ［官方］Qwen 官网（qwen.ai）站点 CSS 的品牌深蓝 --btn-brandprimary-fill-hover #0008C9。Logo 纯蓝 #082DFF 和 Meta 撞色（ΔE 10.8）；Alibaba 集团橙 #FF6600 和 Anthropic、Amazon 撞色；阿里云蓝 #1354EE、紫 #615CED 和 Meta 撞色 ／ 深色：Qwen 官网深色主题里的品牌浅蓝（站点 CSS --btn-brandghost-fill-hover 的深色值 #A9C3FF）：深色底上 #0008C9 看不清（对比度 1.6），Logo 蓝 #082DFF 只有 2.4 且和 Meta 撞色
    deepseek  #73A3D2   #73A3D2   ［官方］官方辅色（--ds-color-brand-light-reverse）。主色 #4D6BFE 和 Google 蓝撞色
    moonshot  #002F5B   #00F6FF   ［官方］官方产品辅色（Kimi 品牌手册的深海军蓝）。产品主色 #007CFF 和 Google、Meta 撞色 ／ 深色：官方产品辅色（Kimi 青 #00F6FF）：深色底上海军蓝看不清，取同一份手册里更亮的
    zhipu     #747474   #525252   ［派生］非官方，派生：把官方主色 #141618（近黑）提亮成石墨灰。原色与 OpenAI 撞色；另一个官方色 #0B7FFF 与 Google 等蓝色撞色；灰度和 xAI、Nvidia 算力灰都拉开
@@ -16,7 +17,7 @@
    minimax   #E9296F   #E9296F   ［官方］官方 Logo 渐变（品红 #E3197D → 橙 #FE603D，取自 minimax.io 的图标）品红段上的一点。橙端和渐变中段与 Anthropic 撞色，品红端点在色盲模拟下与智谱 / xAI 撞色，站点蓝 --brand-6 与 Meta 撞色，近黑 --brand-1 在深色底上看不见
 
 ==== light（底色 #ffffff）
-2 12 家两两全部 66 对；撞色 4 对（靠「品牌色小方块 + 名字」区分）。最差 10 对：
+2 13 家两两全部 78 对；撞色 4 对（靠「品牌色小方块 + 名字」区分）。最差 10 对：
    google    ↔ meta      正常  10.0  CVD   8.5  撞色
    amazon    ↔ thinkingmachines 正常  16.5  CVD   5.3  撞色
    xai       ↔ deepseek  正常  11.8  CVD   9.4  撞色
@@ -25,44 +26,44 @@
    anthropic ↔ amazon    正常  12.8  CVD  12.6  ok
    anthropic ↔ minimax   正常  14.6  CVD   7.1  ok
    xai       ↔ thinkingmachines 正常  14.6  CVD  11.2  ok
+   meta      ↔ alibaba   正常  16.3  CVD  11.6  ok
    nemotron  ↔ zhipu     正常  16.3  CVD  11.6  ok
-   deepseek  ↔ zhipu     正常  16.5  CVD  15.7  ok
 3 与算力泳道三色的正常视力 ΔE（低于 10 的列出）：
    无（TPU 与 Google 同色是有意的：同一家）
 4 dataviz 校验器（参考）：
-   [adjacent FAIL] Lightness band：outside band: [["#000000",0],["#002F5B",0.304]]
+   [adjacent FAIL] Lightness band：outside band: [["#000000",0],["#0008C9",0.382],["#002F5B",0.304]]
    [adjacent FAIL] Chroma floor：below floor (reads gray): [["#000000",0],["#B7B7B7",0],["#73A3D2",0.087],["#002F5B",0.092],["#747474",0]]
-   [adjacent pass] CVD separation：worst adjacent #E9296F↔#9CC355 ΔE 15.7 (deutan) · tritan 21.0
+   [adjacent pass] CVD separation：worst adjacent #E9296F↔#9CC355 ΔE 15.7 (deutan) · tritan 10.2
    [adjacent pass] Normal-vision floor：worst adjacent #9CC355↔#747474 ΔE 25.3 (normal)
    [adjacent relief] Contrast vs surface：below 3:1 — relief required (visible labels or table view): [["#B7B7B7",2.01],["#FF9900",2.14],["#73A3D2",2.66],["#9CC355",2.03]]
-   [all FAIL] Lightness band：outside band: [["#000000",0],["#002F5B",0.304]]
+   [all FAIL] Lightness band：outside band: [["#000000",0],["#0008C9",0.382],["#002F5B",0.304]]
    [all FAIL] Chroma floor：below floor (reads gray): [["#000000",0],["#B7B7B7",0],["#73A3D2",0.087],["#002F5B",0.092],["#747474",0]]
    [all fail] CVD separation：worst all-pairs #9CC355↔#FF9900 ΔE 5.3 (deutan) · tritan 3.7
    [all fail] Normal-vision floor：worst all-pairs #0064E0↔#4285F4 ΔE 10.0 (normal) — below 15, hard to tell apart even with full color vision
    [all relief] Contrast vs surface：below 3:1 — relief required (visible labels or table view): [["#B7B7B7",2.01],["#FF9900",2.14],["#73A3D2",2.66],["#9CC355",2.03]]
 
 ==== dark（底色 #1a1a19）
-2 12 家两两全部 66 对；撞色 3 对（靠「品牌色小方块 + 名字」区分）。最差 10 对：
+2 13 家两两全部 78 对；撞色 3 对（靠「品牌色小方块 + 名字」区分）。最差 10 对：
    google    ↔ meta      正常  10.0  CVD   8.5  撞色
    amazon    ↔ thinkingmachines 正常  16.5  CVD   5.3  撞色
    google    ↔ deepseek  正常  11.9  CVD  11.5  撞色
+   alibaba   ↔ deepseek  正常  12.3  CVD  11.2  ok
    anthropic ↔ amazon    正常  12.8  CVD  12.6  ok
    xai       ↔ minimax   正常  22.8  CVD   6.7  ok
    zhipu     ↔ minimax   正常  28.6  CVD   6.7  ok
    openai    ↔ moonshot  正常  19.0  CVD   6.9  ok
    xai       ↔ zhipu     正常  14.1  CVD  14.1  ok
    anthropic ↔ minimax   正常  14.6  CVD   7.1  ok
-   xai       ↔ deepseek  正常  14.8  CVD  14.0  ok
 3 与算力泳道三色的正常视力 ΔE（低于 10 的列出）：
    无（TPU 与 Google 同色是有意的：同一家）
 4 dataviz 校验器（参考）：
-   [adjacent FAIL] Lightness band：outside band: [["#FFFFFF",1],["#FF9900",0.772],["#CFFF40",0.934],["#00F6FF",0.884],["#525252",0.439],["#9CC355",0.766]]
-   [adjacent FAIL] Chroma floor：below floor (reads gray): [["#FFFFFF",0],["#7A7A7A",0],["#73A3D2",0.087],["#525252",0]]
-   [adjacent pass] CVD separation：worst adjacent #CFFF40↔#FF9900 ΔE 14.9 (deutan) · tritan 10.0
-   [adjacent pass] Normal-vision floor：worst adjacent #0064E0↔#7A7A7A ΔE 21.0 (normal)
+   [adjacent FAIL] Lightness band：outside band: [["#FFFFFF",1],["#FF9900",0.772],["#CFFF40",0.934],["#A9C3FF",0.819],["#00F6FF",0.884],["#525252",0.439],["#9CC355",0.766]]
+   [adjacent FAIL] Chroma floor：below floor (reads gray): [["#FFFFFF",0],["#7A7A7A",0],["#A9C3FF",0.09],["#73A3D2",0.087],["#525252",0]]
+   [adjacent pass] CVD separation：worst adjacent #73A3D2↔#A9C3FF ΔE 11.2 (protan) · tritan 10.0
+   [adjacent fail] Normal-vision floor：worst adjacent #73A3D2↔#A9C3FF ΔE 12.3 (normal) — below 15, hard to tell apart even with full color vision
    [adjacent relief] Contrast vs surface：below 3:1 — relief required (visible labels or table view): [["#525252",2.23]]
-   [all FAIL] Lightness band：outside band: [["#FFFFFF",1],["#FF9900",0.772],["#CFFF40",0.934],["#00F6FF",0.884],["#525252",0.439],["#9CC355",0.766]]
-   [all FAIL] Chroma floor：below floor (reads gray): [["#FFFFFF",0],["#7A7A7A",0],["#73A3D2",0.087],["#525252",0]]
+   [all FAIL] Lightness band：outside band: [["#FFFFFF",1],["#FF9900",0.772],["#CFFF40",0.934],["#A9C3FF",0.819],["#00F6FF",0.884],["#525252",0.439],["#9CC355",0.766]]
+   [all FAIL] Chroma floor：below floor (reads gray): [["#FFFFFF",0],["#7A7A7A",0],["#A9C3FF",0.09],["#73A3D2",0.087],["#525252",0]]
    [all fail] CVD separation：worst all-pairs #9CC355↔#FF9900 ΔE 5.3 (deutan) · tritan 5.7
    [all fail] Normal-vision floor：worst all-pairs #0064E0↔#4285F4 ΔE 10.0 (normal) — below 15, hard to tell apart even with full color vision
    [all relief] Contrast vs surface：below 3:1 — relief required (visible labels or table view): [["#525252",2.23]]
