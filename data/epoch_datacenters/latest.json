@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-04",
- "fetched_at": "2026-12-04T11:05:20+00:00",
+ "snapshot_date": "2026-12-05",
+ "fetched_at": "2026-12-05T03:40:14+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -716,20 +716,6 @@
     "country": "United Kingdom"
    },
    {
-    "name": "VNET Bayin Ulanqab",
-    "h100_equivalents": 122789.28751894896,
-    "power_mw": 221.0,
-    "capital_cost_busd": 8.371922,
-    "owner": "ByteDance",
-    "users": [
-     "ByteDance"
-    ],
-    "chip_types": [
-     "Ascend 910C"
-    ],
-    "country": "China"
-   },
-   {
     "name": "Google Arcola",
     "h100_equivalents": 108135.42193026781,
     "power_mw": 77.0,
@@ -741,6 +727,20 @@
      "TPU v7"
     ],
     "country": "United States"
+   },
+   {
+    "name": "VNET Bayin Ulanqab",
+    "h100_equivalents": 107630.11622031328,
+    "power_mw": 221.0,
+    "capital_cost_busd": 8.371922,
+    "owner": "ByteDance",
+    "users": [
+     "ByteDance"
+    ],
+    "chip_types": [
+     "Ascend 910C"
+    ],
+    "country": "China"
    },
    {
     "name": "Google Papillion",
@@ -1050,7 +1050,10 @@
     "capital_cost_busd": 2.7275039999999997,
     "owner": "China Mobile",
     "users": [],
-    "chip_types": [],
+    "chip_types": [
+     "Ascend 910C",
+     "Ascend 910B"
+    ],
     "country": "China"
    },
    {
@@ -3668,69 +3671,6 @@
     "h100_equivalents": 123799.89893885801
    },
    {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2024-03-25",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2025-02-05",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2025-07-01",
-    "it_power_mw": 38.0,
-    "power_mw": 43.0,
-    "h100_equivalents": 20970.186963112683
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2025-08-01",
-    "it_power_mw": 38.0,
-    "power_mw": 43.0,
-    "h100_equivalents": 20970.186963112683
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2025-11-01",
-    "it_power_mw": 171.0,
-    "power_mw": 194.0,
-    "h100_equivalents": 94492.1677614957
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2025-12-01",
-    "it_power_mw": 221.0,
-    "power_mw": 252.0,
-    "h100_equivalents": 122789.28751894896
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2026-03-05",
-    "it_power_mw": 221.0,
-    "power_mw": 252.0,
-    "h100_equivalents": 122789.28751894896
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2026-05-06",
-    "it_power_mw": 221.0,
-    "power_mw": 252.0,
-    "h100_equivalents": 122789.28751894896
-   },
-   {
-    "site": "VNET Bayin Ulanqab",
-    "date": "2027-09-01",
-    "it_power_mw": 700.0,
-    "power_mw": 798.0,
-    "h100_equivalents": 388074.78524507326
-   },
-   {
     "site": "Google Arcola",
     "date": "2024-10-01",
     "it_power_mw": 0.0,
@@ -3757,6 +3697,69 @@
     "it_power_mw": 77.0,
     "power_mw": 93.0,
     "h100_equivalents": 108135.42193026781
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2024-03-25",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2025-02-05",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2025-07-01",
+    "it_power_mw": 38.0,
+    "power_mw": 43.0,
+    "h100_equivalents": 18393.12784234462
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2025-08-01",
+    "it_power_mw": 38.0,
+    "power_mw": 43.0,
+    "h100_equivalents": 18393.12784234462
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2025-11-01",
+    "it_power_mw": 171.0,
+    "power_mw": 194.0,
+    "h100_equivalents": 82870.1364325417
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2025-12-01",
+    "it_power_mw": 221.0,
+    "power_mw": 252.0,
+    "h100_equivalents": 107630.11622031328
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2026-03-05",
+    "it_power_mw": 221.0,
+    "power_mw": 252.0,
+    "h100_equivalents": 107630.11622031328
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2026-05-06",
+    "it_power_mw": 221.0,
+    "power_mw": 252.0,
+    "h100_equivalents": 107630.11622031328
+   },
+   {
+    "site": "VNET Bayin Ulanqab",
+    "date": "2027-09-01",
+    "it_power_mw": 700.0,
+    "power_mw": 798.0,
+    "h100_equivalents": 340576.0485093482
    },
    {
     "site": "Google Papillion",
@@ -5715,7 +5718,7 @@
   "aggregates": {
    "site_count": 101,
    "total_power_mw": 16285.0,
-   "total_h100_equivalents": 17313775,
+   "total_h100_equivalents": 17298616,
    "total_capital_cost_busd": 616.91
   }
  }
