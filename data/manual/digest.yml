@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-05
+    items:
+      - tag: ARR
+        text:
+          zh: TechCrunch 12-04 转述《华尔街日报》知情人士：OpenAI 11 月底年化收入约 500 亿美元，与 9 月底基本持平，增长未达当季预期，OpenAI 未回应。本站据此新增 11-30 锚点，OpenAI 今日估算由约 622 亿降到约 506 亿。
+          en: "Relaying a Wall Street Journal report citing people familiar, TechCrunch said on Dec 4 that OpenAI's annualized revenue was about $50B at the end of November, roughly flat from end-September and short of projections for the quarter; OpenAI did not respond. This site adds a Nov 30 anchor, moving today's OpenAI estimate from about $62.2B to about $50.6B."
+        source_url: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+      - tag: Quote
+        text:
+          zh: OpenAI CFO Sarah Friar 12-03 在 Axios AI+ 峰会上说，广告业务按网络星期一单日收入年化达到 30 亿美元运行率，不到一个月前刚过 20 亿；她自己提醒这是单日年化，还要一段时间才会成为稳定运行率。
+          en: "OpenAI CFO Sarah Friar said at the Axios AI+ Summit on Dec 3 that, annualizing Cyber Monday alone, the ads business hit a $3B run rate, up from $2B less than a month earlier; she cautioned that it is a one-day figure and will take a while to become a steady run rate."
+        source_url: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-05 为 8.20 万亿 token（7 天 +29%），领先 GPT-6 Luna（7.33 万亿，7 天 −2%）的幅度从 12-03 的约 1% 扩大到约 12%。
+          en: "On OpenRouter, Claude Opus 5.5 reached 8.20T tokens of rolling 7-day usage on Dec 5 (+29% over seven days), widening its lead over GPT-6 Luna (7.33T, -2%) from about 1% on Dec 3 to about 12%."
+        source_url: "#p-or_tracked"
   - date: 2026-12-04
     items:
       - tag: ARR
