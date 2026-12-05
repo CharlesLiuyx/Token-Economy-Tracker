@@ -5909,6 +5909,225 @@
      }
     }
    }
+  },
+  {
+   "id": "amazon-ergo",
+   "name": "Amazon Ergo",
+   "short": "Ergo",
+   "vendor": "amazon",
+   "status": "public",
+   "open_weights": true,
+   "release": "2026-12-01",
+   "release_tip": {
+    "zh": "12 月 1 日在 AWS re:Invent 主题演讲上发布，权重（Hugging Face）、Amazon Bedrock 和 Kiro 同日上线。Bedrock 里叫 Amazon Ergo-1.0，Vals 叫 Ergo 1.0，是同一个模型。〔高〕",
+    "en": "Launched Dec 1 at the AWS re:Invent keynote; weights (Hugging Face), Amazon Bedrock and Kiro all went live the same day. Bedrock calls it Amazon Ergo-1.0 and Vals Ergo 1.0; it is the same model. [high]"
+   },
+   "price": {
+    "in": 1,
+    "out": 3,
+    "tip": {
+     "zh": "Amazon Bedrock（Global 跨区推理）：输入 $1.00、输出 $3.00，缓存命中 $0.03；US 跨区推理贵 10%（$1.10 / $3.30）。Hugging Face 模型卡与 AA 模型页同为 $1 / $3。Turbo 模式（约 2,200 token/秒）在小范围预览，价格未公布。〔高〕",
+     "en": "Amazon Bedrock (global cross-Region inference): $1.00 input, $3.00 output, cached input $0.03; US cross-Region inference costs 10% more ($1.10 / $3.30). The Hugging Face model card and AA's model page also list $1 / $3. Turbo mode (about 2,200 tokens/s) is in limited preview with no price yet. [high]"
+    }
+   },
+   "license": {
+    "d": {
+     "zh": "自定义",
+     "en": "Custom"
+    },
+    "tip": {
+     "zh": "Amazon Ergo Open-Weights License：免费，可以商用、修改、微调和再分发，要遵守使用政策（禁止未满 18 岁使用等）。LICENSE 第 3 条：任意连续 12 个月收入超过 2,000 万美元的 MaaS 业务要另签协议，和 Kimi K3.1 Pro 的门槛一样；内部使用、研究、用在自家产品里不受限。没有地区限制。〔高〕",
+     "en": "Amazon Ergo Open-Weights License: free, with commercial use, modification, fine-tuning and redistribution allowed under an acceptable-use policy (no use by under-18s, among others). Section 3 of the LICENSE: MaaS businesses with more than $20M revenue in any consecutive 12 months need a separate agreement, the same threshold as Kimi K3.1 Pro; internal use, research and use inside your own product are exempt. No regional limits. [high]"
+    }
+   },
+   "params": {
+    "d": "1.1T / 55B",
+    "tip": {
+     "zh": "Hugging Face 模型卡：MoE，总参数 1.1T、每 token 激活 55B（256 个路由专家选 8 个，加 1 个共享专家），上下文 100 万 token，最长输出 128K。只收文字。〔高〕",
+     "en": "Hugging Face model card: MoE with 1.1T total and 55B active per token (8 of 256 routed experts plus 1 shared), 1M-token context, 128K max output. Text only. [high]"
+    }
+   },
+   "row_tip": {
+    "zh": "Amazon 的第一个开放权重大模型（Amazon Frontier Model Research 团队），推理一直开着，主打软件工程和长程智能体任务。开放权重里 AA 第二，仅次于 Kimi K3.1 Pro（47）。没填进表的（除注明外来自 Hugging Face 模型卡的发布表）：DeepSWE 74.2%（没写版本，本列只收 v1.1）；AutomationBench-AA 70.0%（AA 的部分分口径，AA 模型页现在 69.0%）；GDPval-AA 1.0 加权分 86.2（不是 Elo）；AA 独立测 Terminal-Bench 4.1 49.0%、TB-Science 19.5%；FrontierSWE v2 31.5、FrontierML 24.5、Briefcase-AA 1615（AA 现在 1633）。",
+    "en": "Amazon's first open-weight frontier-scale model (Amazon Frontier Model Research). Reasoning is always on; aimed at software engineering and long-horizon agentic work. Second among open-weight models on AA, behind Kimi K3.1 Pro (47). Not in the table (launch table on the Hugging Face card unless noted): DeepSWE 74.2% (version not stated; this column takes v1.1 only); AutomationBench-AA 70.0% (AA's partial-credit variant; 69.0% on AA's page now); GDPval-AA 1.0 weighted score 86.2 (not Elo); AA's own runs of Terminal-Bench 4.1 at 49.0% and TB-Science at 19.5%; FrontierSWE v2 31.5, FrontierML 24.5, Briefcase-AA 1615 (1633 on AA now)."
+   },
+   "scores": {
+    "aa": {
+     "d": "38",
+     "v": 38,
+     "src": "artificial_analysis",
+     "cf": "高",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2 模型页，只有一个档位（推理一直开着）。跑完整个指数每题 $1.67（发布当天报 $1.64）。开放权重里第二，Kimi K3.1 Pro 是 47。〔高〕",
+      "en": "Artificial Analysis v5.0.2 model page, single setting (reasoning always on). $1.67 per task over the full index ($1.64 on launch day). Second among open-weight models; Kimi K3.1 Pro scores 47. [high]"
+     }
+    },
+    "vals": {
+     "d": "56.24",
+     "v": 56.24,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 25（12-02 版是 44 个里第 24），max 档。每题成本 $2.18。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-03), #25 of 45 on the full Vals leaderboard (#24 of 44 in the 12-02 release), max setting. Cost per task $2.18. [high]"
+     }
+    },
+    "tb4_vals": {
+     "d": "42.93",
+     "v": 42.93,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 上榜），Vals 全榜 72 个模型里排第 21，max 档，3 次平均。每题成本 $2.49。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (listed 2026-12-02), #21 of 72 on the full Vals leaderboard, max setting, average of 3 runs. Cost per task $2.49. [high]"
+     }
+    },
+    "tb4_vendor": {
+     "d": "46.2",
+     "v": 46.2,
+     "src": "release_table",
+     "cf": "中",
+     "note": {
+      "zh": "Amazon 发布表（Hugging Face 模型卡），Amazon 自己跑，pass@1，没写工具和推理设置。同表 Kimi K3.1 Pro 63.3%（本列 65.7%）、Inkling 2 Small 12.9%（本列 13.1%），Amazon 的跑法略严。Vals 测 42.93%，AA 测 TB 4.1 是 49.0%。〔中〕",
+      "en": "Amazon's launch table (Hugging Face card), run by Amazon, pass@1, harness and reasoning setting not stated. The same table gives Kimi K3.1 Pro 63.3% (65.7% here) and Inkling 2 Small 12.9% (13.1% here), so Amazon's runs are slightly stricter. Vals measured 42.93%; AA measured 49.0% on TB 4.1. [medium]"
+     }
+    },
+    "fc2": {
+     "d": "28.8<sup>AA</sup>",
+     "v": 28.8,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集）。Amazon 自己没报 FrontierCode 2.0，报的是另一个测试 FrontierSWE v2（31.5）。〔中〕",
+      "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set). Amazon did not report FrontierCode 2.0; it reported a different test, FrontierSWE v2 (31.5). [medium]"
+     }
+    },
+    "tbsci": {
+     "d": "21.3",
+     "v": 21.3,
+     "src": "release_table",
+     "cf": "中",
+     "note": {
+      "zh": "Amazon 发布表（Hugging Face 模型卡），v0.1，pass@1。同表 Kimi K3.1 Pro 35.7%（本列 38.1%）、GLM-5.3 5.7%（本列 8.1%）。AA 测 19.5%，Vals 测 15.71%。〔中〕",
+      "en": "Amazon's launch table (Hugging Face card), v0.1, pass@1. The same table gives Kimi K3.1 Pro 35.7% (38.1% here) and GLM-5.3 5.7% (8.1% here). AA measured 19.5% and Vals 15.71%. [medium]"
+     }
+    },
+    "progb": {
+     "d": "23.5",
+     "v": 23.5,
+     "src": "release_table",
+     "cf": "低",
+     "note": {
+      "zh": "Amazon 发布表（Hugging Face 模型卡），标「Almost resolved」（几乎做对），没写工具。同表 Kimi K3.1 Pro 只有 24.1%，本列取 Moonshot 自报的 31.5%，两边跑法差得多，横比要小心。〔低〕",
+      "en": "Amazon's launch table (Hugging Face card), labeled \"Almost resolved\", harness not stated. The same table gives Kimi K3.1 Pro only 24.1%, against the 31.5% Moonshot reports in this column, so the setups differ a lot; compare with care. [low]"
+     }
+    }
+   }
+  },
+  {
+   "id": "nemotron-3-5-super-vl",
+   "name": "Nemotron 3.5 Super VL",
+   "short": "Nemotron 3.5 Super",
+   "vendor": "nemotron",
+   "status": "public",
+   "open_weights": true,
+   "release": "2026-10-15",
+   "release_tip": {
+    "zh": "10 月 15 日发布，权重（Hugging Face）、NIM 和 OpenRouter 同日上线；技术报告 10 月 27 日。〔高〕",
+    "en": "Released Oct 15, with weights (Hugging Face), NIM and OpenRouter the same day; technical report on Oct 27. [high]"
+   },
+   "blank": {
+    "price_in": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Nvidia 自己不按 token 卖 API（只有 NIM 自部署和 build.nvidia.com 试用）。第三方托管价：AA 列 $0.15 / $0.50，Vals 用 Baseten 的 $0.20 / $0.50，OpenRouter 上最低 $0.06 / $0.35（12 月 5 日）。没有官方价，这里不填。〔中〕",
+      "en": "Nvidia does not sell per-token API access (only self-hosted NIM and trials on build.nvidia.com). Third-party hosting: AA lists $0.15 / $0.50, Vals uses Baseten at $0.20 / $0.50, and OpenRouter's cheapest is $0.06 / $0.35 (Dec 5). With no official price, the cells stay empty. [medium]"
+     }
+    },
+    "price_out": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Nvidia 自己不按 token 卖 API（只有 NIM 自部署和 build.nvidia.com 试用）。第三方托管价：AA 列 $0.15 / $0.50，Vals 用 Baseten 的 $0.20 / $0.50，OpenRouter 上最低 $0.06 / $0.35（12 月 5 日）。没有官方价，这里不填。〔中〕",
+      "en": "Nvidia does not sell per-token API access (only self-hosted NIM and trials on build.nvidia.com). Third-party hosting: AA lists $0.15 / $0.50, Vals uses Baseten at $0.20 / $0.50, and OpenRouter's cheapest is $0.06 / $0.35 (Dec 5). With no official price, the cells stay empty. [medium]"
+     }
+    }
+   },
+   "license": {
+    "d": "OpenMDW",
+    "tip": {
+     "zh": "OpenMDW-1.1（OpenMDW License Agreement v1.1），宽松许可，可以商用也可以非商用；不是 Nvidia 以前用的 NVIDIA Open Model License。〔高〕",
+     "en": "OpenMDW-1.1 (OpenMDW License Agreement v1.1), a permissive license allowing commercial and non-commercial use; not the NVIDIA Open Model License Nvidia used before. [high]"
+    }
+   },
+   "params": {
+    "d": "120B / 12B",
+    "tip": {
+     "zh": "Hugging Face 模型卡：Mamba-2 和 Transformer 混合的 MoE，总参数 120B、激活 12B，上下文 100 万 token，输入文字、图片和视频。〔高〕",
+     "en": "Hugging Face model card: hybrid Mamba-2 / Transformer MoE, 120B total and 12B active, 1M-token context, takes text, image and video input. [high]"
+    }
+   },
+   "row_tip": {
+    "zh": "Nvidia 这段时间里放出权重的最强通用模型，主打长上下文的快速智能体任务，推理可开可关。12 月 1 日宣布的 Nemotron 4 以 Super 打头，预计 2027 年初推出，还没有参数和分数。没填进表的（来自 Nvidia 的 Hugging Face 模型卡和技术报告，都是 Nvidia 自己重跑的「离线」版本，普遍比 AA、Vals 独立测高）：Terminal-Bench 4（离线）1%、AutomationBench-AA（离线）32.44%（AA 测 14.8%）、DeepSWE（离线，没写版本）24.65%；HLE 全集 29.20%（没写是否带工具，本列只收带工具的；AA 测 30.7%）；GDPval-AA 用开源复刻跑出 1211（表里取 AA 的 1162）；OSWorld-Verified 51.14%（不是离线子集）。AA 测 TB-Science 0.0%。同期还有 Nemotron 3.5 Bolt 74B（本地 24GB 内存可跑），AA 还没给指数。",
+    "en": "Nvidia's strongest general model with weights released in this period, built for fast long-context agentic work; reasoning can be switched on or off. Nemotron 4, announced Dec 1 and led by Super, is expected in early 2027 and has no parameters or scores yet. Not in the table (from Nvidia's Hugging Face card and technical report; all are Nvidia's own \"offline\" reruns, which run well above AA's and Vals' independent results): Terminal-Bench 4 (offline) 1%, AutomationBench-AA (offline) 32.44% (AA measured 14.8%), DeepSWE (offline, version not stated) 24.65%; HLE full set 29.20% (tool use not stated, and this column takes with-tools runs only; AA measured 30.7%); GDPval-AA 1211 from an open-source re-implementation (the table uses AA's 1162); OSWorld-Verified 51.14% (not the offline subset). AA measured 0.0% on TB-Science. Also out in this period: Nemotron 3.5 Bolt 74B, which runs locally in 24GB of memory and has no AA Index score yet."
+   },
+   "scores": {
+    "aa": {
+     "d": "14",
+     "v": 14,
+     "src": "artificial_analysis",
+     "cf": "高",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2 模型页，默认 high 档。跑完整个指数每题 $0.51。AA 发布当天（10 月 15 日）报的 26.5 是旧版指数，不能和本列比。〔高〕",
+      "en": "Artificial Analysis v5.0.2 model page, default high setting. $0.51 per task over the full index. The 26.5 AA reported on launch day (Oct 15) was on an older index version and is not comparable with this column. [high]"
+     }
+    },
+    "vals": {
+     "d": "29.69",
+     "v": 29.69,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 43，high 档，经 Baseten 调用。每题成本 $0.63。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-03), #43 of 45 on the full Vals leaderboard, high setting, served via Baseten. Cost per task $0.63. [high]"
+     }
+    },
+    "tb4_vals": {
+     "d": "0.00",
+     "v": 0.0,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测，Vals 全榜 72 个模型里排第 71，一题都没做出来。每题成本 $0.86。AA 测 TB 4.1 也是 0.0%。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent, #71 of 72 on the full Vals leaderboard, with no task solved. Cost per task $0.86. AA also measured 0.0% on TB 4.1. [high]"
+     }
+    },
+    "fc2": {
+     "d": "6.1<sup>AA</sup>",
+     "v": 6.1,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），high 档。〔中〕",
+      "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), high setting. [medium]"
+     }
+    },
+    "gdpval": {
+     "d": "1162",
+     "v": 1162,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Artificial Analysis 模型页，AA 现在把这项标作 v2.1（和本列其他模型同一个 AA 榜）。Nvidia 模型卡写的 1211 是它用开源复刻（Stirrup 智能体）自己跑的，不取。〔中〕",
+      "en": "Artificial Analysis model page, which now labels this v2.1 (the same AA leaderboard as the rest of this column). The 1211 on Nvidia's model card comes from its own open-source re-implementation (Stirrup agent) and is not used. [medium]"
+     }
+    }
+   }
   }
  ],
  "timeline_events": [
@@ -6604,6 +6823,45 @@
     "en": "MiniMax M4 launches: 2.74T total / 66B active, $0.80 / $3.10, on the API and MiniMax Code the same day. Billed as open-weight; weights not out yet."
    },
    "open_weights": false
+  },
+  {
+   "lane": "nemotron",
+   "date": "2026-10-15",
+   "label": {
+    "zh": "Nemotron 3.5 Super VL",
+    "en": "Nemotron 3.5 Super VL"
+   },
+   "tip": {
+    "zh": "Nemotron 3.5 Super VL：120B 总参数 / 12B 激活，权重、NIM 和 OpenRouter 同日上线，OpenMDW-1.1 许可。Nvidia 没有自家按 token 计费的 API。",
+    "en": "Nemotron 3.5 Super VL: 120B total / 12B active; weights, NIM and OpenRouter the same day, under OpenMDW-1.1. Nvidia has no per-token API of its own."
+   },
+   "open_weights": true
+  },
+  {
+   "lane": "nemotron",
+   "date": "2026-12-01",
+   "hollow": true,
+   "label": {
+    "zh": "Nemotron 4 宣布",
+    "en": "Nemotron 4 announced"
+   },
+   "tip": {
+    "zh": "Nemotron 4 在 GTC Washington 宣布：Super 打头，预计 2027 年初推出；Ultra、Lightning 在后面，没给日期。还没有参数和分数。",
+    "en": "Nemotron 4 announced at GTC Washington: Super comes first, expected in early 2027; Ultra and Lightning follow with no dates. No parameters or scores yet."
+   }
+  },
+  {
+   "lane": "amazon",
+   "date": "2026-12-01",
+   "label": {
+    "zh": "Amazon Ergo",
+    "en": "Amazon Ergo"
+   },
+   "tip": {
+    "zh": "Amazon Ergo 在 re:Invent 发布：1.1T 总参数 / 55B 激活，权重、Bedrock 和 Kiro 同日上线，$1 / $3。",
+    "en": "Amazon Ergo launches at re:Invent: 1.1T total / 55B active; weights, Bedrock and Kiro the same day, $1 / $3."
+   },
+   "open_weights": true
   }
  ],
  "t22": {
@@ -8187,8 +8445,8 @@
     "en": "Hollow: open weights"
    },
    "missing": {
-    "zh": "没有 API 价、所以没画：{names}。",
-    "en": "Not drawn for lack of an API price: {names}."
+    "zh": "没有官方 API 价、所以没画：{names}。",
+    "en": "Not drawn for lack of an official API price: {names}."
    },
    "tip": {
     "zh": "{name}：输出 {pout} / 百万 token（输入 {pin}），AA 指数 {aa}。{ow}",
@@ -8434,8 +8692,8 @@
    {
     "group": "bigtech",
     "label": {
-     "zh": "大厂与开源模型：大厂（xAI、Meta）",
-     "en": "Big Tech and open-weight models: Big Tech (xAI, Meta)"
+     "zh": "大厂与开源模型：大厂（xAI、Meta、Amazon、Nvidia）",
+     "en": "Big Tech and open-weight models: Big Tech (xAI, Meta, Amazon, Nvidia)"
     },
     "items": [
      {
@@ -8569,6 +8827,60 @@
       "url": "https://www.vals.ai/models/grok_grok-4.7",
       "date": "2026-11-22",
       "accessed": true
+     },
+     {
+      "title": "Amazon Ergo model card (Hugging Face)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "date": "2026-12-01",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "Amazon Ergo Open-Weights License",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+      "date": "2026-12-01",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "Artificial Analysis: Amazon Ergo",
+      "url": "https://artificialanalysis.ai/models/amazon-ergo",
+      "date": "2026-12-01",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "Vals AI: Ergo 1.0",
+      "url": "https://www.vals.ai/models/amazon_ergo-1.0",
+      "date": "2026-12-02",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "NVIDIA blog: Nemotron 3.5 Super VL",
+      "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+      "date": "2026-10-15",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B model card (Hugging Face)",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "date": "2026-10-15",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "NVIDIA newsroom: NVIDIA Open Models Advance Frontier for Enterprises and Industries (Nemotron 4)",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "date": "2026-12-01",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "Artificial Analysis: Nemotron 3.5 Super VL",
+      "url": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl",
+      "date": "2026-10-15",
+      "accessed": "2026-12-05"
+     },
+     {
+      "title": "Vals AI: Nemotron 3.5 Super VL (Baseten)",
+      "url": "https://www.vals.ai/models/baseten_nemotron-3.5-super-vl-120b-a12b",
+      "date": "2026-10-15",
+      "accessed": "2026-12-05"
      }
     ]
    },

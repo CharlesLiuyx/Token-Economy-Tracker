@@ -112,6 +112,7 @@ def subst(x, mp):
     return by(one)
 
 VEN = VJ['vendors']; VK = {v['key']: v for v in VEN}; VORD = [v['key'] for v in VEN]
+assert not set(VK) & {'nvidia', 'other'}, ('厂商 key 不能用 nvidia / other：这两个是 compute/build.py 算力泳道的聚光键和色块类（.k-nvidia / .k-other），重名会把算力泳道染成厂商色。Nvidia 的模型厂商 key 是 nemotron', set(VK) & {'nvidia', 'other'})
 VGROUPS = VJ['groups']; GK = {g['key']: g for g in VGROUPS}
 for v in VEN: assert v['group'] in GK, ('vendors.json：厂商的 group 不在 groups 里', v['key'], v['group'])
 TAGS = [g['key'] for g in VGROUPS]                                 # 筛选器的标签＝groups 的 key（前沿 / 大厂 / 开源）

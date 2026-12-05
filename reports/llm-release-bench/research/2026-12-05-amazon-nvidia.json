@@ -1,0 +1,46 @@
+{
+  "_about": "Amazon、Nvidia 加入报告前的调研底稿（2026-12-05，用户要求：再加上最近 Amazon 和 Nvidia 出的开源模型）。构建不读本文件。",
+  "window": "2026-09-05 to 2026-12-05; only models whose weights are actually released",
+  "amazon": {
+    "model": "Amazon Ergo (Bedrock: Amazon Ergo-1.0; Vals: Ergo 1.0) — one size; MXFP4 / MXFP8 / BF16 weight repos only",
+    "release": {"date": "2026-12-01", "detail": "AWS re:Invent keynote; weights, Bedrock, Kiro same day", "sources": ["https://huggingface.co/Amazon-FMR/Ergo", "https://artificialanalysis.ai/models/amazon-ergo"], "confidence": "高"},
+    "price": {"usd_per_mtok": {"in": 1.0, "out": 3.0, "cache_read": 0.03}, "us_cris": {"in": 1.10, "out": 3.30}, "sources": ["Hugging Face model card", "Artificial Analysis model page", "VentureBeat launch coverage (US CRIS)"], "confidence": "高"},
+    "license": {"name": "Amazon Ergo Open-Weights License", "key_terms": "free; commercial use, fine-tuning, redistribution allowed; Sec. 3: MaaS business with > US$20M revenue in any consecutive 12 months needs a separate agreement; Sec. 4: no reconstructing training data; no regional limits", "source": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md", "confidence": "高"},
+    "params": {"total": "1.1T", "active": "55B", "context": "1,048,576", "max_output": "128K", "modality": "text only", "confidence": "高"},
+    "scores_in_table": {
+      "aa": {"v": 38, "version": "v5.0.2", "cost_per_task": 1.67, "source": "https://artificialanalysis.ai/models/amazon-ergo", "confidence": "高"},
+      "vals": {"v": 56.24, "rank": "25/45", "cost_per_task": 2.18, "setting": "max", "source": "https://www.vals.ai/benchmarks/vals_index (2026-12-03)", "confidence": "高"},
+      "tb4_vals": {"v": 42.93, "rank": "21/72", "cost_per_task": 2.49, "source": "https://www.vals.ai/benchmarks/terminal-bench-4 (2026-12-02)", "confidence": "高"},
+      "tb4_vendor": {"v": 46.2, "source": "Amazon launch table on HF card, pass@1, harness unstated", "confidence": "中"},
+      "fc2": {"v": 28.8, "label": "FrontierCode-AA 2.0", "source": "AA model page", "confidence": "中"},
+      "tbsci": {"v": 21.3, "source": "Amazon launch table, v0.1 pass@1 (AA 19.5, Vals 15.71)", "confidence": "中"},
+      "progb": {"v": 23.5, "source": "Amazon launch table, 'Almost resolved'", "confidence": "低", "caveat": "same table gives Kimi K3.1 Pro 24.1 vs 31.5 in this column"}
+    },
+    "not_in_table": {"DeepSWE (version unstated)": 74.2, "AutomationBench-AA (AA partial-credit variant)": 70.0, "AutomationBench-AA on AA page now": 69.0, "GDPval-AA 1.0 weighted score": 86.2, "AA Terminal-Bench 4.1": 49.0, "AA TB-Science 0.1": 19.5, "FrontierSWE v2": 31.5, "FrontierML": 24.5, "Briefcase-AA 1.1 (launch / AA now)": "1615 / 1633"},
+    "comparators_in_amazon_table": "Kimi K3.1 Pro TB4 63.3 (column 65.7), TB-Sci 35.7 (38.1), ProgramBench 24.1 (31.5), DeepSWE 77.9 (75.5); GLM-5.3 TB-Sci 5.7 (8.1); Inkling 2 Small TB4 12.9 (13.1) — Amazon reran comparators with its own setup",
+    "excluded": "No open-weight Nova models. Small research releases on huggingface.co/amazon (LAR-27B/9B Qwen post-trains, ALoDLM diffusion LMs, strands-decider classifiers) are out of scope."
+  },
+  "nvidia": {
+    "vendor_key": "nemotron (not 'nvidia': that key belongs to the compute lane)",
+    "model": "Nemotron 3.5 Super VL (HF: NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16)",
+    "release": {"date": "2026-10-15", "detail": "weights, NIM, OpenRouter same day; tech report 2026-10-27", "sources": ["https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16", "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/"], "confidence": "高"},
+    "price": {"official": "none (no first-party per-token API)", "third_party": {"Artificial Analysis": "$0.15 / $0.50", "Vals (Baseten)": "$0.20 / $0.50", "OpenRouter cheapest 2026-12-05": "$0.06 / $0.35"}, "table_value": "blank; not drawn in Fig 3-4", "confidence": "中"},
+    "license": {"name": "OpenMDW-1.1", "terms": "commercial and non-commercial use", "confidence": "高"},
+    "params": {"total": "120B", "active": "12B", "context": "1M", "arch": "hybrid Mamba-2 / Transformer MoE, text + image + video in", "caveat": "HF meta description says 124B", "confidence": "高"},
+    "scores_in_table": {
+      "aa": {"v": 14, "version": "v5.0.2", "setting": "high (default)", "cost_per_task": 0.51, "source": "https://artificialanalysis.ai/models/nemotron-3-5-super-vl", "confidence": "高", "caveat": "AA launch-day 26.5 was an older index version"},
+      "vals": {"v": 29.69, "rank": "43/45", "cost_per_task": 0.63, "source": "Vals Index 2026-12-03 (Baseten)", "confidence": "高"},
+      "tb4_vals": {"v": 0.0, "rank": "71/72", "cost_per_task": 0.86, "source": "Vals TB 4.0 2026-12-02", "confidence": "高"},
+      "fc2": {"v": 6.1, "label": "FrontierCode-AA 2.0", "source": "AA model page", "confidence": "中"},
+      "gdpval": {"v": 1162, "label": "GDPval-AA (AA labels v2.1)", "source": "AA model page", "vendor_value": "1211 from Nvidia's own open-source re-implementation, not used", "confidence": "中"}
+    },
+    "not_in_table": {"Terminal Bench 4 [offline]": 1, "AutomationBench-AA [offline] (AA 14.8)": 32.44, "DeepSWE [offline], version unstated": 24.65, "HLE full set, tools unstated (AA 30.7)": 29.20, "HLE text-only": 31.79, "OSWorld-Verified": 51.14, "AA TB-Science 0.1": 0.0},
+    "other_models": {
+      "Nemotron 4 (Super / Ultra / Lightning)": "announced 2026-12-01 at GTC Washington; Super expected early 2027, others later; no params or scores. Timeline hollow node only. Source: https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "Nemotron 3.5 Bolt 74B-A9B": "2026-10-15, OpenMDW-1.1, no AA Index score, no price, not on Vals — mentioned in row_tip only",
+      "Nemotron 3.5 Decision 8B": "due mid-December 2026",
+      "Nemotron 3 Ultra / 3.5 Lightning": "before the window"
+    }
+  },
+  "brand_colors": "see research/2026-11-22-brand-colors.json entries 'amazon' and 'nemotron'"
+}

@@ -17,7 +17,7 @@
 |---|---|
 | `大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM.html` | 正式报告（单文件，中英双语） |
 | `data/models.json` | 模型、Bench 列、分数、价格、许可证、参数、发布日、时间轴节点、表 2-1 列配置、表 2-2、图 3-x 配置、快照日期、大厂与开源来源（`sources_ch3`） |
-| `data/vendors.json` | 厂商表：顺序、颜色、泳道顺序、主分组 `group` 与筛选标签 `tags`（groups：前沿 / 大厂 / 开源；一家可多个标签，Google＝前沿＋大厂） |
+| `data/vendors.json` | 厂商表：顺序、颜色、泳道顺序、主分组 `group` 与筛选标签 `tags`（groups：前沿 / 大厂 / 开源；一家可多个标签，Google＝前沿＋大厂，Amazon、Nvidia＝大厂＋开源） |
 | `i18n/static.json` | 不属于上面两个文件的全部固定文字：顶栏控件、目录头、各章标题、第 1 章结论、第 4 章（怎么读）、附录手写来源、图 2-1 图注图例、术语表 TERMS、页面 JS 的界面字 |
 | `research/` | 加模型前的调研底稿（每份 JSON 带分数、价格、出处与 caveats）、官方品牌色调研 `2026-11-22-brand-colors.json` 和改章裁定 `decisions-ch3.md`。构建不读它；第 3 章数据由 `qa/oneoff/ch3_import.py` 从这里一次性导入 |
 | `bilingual.py` | 两个构建脚本共用：双语输出规则、图 2-1 横轴推导 |
@@ -113,7 +113,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 ### vendors.json
 
 `groups[]`：`key`（frontier / bigtech / open）、`label`、`tip`。顺序＝筛选按钮的顺序＝图 3-x 图例里分组的顺序。
-`vendors[]` 顺序＝表 2-1 分组顺序＝图 3-x 组内图例顺序。字段：`key`、`name`、`product`、`group`（主分组，取 `groups[].key`；图例按它分组）、**`tags`**（筛选标签，取 `groups[].key`，必须含 `group`；一家可以有多个，现在 Google＝`["frontier", "bigtech"]`）、`css_var`、`light` / `dark`、`legend_tip`、`t22_class`、`builtin_css`（true＝颜色写在报告原 CSS 里，只有 google / anthropic / openai）。
+`vendors[]` 顺序＝表 2-1 分组顺序＝图 3-x 组内图例顺序。字段：`key`、`name`、`product`、`group`（主分组，取 `groups[].key`；图例按它分组）、**`tags`**（筛选标签，取 `groups[].key`，必须含 `group`；一家可以有多个，现在 Google＝`["frontier", "bigtech"]`，Amazon、Nvidia（key `amazon` / `nemotron`）＝`["bigtech", "open"]`）、`css_var`、`light` / `dark`、`legend_tip`、`t22_class`、`builtin_css`（true＝颜色写在报告原 CSS 里，只有 google / anthropic / openai）。
 `timeline_lanes[]`：图 2-1 模型泳道顺序（`lane`、`vendor`、可选 `label` 和 `hollow_swatch`）。没有事件的泳道不画，没有模型的厂商不出组标题行。
 `reference_colors`：compute 管的三条算力泳道颜色，只用于配色校验。
 
@@ -221,7 +221,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 
 ### 13.1 标签与筛选（2026-11-24：原第 2、3 章合并）
 - 原来按分组把模型拆进两章（前沿＝第 2 章，大厂与开源＝第 3 章）。2026-11-24 起合成一章：表 2-1 收全部模型，图 2-1 画全部厂商的泳道（加算力泳道），原表 3-1、图 3-2 删掉；原第 4、5 章改为第 3、4 章。
-- 每家厂商有筛选标签 `vendors.json → vendors[].tags`，取 `groups[].key`（frontier / bigtech / open），可以多个：现在 Google＝前沿＋大厂，其余各一个。`group` 是主分组，只决定图例里放在哪一组，必须包含在 `tags` 里。
+- 每家厂商有筛选标签 `vendors.json → vendors[].tags`，取 `groups[].key`（frontier / bigtech / open），可以多个：现在 Google＝前沿＋大厂，Amazon、Nvidia＝大厂＋开源（2026-12-05 加入），其余各一个。`group` 是主分组，只决定图例里放在哪一组，必须包含在 `tags` 里。
 - 表 2-1 模型列表头右上角「前沿 / 大厂 / 开源」三个开关（`flt_html()`，由 `t21()` 写进 `th.c0`，绝对定位在右上角；2026-11-24 从顶栏移来，吸顶表头克隆里也能点；默认全开，作用于全页）：点一下开 / 关，Shift 点击只看这一个，至少留一个。关掉的标签写进 `<html data-off="…">`，存在 localStorage 的 `mdl-off`。
 - 带 `data-tags` 的元素：表 2-1 的模型行和厂商组标题行、图 2-1 的模型泳道（名字和轨道）、图 3-1…3-5 的行、图 3-4 的点、图 3-x 的图例项和图例分组。`flt_css()` 生成的 CSS 隐藏「自己的标签全部被关掉」的元素（标签之间是「或」：只开「大厂」时 Google 仍在）。筛选后调 `relayout()`，时间轴打包、吸顶表头、散点标签都重算。
 - 表 2-1 的列也跟着筛选动态算（页面 JS `fitCols`，在 `c34js` 里）：按当前可见的模型行，某列全是 `.na` 格（「—」「否」「同上」等）就整列隐藏——摘掉它的 `<col>`、格子加 `.xc`，分组表头的 colspan 跟着缩、整组没列时隐藏，组内第一个可见列补分组线 `gs`，表宽＝可见列宽之和；吸顶表头克隆同步。全开时与构建出的列一致（构建本来就不出没分数的 bench 列）。
@@ -262,12 +262,12 @@ FrontierCode 2.0 列里带 `<sup>AA</sup>` 角标的是 Artificial Analysis 自�
 - 固定：Anthropic #D97757；Google #4285F4；OpenAI 浅色主题 #000000、深色主题官方辅色 #FFFFFF（旧 ChatGPT 绿 #10A37F 已不是现行品牌色，不用）。图 2-1 的 TPU 算力泳道跟着 Google 的蓝走（`compute/ramps.json` 的 tpu 色阶是 #4285F4 同色相）。
 - 在候选里做组合搜索，让 8 家两两最差的一对尽量大（正常视力 ΔE 与 CVD ΔE，深浅两种主题都算）；平手时公司主色 > 产品主色 > 辅色。深色底上看不清的颜色，取同一家官方色里更亮的；没有更亮的，才在同色相上提亮，记为派生。
 - 官方色实在拉不开（只有黑白或和别家同一种蓝）的厂商，用派生色（中性灰等），最多 1–2 家；现在是 xAI（浅灰 / 中灰）和智谱（官方近黑 #141618 提亮的石墨灰）。派生灰要和 OpenAI 黑白、Nvidia 算力灰拉开（正常视力 ΔE ≥10）。
-- 仍然撞色的对（现在是 Google↔Meta、Google↔DeepSeek，浅色还有 xAI↔DeepSeek）不再靠颜色区分，靠统一的厂商标识：「品牌色小方块 + 名字」——第 3 章每行模型名前（散点图除外：点本身就是品牌色方块，标签只留文字）、表 2-1 的行首、图例（按前沿 / 大厂 / 开源分组）都有。只用色块和文字，不画、不下载、不内嵌任何 Logo 或字标。
+- 仍然撞色的对（现在是 Google↔Meta、Google↔DeepSeek、Amazon↔Thinking Machines（只在色盲模拟下，CVD 5.3），浅色还有 xAI↔DeepSeek）不再靠颜色区分，靠统一的厂商标识：「品牌色小方块 + 名字」——第 3 章每行模型名前（散点图除外：点本身就是品牌色方块，标签只留文字）、表 2-1 的行首、图例（按前沿 / 大厂 / 开源分组）都有。只用色块和文字，不画、不下载、不内嵌任何 Logo 或字标。
 
 **色条上的文字必须可读**：表 2-1 / 2-2 的格内色条是厂商色按透明度叠在底色上，数字照常用正文色。`build_tables.py` 的 `bar_alpha_max` 对每家、每个主题二分求出色条最深允许的透明度（叠上行悬停后与正文色对比度仍 ≥ 6.0），名次分档（r1 / r2 / r3 / 普通＝74 / 48 / 30 / 14%）在这个上限内同比缩小，写进 `<style id="data-css">`。色条格里的角标和小字（†、*、AA、→$4）用正文色。不要用白字硬救（色条只盖住格子一部分）。`qa/contrast_check.py` 逐格核对 ≥ 4.5:1，换颜色、加厂商后必跑。
 
 **加新厂商的步骤**
-1. `vendors.json → vendors[]` 加一条：`group` 选 `frontier` / `bigtech` / `open`（图例分组）；`tags` 写它属于哪些标签（至少含 `group`，顶栏筛选用）；`css_var` 取一个没用过的（如 `--tv`）；`light` / `dark` 按上面的规则从官方色里选；`color_src`（浅 / 深各一句中英出处说明，派生要写原因）；`derived`（是否派生）；`legend_tip`；`t22_class`；`builtin_css: false`。位置决定它在表格分组和图例里的顺序。全部厂商的颜色都由构建写进 `<style id="data-css">`；前沿三家还写在报告原 CSS 开头的 `:root` 里，构建时会核对两处一致。
+1. `vendors.json → vendors[]` 加一条。**`key` 不能用 `nvidia` / `other`**（算力泳道的聚光键和色块类 `.k-nvidia` / `.k-other`，重名会把算力泳道染成厂商色；构建有断言），所以 Nvidia 的模型厂商 key 是 `nemotron`，显示名仍是 Nvidia。`group` 选 `frontier` / `bigtech` / `open`（图例分组）；`tags` 写它属于哪些标签（至少含 `group`，顶栏筛选用）；`css_var` 取一个没用过的（如 `--tv`）；`light` / `dark` 按上面的规则从官方色里选；`color_src`（浅 / 深各一句中英出处说明，派生要写原因）；`derived`（是否派生）；`legend_tip`；`t22_class`；`builtin_css: false`。位置决定它在表格分组和图例里的顺序。全部厂商的颜色都由构建写进 `<style id="data-css">`；前沿三家还写在报告原 CSS 开头的 `:root` 里，构建时会核对两处一致。
 2. `timeline_lanes[]` 加一条泳道（`lane`、`vendor`），时间轴节点写进 `models.json → timeline_events`。
 3. 颜色报告：`python3 qa/palette_check.py <dataviz 的 scripts 目录>`。它列出最终颜色与出处、8 家（或更多）两两全部的正常视力 / CVD ΔE、撞色的对（正常 <12 或 CVD <6）、与算力泳道三色的距离，并附 dataviz 校验器原样输出（官方色多为黑白蓝，校验器的亮度带 / 彩度下限 FAIL 是预期的，只作参考）。结果写进 `qa/palette_report.txt` 一起提交。
 4. 跑第 3 节全部命令，外加 `python3 qa/rehearsal.py`（演练里就有一个虚构的新开源厂商 TestLab）。

@@ -22,8 +22,8 @@
     "en": "Big Tech"
    },
    "tip": {
-    "zh": "自研大模型的大公司：Google、xAI、Meta。Google 同时是前沿。",
-    "en": "Large companies with their own models: Google, xAI, Meta. Google is also frontier."
+    "zh": "自研大模型的大公司：Google、xAI、Meta、Amazon、Nvidia。Google 同时是前沿；Amazon、Nvidia 的模型开放权重，同时算开源。",
+    "en": "Large companies with their own models: Google, xAI, Meta, Amazon, Nvidia. Google is also frontier; Amazon and Nvidia release weights, so they also count as open-weight."
    }
   },
   {
@@ -33,8 +33,8 @@
     "en": "Open-weight"
    },
    "tip": {
-    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines、MiniMax。",
-    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax."
+    "zh": "主力模型放出权重的公司：DeepSeek、Moonshot、智谱、Thinking Machines、MiniMax，以及大厂里的 Amazon、Nvidia。",
+    "en": "Labs that release weights for their main models: DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax, plus Amazon and Nvidia from Big Tech."
    }
   }
  ],
@@ -183,6 +183,66 @@
    "derived": false,
    "tags": [
     "bigtech"
+   ]
+  },
+  {
+   "key": "amazon",
+   "name": "Amazon",
+   "product": "Ergo",
+   "group": "bigtech",
+   "css_var": "--am",
+   "light": "#FF9900",
+   "dark": "#FF9900",
+   "legend_tip": {
+    "zh": "Amazon 的 Ergo（开放权重）。悬停只看这一家。",
+    "en": "Amazon Ergo (open weights). Hover to show this vendor only."
+   },
+   "t22_class": "vaz",
+   "builtin_css": false,
+   "color_src": {
+    "light": {
+     "zh": "官方 Amazon 橙（aboutamazon.com 站点 CSS 与 amazon.com 都用 #FF9900）。aboutamazon.com 现行品牌令牌 --color-brand-500 #FF6200 和 Anthropic 撞色（正常视力 ΔE 7.9），近黑 #161D26 / #232F3E 和 Moonshot 撞色、深色底上看不清，所以不用",
+     "en": "Official Amazon orange (#FF9900 appears in aboutamazon.com's CSS and on amazon.com). aboutamazon.com's current brand token --color-brand-500 #FF6200 collides with Anthropic (ΔE 7.9 in normal vision), and the near-blacks #161D26 / #232F3E collide with Moonshot and vanish on the dark background, so they are not used"
+    },
+    "dark": {
+     "zh": "官方 Amazon 橙（aboutamazon.com 站点 CSS 与 amazon.com 都用 #FF9900）。aboutamazon.com 现行品牌令牌 --color-brand-500 #FF6200 和 Anthropic 撞色（正常视力 ΔE 7.9），近黑 #161D26 / #232F3E 和 Moonshot 撞色、深色底上看不清，所以不用",
+     "en": "Official Amazon orange (#FF9900 appears in aboutamazon.com's CSS and on amazon.com). aboutamazon.com's current brand token --color-brand-500 #FF6200 collides with Anthropic (ΔE 7.9 in normal vision), and the near-blacks #161D26 / #232F3E collide with Moonshot and vanish on the dark background, so they are not used"
+    }
+   },
+   "derived": false,
+   "tags": [
+    "bigtech",
+    "open"
+   ]
+  },
+  {
+   "key": "nemotron",
+   "name": "Nvidia",
+   "product": "Nemotron",
+   "group": "bigtech",
+   "css_var": "--nv",
+   "light": "#327100",
+   "dark": "#CFFF40",
+   "legend_tip": {
+    "zh": "Nvidia 的 Nemotron（开放权重）。悬停只看这一家。",
+    "en": "Nvidia Nemotron (open weights). Hover to show this vendor only."
+   },
+   "t22_class": "vnv",
+   "builtin_css": false,
+   "color_src": {
+    "light": {
+     "zh": "NVIDIA 官方设计系统 Kaizen（nvidia.com 站点 CSS）绿色阶 --color-green-600。品牌主绿 #76B900（--color-brand＝green-300）和 Thinking Machines 撞色（ΔE 7.4），色盲模拟下和 Amazon 橙也分不开（CVD 2.4），所以取同色阶里更深的一级",
+     "en": "--color-green-600 from the green ramp of NVIDIA's official Kaizen design system (nvidia.com CSS). The main brand green #76B900 (--color-brand = green-300) collides with Thinking Machines (ΔE 7.4) and is indistinguishable from Amazon orange under color-blindness simulation (CVD 2.4), so a darker step of the same ramp is used"
+    },
+    "dark": {
+     "zh": "同一套 Kaizen 绿色阶的 --color-green-050：深色底上 green-600 太暗，取同色阶里最亮、和各家拉得最开的一级（品牌主绿 #76B900 撞色原因同浅色）",
+     "en": "--color-green-050 from the same Kaizen green ramp: green-600 is too dark on the dark background, so the brightest step that stays clear of every other vendor is used (the brand green #76B900 is ruled out for the same reasons as in light mode)"
+    }
+   },
+   "derived": false,
+   "tags": [
+    "bigtech",
+    "open"
    ]
   },
   {
@@ -360,6 +420,14 @@
   {
    "lane": "meta",
    "vendor": "meta"
+  },
+  {
+   "lane": "amazon",
+   "vendor": "amazon"
+  },
+  {
+   "lane": "nemotron",
+   "vendor": "nemotron"
   },
   {
    "lane": "deepseek",
