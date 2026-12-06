@@ -244,7 +244,7 @@ main span.term{display:inline!important;padding:0!important;margin:0!important;b
 #tip{position:fixed;left:0;top:0;z-index:50;display:none;max-width:380px;padding:6px 9px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.6;pointer-events:auto;contain:content;box-shadow:0 3px 12px rgba(0,0,0,.25);text-align:left}
 #tip b{display:block;font-weight:650}
 #tip.wide{max-width:460px}
-#tip.cmp{max-width:none;width:380px;padding:7px 9px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.22)}
+#tip.cmp{max-width:none;width:418px;padding:7px 9px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.22)}
 #tip .cmp-note{color:var(--ink2);margin-bottom:5px}
 #tip .cmp-hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--line);padding-top:5px}
 #tip .cmp-hd b{display:inline;font-weight:650}
@@ -255,21 +255,26 @@ main span.term{display:inline!important;padding:0!important;margin:0!important;b
 #tip .cmp-ch button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 #tip .cmp-ch button i{font-style:normal;opacity:.7;margin-left:3px}
 #tip .cmp-ls{font-size:11.5px;line-height:15px}
-#tip .cr{display:grid;grid-template-columns:20px 128px 1fr 54px;align-items:center;gap:0 5px;height:15px;color:var(--ink2)}
-#tip .cr .cn{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-#tip .cr .ck{text-align:right;color:var(--ink3);font-variant-numeric:tabular-nums}
-#tip .cr .cv{text-align:right;font-variant-numeric:tabular-nums}
-#tip .cr .cb2{height:9px;position:relative}
-#tip .cr .cb2 i{position:absolute;left:0;top:0;bottom:0;opacity:.55}
-#tip .cr.me{color:var(--ink);font-weight:650;background:var(--hover);outline:1px solid var(--ink3)}
-#tip .cr.me .cb2 i{opacity:1}
-#tip .cr.out{opacity:.75;font-style:italic}
-#tip.cmp.dt{width:560px}
+#tip .cq{display:grid;grid-template-columns:19px 11px 20px 128px 1fr 54px;align-items:center;gap:0 4px;height:15px;line-height:15px;color:var(--ink2)}
+#tip .cq .cn{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#tip .cq .ck{text-align:right;color:var(--ink3);font-variant-numeric:tabular-nums}
+#tip .cq .cv{text-align:right;font-variant-numeric:tabular-nums}
+#tip .cq .cb2{height:9px;position:relative}
+#tip .cq .cb2 i{position:absolute;left:0;top:0;bottom:0;opacity:.55}
+#tip .cq.me{color:var(--ink);font-weight:650;background:var(--hover);box-shadow:inset 0 0 0 1px var(--ink3)}
+#tip .cq.me .cb2 i{opacity:1}
+#tip .cq.out{opacity:.75;font-style:italic}
+#tip.cmp.dt{width:600px}
 #tip .cb2.tl b{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--line)}
 #tip .cb2.tl u{position:absolute;top:1px;width:7px;height:7px;margin-left:-3px}
-#tip .cr.me .cb2.tl u{top:-1px;width:11px;height:11px;margin-left:-5px;outline:1px solid var(--ink)}
-#tip .cr.ax{color:var(--ink3);font-size:10.5px}
-#tip .cr.ax .cb2.tl em{position:absolute;top:-3px;font-style:normal;white-space:nowrap;padding-left:2px}
+#tip .cq.me .cb2.tl u{top:-1px;width:11px;height:11px;margin-left:-5px;outline:1px solid var(--ink)}
+#tip .cq.ax{color:var(--ink3);font-size:10.5px}
+#tip .cq.ax .cb2.tl em{position:absolute;top:-3px;font-style:normal;white-space:nowrap;padding-left:2px}
+#tip .cq .cy{font-size:9.5px;line-height:11px;height:11px;border:1px solid var(--line);color:var(--ink2);text-align:center;font-weight:400;font-style:normal;letter-spacing:-.02em}
+#tip .cq .cy.cn-cy{border-color:color-mix(in srgb,#d33 45%,var(--line));color:color-mix(in srgb,#d33 70%,var(--ink2))}
+#tip .cq .ci{display:flex;align-items:center;justify-content:center;color:var(--ink3)}
+#tip .cq .ci svg{width:10px;height:10px;display:block}
+#tip .cq .ci.o{color:color-mix(in srgb,#1a9a4a 80%,var(--ink))}
 #tip.peek{pointer-events:none;max-width:none;white-space:nowrap;background:var(--soft);color:var(--ink);border:1px solid var(--line);font-size:13px;line-height:1.5;padding:4px 10px 4px 26px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
 
 /* sources */
@@ -808,7 +813,7 @@ var topH=24,heads=[],assets=[],lastScroll=0;
  mit:{n:"MIT 许可证",d:"最宽松的开源许可证之一：可以商用、修改、再发布，只要保留版权声明，没有别的条件。",ne:"MIT license",de:"One of the most permissive open-source licenses: commercial use, modification and redistribution are allowed as long as the copyright notice is kept, with no other conditions."}
 };
 var ALIAS={"AA 指数": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "token": "token", "推理强度": "effort", "xhigh 档": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "Bench": "bench", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "防护": "guard", "METR": "metr", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "开放权重": "ow", "MIT": "mit"};
-var ALIAS_EN={"AA Index": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "tokens": "token", "token": "token", "reasoning effort": "effort", "Reasoning effort": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "safeguards": "guard", "Safeguards": "guard", "METR": "metr", "benchmark": "bench", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "open weights": "ow", "open-weight": "ow", "Open-weight": "ow", "MIT": "mit", "MIT-licensed": "mit"};/*<!--data:s-terms:end-->*//*<!--data:s-ui:start-->*/var I18N={zh:{"back": "返回", "tg_aria": "展开或收起本节", "cmp_all": "全部", "cmp_ow": "开放权重", "cmp_cw": "闭源", "cmp_vendor": "同厂商", "cmp_rank": "第 {r} / {n}", "cmp_hi": "从高到低", "cmp_lo": "从低到高", "cmp_out": "不在此组，仅作对照", "cmp_aria": "对比范围", "cmp_new": "从新到旧", "title": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM"},en:{"back": "Back", "tg_aria": "Expand or collapse this section", "cmp_all": "All", "cmp_ow": "Open weights", "cmp_cw": "Closed", "cmp_vendor": "Same vendor", "cmp_rank": "#{r} of {n}", "cmp_hi": "high to low", "cmp_lo": "low to high", "cmp_out": "not in this set, shown for reference", "cmp_aria": "Compare with", "cmp_new": "newest first", "title": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"}};/*<!--data:s-ui:end-->*//*<!--compute:terms:start-->*/
+var ALIAS_EN={"AA Index": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "tokens": "token", "token": "token", "reasoning effort": "effort", "Reasoning effort": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "safeguards": "guard", "Safeguards": "guard", "METR": "metr", "benchmark": "bench", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "open weights": "ow", "open-weight": "ow", "Open-weight": "ow", "MIT": "mit", "MIT-licensed": "mit"};/*<!--data:s-terms:end-->*//*<!--data:s-ui:start-->*/var I18N={zh:{"back": "返回", "tg_aria": "展开或收起本节", "cmp_all": "全部", "cmp_ow": "开放权重", "cmp_cw": "闭源", "cmp_vendor": "同厂商", "cmp_rank": "第 {r} / {n}", "cmp_hi": "从高到低", "cmp_lo": "从低到高", "cmp_out": "不在此组，仅作对照", "cmp_aria": "对比范围", "cmp_new": "从新到旧", "cmp_us": "美", "cmp_cn": "中", "cmp_us_l": "美国", "cmp_cn_l": "中国", "title": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM"},en:{"back": "Back", "tg_aria": "Expand or collapse this section", "cmp_all": "All", "cmp_ow": "Open weights", "cmp_cw": "Closed", "cmp_vendor": "Same vendor", "cmp_rank": "#{r} of {n}", "cmp_hi": "high to low", "cmp_lo": "low to high", "cmp_out": "not in this set, shown for reference", "cmp_aria": "Compare with", "cmp_new": "newest first", "cmp_us": "US", "cmp_cn": "CN", "cmp_us_l": "US", "cmp_cn_l": "China", "title": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"}};/*<!--data:s-ui:end-->*//*<!--compute:terms:start-->*/
 Object.assign(TERMS,{
  h100e:{n:"H100 等效（H100e）",d:"把不同芯片的算力折算成「相当于多少颗 Nvidia H100」。算法是一颗卡的稠密算力 ÷ H100 的稠密 FP8 算力（1,979 TFLOPS）。好处是 Nvidia、TPU、Trainium、AMD 能加在一起比；它只看峰值算力，不看显存、带宽和实际用上了多少。",ne:"H100-equivalent (H100e)",de:"Expresses any chip's compute as \"how many Nvidia H100s it is worth\": the chip's dense compute ÷ the H100's dense FP8 compute (1,979 TFLOPS). It lets Nvidia, TPU, Trainium and AMD be added up and compared, but it reflects peak compute only, not memory, bandwidth or real utilization."},
  dense:{n:"稠密算力（dense）",d:"芯片不跳过任何计算时的峰值算力。厂商常报的「稀疏」算力假设一半的数是零、可以跳过，数值是稠密的 2 倍。本报告一律用稠密，不然各家没法比。",ne:"Dense compute",de:"Peak compute when the chip skips no work. The \"sparse\" figures vendors often quote assume half the values are zero and can be skipped, so they are 2× the dense number. This report always uses dense; otherwise vendors cannot be compared."},
@@ -1015,6 +1020,11 @@ var CMP=(function(){
     return {tr:r,name:cl.textContent.trim(),vk:vk,tags:(r.getAttribute('data-tags')||'').split(' '),ow:!!c0.querySelector('.tag.ow-o'),td:Array.prototype.slice.call(r.children,1)};
   });
   var byTr=new Map();rows.forEach(function(m){byTr.set(m.tr,m)});
+  /* developer's home country, by vendor key (k-*). Anything not listed = US */
+  var CN={alibaba:1,deepseek:1,moonshot:1,zhipu:1,minimax:1};rows.forEach(function(m){m.cy=CN[m.vk]?'cn':'us'});
+  var ICO={o:'<svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="4.5" width="7" height="5" fill="currentColor"/><path d="M3.2 4.5V3a1.9 1.9 0 0 1 3.7-.6" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>',
+    c:'<svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="4.5" width="7" height="5" fill="currentColor"/><path d="M3.2 4.5V3a1.8 1.8 0 0 1 3.6 0v1.5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>'};
+  function lead(x,u){return '<span class="cy'+(x.cy==='cn'?' cn-cy':'')+'">'+esc(x.cy==='cn'?u.cmp_cn:u.cmp_us)+'</span><span class="ci'+(x.ow?' o':'')+'" aria-label="'+esc(x.ow?u.cmp_ow:u.cmp_cw)+'">'+(x.ow?ICO.o:ICO.c)+'</span>'}
   function num(c){
     var t='';c.childNodes.forEach(function(n){if(n.nodeType===3||!/^(SUP|SMALL)$/.test(n.nodeName))t+=n.textContent});
     var m=t.replace(/,/g,'').match(/-?\d*\.?\d+/);return m?parseFloat(m[0]):NaN;
@@ -1049,6 +1059,8 @@ var CMP=(function(){
     FLT.forEach(function(k){var b=$('.flt [data-flt="'+k+'"]');o.push({k:k,l:L(b),f:function(x){return x.tags.indexOf(k)>=0}})});
     o.push({k:'ow',l:u.cmp_ow,f:function(x){return x.ow}});
     o.push({k:'cw',l:u.cmp_cw,f:function(x){return !x.ow}});
+    o.push({k:'us',l:u.cmp_us_l,f:function(x){return x.cy==='us'}});
+    o.push({k:'cn',l:u.cmp_cn_l,f:function(x){return x.cy==='cn'}});
     o.push({k:'vendor',l:u.cmp_vendor,f:function(x){return x.vk===m.vk}});
     return o;
   }
@@ -1070,15 +1082,15 @@ var CMP=(function(){
     h+='</div><div class="cmp-ls" style="min-height:'+(C.items.length*15)+'px">';
     var r=0,pv=null,A=C.date?axis(C):null,grid='';
     if(A){A.ms.forEach(function(o,i){var p=A.p(o.d);grid+='<b style="left:'+p.toFixed(2)+'%"></b>'});
-      h+='<div class="cr ax"><span></span><span></span><span class="cb2 tl">';
+      h+='<div class="cq ax"><span></span><span></span><span></span><span></span><span class="cb2 tl">';
       A.ms.forEach(function(o,i){if(i<A.ms.length-1)h+='<em style="left:'+A.p(o.d).toFixed(2)+'%">'+esc(mlab(o.m))+'</em>'});
       h+='</span><span></span></div>';}
     list.forEach(function(x,i){
       var isIn=st.f(x.m);if(isIn){if(pv===null||x.v!==pv)r=inSet.indexOf(x)+1;pv=x.v}
       var w=parseFloat(x.c.style.getPropertyValue('--w'))||0;
-      if(A){h+='<div class="cr'+(x.m===m?' me':'')+(isIn?'':' out')+'"><span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
+      if(A){h+='<div class="cq'+(x.m===m?' me':'')+(isIn?'':' out')+'">'+lead(x.m,u)+'<span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
         '<span class="sw k-'+x.m.vk+'"></span>'+esc(x.m.name)+'</span><span class="cb2 tl">'+grid+'<u class="k-'+x.m.vk+'" style="left:'+A.p(x.v).toFixed(2)+'%"></u></span><span class="cv">'+esc(x.d)+'</span></div>';return}
-      h+='<div class="cr'+(x.m===m?' me':'')+(isIn?'':' out')+'"><span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
+      h+='<div class="cq'+(x.m===m?' me':'')+(isIn?'':' out')+'">'+lead(x.m,u)+'<span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
         '<span class="sw k-'+x.m.vk+'"></span>'+esc(x.m.name)+'</span><span class="cb2"><i class="k-'+x.m.vk+'" style="width:'+Math.max(1,Math.min(100,w))+'%"></i></span><span class="cv">'+esc(x.d)+'</span></div>';
     });
     if(!st.f(m))h+='<div class="cmp-note" style="margin:4px 0 0">· '+esc(u.cmp_out)+'</div>';
