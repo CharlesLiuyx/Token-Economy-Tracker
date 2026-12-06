@@ -1,17 +1,27 @@
-"""ARR 锚点拟合 → 曲线 + 置信带 + 实时外推参数。输出 data/derived/arr.json。
+"""ARR 锚点 → 状态空间趋势估计 → 曲线 + 置信带 + 实时外推参数。输出 data/derived/arr.json。
 
-方法（docs/arr-methodology.md）：每家公司取 run_rate_arr 锚点，在 log 空间用加权
-最小二乘拟合若干**候选形态**（linear / exponential / log_quadratic，近期锚点权重高，
-半衰期 HALF_LIFE_DAYS），再用**滚动起点回测**（用前 i 个锚点拟合、预测第 i+1 个）
-挑出预测最准的那个——形态由数据决定，不预设。最后锚点之后**从披露值出发**、用该处的
-瞬时增速直线延伸（水平校准，不外推曲率）；置信带取预测区间，随外推距离自然张开。
-third_party_est / projected_rev / reported_rev 仅作展示散点，不入拟合——第三方面板估算
-（YipitData 之类）与公司披露的运行率不是同一个口径，混进拟合会出鬼图。
+方法（docs/arr-methodology.md，ADR-008）：每家公司取 run_rate_arr 锚点，在 log 空间用
+**阻尼局部趋势模型**（damped local linear trend）做 Kalman 滤波 + RTS 平滑：
+
+    状态   ℓ = ln ARR，g = 瞬时对数增速（/年）
+    演化   dℓ = g·dt；dg = −λ·g·dt + √q·dW      （增速会变，且随时间向 0 回落）
+    观测   ln 锚点 = ℓ + ε，ε ~ N(0, (s·r)²)    （r 按锚点可信度：一手 1.0，媒体引述 1.6）
+
+和旧的「全历史一条参数曲线」相比：增速本身是随时间演化的状态，最近几个锚点说了算；
+曲线自然穿过锚点附近（不再需要 ADR-007 的水平校准）；外推的增速按 λ 逐步衰减，
+置信带由状态协方差自然张开。超参数 (λ, q, s) 在网格上用**多步长滚动起点回测**选：
+从每个起点出发预测之后 BACKTEST_HORIZON_DAYS 天内的全部锚点（页面真正展示的就是这种外推），
+近期目标权重高；误差在最优 3% 以内的配置全部入选、等权集成（误差曲面很平，单挑一个会让
+估算随新锚点在配置间来回跳）。
+
+third_party_est / projected_rev / reported_rev 仅作展示散点，不入估计——第三方面板估算
+（YipitData 之类）与公司披露的运行率不是同一个口径，混进来会出鬼图。
 """
 
 from __future__ import annotations
 
 import datetime as dt
+import itertools
 import json
 import math
 import sys
@@ -28,16 +38,29 @@ from scripts.lib.schema import SchemaError
 SOURCE = "arr"
 ANCHORS_PATH = store.DATA / "manual" / "arr_anchors.yml"
 OUT_PATH = store.DATA / "derived" / "arr.json"
+MODEL_NAME = "damped_trend"
 
 VALID_METRICS = {"run_rate_arr", "third_party_est", "projected_rev", "reported_rev"}
-HALF_LIFE_DAYS = 120.0      # 锚点权重半衰期
 MIN_FIT_ANCHORS = 3
-EXTRAPOLATE_DAYS = 180      # 外推窗口（页面虚线区）
+EXTRAPOLATE_DAYS = 120      # 外推窗口（页面虚线区）＝回测验证过的最远距离，没验证过的不画
 SANE_MOM_RANGE = (-0.5, 1.0)  # implied MoM 合理区间（-50% ~ +100%/月）
 MAX_BAND_RATIO = 3.0        # 置信带宽于此倍数即不再画（见 _trim_unsupported）
-YEAR_DAYS = 365.25          # t 以「年」为单位进设计矩阵，避免病态
+YEAR_DAYS = 365.25
 DAYS_PER_MONTH = 30.44
 Z95 = 1.96
+
+# 超参数网格。λ：增速回落速度（/年，0＝不阻尼，6≈增速半衰期 1.4 个月）；
+# q：增速扩散强度（/年³，越大增速变得越快）；s：一手锚点的观测噪声（log 空间）。
+LAMBDA_GRID = (0.0, 0.5, 1.0, 2.0, 3.0, 4.0, 6.0)
+Q_GRID = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0)
+S_GRID = (0.02, 0.04, 0.06, 0.1)
+OBS_SCALE = {"confident": 1.0, "likely": 1.6}   # 观测噪声倍数（缺省按 likely）
+BACKTEST_HORIZON_DAYS = EXTRAPOLATE_DAYS  # 多步长回测：每个起点预测之后这么多天内的锚点
+HALF_LIFE_DAYS = 120.0       # 回测目标的近期权重半衰期
+PARSIMONY_TOL = 0.03         # 回测误差在最优 3% 以内即视为打平，全部入选等权集成
+CALIB_RANGE = (0.5, 3.0)     # 置信带校准系数（回测标准化误差的 RMS）上下限：带子太宽也要收窄
+G_PRIOR_SD = 3.0             # 初始增速先验标准差（/年；e³≈20 倍/年，近乎无信息）
+REPORT_TOP_N = 5             # candidates 里列出回测最好的前 N 组配置
 
 
 def _days(date_str: str, epoch: dt.date) -> float:
@@ -61,204 +84,207 @@ def load_anchors(path: Path = ANCHORS_PATH) -> list[dict]:
 
 
 def _weights(t: np.ndarray) -> np.ndarray:
-    """近期权重高：以最后一个锚点为基准，按半衰期指数衰减。"""
+    """回测目标的近期权重：以最后一个锚点为基准，按半衰期指数衰减。"""
     return np.power(0.5, (t[-1] - t) / HALF_LIFE_DAYS)
 
 
-class Curve:
-    """log 空间的一条拟合曲线。
+# ---------------- 状态空间模型 ----------------
 
-    锚点区间内按模型本身取值；最后锚点之后**冻结增速**——用该处的瞬时对数增速做
-    直线延伸，不把曲率外推出去（曲率由少数点估得，t² 放大误差，180 天外必然失真）。
-    """
+class Trend:
+    """阻尼局部趋势模型的一组超参数。状态 x = [ℓ, g]，t 以天计、g 以 /年计。"""
 
-    def __init__(self, name: str, n_params: int, log_fn, rate_fn, jac_fn,
-                 t: np.ndarray, ly: np.ndarray, w: np.ndarray):
-        self.name = name
-        self.n_params = n_params
-        self._log_fn = log_fn          # t(天) -> ln y
-        self._rate_fn = rate_fn        # t(天) -> d ln y / d 天
-        self.t_last = float(t[-1])
+    def __init__(self, lam: float, q: float, s: float):
+        self.lam, self.q, self.s = float(lam), float(q), float(s)
 
-        resid = ly - log_fn(t)
-        sse = float(np.sum(w * resid**2))
-        sw = float(np.sum(w))
-        # Kish 有效样本量：加权后真正"顶事"的点数，用于残差自由度修正
-        n_eff = sw**2 / float(np.sum(w**2))
-        self.n_eff = n_eff
-        dof = max(n_eff - n_params, 1.0)
-        self.sigma = math.sqrt(sse / sw * n_eff / dof) if sw > 0 else 0.0
+    def transition(self, days: float) -> tuple[np.ndarray, np.ndarray]:
+        d = max(float(days), 0.0) / YEAR_DAYS
+        lam = self.lam
+        if lam * d > 1e-6:
+            # 增速是 OU 过程（向 0 回落），水平是它的积分；Q 为该线性 SDE 在 d 年内的精确协方差
+            e, e2 = math.exp(-lam * d), math.exp(-2 * lam * d)
+            a, b = (1 - e) / lam, (1 - e2) / (2 * lam)
+            F = np.array([[1.0, a], [0.0, e]])
+            Q = self.q * np.array([[(d - 2 * a + b) / lam**2, (a - b) / lam],
+                                   [(a - b) / lam, b]])
+        else:
+            # λ→0 极限：积分布朗运动
+            F = np.array([[1.0, d], [0.0, 1.0]])
+            Q = self.q * np.array([[d**3 / 3, d**2 / 2], [d**2 / 2, d]])
+        return F, Q
 
-        # 参数协方差（用于预测区间随外推距离张开）
-        jac = jac_fn(t)
-        self._jac_fn = jac_fn
-        self._cov = self.sigma**2 * np.linalg.pinv(jac.T @ (w[:, None] * jac))
+    def run(self, t: np.ndarray, ly: np.ndarray, r: np.ndarray,
+            grid: np.ndarray | None = None, smooth: bool = False) -> dict:
+        """Kalman 滤波（可选 RTS 平滑）。grid 为额外的无观测时点（画曲线用）。
 
-    def log_at(self, t) -> np.ndarray:
-        t = np.atleast_1d(np.asarray(t, dtype=float))
-        inside = np.minimum(t, self.t_last)
-        horizon = np.maximum(t - self.t_last, 0.0)
-        return self._log_fn(inside) + horizon * self.rate_at(self.t_last)
+        返回 times / 每点的 (x, P) 以及每个锚点的一步预测 (mean, var)。
+        """
+        obs = {}
+        for i, ti in enumerate(t):
+            obs.setdefault(float(ti), []).append(i)
+        times = sorted(set(map(float, t)) | set(map(float, grid if grid is not None else [])))
+        times = [tt for tt in times if tt >= t[0]]
 
-    def rate_at(self, t: float) -> float:
-        """瞬时对数增速（/天）。外推区沿用最后锚点处的值。"""
-        return float(self._rate_fn(np.array([min(float(t), self.t_last)]))[0])
+        x = np.array([ly[0], 0.0])
+        P = np.diag([1.0, G_PRIOR_SD**2])        # 首个观测会把水平钉住
+        xs_f, Ps_f, xs_p, Ps_p, Fs = [], [], [], [], []
+        preds = {}
+        prev = times[0]
+        for tt in times:
+            F, Q = self.transition(tt - prev)
+            x = F @ x
+            P = F @ P @ F.T + Q
+            xs_p.append(x.copy()); Ps_p.append(P.copy()); Fs.append(F)
+            for i in obs.get(tt, []):
+                R = (self.s * r[i]) ** 2
+                S = P[0, 0] + R
+                preds[i] = (float(x[0]), float(S))
+                K = P[:, 0] / S
+                x = x + K * (ly[i] - x[0])
+                P = P - np.outer(K, P[0, :])
+                P = (P + P.T) / 2
+            xs_f.append(x.copy()); Ps_f.append(P.copy())
+            prev = tt
 
-    def mom_at(self, t: float) -> float:
-        return math.exp(self.rate_at(t) * DAYS_PER_MONTH) - 1
+        xs, Ps = xs_f, Ps_f
+        if smooth:  # Rauch–Tung–Striebel 反向平滑
+            xs, Ps = [None] * len(times), [None] * len(times)
+            xs[-1], Ps[-1] = xs_f[-1], Ps_f[-1]
+            for k in range(len(times) - 2, -1, -1):
+                C = Ps_f[k] @ Fs[k + 1].T @ np.linalg.pinv(Ps_p[k + 1])
+                xs[k] = xs_f[k] + C @ (xs[k + 1] - xs_p[k + 1])
+                Ps[k] = Ps_f[k] + C @ (Ps[k + 1] - Ps_p[k + 1]) @ C.T
+        return {"times": times, "x": xs, "P": Ps, "preds": preds,
+                "x_last": xs_f[-1], "P_last": Ps_f[-1]}
 
-    def log_sd_at(self, t) -> np.ndarray:
-        """预测标准差：观测噪声 + 参数不确定性（外推区含增速本身的不确定性）。"""
-        t = np.atleast_1d(np.asarray(t, dtype=float))
-        inside = np.minimum(t, self.t_last)
-        horizon = np.maximum(t - self.t_last, 0.0)
-        # 外推点 = 最后锚点处的值 + h·增速，两者都是参数的（局部）线性泛函
-        g = self._jac_fn(inside)
-        tail = self._jac_fn(np.array([self.t_last]))
-        d_tail = (self._jac_fn(np.array([self.t_last + 0.5]))
-                  - self._jac_fn(np.array([self.t_last - 0.5])))
-        g = np.where(horizon[:, None] > 0, tail + horizon[:, None] * d_tail, g)
-        var = np.einsum("ij,jk,ik->i", g, self._cov, g)
-        return np.sqrt(np.maximum(self.sigma**2 + var, 0.0))
-
-
-def _fit_poly(name: str, deg: int, t: np.ndarray, ly: np.ndarray, w: np.ndarray) -> Curve:
-    """ln y = β₀ + β₁·t + … + β_deg·t^deg（deg=1 即恒定增速的指数增长）。"""
-    def design(tt: np.ndarray) -> np.ndarray:
-        return np.vander(np.asarray(tt, dtype=float) / YEAR_DAYS, deg + 1, increasing=True)
-
-    sw = np.sqrt(w)
-    beta, *_ = np.linalg.lstsq(design(t) * sw[:, None], ly * sw, rcond=None)
-
-    def rate(tt: np.ndarray) -> np.ndarray:
-        ty = np.asarray(tt, dtype=float) / YEAR_DAYS
-        return sum(j * beta[j] * ty ** (j - 1) for j in range(1, deg + 1)) / YEAR_DAYS
-
-    return Curve(name, deg + 1, lambda tt: design(tt) @ beta, rate, design, t, ly, w)
-
-
-def _fit_linear(name: str, t: np.ndarray, ly: np.ndarray, w: np.ndarray) -> Curve:
-    """y = b·(t − t₀)：恒定**绝对**增量的直线（b>0，写成过 x 轴 t₀ 的形式保证 y>0）。
-
-    给定 t₀ 时 ln b 有闭式解（log 空间加权均值），故只需对 t₀ 做一维搜索。
-    """
-    lo, hi = t[0] - 10 * YEAR_DAYS, t[0] - 1.0
-    best = None
-    for _ in range(4):  # 由粗到细四轮
-        for t0 in np.linspace(lo, hi, 64):
-            x = np.log(t - t0)
-            ln_b = float(np.sum(w * (ly - x)) / np.sum(w))
-            sse = float(np.sum(w * (ly - x - ln_b) ** 2))
-            if best is None or sse < best[0]:
-                best = (sse, float(t0), ln_b)
-        step = (hi - lo) / 32
-        lo, hi = max(best[1] - step, t[0] - 40 * YEAR_DAYS), min(best[1] + step, t[0] - 1.0)
-    _, t0, ln_b = best
-
-    # 参数 (ln b, t₀) 下的雅可比：∂ln y/∂ln b = 1，∂ln y/∂t₀ = −1/(t−t₀)
-    def jac(tt: np.ndarray) -> np.ndarray:
-        d = np.maximum(np.asarray(tt, dtype=float) - t0, 1e-6)
-        return np.vstack([np.ones_like(d), -1.0 / d]).T
-
-    return Curve(
-        name, 2,
-        lambda tt: ln_b + np.log(np.maximum(np.asarray(tt, dtype=float) - t0, 1e-6)),
-        lambda tt: 1.0 / np.maximum(np.asarray(tt, dtype=float) - t0, 1e-6),
-        jac, t, ly, w,
-    )
+    def forecast(self, x: np.ndarray, P: np.ndarray, days: float) -> tuple[np.ndarray, np.ndarray]:
+        F, Q = self.transition(days)
+        return F @ x, F @ P @ F.T + Q
 
 
-# 候选形态：名字 -> 拟合函数。每个都是「增速怎么随时间走」的一种假设。
-#   linear         恒定绝对增量（$/天不变）
-#   exponential    恒定相对增速（MoM 不变）
-#   log_quadratic  相对增速线性漂移（在加速 / 在减速）
-MODELS = {
-    "linear": lambda t, ly, w: _fit_linear("linear", t, ly, w),
-    "exponential": lambda t, ly, w: _fit_poly("exponential", 1, t, ly, w),
-    "log_quadratic": lambda t, ly, w: _fit_poly("log_quadratic", 2, t, ly, w),
-}
+def _mom(g_per_year: float) -> float:
+    return math.exp(g_per_year / YEAR_DAYS * DAYS_PER_MONTH) - 1
 
 
-def backtest(name: str, t: np.ndarray, ly: np.ndarray, w: np.ndarray) -> float | None:
-    """滚动起点回测：用前 i 个锚点拟合、预测第 i+1 个，返回加权 RMSE（log 空间）。
+def _backtest_pairs(t: np.ndarray):
+    """多步长滚动起点：(起点 i, 目标 j)，j 在 i 之后 BACKTEST_HORIZON_DAYS 天内。"""
+    for i in range(MIN_FIT_ANCHORS - 1, len(t) - 1):
+        for j in range(i + 1, len(t)):
+            if t[j] - t[i] > BACKTEST_HORIZON_DAYS:
+                break
+            if t[j] > t[i]:
+                yield i, j
 
-    折按目标锚点的近期权重加权——久远年份预测得准不准，不该左右今天用哪个形态。
-    锚点刚够拟合、一折都排不出时返回 None（交由 select_model 退化成「取最简形态」）。
-    """
+
+def backtest(model: Trend, t: np.ndarray, ly: np.ndarray, r: np.ndarray) -> tuple[float | None, float]:
+    """返回 (加权 RMSE[log], 标准化误差 RMS)。排不出任何一折时 RMSE 为 None。"""
+    w = _weights(t)
+    num = den = z2 = 0.0
+    for i in sorted({i for i, _ in _backtest_pairs(t)}):
+        fit = model.run(t[: i + 1], ly[: i + 1], r[: i + 1])
+        for _, j in (p for p in _backtest_pairs(t) if p[0] == i):
+            xm, Pm = model.forecast(fit["x_last"], fit["P_last"], t[j] - t[i])
+            err = ly[j] - xm[0]
+            var = Pm[0, 0] + (model.s * r[j]) ** 2
+            num += w[j] * err**2
+            z2 += w[j] * err**2 / var
+            den += w[j]
+    if den == 0:
+        return None, 1.0
+    return math.sqrt(num / den), math.sqrt(z2 / den)
+
+
+def baseline_backtest(t: np.ndarray, ly: np.ndarray) -> float | None:
+    """对照组（ADR-008 之前的做法）：全历史近期加权对数线性拟合，从最近锚点出发按该增速外推。"""
+    w_all = _weights(t)
     num = den = 0.0
-    for i in range(MIN_FIT_ANCHORS, len(t)):
-        try:
-            curve = MODELS[name](t[:i], ly[:i], _weights(t[:i]))
-            pred = float(curve.log_at(t[i])[0])
-        except (np.linalg.LinAlgError, ValueError, FloatingPointError):
-            return math.inf
-        if not math.isfinite(pred):
-            return math.inf
-        num += w[i] * (ly[i] - pred) ** 2
-        den += w[i]
-    return math.sqrt(num / den) if den > 0 else None
+    for i, j in _backtest_pairs(t):
+        tt, yy = t[: i + 1], ly[: i + 1]
+        w = _weights(tt)
+        A = np.vstack([np.ones_like(tt), tt]).T * np.sqrt(w)[:, None]
+        beta, *_ = np.linalg.lstsq(A, yy * np.sqrt(w), rcond=None)
+        err = ly[j] - (ly[i] + beta[1] * (t[j] - t[i]))
+        num += w_all[j] * err**2
+        den += w_all[j]
+    return math.sqrt(num / den) if den else None
 
 
-def select_model(t: np.ndarray, ly: np.ndarray, w: np.ndarray) -> tuple[Curve, list[dict]]:
-    """按回测误差选形态；implied MoM 离谱的候选直接出局，同分取参数少的。
+def _mix(means: list[float], variances: list[float]) -> tuple[float, float]:
+    """等权混合：均值取平均，方差＝组内方差均值 + 组间均值的方差。"""
+    m = float(np.mean(means))
+    return m, float(np.mean(variances) + np.var(means))
 
-    锚点少到排不出回测折时，数据本就分不出形态，退化为「取参数最少的」——
-    宁可欠拟合，也不让 3 个点喂出一条 3 参数的完美曲线去外推。
+
+def ensemble_backtest(models: list[Trend], t: np.ndarray, ly: np.ndarray,
+                      r: np.ndarray) -> tuple[float | None, float]:
+    """集成预测（成员等权混合）的多步长回测：(加权 RMSE[log], 标准化误差 RMS)。"""
+    w = _weights(t)
+    pairs = list(_backtest_pairs(t))
+    if not pairs:
+        return None, 1.0
+    num = den = z2 = 0.0
+    for i in sorted({i for i, _ in pairs}):
+        fits = [m.run(t[: i + 1], ly[: i + 1], r[: i + 1]) for m in models]
+        for _, j in (p for p in pairs if p[0] == i):
+            outs = [m.forecast(f["x_last"], f["P_last"], t[j] - t[i]) for m, f in zip(models, fits)]
+            mean, var = _mix([x[0] for x, _ in outs],
+                             [P[0, 0] + (m.s * r[j]) ** 2 for m, (_, P) in zip(models, outs)])
+            err = ly[j] - mean
+            num += w[j] * err**2
+            z2 += w[j] * err**2 / var
+            den += w[j]
+    return math.sqrt(num / den), math.sqrt(z2 / den)
+
+
+def select_models(t: np.ndarray, ly: np.ndarray, r: np.ndarray) -> tuple[list[Trend], dict, list[dict]]:
+    """网格搜索 (λ, q, s)，回测误差在最优 PARSIMONY_TOL 以内的配置全部入选、等权集成。
+
+    误差曲面很平（前几名常只差 1%），单挑一个会让今日估算随一个新锚点在配置之间来回跳；
+    集成既稳又把「超参数本身不确定」算进置信带。排不出回测折（锚点太少）时只用最平滑的
+    一组：数据不够就别追噪声。implied MoM 超出 SANE_MOM_RANGE 的配置出局，全出局即报错。
     """
-    report, ranked = [], []
-    for name in MODELS:
-        row: dict = {"model": name}
-        try:
-            curve = MODELS[name](t, ly, w)
-        except (np.linalg.LinAlgError, ValueError) as exc:
-            report.append({**row, "rejected": f"拟合失败: {exc}"})
-            continue
-        mom = curve.mom_at(t[-1])
-        rmse = backtest(name, t, ly, w)
-        row |= {
-            "n_params": curve.n_params,
-            "backtest_rmse_log": None if rmse is None else round(rmse, 4),
-            "sigma_log": round(curve.sigma, 4),
-            "mom_implied": round(mom, 4),
-        }
+    rows = []
+    for lam, q, s in itertools.product(LAMBDA_GRID, Q_GRID, S_GRID):
+        m = Trend(lam, q, s)
+        mom = _mom(float(m.run(t, ly, r)["x_last"][1]))
         if not (SANE_MOM_RANGE[0] <= mom <= SANE_MOM_RANGE[1]):
-            report.append({**row, "rejected": f"implied MoM {mom:.1%} 超出 {SANE_MOM_RANGE}"})
             continue
-        if rmse is not None and not math.isfinite(rmse):
-            report.append({**row, "rejected": "回测发散"})
-            continue
-        # 有折：回测误差优先；无折：参数少者优先
-        key = (rmse, curve.n_params) if rmse is not None else (curve.n_params, curve.sigma)
-        ranked.append((key, name, curve))
-        report.append(row)
+        rmse, _ = backtest(m, t, ly, r)
+        rows.append({"model": m, "rmse": rmse, "mom": mom})
+    if not rows:
+        raise SchemaError("无可用配置：所有超参数下的 implied MoM 都超出合理区间，检查锚点")
 
-    if not ranked:
-        raise SchemaError(
-            "无可用形态：所有候选的 implied MoM 都超出合理区间或回测发散，检查锚点"
-            f"（{[r.get('rejected') for r in report]}）"
-        )
-    ranked.sort(key=lambda r: r[0])
-    winner = ranked[0][2]
-    for row in report:
-        row["selected"] = row["model"] == winner.name
-    return winner, report
+    if rows[0]["rmse"] is None:
+        chosen = [min(rows, key=lambda row: (row["model"].q, row["model"].lam, -row["model"].s))]
+        ranked = chosen
+    else:
+        ranked = sorted(rows, key=lambda row: row["rmse"])
+        floor = ranked[0]["rmse"]
+        chosen = [row for row in ranked if row["rmse"] <= floor * (1 + PARSIMONY_TOL)]
+
+    models = [row["model"] for row in chosen]
+    rmse, z = ensemble_backtest(models, t, ly, r)
+    report = [
+        {"model": MODEL_NAME, "lambda": row["model"].lam, "q": row["model"].q, "s_obs": row["model"].s,
+         "backtest_rmse_log": None if row["rmse"] is None else round(row["rmse"], 4),
+         "mom_implied": round(row["mom"], 4), "selected": row in chosen}
+        for row in ranked[: max(REPORT_TOP_N, len(chosen))]
+    ]
+    info = {"backtest_rmse_log": rmse,
+            "calibration": min(max(z, CALIB_RANGE[0]), CALIB_RANGE[1])}
+    return models, info, report
 
 
 def _trim_unsupported(half: np.ndarray, grid: np.ndarray, t_last: float) -> int:
-    """曲线从哪一格开始画：截掉早期「置信带已经宽到没意义」的一段，返回起始下标。
-
-    近期加权 + 带曲率的形态，往回推到几年前时参数不确定性会炸开（带宽 ×10 起）。
-    那段曲线不是估算，是噪声——只留锚点散点，别画一条假装知道的线。
-    """
+    """曲线从哪一格开始画：截掉早期「置信带已经宽到没意义」的一段，返回起始下标。"""
     ok = half <= math.log(MAX_BAND_RATIO)
     ok &= grid <= t_last                       # 外推区不参与判定，只裁前段
     if not ok.any():
-        return 0                               # 全程都宽 → 不裁，交由页面注记自证
+        return 0
     return int(np.argmax(ok))
 
 
 def fit_company(anchors: list[dict], today: dt.date) -> dict:
-    """对单公司 run_rate_arr 锚点做形态选择 + 加权最小二乘拟合。"""
+    """对单公司 run_rate_arr 锚点选超参数集成、滤波平滑、外推。"""
     fit_pts = sorted(
         (a for a in anchors if a["metric"] == "run_rate_arr"), key=lambda a: str(a["date"])
     )
@@ -269,11 +295,14 @@ def fit_company(anchors: list[dict], today: dt.date) -> dict:
     last_anchor_date = dt.date.fromisoformat(str(fit_pts[-1]["date"]))
     t = np.array([_days(str(a["date"]), epoch) for a in fit_pts], dtype=float)
     ly = np.log([float(a["value_usd"]) for a in fit_pts])
-    w = _weights(t)
+    r = np.array([OBS_SCALE.get(a.get("confidence"), OBS_SCALE["likely"]) for a in fit_pts])
 
-    curve, candidates = select_model(t, ly, w)
+    models, info, candidates = select_models(t, ly, r)
+    calib = info["calibration"]
+    t_last = float(t[-1])
+    t_now = float(_days(today.isoformat(), epoch))
 
-    # 周频序列：首锚点 → 今日 + 外推窗口；置信带为 95% 预测区间（外推区自然张开）
+    # 周频格点：首锚点 → 今日 + 外推窗口
     days = []
     day = epoch
     end = today + dt.timedelta(days=EXTRAPOLATE_DAYS)
@@ -281,58 +310,62 @@ def fit_company(anchors: list[dict], today: dt.date) -> dict:
         days.append(day)
         day += dt.timedelta(days=7)
     grid = np.array([(d - epoch).days for d in days], dtype=float)
-    log_fit = curve.log_at(grid)
-    half = Z95 * curve.log_sd_at(grid)
-    start = _trim_unsupported(half, grid, curve.t_last)
-    days, log_fit, half = days[start:], log_fit[start:], half[start:]
-    # 水平校准：外推段与今日值从「最近披露值」出发，而不是从拟合曲线在该点的值出发。
-    # 全历史拟合的曲线在最后锚点处常有 ±10% 以上残差（2026-11 Anthropic：拟合 93B vs 披露 81B），
-    # 不校准的话这个残差会原样带进今日估算。增速仍取拟合的瞬时增速（方法见 arr-methodology §3）。
-    shift = float(ly[-1] - curve.log_at(t[-1])[0])
-    series = [
-        {
-            "date": d.isoformat(),
-            "fitted": round(math.exp(lf + (shift if d > last_anchor_date else 0.0))),
-            "lo": round(math.exp(lf - h + (shift if d > last_anchor_date else 0.0))),
-            "hi": round(math.exp(lf + h + (shift if d > last_anchor_date else 0.0))),
-            "extrapolated": d > last_anchor_date,
-        }
-        for d, lf, h in zip(days, log_fit, half)
-    ]
-    # 外推段起点 = 最近披露点本身（虚线从锚点出发）
-    h_last = Z95 * float(curve.log_sd_at(t[-1:])[0])
-    start_pt = {
-        "date": last_anchor_date.isoformat(),
-        "fitted": round(math.exp(float(ly[-1]))),
-        "lo": round(math.exp(float(ly[-1]) - h_last)),
-        "hi": round(math.exp(float(ly[-1]) + h_last)),
-        "extrapolated": True,
-    }
-    idx = next((i for i, p in enumerate(series) if p["extrapolated"]), len(series))
-    series.insert(idx, start_pt)
+    # 要取值的时点：格点 + 最后锚点 + 今天；锚点区间内取平滑值，之后从最后锚点的状态外推
+    points = sorted(set(map(float, grid)) | {t_last, max(t_now, t_last)})
 
-    t_now = _days(today.isoformat(), epoch)
-    arr_now = math.exp(float(curve.log_at(t_now)[0]) + shift)
-    k_now = curve.rate_at(t_now)
-    mom = curve.mom_at(t_now)
+    per_model = []   # 每个成员：{时点: (ln y 均值, 方差, 增速 g)}
+    for m in models:
+        sm = m.run(t, ly, r, grid=grid[grid <= t_last], smooth=True)
+        at = {tt: (x, P) for tt, x, P in zip(sm["times"], sm["x"], sm["P"])}
+        vals = {}
+        for tt in points:
+            x, P = at[tt] if tt <= t_last else m.forecast(sm["x_last"], sm["P_last"], tt - t_last)
+            vals[tt] = (float(x[0]), float(P[0, 0]), float(x[1]))
+        per_model.append(vals)
+
+    def mixed(tt: float) -> tuple[float, float, float]:
+        mean, var = _mix([v[tt][0] for v in per_model], [v[tt][1] for v in per_model])
+        return mean, var, float(np.mean([v[tt][2] for v in per_model]))
+
+    def point(date: dt.date, tt: float, extrapolated: bool) -> dict:
+        mean, var, _ = mixed(tt)
+        h = Z95 * calib * math.sqrt(max(var, 0.0))
+        return {"date": date.isoformat(), "fitted": round(math.exp(mean)),
+                "lo": round(math.exp(mean - h)), "hi": round(math.exp(mean + h)),
+                "extrapolated": extrapolated}
+
+    series = [point(d, float(g), d > last_anchor_date) for d, g in zip(days, grid)]
+    half = np.array([math.log(p["hi"] / p["fitted"]) for p in series])
+    series = series[_trim_unsupported(half, grid, t_last):]
+    # 外推段起点 = 最后锚点处的状态估计（实线与虚线在此相接）
+    idx = next((i for i, p in enumerate(series) if p["extrapolated"]), len(series))
+    series.insert(idx, point(last_anchor_date, t_last, True))
+
+    lvl_last, _, g_last = mixed(t_last)
+    lvl_now, _, g_now = mixed(max(t_now, t_last))   # g 为 /年
+    arr_now = math.exp(lvl_now)
+    mom = _mom(g_now)
+    baseline = baseline_backtest(t, ly)
     return {
         "fit": {
-            "model": curve.name,
-            "k_per_day": k_now,
+            "model": MODEL_NAME,
+            "ensemble": [{"lambda": m.lam, "q": m.q, "s_obs": m.s} for m in models],
+            "k_per_day": g_now / YEAR_DAYS,
             "mom_implied": round(mom, 4),
-            "sigma_log": round(curve.sigma, 4),
+            "mom_at_last_anchor": round(_mom(g_last), 4),
+            "backtest_rmse_log": None if info["backtest_rmse_log"] is None else round(info["backtest_rmse_log"], 4),
+            "baseline_backtest_rmse_log": None if baseline is None else round(baseline, 4),
+            "band_calibration": round(calib, 3),
             "n_anchors": len(fit_pts),
-            "n_eff_anchors": round(curve.n_eff, 2),
             "epoch": epoch.isoformat(),
             "last_anchor_date": last_anchor_date.isoformat(),
             "last_anchor_value": fit_pts[-1]["value_usd"],
-            "fitted_at_last_anchor": round(math.exp(float(curve.log_at(t[-1])[0]))),
-            "level_shift_ratio": round(math.exp(shift), 4),   # 披露值 ÷ 拟合值（外推段的水平校准系数）
+            "fitted_at_last_anchor": round(math.exp(lvl_last)),
             "candidates": candidates,
         },
         "realtime": {
             "arr_at_build": round(arr_now),
-            "usd_per_hour": round(arr_now * (math.exp(k_now / 24) - 1)),
+            "usd_per_hour": round(arr_now * (math.exp(g_now / (YEAR_DAYS * 24)) - 1)),
             "mom_implied": round(mom, 4),
         },
         "anchors": [
@@ -352,8 +385,8 @@ def main() -> int:
         out = {
             "generated_at": store.utc_now().isoformat(timespec="seconds"),
             "build_date": today.isoformat(),
-            "half_life_days": HALF_LIFE_DAYS,
-            "models": list(MODELS),
+            "model": MODEL_NAME,
+            "backtest_horizon_days": BACKTEST_HORIZON_DAYS,
             "companies": {
                 c: fit_company([a for a in anchors if a["company"] == c], today)
                 for c in companies
@@ -369,15 +402,13 @@ def main() -> int:
     status.record(SOURCE, ok=True)
     for c, d in out["companies"].items():
         rt, fit = d["realtime"], d["fit"]
+        ens = fit["ensemble"]
         print(
-            f"[{SOURCE}] {c}: {fit['model']} → ARR≈${rt['arr_at_build']/1e9:.1f}B "
-            f"(+${rt['usd_per_hour']:,}/hr, MoM {rt['mom_implied']:+.1%}, "
-            f"σ_log {fit['sigma_log']}) | 回测 "
-            + ", ".join(
-                f"{c_['model']}={c_.get('backtest_rmse_log', 'x')}"
-                + ("*" if c_.get("selected") else "")
-                for c_ in fit["candidates"]
-            )
+            f"[{SOURCE}] {c}: ARR≈${rt['arr_at_build']/1e9:.1f}B "
+            f"(+${rt['usd_per_hour']:,}/hr, MoM {rt['mom_implied']:+.1%}；最后锚点处 {fit['mom_at_last_anchor']:+.1%}) "
+            f"| 集成 {len(ens)} 组（λ {sorted({e['lambda'] for e in ens})}）| 回测 {fit['backtest_rmse_log']}"
+            f"（旧法 {fit['baseline_backtest_rmse_log']}）| 最后锚点 拟合 "
+            f"{fit['fitted_at_last_anchor']/1e9:.1f}B vs 披露 {fit['last_anchor_value']/1e9:.1f}B"
         )
     return 0
 

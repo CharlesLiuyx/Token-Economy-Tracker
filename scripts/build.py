@@ -272,12 +272,17 @@ def spec_arr(arr: dict) -> dict:
             "color_idx": i,
         })
 
+    xs = [pt["x"] for ds in datasets for pt in ds["data"]]
+    x_min, x_max = (min(xs), max(xs)) if xs else (0, 1)
     chart = {
         "type": "line",
         "data": {"datasets": datasets},
         "options": {
             "scales": {
-                "x": {"type": "linear", "ticks": {"__epochDays": epoch0.isoformat()}},
+                # 横轴收紧到数据范围（Chart.js 的自动取整会把左端推到 2021 年）；
+                # __epochDays 让 app.js 按月打刻度、按可用宽度隔季 / 隔半年标日期
+                "x": {"type": "linear", "min": x_min - 15, "max": x_max + 15,
+                      "ticks": {"__epochDays": epoch0.isoformat()}},
                 "y": {"type": "logarithmic",
                       "title": {"display": True, "text": L("chart.arr.y")}},
             },

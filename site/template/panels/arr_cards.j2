@@ -1,9 +1,7 @@
 {% from '_macros.j2' import badge with context %}
-{# 曲线形态 -> i18n key；新增候选形态时这里必须同步补一项（否则 build 直接报错） #}
+{# 估算模型 -> i18n key；换模型时这里必须同步补一项（否则 build 直接报错） #}
 {% set model_keys = {
-     'linear': 'panel.arr.model.linear',
-     'exponential': 'panel.arr.model.exponential',
-     'log_quadratic': 'panel.arr.model.log_quadratic',
+     'damped_trend': 'panel.arr.model.damped_trend',
    } %}
 {# 最近披露距今 -> 估算可信度：≤45 天〔中〕，更久〔低〕（纯外推） #}
 {% set conf_keys = {'ok': 'ui.conf.mid', 'warn': 'ui.conf.low', 'stale': 'ui.conf.low'} %}

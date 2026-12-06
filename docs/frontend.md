@@ -44,7 +44,9 @@
   用 index 模式提示（同一天全部系列，按数值降序）+ 十字指示线；跨数量级的图用对数轴
   （重点模型、GPU 走势、ARR）。图例 hover 聚光：其余系列淡出，同 `dataset.__group` 一起亮。
   图内文字 ≥12px。spec 占位符：`"__surface"`、`"__i18n:<key>"`、`ticks.__epochDays`、
-  `legend.labels.__filterUnderscore`。
+  `legend.labels.__filterUnderscore`。`ticks.__epochDays`（ARR 轨迹图）＝ x 轴为天数：刻度落在每月
+  1 日（细网格线），按轴宽每 58px 一个标签槽，隔 3 / 6 / 12 / 24 个月标「YYYY-MM」（标签处网格加粗）；
+  横轴范围由 build.py 收紧到数据首尾 ±15 天（2026-12-06，此前自动取整会落在 2021-08-19 这类日期）。
 - **条形图（原生 DOM）**：`.bars` 网格，每行＝名称 / 条 / 数值 / 较 7 天前。条厚 20px，
   hover 用 outline 高亮，文本可选中可搜索。
 - **表格**：`.data-table`，表头吸顶。`top` 取 `--thTop`（app.js 实测顶栏高度，ResizeObserver

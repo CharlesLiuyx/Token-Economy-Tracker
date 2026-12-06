@@ -30,10 +30,10 @@ def synth_exponential(k_per_day=0.01, n=8, v0=1e9, start=dt.date(2025, 1, 1)):
 
 def test_fit_recovers_growth_rate():
     anchors = synth_exponential(k_per_day=0.01)
-    out = arr.fit_company(anchors, today=dt.date(2026, 7, 1))
-    assert out["fit"]["k_per_day"] == pytest.approx(0.01, rel=0.02)
-    assert out["fit"]["mom_implied"] == pytest.approx(math.exp(0.01 * 30.44) - 1, rel=0.05)
-    assert out["fit"]["sigma_log"] < 0.01  # 无噪声 → 残差近零
+    out = arr.fit_company(anchors, today=dt.date(2026, 3, 1))
+    truth = math.exp(0.01 * 30.44) - 1
+    assert out["fit"]["mom_at_last_anchor"] == pytest.approx(truth, rel=0.1)
+    assert out["fit"]["model"] == arr.MODEL_NAME
 
 
 def test_fitted_curve_passes_anchors():
@@ -76,64 +76,100 @@ def test_absurd_growth_rejected():
         arr.fit_company(crazy, today=dt.date(2025, 2, 1))
 
 
-# ---- 形态选择：曲线家族由数据决定，不预设 ----
+# ---- 趋势识别：增速是随时间演化的状态，最近的锚点说了算 ----
 
-def test_exponential_data_picks_exponential():
-    """指数数据不该被更花哨的形态抢走（回测相当时取参数少的）。"""
-    out = arr.fit_company(synth_exponential(k_per_day=0.008), today=dt.date(2026, 7, 1))
-    assert out["fit"]["model"] == "exponential"
-
-
-def test_linear_data_picks_linear():
-    """恒定绝对增量（$/天不变）→ linear 胜出，不该报出个假的月复合增速。"""
-    anchors = _synth(lambda d: 1e9 + 5e6 * d, n=10)
-    out = arr.fit_company(anchors, today=dt.date(2027, 1, 1))
-    assert out["fit"]["model"] == "linear"
-    assert out["fit"]["sigma_log"] < 0.01
-    # 直线的瞬时增速随时间稀释，末端 MoM 远低于早期
-    assert out["fit"]["mom_implied"] < 0.1
+def _decelerating(n=14, step=45):
+    """瞬时增速 0.02/天 → 按 300 天时间常数衰减（越大越慢）。"""
+    return _synth(lambda d: 1e9 * math.exp(0.02 * 300 * (1 - math.exp(-d / 300))), n=n, step=step)
 
 
-def test_accelerating_data_picks_log_quadratic():
-    """增速本身在漂移（log 空间弯曲）→ log_quadratic 胜出。"""
-    anchors = _synth(lambda d: 1e9 * math.exp(0.002 * d + 8e-6 * d**2), n=12, step=45)
-    out = arr.fit_company(anchors, today=dt.date(2026, 9, 1))
-    assert out["fit"]["model"] == "log_quadratic"
-
-
-def test_curved_fit_tracks_last_anchor():
-    """回归护栏：形态选对后，拟合值应贴住最近的锚点（旧的全局指数会系统性落后）。"""
-    anchors = _synth(lambda d: 1e9 * math.exp(0.002 * d + 8e-6 * d**2), n=12, step=45)
+def test_deceleration_tracked_better_than_global_fit():
+    anchors = _decelerating()
     out = arr.fit_company(anchors, today=dt.date(2026, 9, 1))
     fit = out["fit"]
+    d_last = 45 * 13
+    truth = math.exp(0.02 * math.exp(-d_last / 300) * 30.44) - 1
+    assert fit["mom_at_last_anchor"] == pytest.approx(truth, abs=0.03)
+    assert fit["backtest_rmse_log"] < fit["baseline_backtest_rmse_log"]
+
+
+def test_stall_not_extrapolated_as_growth():
+    """一路高增长后连续两个锚点持平：今日隐含增速应明显回落，而不是沿用历史均值。"""
+    anchors = synth_exponential(k_per_day=0.006, n=10)
+    last = anchors[-1]["value_usd"]
+    for k in (1, 2):
+        d = dt.date.fromisoformat(anchors[-1]["date"]) + dt.timedelta(days=60)
+        anchors.append(_mk(d.isoformat(), last))
+    out = arr.fit_company(anchors, today=dt.date.fromisoformat(anchors[-1]["date"]) + dt.timedelta(days=10))
+    early = math.exp(0.006 * 30.44) - 1
+    assert out["fit"]["mom_implied"] < early * 0.6
+
+
+def test_last_anchor_tracked():
+    anchors = _decelerating()
+    for a in anchors:
+        a["confidence"] = "confident"
+    fit = arr.fit_company(anchors, today=dt.date(2026, 9, 1))["fit"]
     assert fit["fitted_at_last_anchor"] == pytest.approx(fit["last_anchor_value"], rel=0.03)
+
+
+def test_confident_anchor_pulls_harder():
+    """同一个偏离趋势的末点：一手（confident）比媒体引述（likely）更能拉动水平估计。"""
+    base = synth_exponential(k_per_day=0.006, n=10)
+    off = dict(base[-1], value_usd=round(base[-1]["value_usd"] * 0.8))
+    levels = {}
+    for conf in ("confident", "likely"):
+        anchors = base[:-1] + [dict(off, confidence=conf)]
+        levels[conf] = arr.fit_company(anchors, today=dt.date(2026, 7, 1))["fit"]["fitted_at_last_anchor"]
+    assert abs(levels["confident"] - off["value_usd"]) <= abs(levels["likely"] - off["value_usd"])
 
 
 def test_candidates_reported_with_selection():
     out = arr.fit_company(synth_exponential(), today=dt.date(2026, 7, 1))
-    cands = out["fit"]["candidates"]
-    assert {c["model"] for c in cands} == set(arr.MODELS)
-    assert sum(1 for c in cands if c.get("selected")) == 1
+    fit = out["fit"]
+    assert all(c["model"] == arr.MODEL_NAME for c in fit["candidates"])
+    chosen = [(c["lambda"], c["q"], c["s_obs"]) for c in fit["candidates"] if c["selected"]]
+    assert chosen and chosen == [(e["lambda"], e["q"], e["s_obs"]) for e in fit["ensemble"]]
+    # 入选的都在最优的 PARSIMONY_TOL 以内
+    best = min(c["backtest_rmse_log"] for c in fit["candidates"])
+    sel = [c for c in fit["candidates"] if c["selected"]]
+    assert all(c["backtest_rmse_log"] <= best * (1 + arr.PARSIMONY_TOL) + 1e-4 for c in sel)
 
 
-def test_too_few_anchors_falls_back_to_simplest():
-    """锚点刚够拟合、排不出回测折时，不允许 3 参数曲线吃满 3 个点去外推。"""
-    anchors = synth_exponential(n=3)
-    out = arr.fit_company(anchors, today=dt.date(2025, 8, 1))
-    assert out["fit"]["candidates"][0]["backtest_rmse_log"] is None
-    assert out["fit"]["model"] in {"linear", "exponential"}
+def test_too_few_anchors_falls_back_to_smoothest():
+    """排不出回测折时只用最平滑的一组配置，不让 3 个点喂出一条追噪声的曲线。"""
+    out = arr.fit_company(synth_exponential(n=3), today=dt.date(2025, 8, 1))
+    ens = out["fit"]["ensemble"]
+    assert out["fit"]["backtest_rmse_log"] is None
+    assert len(ens) == 1
+    assert ens[0]["q"] == min(arr.Q_GRID) and ens[0]["lambda"] == min(arr.LAMBDA_GRID)
 
 
 # ---- 外推与置信带 ----
 
-def test_extrapolation_freezes_growth_rate():
-    """外推区用最后锚点处的瞬时增速直线延伸，曲率不外推（否则 t² 项 180 天必失真）。"""
-    anchors = _synth(lambda d: 1e9 * math.exp(0.002 * d + 8e-6 * d**2), n=12, step=45)
+def test_extrapolation_continuous_at_last_anchor():
+    """实线与虚线在最后锚点处相接（状态估计本身贴着披露值，不再需要水平校准）。"""
+    anchors = _decelerating()
     out = arr.fit_company(anchors, today=dt.date(2026, 9, 1))
-    assert out["fit"]["model"] == "log_quadratic"
-    tail = [p for p in out["series"] if p["extrapolated"]][1:]  # 首点是披露点本身（非周频格）
+    first = next(p for p in out["series"] if p["extrapolated"])
+    assert first["date"] == anchors[-1]["date"]
+    assert first["fitted"] == out["fit"]["fitted_at_last_anchor"]
+
+
+def test_extrapolated_growth_never_accelerates():
+    """外推区增速只会按 λ 回落（或不变），不会自己加速。"""
+    out = arr.fit_company(_decelerating(), today=dt.date(2026, 9, 1))
+    tail = [p for p in out["series"] if p["extrapolated"]][1:]
     steps = [math.log(b["fitted"] / a["fitted"]) for a, b in zip(tail, tail[1:])]
-    assert max(steps) - min(steps) < 1e-6  # log 空间等步长 = 直线
+    assert all(b <= a + 1e-6 for a, b in zip(steps, steps[1:]))
+
+
+def test_today_estimate_consistent_with_series():
+    anchors = _decelerating()
+    today = dt.date.fromisoformat(anchors[-1]["date"]) + dt.timedelta(days=30)
+    out = arr.fit_company(anchors, today=today)
+    near = min(out["series"], key=lambda p: abs(dt.date.fromisoformat(p["date"]) - today))
+    assert out["realtime"]["arr_at_build"] == pytest.approx(near["fitted"], rel=0.05)
 
 
 def test_band_widens_with_horizon():
@@ -147,18 +183,6 @@ def test_band_widens_with_horizon():
     tail = [w for w, ext in width if ext]
     assert tail == sorted(tail)                    # 越往外越宽，单调
     assert tail[-1] > at_last_anchor * 1.05
-
-
-def test_unsupported_head_trimmed_not_drawn():
-    """近期加权 + 曲率，往回推几年参数不确定性会炸开；那段只留散点，不画线。"""
-    old = [_mk("2022-01-01", 1e8), _mk("2022-06-01", 1.1e8)]
-    anchors = old + _synth(lambda d: 1e9 * math.exp(0.002 * d + 8e-6 * d**2), n=12, step=45)
-    out = arr.fit_company(anchors, today=dt.date(2026, 9, 1))
-    first = out["series"][0]
-    assert first["date"] > "2022-06-01"                    # 早期空窗没画线
-    assert first["hi"] / first["fitted"] <= arr.MAX_BAND_RATIO * 1.01
-    # 锚点散点仍然全量保留，历史不丢
-    assert len(out["anchors"]) == len(anchors)
 
 
 def test_stable_exponential_keeps_full_history():
@@ -185,19 +209,3 @@ def test_real_anchors_file_loads():
     assert {"anthropic", "openai"} <= companies
 
 
-def test_extrapolation_starts_from_last_disclosed_value():
-    """水平校准：外推段首点 = 最近披露值本身，今日估算不继承拟合曲线在该点的残差。"""
-    anchors = [
-        {"company": "x", "date": d, "value_usd": v, "metric": "run_rate_arr", "source_url": "u"}
-        for d, v in [("2025-01-01", 1e9), ("2025-04-01", 2e9), ("2025-07-01", 4e9),
-                     ("2025-10-01", 8e9), ("2026-01-01", 10e9)]   # 最后一点明显低于趋势
-    ]
-    out = arr.fit_company(anchors, today=dt.date(2026, 1, 15))
-    first = next(p for p in out["series"] if p["extrapolated"])
-    assert first["date"] == "2026-01-01" and first["fitted"] == 10_000_000_000
-    ratio = out["fit"]["level_shift_ratio"]
-    assert ratio == pytest.approx(10e9 / out["fit"]["fitted_at_last_anchor"], rel=1e-3)
-    assert abs(ratio - 1) > 0.02                                 # 曲线在该点确有残差
-    # 今日值 = 披露值 × 14 天增长，而不是曲线值 × 14 天增长
-    growth = math.exp(out["fit"]["k_per_day"] * 14)
-    assert out["realtime"]["arr_at_build"] == pytest.approx(10e9 * growth, rel=0.01)

@@ -530,9 +530,32 @@
         var epoch = ticks.__epochDays;
         epochAxis = true;
         delete ticks.__epochDays;
-        ticks.callback = function (v) { return dayToDate(epoch, v); };
-        ticks.maxTicksLimit = 9;
+        // 刻度落在每月 1 日（网格细线），标签按可用宽度隔 3 / 6 / 12 个月标「YYYY-MM」
+        // （标签处网格加粗）——不用 Chart.js 自动取整，那会落在 2021-08-19 这类无意义日期上
+        var e0 = Date.parse(epoch + "T00:00:00Z"), DAY = 864e5;
+        scales[axis].afterBuildTicks = function (ax) {
+          var s = new Date(e0 + ax.min * DAY), y = s.getUTCFullYear(), m = s.getUTCMonth() + 1, out = [];
+          if (m > 11) { m = 0; y++; }
+          for (;;) {
+            var v = (Date.UTC(y, m, 1) - e0) / DAY;
+            if (v > ax.max) break;
+            out.push({ value: v });
+            if (++m > 11) { m = 0; y++; }
+          }
+          ax.ticks = out;
+        };
+        ticks.autoSkip = false;
+        ticks.maxRotation = 0;
+        ticks.callback = function (v) {
+          var months = (this.max - this.min) / 30.44;
+          var slots = Math.max(1, Math.floor((this.width || 600) / 58));   // 「2025-04」约 50px 宽
+          var every = [3, 6, 12].filter(function (k) { return months / k <= slots; })[0] || 24;
+          var d = dayToDate(epoch, v), mo = +d.slice(5, 7) - 1;
+          return mo % every === 0 && (every < 24 || +d.slice(0, 4) % 2 === 0) ? d.slice(0, 7) : "";
+        };
         scales[axis].ticks = ticks;
+        var grid = (scales[axis].grid = scales[axis].grid || {});
+        grid.lineWidth = function (c) { return c.tick && c.tick.label ? 1 : 0.5; };
         tooltip.callbacks = {
           title: function (items) { return items.length ? dayToDate(epoch, items[0].parsed.x) : ""; },
           label: function (item) {
