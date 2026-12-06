@@ -4,6 +4,18 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-06
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-06 为 8.67 万亿 token，比 7 天前（约 6.45 万亿）多 34%；GPT-6 Luna 为 7.42 万亿、7 天基本持平，Opus 5.5 的领先幅度扩大到约 17%（12-05 为约 12%）。同期全平台 246.6 万亿，7 天持平。
+          en: "On OpenRouter, Claude Opus 5.5 reached 8.67T tokens of rolling 7-day usage on Dec 6, 34% above about 6.45T seven days earlier; GPT-6 Luna was flat over the week at 7.42T, so Opus 5.5's lead widened to about 17% (about 12% on Dec 5). The platform-wide total was 246.6T, flat over seven days."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: Anthropic 另两款模型同样在涨：Claude Sonnet 5.5 滚动 7 天用量 3.10 万亿（7 天 +19%），Claude Fable 5.2 为 1.41 万亿（7 天 +79%）；Gemini 4 Carbon 降到 7440 亿（7 天 −45%），Fable 5.2 的用量已是它的约 1.9 倍。
+          en: "Anthropic's other two tracked models are also climbing: Claude Sonnet 5.5 at 3.10T tokens of rolling 7-day usage (+19% over seven days) and Claude Fable 5.2 at 1.41T (+79%), while Gemini 4 Carbon slid to 744B (-45%), leaving Fable 5.2 at about 1.9x its usage."
+        source_url: "#p-or_tracked"
   - date: 2026-12-05
     items:
       - tag: ARR
