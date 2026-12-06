@@ -63,13 +63,13 @@ panel.arr_chart.title:
   zh: ARR 轨迹：披露锚点（实心圆）· 拟合（实线）· 外推（虚线）· 置信带 · 实际年收入（空心菱形）· 第三方估算（空心三角，不入拟合）
   en: "ARR trajectory: disclosed anchors (solid dots) · fit (solid) · extrapolation (dashed) · confidence band · reported annual revenue (hollow diamonds) · third-party estimates (hollow triangles, not fitted)"
 panel.arr_chart.note:
-  zh: 对数轴。只用公司披露的 run-rate 口径锚点，第三方面板估算只画不入估计。实线为状态空间阻尼趋势模型的平滑估计（Kalman 滤波 + RTS 平滑，一手锚点比媒体引述权重高），增速随时间演化、由最近的锚点主导。虚线为外推区，从最后锚点处的状态出发，增速按回测选出的速度逐步回落；置信带由状态不确定性给出并按回测误差校准，随外推距离张开，仅供参考。
-  en: "Log scale. Only company-disclosed run-rate anchors are used; third-party panel estimates are plotted but never fitted. The solid line is a state-space damped-trend estimate (Kalman filter + RTS smoother; primary-source anchors weigh more than press reports), whose growth rate evolves over time and is driven by the latest anchors. The dashed segment extrapolates from the state at the last anchor with the growth rate decaying at a backtested pace; the band comes from state uncertainty, is calibrated on backtest errors and widens with horizon — indicative only."
+  zh: 缺省对数轴（标题栏可切换线性）。只用公司披露的 run-rate 口径锚点，第三方面板估算只画不入估计。实线为状态空间阻尼趋势模型的平滑估计（Kalman 滤波 + RTS 平滑，一手锚点比媒体引述权重高），增速随时间演化、由最近的锚点主导。虚线为外推区，从最后锚点处的状态出发，增速按回测选出的速度逐步回落；置信带由状态不确定性给出并按回测误差校准，随外推距离张开，仅供参考。
+  en: "Log scale by default (switch to linear in the header). Only company-disclosed run-rate anchors are used; third-party panel estimates are plotted but never fitted. The solid line is a state-space damped-trend estimate (Kalman filter + RTS smoother; primary-source anchors weigh more than press reports), whose growth rate evolves over time and is driven by the latest anchors. The dashed segment extrapolates from the state at the last anchor with the growth rate decaying at a backtested pace; the band comes from state uncertainty, is calibrated on backtest errors and widens with horizon — indicative only."
 
 # ---- ② Token 需求与采用度 ----
 panel.or_tracked.title:
-  zh: 重点模型 Token · 滚动 7 天 (B，对数轴) — OpenRouter
-  en: Tracked models · rolling-7d tokens (B, log scale) — OpenRouter
+  zh: 重点模型 Token · 滚动 7 天 (B) — OpenRouter
+  en: Tracked models · rolling-7d tokens (B) — OpenRouter
 panel.or_tracked.note:
   zh: 口径：OpenRouter 平台切片（不含各 lab 直连流量）；序列由每日快照累积，自 2026-07-12 起。
   en: "Scope: OpenRouter platform slice (excludes labs' direct API traffic); series accumulated from daily snapshots, since 2026-07-12."
@@ -112,8 +112,8 @@ panel.gpu.no_offers:
   zh: 暂无报价
   en: No offers
 panel.gpu_trend.title:
-  zh: 价格走势 ($/GPU-hr · 每日中位数 · 对数轴)
-  en: Price trend ($/GPU-hr · daily median · log scale)
+  zh: 价格走势 ($/GPU-hr · 每日中位数)
+  en: Price trend ($/GPU-hr · daily median)
 panel.gpu_trend.note:
   zh: 口径：Vast.ai 市场 on-demand 报价中位数（低价市场切片，≠OCPI/超算云牌价）；H100 / H200 / B200 / A100 / RTX 5090 自 2026-07-12 起每日累积，其余 11 个卡型自 2026-11-22 起；悬停图例可聚光单条线。
   en: "Scope: median on-demand asks on the Vast.ai marketplace (budget-market slice, ≠ OCPI / hyperscaler list prices); H100 / H200 / B200 / A100 / RTX 5090 accumulated daily since 2026-07-12, the other 11 models since 2026-11-22; hover a legend item to spotlight one line."
@@ -202,8 +202,8 @@ chart.arr.third_party:
   zh: 第三方估算（不入拟合）
   en: third-party estimate (not fitted)
 chart.arr.y:
-  zh: ARR（$B，对数轴）
-  en: ARR ($B, log scale)
+  zh: ARR（$B）
+  en: ARR ($B)
 chart.or_weekly.label:
   zh: 周 Token 总量 (T)
   en: Weekly total tokens (T)
@@ -227,6 +227,15 @@ chart.dc.h100:
   en: Cumulative compute (M H100-eq)
 
 # ---- 外壳：更多菜单 / 目录 / 返回栈 ----
+ui.scale.log:
+  zh: 对数
+  en: Log
+ui.scale.linear:
+  zh: 线性
+  en: Linear
+ui.scale_tip:
+  zh: 纵轴刻度：对数（跨数量级时看增速）/ 线性（看绝对差距）
+  en: "Y axis: log (compare growth across orders of magnitude) / linear (compare absolute gaps)"
 ui.more:
   zh: 更多 ▾
   en: More ▾

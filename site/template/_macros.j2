@@ -10,10 +10,17 @@
       {%- else %} data-i18n-tip="ui.data_asof" data-i18n-args='{{ {"date": date} | tojson }}'{% endif %}>{{ date }}</span>
 {%- endmacro %}
 
-{% macro panel(id, title_key, source, kind='', flush=False, note_key='') -%}
+{% macro panel(id, title_key, source, kind='', flush=False, note_key='', scale_toggle=False) -%}
 <section class="panel" id="p-{{ id }}"{% if kind %} data-toc="{{ kind }}"{% endif %}>
   <header class="panel-head">
     <h3 data-i18n="{{ title_key }}">{{ t(title_key) | e }}</h3>
+    {%- if scale_toggle %}
+    {# 对数 / 线性纵轴切换（app.js 按 data-chart 重绘该图，选择存 localStorage） #}
+    <div class="seg scale-seg" data-chart="{{ id }}" data-i18n-tip="ui.scale_tip">
+      <button type="button" data-v="log" aria-pressed="true" data-i18n="ui.scale.log">{{ t('ui.scale.log') | e }}</button>
+      <button type="button" data-v="linear" aria-pressed="false" data-i18n="ui.scale.linear">{{ t('ui.scale.linear') | e }}</button>
+    </div>
+    {%- endif %}
     {{ badge(source) }}
   </header>
   <div class="panel-body{{ ' flush' if flush else '' }}">{{ caller() }}</div>
@@ -21,8 +28,11 @@
 </section>
 {%- endmacro %}
 
+{# 纵轴为对数的图自动带「对数 / 线性」切换 #}
 {% macro chart_panel(id, title_key, source, note_key='', tall=False) -%}
-{% call panel(id, title_key, source, kind='fig', note_key=note_key) %}
+{%- set y_axis = ((charts.get(id) or {}).get('options') or {}).get('scales', {}).get('y', {}) -%}
+{% call panel(id, title_key, source, kind='fig', note_key=note_key,
+              scale_toggle=y_axis.get('type') == 'logarithmic') %}
     <div class="chart-box{{ ' tall' if tall else '' }}"><canvas id="chart-{{ id }}"></canvas></div>
 {% endcall %}
 {%- endmacro %}

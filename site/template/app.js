@@ -513,10 +513,49 @@
     return a >= 100 ? v.toFixed(0) : a >= 10 ? v.toFixed(1) : a >= 1 ? v.toFixed(2) : v.toFixed(3);
   }
 
+  // 对数 / 线性纵轴：每张图各自记住（localStorage "scale:<id>"），缺省按 spec（对数）
+  var scaleMode = {};
+  function readScale(id) {
+    if (!(id in scaleMode)) {
+      var v = null;
+      try { v = localStorage.getItem("scale:" + id); } catch (e) {}
+      scaleMode[id] = v === "linear" ? "linear" : "log";
+    }
+    return scaleMode[id];
+  }
+  function syncScaleSeg(seg) {
+    var cur = readScale(seg.getAttribute("data-chart"));
+    seg.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-v") === cur);
+    });
+  }
+  document.querySelectorAll(".scale-seg").forEach(function (seg) {
+    syncScaleSeg(seg);
+    seg.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      var id = seg.getAttribute("data-chart"), v = b.getAttribute("data-v");
+      if (readScale(id) === v) return;
+      scaleMode[id] = v;
+      store("scale:" + id, v);
+      syncScaleSeg(seg);
+      if (charts[id]) { charts[id].destroy(); delete charts[id]; }
+      var chart = renderPanel(id, resolveSpec(id));
+      if (chart) charts[id] = chart;
+    });
+  });
+
   function renderPanel(id, spec) {
     var canvas = $("chart-" + id);
     if (!canvas) return null;
     var opts = spec.options || {};
+    var ys = (opts.scales || {}).y;
+    if (ys && ys.type === "logarithmic" && readScale(id) === "linear") {
+      ys.type = "linear";
+      ys.beginAtZero = true;
+      ys.ticks = ys.ticks || {};
+      ys.ticks.callback = function (v) { return fmtNum(v).replace(/\.0+$/, ""); };
+    }
     opts.responsive = true;
     opts.maintainAspectRatio = false;
     var plugins = (opts.plugins = opts.plugins || {});

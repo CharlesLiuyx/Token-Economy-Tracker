@@ -20,6 +20,8 @@
   区块导航最后一项「模型发布 & Bench →」跳到同站的附属报告 `llm-release-bench/`（另一个页面，强调色 + 左分隔线区分），
   链接由 app.js 随语言改成 `llm-release-bench/?lang=zh|en`，对方页面按它定语言。
   反方向：报告顶栏左上角「← TET 主页」链回本页并带 `?lang=`；本页首帧脚本以 URL `?lang=` 为最高优先并写入 localStorage。
+  窄屏：≤1000px 藏区块导航与构建时间；≤520px 站名换短名「TET」（全名 + 四个按钮在 375px 放不下，
+  2026-12-06 修 3px 横向溢出）。顶栏**不能** `overflow: hidden`，否则会裁掉「更多」下拉。
 - **「更多」菜单**收纳低频控制：宽度三档（880 / 1160 缺省 / 100%）、字号三档、术语释义开关。
   偏好存 localStorage，`<head>` 内联脚本在首帧前写到
   `<html data-theme|width|fs|lang|terms>`，防闪。
@@ -42,7 +44,9 @@
 - 每个面板带新鲜度徽章；OpenRouter / Vercel 面板标题必须保留来源后缀。
 - **时序图（Chart.js）**：`renderPanel(id, spec)`，只用 line / scatter / 叠加 bar。类目 x 轴的图
   用 index 模式提示（同一天全部系列，按数值降序）+ 十字指示线；跨数量级的图用对数轴
-  （重点模型、GPU 走势、ARR）。图例 hover 聚光：其余系列淡出，同 `dataset.__group` 一起亮。
+  （重点模型、GPU 走势、ARR）。纵轴为对数的图，`chart_panel` 宏自动在标题栏放「对数 / 线性」切换
+  （`.scale-seg`），app.js 只重绘该图，选择按图存 localStorage `scale:<id>`；所以标题与轴名不写「对数轴」。
+  图例 hover 聚光：其余系列淡出，同 `dataset.__group` 一起亮。
   图内文字 ≥12px。spec 占位符：`"__surface"`、`"__i18n:<key>"`、`ticks.__epochDays`、
   `legend.labels.__filterUnderscore`。`ticks.__epochDays`（ARR 轨迹图）＝ x 轴为天数：刻度落在每月
   1 日（细网格线），按轴宽每 58px 一个标签槽，隔 3 / 6 / 12 / 24 个月标「YYYY-MM」（标签处网格加粗）；

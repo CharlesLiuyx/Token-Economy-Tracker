@@ -77,7 +77,10 @@ button { font: inherit; color: inherit; }
   background: var(--surface); border-bottom: 1px solid var(--border-strong);
   font-size: 12px; line-height: 1; white-space: nowrap;
 }
-.brand { font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: .02em; }
+.brand { flex: none; font-weight: 700; color: var(--text); text-decoration: none; letter-spacing: .02em;
+         min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.brand-short { display: none; }
+.topbar > :not(.brand):not(.topnav):not(.spacer) { flex: none; }
 .topnav { display: flex; gap: 2px; min-width: 0; overflow: hidden; }
 .topnav a { color: var(--text-2); text-decoration: none; padding: 5px 7px; }
 .topnav a:hover { color: var(--text); background: var(--surface-2); }
@@ -110,6 +113,8 @@ button { font: inherit; color: inherit; }
 }
 .seg button:first-child { border-left: 0; }
 .seg button[aria-pressed="true"] { background: var(--text); color: var(--surface); }
+.scale-seg { flex: none; background: var(--surface); }
+.scale-seg button { padding: 1px 7px; }
 
 /* ---- 左侧目录 ---- */
 #toc {
@@ -371,9 +376,16 @@ main > * { max-width: var(--page-w); margin-left: auto; margin-right: auto; }
   .grid2 { grid-template-columns: 1fr; }
   .topnav, .build-ts { display: none; }
   .topbar { gap: 0; }
+  .topbar .tb-btn { padding: 0 6px; }
   .panel-body.flush { overflow-x: auto; }
   .data-table thead th { position: static; }
   .chart-box, .chart-box.tall { height: 260px; }
+}
+/* ---- 手机：顶栏品牌换短名（全名 + 四个按钮在 375px 放不下） ---- */
+@media (max-width: 520px) {
+  .brand { flex: 0 1 auto; }
+  .brand-full { display: none; }
+  .brand-short { display: inline; }
 }
 @media print {
   #toc, .topbar, #tip { display: none; }
