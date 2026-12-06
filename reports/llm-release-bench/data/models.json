@@ -1,7 +1,7 @@
 {
  "_readme": "表 2-1（全部模型）、表 2-2、图 2-1 模型泳道、图 3-1~3-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-05",
+  "snapshot": "2026-12-06",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -1463,6 +1463,10 @@
      "src": "system_card",
      "cf": "中"
     }
+   },
+   "row_tip": {
+    "zh": "Google 的 Gemini 4 第一个型号。Gemini API 弃用表定 12 月 15 日停用，之后 API 请求自动转到 Gemini 4 Carbon，AI Studio 里不能再选；Google 提醒 Carbon 在难题上会多花思考 token（经 US Tech Automations、Implicator 转述，Google 原页未能直接打开）。〔中〕",
+    "en": "Google's first Gemini 4 model. The Gemini API deprecations table sets a Dec 15 shutdown, after which API requests route automatically to Gemini 4 Carbon and it can no longer be picked in AI Studio; Google warns that Carbon can spend more thinking tokens on hard tasks (via US Tech Automations and Implicator; Google's own page could not be opened directly). [medium]"
    }
   },
   {
@@ -5053,29 +5057,40 @@
     }
    },
    "row_tip": {
-    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。12 月 2 日开 API 时仍没有分数表，AA、Vals 也还没测，所以表里全是「—」。没填进表的：Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60，开放权重类第一（私有榜，口径和任何一列都不一致）。",
-    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Still no benchmark table when the API opened on Dec 2, and neither AA nor Vals has tested it, so every cell shows \"—\". Not in the table: Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4, first among open-weight vendors (a private suite that matches no column)."
+    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 还没测。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（和表里两列 TB 4.0 版本不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、HLE-Diamond 36.9%（不是 HLE 全集）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
+    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals has not tested it yet. Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different version from the two TB 4.0 columns), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant), HLE-Diamond at 36.9% (not the full HLE) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
    },
-   "scores": {},
-   "blank": {
+   "scores": {
     "aa": {
-     "d": {
-      "zh": "—",
-      "en": "—"
-     },
-     "tip": {
-      "zh": "Artificial Analysis 还没有 GLM-5.4 的结果（12 月 3 日查）。",
-      "en": "No Artificial Analysis result for GLM-5.4 yet (checked Dec 3)."
+     "d": "42",
+     "v": 42,
+     "src": "artificial_analysis",
+     "cf": "高",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2 模型页（12 月 4 日上榜，12 月 5 日读），max 档。跑完整个指数每题 $5.08（GLM-5.3 约 $5.01），比 GLM-5.3 的 32 高 10 分，比 Qwen4-Max 低 1 分；AA 全榜 99 个模型里排第 54。AA 按闭源（权重未放出）归类。〔高〕",
+      "en": "Artificial Analysis v5.0.2 model page (listed Dec 4, read Dec 5), max setting. $5.08 per task over the full index (GLM-5.3 about $5.01); 10 points above GLM-5.3's 32 and 1 below Qwen4-Max; #54 of 99 on the full AA leaderboard. AA classes it as proprietary because the weights are not out. [high]"
      }
     },
+    "fc2": {
+     "d": "28.2<sup>AA</sup>",
+     "v": 28.2,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），max 档，12 月 5 日读。Z.ai 自己没报。〔中〕",
+      "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), max setting, read Dec 5. Z.ai did not report it. [medium]"
+     }
+    }
+   },
+   "blank": {
     "vals": {
      "d": {
       "zh": "—",
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上（12 月 3 日版）。",
-      "en": "Not on the Vals Index v2.2 leaderboard (Dec 3 update)."
+      "zh": "不在 Vals Index v2.2 榜上（12 月 3 日版；Vals 12 月 2 日之后没有新上榜，12 月 6 日查）。",
+      "en": "Not on the Vals Index v2.2 leaderboard (Dec 3 update; Vals has listed no new model since Dec 2, checked Dec 6)."
      }
     },
     "tb4_vals": {
@@ -5084,8 +5099,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上（12 月 3 日查）。",
-      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard (checked Dec 3)."
+      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上（12 月 6 日查）。",
+      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard (checked Dec 6)."
      }
     }
    }
@@ -9256,6 +9271,18 @@
       "title": "Kimi API Platform: Model Inference Pricing",
       "url": "https://platform.kimi.ai/docs/pricing/chat",
       "date": "2026-11-12",
+      "accessed": false
+     },
+     {
+      "title": "Artificial Analysis model page: glm-5-4",
+      "url": "https://artificialanalysis.ai/models/glm-5-4",
+      "date": "2026-12-04",
+      "accessed": false
+     },
+     {
+      "title": "Artificial Analysis on X: GLM-5.4 scores 42 on the Artificial Analysis Intelligence Index",
+      "url": "https://x.com/ArtificialAnlys/status/2128925339179221033",
+      "date": "2026-12-04",
       "accessed": false
      },
      {
