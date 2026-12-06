@@ -6,6 +6,11 @@
 digest:
   - date: 2026-12-06
     items:
+      - tag: ARR
+        text:
+          zh: 估算方法改版：全历史一条参数曲线换成状态空间阻尼趋势模型，增速由最近的锚点主导、外推时逐步回落。Anthropic 今日估算由约 1023 亿降到约 926 亿（隐含月增速 21.8%→10.8%），OpenAI 由约 507 亿变为约 529 亿（7.6%→5.6%）；同一套多步长回测下，两家预测误差分别降低 13% 和 21%。
+          en: "Method change: the single full-history curve is replaced by a state-space damped-trend model, so growth is driven by the latest anchors and decays when extrapolated. Today's Anthropic estimate moves from about $102.3B to about $92.6B (implied monthly growth 21.8% to 10.8%), and OpenAI's from about $50.7B to about $52.9B (7.6% to 5.6%); on the same multi-horizon backtest, forecast error falls by 13% and 21% respectively."
+        source_url: "#p-arr_chart"
       - tag: Token
         text:
           zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-06 为 8.67 万亿 token，比 7 天前（约 6.45 万亿）多 34%；GPT-6 Luna 为 7.42 万亿、7 天基本持平，Opus 5.5 的领先幅度扩大到约 17%（12-05 为约 12%）。同期全平台 246.6 万亿，7 天持平。
