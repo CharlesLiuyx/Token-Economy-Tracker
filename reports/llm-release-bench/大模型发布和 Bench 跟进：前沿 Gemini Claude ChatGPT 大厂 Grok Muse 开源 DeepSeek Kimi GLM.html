@@ -244,6 +244,32 @@ main span.term{display:inline!important;padding:0!important;margin:0!important;b
 #tip{position:fixed;left:0;top:0;z-index:50;display:none;max-width:380px;padding:6px 9px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.6;pointer-events:auto;contain:content;box-shadow:0 3px 12px rgba(0,0,0,.25);text-align:left}
 #tip b{display:block;font-weight:650}
 #tip.wide{max-width:460px}
+#tip.cmp{max-width:none;width:380px;padding:7px 9px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.22)}
+#tip .cmp-note{color:var(--ink2);margin-bottom:5px}
+#tip .cmp-hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border-top:1px solid var(--line);padding-top:5px}
+#tip .cmp-hd b{display:inline;font-weight:650}
+#tip .cmp-hd span{color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+#tip .cmp-ch{display:flex;flex-wrap:wrap;gap:3px;margin:5px 0 6px}
+#tip .cmp-ch button{font:inherit;font-size:11.5px;line-height:18px;padding:0 6px;border:1px solid var(--line);background:transparent;color:var(--ink2);cursor:pointer}
+#tip .cmp-ch button:hover{background:var(--hover);color:var(--ink)}
+#tip .cmp-ch button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#tip .cmp-ch button i{font-style:normal;opacity:.7;margin-left:3px}
+#tip .cmp-ls{font-size:11.5px;line-height:15px}
+#tip .cr{display:grid;grid-template-columns:20px 128px 1fr 54px;align-items:center;gap:0 5px;height:15px;color:var(--ink2)}
+#tip .cr .cn{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#tip .cr .ck{text-align:right;color:var(--ink3);font-variant-numeric:tabular-nums}
+#tip .cr .cv{text-align:right;font-variant-numeric:tabular-nums}
+#tip .cr .cb2{height:9px;position:relative}
+#tip .cr .cb2 i{position:absolute;left:0;top:0;bottom:0;opacity:.55}
+#tip .cr.me{color:var(--ink);font-weight:650;background:var(--hover);outline:1px solid var(--ink3)}
+#tip .cr.me .cb2 i{opacity:1}
+#tip .cr.out{opacity:.75;font-style:italic}
+#tip.cmp.dt{width:560px}
+#tip .cb2.tl b{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--line)}
+#tip .cb2.tl u{position:absolute;top:1px;width:7px;height:7px;margin-left:-3px}
+#tip .cr.me .cb2.tl u{top:-1px;width:11px;height:11px;margin-left:-5px;outline:1px solid var(--ink)}
+#tip .cr.ax{color:var(--ink3);font-size:10.5px}
+#tip .cr.ax .cb2.tl em{position:absolute;top:-3px;font-style:normal;white-space:nowrap;padding-left:2px}
 #tip.peek{pointer-events:none;max-width:none;white-space:nowrap;background:var(--soft);color:var(--ink);border:1px solid var(--line);font-size:13px;line-height:1.5;padding:4px 10px 4px 26px;box-shadow:0 2px 8px rgba(0,0,0,.14)}
 
 /* sources */
@@ -782,7 +808,7 @@ var topH=24,heads=[],assets=[],lastScroll=0;
  mit:{n:"MIT 许可证",d:"最宽松的开源许可证之一：可以商用、修改、再发布，只要保留版权声明，没有别的条件。",ne:"MIT license",de:"One of the most permissive open-source licenses: commercial use, modification and redistribution are allowed as long as the copyright notice is kept, with no other conditions."}
 };
 var ALIAS={"AA 指数": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "token": "token", "推理强度": "effort", "xhigh 档": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "Bench": "bench", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "防护": "guard", "METR": "metr", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "开放权重": "ow", "MIT": "mit"};
-var ALIAS_EN={"AA Index": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "tokens": "token", "token": "token", "reasoning effort": "effort", "Reasoning effort": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "safeguards": "guard", "Safeguards": "guard", "METR": "metr", "benchmark": "bench", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "open weights": "ow", "open-weight": "ow", "Open-weight": "ow", "MIT": "mit", "MIT-licensed": "mit"};/*<!--data:s-terms:end-->*//*<!--data:s-ui:start-->*/var I18N={zh:{"back": "返回", "tg_aria": "展开或收起本节", "title": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM"},en:{"back": "Back", "tg_aria": "Expand or collapse this section", "title": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"}};/*<!--data:s-ui:end-->*//*<!--compute:terms:start-->*/
+var ALIAS_EN={"AA Index": "aa", "Artificial Analysis": "aa", "Vals Index": "vals", "FrontierCode 2.0": "fc", "FrontierCode": "fc", "Agents' Last Exam": "ale", "Terminal-Bench-Science": "tbs", "OSWorld 2.1": "osw", "OSWorld": "osw", "Chartography": "chart", "AutomationBench": "auto", "tokens": "token", "token": "token", "reasoning effort": "effort", "Reasoning effort": "effort", "xhigh": "effort", "API": "api", "Fairwind": "fairwind", "System Card": "card", "CVE Rediscovery": "cve", "AECI": "aeci", "safeguards": "guard", "Safeguards": "guard", "METR": "metr", "benchmark": "bench", "HLE": "hle", "DeepSWE": "deepswe", "ProgramBench": "progb", "SWE-Marathon": "swem", "GDPval-AA": "gdpval", "GDPval": "gdpval", "Elo": "elo", "CyberGym": "cygym", "MaaS": "maas", "open weights": "ow", "open-weight": "ow", "Open-weight": "ow", "MIT": "mit", "MIT-licensed": "mit"};/*<!--data:s-terms:end-->*//*<!--data:s-ui:start-->*/var I18N={zh:{"back": "返回", "tg_aria": "展开或收起本节", "cmp_all": "全部", "cmp_ow": "开放权重", "cmp_cw": "闭源", "cmp_vendor": "同厂商", "cmp_rank": "第 {r} / {n}", "cmp_hi": "从高到低", "cmp_lo": "从低到高", "cmp_out": "不在此组，仅作对照", "cmp_aria": "对比范围", "cmp_new": "从新到旧", "title": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM"},en:{"back": "Back", "tg_aria": "Expand or collapse this section", "cmp_all": "All", "cmp_ow": "Open weights", "cmp_cw": "Closed", "cmp_vendor": "Same vendor", "cmp_rank": "#{r} of {n}", "cmp_hi": "high to low", "cmp_lo": "low to high", "cmp_out": "not in this set, shown for reference", "cmp_aria": "Compare with", "cmp_new": "newest first", "title": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"}};/*<!--data:s-ui:end-->*//*<!--compute:terms:start-->*/
 Object.assign(TERMS,{
  h100e:{n:"H100 等效（H100e）",d:"把不同芯片的算力折算成「相当于多少颗 Nvidia H100」。算法是一颗卡的稠密算力 ÷ H100 的稠密 FP8 算力（1,979 TFLOPS）。好处是 Nvidia、TPU、Trainium、AMD 能加在一起比；它只看峰值算力，不看显存、带宽和实际用上了多少。",ne:"H100-equivalent (H100e)",de:"Expresses any chip's compute as \"how many Nvidia H100s it is worth\": the chip's dense compute ÷ the H100's dense FP8 compute (1,979 TFLOPS). It lets Nvidia, TPU, Trainium and AMD be added up and compared, but it reflects peak compute only, not memory, bandwidth or real utilization."},
  dense:{n:"稠密算力（dense）",d:"芯片不跳过任何计算时的峰值算力。厂商常报的「稀疏」算力假设一半的数是零、可以跳过，数值是稠密的 2 倍。本报告一律用稠密，不然各家没法比。",ne:"Dense compute",de:"Peak compute when the chip skips no work. The \"sparse\" figures vendors often quote assume half the values are zero and can be skipped, so they are 2× the dense number. This report always uses dense; otherwise vendors cannot be compared."},
@@ -975,12 +1001,118 @@ D.addEventListener('click',function(e){
   e.preventDefault();jump(id,!a.closest('#toc'));
 });
 
+/* ---- table 2-1 cell hover = whole-column comparison: the cell's note, then every model with a value in that column as a sorted bar list
+   (best first by the column's direction; prices cheap first), the hovered model highlighted. Chips switch the comparison set
+   (All / tag filter groups / open weights / closed / same vendor; saved as mdl-cmp); the hovered model always stays in the list.
+   Bar length = the cell's own --w (same scale as the table). The tooltip is interactive: see the aim corridor below. ---- */
+var CMP=(function(){
+  var tb=$('#t21 table');if(!tb)return {ok:function(){return false},show:function(){}};
+  var h2=$$('thead tr.h2>th',tb),gh=$$('thead th.gh',tb),grp=[],s=0;
+  gh.forEach(function(g,gi){var k=+g.getAttribute('colspan')||1;for(var i=0;i<k;i++)grp[s+i]=g;s+=k});
+  var rows=$$('tbody>tr',tb).filter(function(r){return !r.classList.contains('grp')&&r.querySelector('td.c0')}).map(function(r){
+    var c0=r.querySelector('td.c0'),cl=c0.cloneNode(true);$$('.tag',cl).forEach(function(x){x.remove()});
+    var vk=((r.className.match(/\bv-([\w-]+)/)||[])[1])||'';
+    return {tr:r,name:cl.textContent.trim(),vk:vk,tags:(r.getAttribute('data-tags')||'').split(' '),ow:!!c0.querySelector('.tag.ow-o'),td:Array.prototype.slice.call(r.children,1)};
+  });
+  var byTr=new Map();rows.forEach(function(m){byTr.set(m.tr,m)});
+  function num(c){
+    var t='';c.childNodes.forEach(function(n){if(n.nodeType===3||!/^(SUP|SMALL)$/.test(n.nodeName))t+=n.textContent});
+    var m=t.replace(/,/g,'').match(/-?\d*\.?\d+/);return m?parseFloat(m[0]):NaN;
+  }
+  var cols={},YR=(function(){var h=$('.hl[data-t0]');return h?+h.getAttribute('data-t0').slice(0,4):new Date().getUTCFullYear()})();
+  /* date column (Release): a timeline instead of bars. Axis = month starts from the earliest to the month after the latest date in the column */
+  function axis(C){
+    var a=new Date(C.mn*864e5),b=new Date(C.mx*864e5),t0=Date.UTC(a.getUTCFullYear(),a.getUTCMonth(),1)/864e5,t1=Date.UTC(b.getUTCFullYear(),b.getUTCMonth()+1,1)/864e5,ms=[];
+    for(var y=a.getUTCFullYear(),mo=a.getUTCMonth();;mo++){var d=Date.UTC(y,mo,1)/864e5;if(d>t1)break;ms.push({d:d,m:new Date(d*864e5).getUTCMonth()+1})}
+    return {t0:t0,t1:t1,ms:ms,p:function(v){return (v-t0)/(t1-t0)*100}};
+  }
+  function mlab(m){return LANG()==='en'?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1]:m+'月'}
+  function col(j){
+    if(cols[j]!==undefined)return cols[j];
+    var it=[],dates=0,price=0,best=null;
+    rows.forEach(function(m){var c=m.td[j];if(!c||c.classList.contains('na')||!c.classList.contains('cb'))return;
+      if(/^\s*\d{1,2}-\d{1,2}/.test(c.textContent))dates++;if(c.textContent.indexOf('$')>=0)price++;
+      var dm=c.textContent.match(/^\s*(\d{1,2})-(\d{1,2})/),v=dm?Date.UTC(YR,+dm[1]-1,+dm[2])/864e5:num(c);
+      if(isNaN(v))return;it.push({m:m,c:c,v:v,d:c.textContent.trim().replace(/\s+/g,' ')});
+      if(/\br1\b/.test(c.className))best=v});
+    if(it.length<2||(dates&&dates<it.length)){cols[j]=null;return null}
+    if(dates)return cols[j]={items:it,lo:false,date:true,mn:Math.min.apply(null,it.map(function(x){return x.v})),mx:Math.max.apply(null,it.map(function(x){return x.v}))};
+    var mn=Math.min.apply(null,it.map(function(x){return x.v})),mx=Math.max.apply(null,it.map(function(x){return x.v}));
+    var lo=best!=null?(best===mn&&mn!==mx):price>0;
+    return cols[j]={items:it,lo:lo};
+  }
+  function ok(c){var m=byTr.get(c.parentNode);return !!(m&&col(c.cellIndex-1))}
+  function L(th){if(!th)return '';var z=th.querySelector(LANG()==='en'?'.le':'.lz');return (z||th).textContent.trim()}
+  var FLT=$$('.flt [data-flt]').map(function(b){return b.getAttribute('data-flt')}).filter(function(k,i,a){return a.indexOf(k)===i});
+  function sets(m){
+    var u=I18N[LANG()],o=[{k:'all',l:u.cmp_all,f:function(){return true}}];
+    FLT.forEach(function(k){var b=$('.flt [data-flt="'+k+'"]');o.push({k:k,l:L(b),f:function(x){return x.tags.indexOf(k)>=0}})});
+    o.push({k:'ow',l:u.cmp_ow,f:function(x){return x.ow}});
+    o.push({k:'cw',l:u.cmp_cw,f:function(x){return !x.ow}});
+    o.push({k:'vendor',l:u.cmp_vendor,f:function(x){return x.vk===m.vk}});
+    return o;
+  }
+  var sel='all';try{sel=localStorage.getItem('mdl-cmp')||'all'}catch(e){}
+  var cur=null,anc=null;
+  function body(c){
+    var j=c.cellIndex-1,m=byTr.get(c.parentNode),C=col(j),u=I18N[LANG()],S=sets(m),st=S.filter(function(x){return x.k===sel})[0]||S[0];
+    var note=c.hasAttribute('data-tip')?attrL(c,'data-tip'):m.name+': '+c.textContent.trim();
+    var g=grp[j],hd=L(h2[j])+(g?' · '+L(g):'');
+    var list=C.items.filter(function(x){return st.f(x.m)||x.m===m});
+    list.sort(function(a,b){return C.lo?a.v-b.v:b.v-a.v});
+    var inSet=list.filter(function(x){return st.f(x.m)}),me=null;list.forEach(function(x){if(x.m===m)me=x});
+    var rk=1;inSet.forEach(function(x){if(C.lo?x.v<me.v:x.v>me.v)rk++});
+    var h='<div class="cmp-note">'+esc(note)+'</div><div class="cmp-hd"><b>'+esc(hd)+'</b><span>'+
+      esc(u.cmp_rank.replace('{r}',rk).replace('{n}',inSet.length+(st.f(m)?0:1)))+' · '+esc(C.date?u.cmp_new:C.lo?u.cmp_lo:u.cmp_hi)+'</span></div>';
+    h+='<div class="cmp-ch" role="group" aria-label="'+esc(u.cmp_aria)+'">';
+    S.forEach(function(x){var n=C.items.filter(function(y){return x.f(y.m)}).length;if(!n&&x.k!==st.k)return;
+      h+='<button type="button" data-cmp="'+x.k+'"'+(x.k===st.k?' class="on"':'')+'>'+esc(x.l)+'<i>'+n+'</i></button>'});
+    h+='</div><div class="cmp-ls" style="min-height:'+(C.items.length*15)+'px">';
+    var r=0,pv=null,A=C.date?axis(C):null,grid='';
+    if(A){A.ms.forEach(function(o,i){var p=A.p(o.d);grid+='<b style="left:'+p.toFixed(2)+'%"></b>'});
+      h+='<div class="cr ax"><span></span><span></span><span class="cb2 tl">';
+      A.ms.forEach(function(o,i){if(i<A.ms.length-1)h+='<em style="left:'+A.p(o.d).toFixed(2)+'%">'+esc(mlab(o.m))+'</em>'});
+      h+='</span><span></span></div>';}
+    list.forEach(function(x,i){
+      var isIn=st.f(x.m);if(isIn){if(pv===null||x.v!==pv)r=inSet.indexOf(x)+1;pv=x.v}
+      var w=parseFloat(x.c.style.getPropertyValue('--w'))||0;
+      if(A){h+='<div class="cr'+(x.m===m?' me':'')+(isIn?'':' out')+'"><span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
+        '<span class="sw k-'+x.m.vk+'"></span>'+esc(x.m.name)+'</span><span class="cb2 tl">'+grid+'<u class="k-'+x.m.vk+'" style="left:'+A.p(x.v).toFixed(2)+'%"></u></span><span class="cv">'+esc(x.d)+'</span></div>';return}
+      h+='<div class="cr'+(x.m===m?' me':'')+(isIn?'':' out')+'"><span class="ck">'+(isIn?r:'·')+'</span><span class="cn">'+
+        '<span class="sw k-'+x.m.vk+'"></span>'+esc(x.m.name)+'</span><span class="cb2"><i class="k-'+x.m.vk+'" style="width:'+Math.max(1,Math.min(100,w))+'%"></i></span><span class="cv">'+esc(x.d)+'</span></div>';
+    });
+    if(!st.f(m))h+='<div class="cmp-note" style="margin:4px 0 0">· '+esc(u.cmp_out)+'</div>';
+    return h+'</div>';
+  }
+  function place(){
+    var r=anc,tw=tip.offsetWidth,th=tip.offsetHeight,vw=R.clientWidth,vh=W.innerHeight,x=r.left,y;
+    if(x+tw>vw-8)x=vw-8-tw;if(x<8)x=8;
+    if(r.bottom+4+th<=vh-8)y=r.bottom+4;
+    else if(r.top-4-th>=8)y=r.top-4-th;
+    else{y=Math.max(8,Math.min(vh-8-th,r.top-20));x=r.right+6;if(x+tw>vw-8)x=r.left-6-tw}
+    if(x+tw>vw-8)x=vw-8-tw;if(x<8)x=8;
+    tip.style.transform='translate('+Math.round(x)+'px,'+Math.round(y)+'px)';
+  }
+  function show(c){
+    cur=c;var rs=c.getClientRects();anc=rs.length?rs[0]:c.getBoundingClientRect();
+    tip.className='cmp'+(col(c.cellIndex-1).date?' dt':'');tip.style.paddingLeft='';tip.style.whiteSpace='';tip.style.maxWidth='';
+    tip.innerHTML=body(c);tip.style.visibility='hidden';tip.style.display='block';
+    place();tip.style.visibility='visible';tipShown=true;ax=px;ay=py;
+  }
+  tip.addEventListener('click',function(e){
+    var b=e.target.closest('[data-cmp]');if(!b||!cur)return;
+    sel=b.getAttribute('data-cmp');try{localStorage.setItem('mdl-cmp',sel)}catch(x){}
+    tip.innerHTML=body(cur);
+  });
+  return {ok:ok,show:show};
+})();
 /* ---- singleton tooltip ---- */
 var tipShown=false,lastT=null,tmr=0,lastHide=0,px=0,py=0;
 function showTip(t){
   var peek=false,html=null,text=null;
   var en=LANG()==='en';
   if(t.classList.contains('term')){var e=TERMS[t.getAttribute('data-term')];if(!e)return;html='<b>'+esc(en&&e.ne?e.ne:e.n)+'</b>'+esc(en&&e.de?e.de:e.d)}
+  else if(CMP.ok(t)){CMP.show(t);return}
   else if(t.hasAttribute('data-tiph'))html=attrL(t,'data-tiph');
   else if(t.hasAttribute('data-tip'))text=attrL(t,'data-tip');
   else {peek=true;html=t.innerHTML}
@@ -1004,18 +1136,40 @@ function showTip(t){
 function hideTip(){if(tipShown){tip.style.display='none';tipShown=false;lastHide=performance.now()}}
 function tipTarget(el){
   if(!el||!el.closest)return null;
-  var t=el.closest('[data-tip],[data-tiph],.term,#toc a');
+  var t=el.closest('[data-tip],[data-tiph],.term,#toc a'),c=el.closest('#t21 tbody td.cb');
+  if(c&&CMP.ok(c)&&(!t||t===c||!c.contains(t)))return c;
   if(!t)return null;
   if(t.matches('#toc a')&&!(t.scrollWidth>t.clientWidth))return null;
   if(t.classList.contains('term')&&R.getAttribute('data-terms')==='off')return null;
   return t;
 }
-var hideT=0;
+var hideT=0,aimT=0,ax=0,ay=0,aimSkip=false;
+/* aim corridor: while an interactive tooltip (.cmp) is open, a pointer heading from its cell toward the tooltip may cross other cells;
+   inside the triangle (last point on the cell -> the tooltip's near edge) switching waits AIM ms, so the tooltip can be reached */
+var AIM=400,aimEl=null;
+function aiming(x,y){
+  if(aimSkip){aimSkip=false;return false}
+  if(!tipShown||!tip.classList.contains('cmp'))return false;
+  var b=tip.getBoundingClientRect(),cy=ay<b.top?b.top:ay>b.bottom?b.bottom:null,cx=ax<b.left?b.left:ax>b.right?b.right:null,p,q;
+  if(cy!=null){p=[b.left-8,cy];q=[b.right+8,cy]}else if(cx!=null){p=[cx,b.top-8];q=[cx,b.bottom+8]}else return false;
+  function sd(a,b2,c){return (a[0]-c[0])*(b2[1]-c[1])-(b2[0]-c[0])*(a[1]-c[1])}
+  var P=[x,y],A=[ax,ay],d1=sd(P,A,p),d2=sd(P,p,q),d3=sd(P,q,A);
+  return !((d1<0||d2<0||d3<0)&&(d1>0||d2>0||d3>0));
+}
+function aimArm(){clearTimeout(aimT);aimT=setTimeout(function(){aimT=0;var o=D.elementFromPoint(px,py);if(o&&!(o.closest&&o.closest('#tip'))){aimSkip=true;o.dispatchEvent(new PointerEvent('pointerover',{bubbles:true,clientX:px,clientY:py}))}},AIM)}
+D.addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;
+  if(aimT){if(aiming(px,py))aimArm();return}   /* still heading for the tooltip: keep waiting */
+  if(lastT&&tipShown&&lastT.contains(e.target)){ax=px;ay=py}},{passive:true});
 D.addEventListener('pointerover',function(e){
   px=e.clientX;py=e.clientY;
-  if(e.target.closest&&e.target.closest('#tip')){clearTimeout(hideT);hideT=0;return}   /* pointer moved into the tooltip: keep it */
+  if(e.target.closest&&e.target.closest('#tip')){clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;return}   /* pointer moved into the tooltip: keep it */
   var t=tipTarget(e.target);
-  if(t&&t===lastT){clearTimeout(hideT);hideT=0;return}
+  if(t&&t===lastT){clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;return}
+  if(aiming(px,py)){
+    clearTimeout(hideT);hideT=0;aimArm();
+    return;
+  }
+  clearTimeout(aimT);aimT=0;
   if(!t){
     lastT=null;clearTimeout(tmr);
     if(tipShown&&!hideT)hideT=setTimeout(function(){hideT=0;hideTip()},160);
@@ -1026,7 +1180,7 @@ D.addEventListener('pointerover',function(e){
   if(!scrolling&&(tipShown||now-lastHide<250))showTip(t);
   else{hideTip();tmr=setTimeout(function(){if(lastT===t)showTip(t)},scrolling?90:80)}
 });
-D.addEventListener('scroll',function(){lastScroll=performance.now();clearTimeout(hideT);hideT=0;hideTip()},{capture:true,passive:true});
+D.addEventListener('scroll',function(){lastScroll=performance.now();clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;hideTip()},{capture:true,passive:true});
 D.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('#tip'))return;clearTimeout(tmr);clearTimeout(hideT);hideT=0;hideTip()});
 D.documentElement.addEventListener('pointerleave',function(){clearTimeout(tmr);clearTimeout(hideT);hideT=0;lastT=null;hideTip()});
 
