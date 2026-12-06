@@ -1,13 +1,27 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-05",
- "fetched_at": "2026-12-05T03:40:38+00:00",
+ "snapshot_date": "2026-12-06",
+ "fetched_at": "2026-12-06T03:18:35+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWw2Mk1QQmVXd29KNmVtVkcyR1c5cEV5VDFLR19TRHUtUm5rck5kR3Bwa2tkbnV5Z0JRU1UyUmM1eWRpVl9yS19JSE84Y2Q4QjlrYnhQcGszR1YwX2dzbFl1MHdVZGg3LTlvUVFYU2U4VENkRjJFempnZk5tamNKVnNxLV9hT2k4MmdSaVJTZk9aLUctVklIcGpBSXpjR09CN0JUeUI0NE1uQm1OY2pJYVFfbmdtaDdHbGZvVTQzckFNQVZkajNReW53?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-05T15:03:07+00:00"
+   },
+   {
+    "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVmQ4c2tDVFJWWEM4OFdWS05jbFNfTzlRQ1dyQ0JTeEN6SEZ6MTZVV2xIOGljdU5taXZQbEdMcGFCa2VONXBWbGZ1YnNPU2hTdXYzZGVTZzVaWXRnTXJnWmhiNDRodXNsWkhVWkRNOUhlTEY2bzN6ZXJZbXdIdTBrWXFOTlR3QXVyY1ZMdy1WV28zMWdwcXZpVEJrcHhBbHpNeF9kSGRhMDEwYWVOalhVLVk2TUYzOUZQaVRicWJSMHdQR1lzZTRheE9ET2NMSU1nVHI3WEZVaTZlSnYwcmI5QTFObFJzQ2ZUeXBJNlduSEUxU2FBbzd0MmlUdTMzRkNrcWRxUGhUOTlMbEoyZG5wSjdraW5yTWZwRlRqdS1hS1RELTVHVGNyX3VjZnJfajRyRGplaF9zT0lCM1hIZWc?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-05T12:00:00+00:00"
+   },
    {
     "title": "Prime Data Centers Breaks Ground on 20 MW Hofheim Facility - Data Center Frontier",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelV0eVR1R1BrZUtHYVhWM1dPTW1xVVM1cHRUVzhoTl9KNGZEc003OUFXVV95Qzg0Mk1lbDR4bFRiRDVacHVMWmstbllSUzd4WXdTTTRNd1B3LTNfX0dIQXZhUUFJRmp4QXVNb3VreWFMT1c2NnB0WjBWcHAzTElNLVBJMEhPT0p0ZFFLTG5rd2VQMWNGcmRHV1J0QWtXSFg3UkUyRjFiTk5kNDZOcndzT3pESVRqNjBTV3Y5M2FKODVLZXZVUVUzeFBGVQ?oc=5",
@@ -42,6 +56,13 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-12-04T11:47:35+00:00"
+   },
+   {
+    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLXp3aG1QZjBrZnoxcFhQUFdGZzBoX2RlTWNxWnBrejBnTWdHMDUySkpGNzVPTjFGZ1J4V29wUzhTeFg4V0dSOXU5Z0Q1bWRoWTdreE5QRW9YR1lzMGlYeDVuTTlEbWZReVZ2dTM5dDQ3clJ0TDM3R2FWdXNKVGhaTw?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-12-04T10:02:06+00:00"
    },
    {
     "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback - Data Center Dynamics",
@@ -1206,6 +1227,13 @@
     "published": "2026-11-17T09:33:48+00:00"
    },
    {
+    "title": "Tech showcase: How to balance AI data center power volatility - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMlowUURnV2hqOHBYX2VHbXdGMk9ENGVfOG9Fb3VqdEs2NFR3bWVQeW9wamRhYnpJMTNWazJ4ZUMzSDhIZUtqRE0waWlnUlpfd0s1cHJlNS1MVUxaTTRUcjU0dHZlSDFHVnNRMG9FX3Zmd0pSM2lPY1FZcWxIREM3VDhRQ29NRFFxSGNzdUU3QUUxQS1BTmVfSU03Nk5zSEFmSlJUSnN1RWt0dlItQ2tMVWswZy1RbUxHUWRocnVRSXExZVQ5cktSX0gwcVZYLWNyX2YtMF9CTDZfU1lL?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-11-17T08:00:00+00:00"
+   },
+   {
     "title": "U.S. agencies say they initiated investigation into Nvidia partner Megaspeed in 2024 - CNBC",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmh4RlhBOTRJcDZWeDU3Tnh5cDdEUUZRYmNjTXNSdDc1M0dXUU1UOEI0ZDlpSlZ1MWptTy1IZ3REamdmeGFGazNRSFNTSU1Hc2ppbWVrU0wzNEczbVBQYlhzQkp4XzRGWnRSTGY0LWlHaVUzMExjYVRlX0NLUGhmN0FZMTRaejTSAYwBQVVfeXFMTVVZZF8ySGlfNDkwSS1TV3J1Ylo0aHk2b3A2c2RfRDZOdFJGQ2JNdWhndGphYWl0dGVvaUFyN1daVzVzUmlpVV85XzZGOVZVenZOQjZBUzY4VHpHX1I0ZkdXcE4zVVdxaGU1Wnlsc2NFSGp4RlVWV3lNakdudGlfSXBudFBLSnZHYllkNEw?oc=5",
     "source_name": "CNBC",
@@ -2079,34 +2107,6 @@
     "source_name": "The Washington Post",
     "source_url": "https://www.washingtonpost.com",
     "published": "2026-11-06T18:00:00+00:00"
-   },
-   {
-    "title": "SpaceXAI plans data center in Arizona, Musk's firm claims it will have 6GW capacity - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVEV1dXJCSEowbmtTbGdCUGxRWGtJSWRzeGVHNXVOUm4ycFlOWG9pUlhRbzV4SHFIRFJpQnJZZkQ5MG5reTBWTVJ0ZG9WcFhmQVU1RS1xdmRrTUxMdUVVcHBRdFFXUUFZQ24xQmpzY3hKa2FZOXF1YmJOUVM2VlFjMFNQWWhQTEdJOG9MeGQwc1RpVUNUN2dOMlJBcmV5UQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-06T17:36:05+00:00"
-   },
-   {
-    "title": "Protesters enter Microsoft data centre site in Amsterdam - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEdZZ1dJZWJXSEpqSFpmRDhHRDlYRURxZnROd1BFc0lFa3dJX3BTOHg4ejVuUnFMZnhOYVNHUTZDSmVCTlVBaTRiQ3Q2aHNKNmZYTkJ4RUdPT0F6MFZrRWNrcU1VWTFUVXNDZ2xpYjRuNmlRZ21zVEZiVzZ4NlJLU0hJWDAtWm53YzVPeGNPSFRjeWEydF9hNVoxZURCcHFDSFE?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-06T17:28:46+00:00"
-   },
-   {
-    "title": "Activists breach Microsoft data centre construction site as protests spread in Europe - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBqNDNLWm53eHI0c0JoT0pQRWhQTFZ0LU12MEFzNmV2YVNqaEdkbWNPOGl0MG93VFlfUUluLXVoV1JFMnk4OFA0dVdoNm9hU044UjNyTnBfMDdHZmlCbC1QeGZqNFk1VF9ZQ2dLRW9keVNLWl9QX0NrZE55cFU4MXJZaDRZLWJjMFI4QVoxekwybVlydDcwc01UaFJuY1RQLXNienI3eFlPSXpVZHBJX09sMnZRRktxQ2hWNFk2UmtDaGRQbndF?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-06T17:28:19+00:00"
-   },
-   {
-    "title": "More than 100 protesters break into Microsoft data center construction site in Amsterdam - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRU1qaFJyX1Z6aGhfb1gwZmN4ekRaYzZ6T0tBa3N1ZVVOVmxfSWxOVGhWNWJPc3pRTjU1QWwwZUUyMWktZGVGYjJUTjF5OUhqSHNrcXVBT3JJYXVIN1o3Z1pjRm41U25HQWhEbnFLVGVrVENlOEpYSWlwLWtvTk1oMWNhaE0xa2w5T3oxd1Jrbm1oZW9ZWndSOVlaR1Jfc3BCRm9vUDFvWGJCNTNEUVlwcVY0SlZ4MFNfZUZwdUxfZ0FyUHpDeEoyNzdjQkM?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-06T15:20:52+00:00"
    }
   ],
   "queries": [

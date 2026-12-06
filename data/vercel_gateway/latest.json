@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-05",
- "fetched_at": "2026-12-05T03:40:39+00:00",
+ "snapshot_date": "2026-12-06",
+ "fetched_at": "2026-12-06T03:18:36+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -17,7 +17,12 @@
    {
     "day": "2025-10-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9235
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -35,7 +40,12 @@
    {
     "day": "2025-10-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.13
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -53,7 +63,12 @@
    {
     "day": "2025-10-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6958
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -71,7 +86,12 @@
    {
     "day": "2025-10-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -89,7 +109,12 @@
    {
     "day": "2025-10-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7072
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -107,7 +132,12 @@
    {
     "day": "2025-10-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      10.0787
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -125,7 +155,12 @@
    {
     "day": "2025-10-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3189
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -143,7 +178,12 @@
    {
     "day": "2025-10-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -161,7 +201,12 @@
    {
     "day": "2025-10-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6843
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -179,7 +224,12 @@
    {
     "day": "2025-10-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.4922
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -197,7 +247,12 @@
    {
     "day": "2025-10-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.5554
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -215,7 +270,12 @@
    {
     "day": "2025-10-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.1183
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -233,7 +293,12 @@
    {
     "day": "2025-10-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3484
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -251,7 +316,12 @@
    {
     "day": "2025-10-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9811
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -269,7 +339,12 @@
    {
     "day": "2025-10-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4819
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -287,7 +362,12 @@
    {
     "day": "2025-10-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8041
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -305,7 +385,12 @@
    {
     "day": "2025-10-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2187
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -323,7 +408,12 @@
    {
     "day": "2025-10-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3882
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -341,7 +431,12 @@
    {
     "day": "2025-10-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6322
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -359,7 +454,12 @@
    {
     "day": "2025-10-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4051
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -377,7 +477,12 @@
    {
     "day": "2025-10-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8227
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -395,7 +500,12 @@
    {
     "day": "2025-10-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1423
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -413,7 +523,12 @@
    {
     "day": "2025-10-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7079
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -431,7 +546,12 @@
    {
     "day": "2025-10-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2054
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -449,7 +569,12 @@
    {
     "day": "2025-10-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7837
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -467,7 +592,12 @@
    {
     "day": "2025-10-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2452
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -485,7 +615,12 @@
    {
     "day": "2025-10-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5711
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -503,7 +638,12 @@
    {
     "day": "2025-10-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7458
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -521,7 +661,12 @@
    {
     "day": "2025-10-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6349
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -539,7 +684,12 @@
    {
     "day": "2025-10-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -557,7 +707,12 @@
    {
     "day": "2025-10-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8502
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -575,7 +730,12 @@
    {
     "day": "2025-11-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4938
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -593,7 +753,12 @@
    {
     "day": "2025-11-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6498
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -611,7 +776,12 @@
    {
     "day": "2025-11-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7018
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -629,7 +799,12 @@
    {
     "day": "2025-11-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6427
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -647,7 +822,12 @@
    {
     "day": "2025-11-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5084
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -665,7 +845,12 @@
    {
     "day": "2025-11-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7733
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -683,7 +868,12 @@
    {
     "day": "2025-11-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2229
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -701,7 +891,12 @@
    {
     "day": "2025-11-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -719,7 +914,12 @@
    {
     "day": "2025-11-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -737,7 +937,12 @@
    {
     "day": "2025-11-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.445
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -755,7 +960,12 @@
    {
     "day": "2025-11-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.534
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -773,7 +983,12 @@
    {
     "day": "2025-11-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8929
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -791,7 +1006,12 @@
    {
     "day": "2025-11-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.0631
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -809,7 +1029,12 @@
    {
     "day": "2025-11-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.5338
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -827,7 +1052,12 @@
    {
     "day": "2025-11-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3622
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -845,7 +1075,12 @@
    {
     "day": "2025-11-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.7548
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -863,7 +1098,12 @@
    {
     "day": "2025-11-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0419
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -881,7 +1121,12 @@
    {
     "day": "2025-11-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3896
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -899,7 +1144,12 @@
    {
     "day": "2025-11-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9963
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -917,7 +1167,12 @@
    {
     "day": "2025-11-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4275
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -935,7 +1190,12 @@
    {
     "day": "2025-11-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9701
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -953,7 +1213,12 @@
    {
     "day": "2025-11-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.37
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -971,7 +1236,12 @@
    {
     "day": "2025-11-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7398
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -989,7 +1259,12 @@
    {
     "day": "2025-11-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6555
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1007,7 +1282,12 @@
    {
     "day": "2025-11-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.7193
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1025,7 +1305,12 @@
    {
     "day": "2025-11-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3874
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1043,7 +1328,12 @@
    {
     "day": "2025-11-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2777
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1061,7 +1351,12 @@
    {
     "day": "2025-11-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3772
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1079,7 +1374,12 @@
    {
     "day": "2025-11-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5401
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1097,7 +1397,12 @@
    {
     "day": "2025-11-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5875
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1115,7 +1420,12 @@
    {
     "day": "2025-12-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3007
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1133,7 +1443,12 @@
    {
     "day": "2025-12-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8177
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1151,7 +1466,12 @@
    {
     "day": "2025-12-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5276
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1169,7 +1489,12 @@
    {
     "day": "2025-12-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.288
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1187,7 +1512,12 @@
    {
     "day": "2025-12-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.7912
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1205,7 +1535,12 @@
    {
     "day": "2025-12-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.013
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1223,7 +1558,12 @@
    {
     "day": "2025-12-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5545
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1241,7 +1581,12 @@
    {
     "day": "2025-12-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9988
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1259,7 +1604,12 @@
    {
     "day": "2025-12-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4524
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1277,7 +1627,12 @@
    {
     "day": "2025-12-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.909
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1295,7 +1650,12 @@
    {
     "day": "2025-12-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2111
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1313,7 +1673,12 @@
    {
     "day": "2025-12-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9547
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1331,7 +1696,12 @@
    {
     "day": "2025-12-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.0047
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1349,7 +1719,12 @@
    {
     "day": "2025-12-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.85
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1367,7 +1742,12 @@
    {
     "day": "2025-12-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4292
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1385,7 +1765,12 @@
    {
     "day": "2025-12-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0914
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1403,7 +1788,12 @@
    {
     "day": "2025-12-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5657
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1421,7 +1811,12 @@
    {
     "day": "2025-12-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6953
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1439,7 +1834,12 @@
    {
     "day": "2025-12-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.214
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1457,7 +1857,12 @@
    {
     "day": "2025-12-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1438
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1475,7 +1880,12 @@
    {
     "day": "2025-12-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1921
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1493,7 +1903,12 @@
    {
     "day": "2025-12-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1131
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1511,7 +1926,12 @@
    {
     "day": "2025-12-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.6096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1529,7 +1949,12 @@
    {
     "day": "2025-12-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1144
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1547,7 +1972,12 @@
    {
     "day": "2025-12-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.3463
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1565,7 +1995,12 @@
    {
     "day": "2025-12-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8607
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1583,7 +2018,12 @@
    {
     "day": "2025-12-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8148
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1601,7 +2041,12 @@
    {
     "day": "2025-12-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.5415
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1619,7 +2064,12 @@
    {
     "day": "2025-12-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4609
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1637,7 +2087,12 @@
    {
     "day": "2025-12-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7806
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1655,7 +2110,12 @@
    {
     "day": "2025-12-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1673,7 +2133,12 @@
    {
     "day": "2026-01-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6607
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1691,7 +2156,12 @@
    {
     "day": "2026-01-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4784
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1709,7 +2179,12 @@
    {
     "day": "2026-01-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.6538
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1727,7 +2202,12 @@
    {
     "day": "2026-01-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.3331
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1745,7 +2225,12 @@
    {
     "day": "2026-01-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.9791
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1763,7 +2248,12 @@
    {
     "day": "2026-01-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8273
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1781,7 +2271,12 @@
    {
     "day": "2026-01-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3376
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1799,7 +2294,12 @@
    {
     "day": "2026-01-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5415
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1817,7 +2317,12 @@
    {
     "day": "2026-01-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.0798
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1835,7 +2340,12 @@
    {
     "day": "2026-01-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1853,7 +2363,12 @@
    {
     "day": "2026-01-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8932
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1871,7 +2386,12 @@
    {
     "day": "2026-01-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2276
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1889,7 +2409,12 @@
    {
     "day": "2026-01-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2361
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1907,7 +2432,12 @@
    {
     "day": "2026-01-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2124
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1925,7 +2455,12 @@
    {
     "day": "2026-01-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9253
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1943,7 +2478,12 @@
    {
     "day": "2026-01-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6796
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1961,7 +2501,12 @@
    {
     "day": "2026-01-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1979,7 +2524,12 @@
    {
     "day": "2026-01-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5758
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1997,7 +2547,12 @@
    {
     "day": "2026-01-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3506
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2015,7 +2570,12 @@
    {
     "day": "2026-01-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7304
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2033,7 +2593,12 @@
    {
     "day": "2026-01-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2506
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2051,7 +2616,12 @@
    {
     "day": "2026-01-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7095
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2069,7 +2639,12 @@
    {
     "day": "2026-01-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7018
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2087,7 +2662,12 @@
    {
     "day": "2026-01-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6636
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2105,7 +2685,12 @@
    {
     "day": "2026-01-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8998
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2123,7 +2708,12 @@
    {
     "day": "2026-01-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1352
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2141,7 +2731,12 @@
    {
     "day": "2026-01-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6514
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2159,7 +2754,12 @@
    {
     "day": "2026-01-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1604
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2177,7 +2777,12 @@
    {
     "day": "2026-01-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.892
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2195,7 +2800,12 @@
    {
     "day": "2026-01-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5406
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2213,7 +2823,12 @@
    {
     "day": "2026-01-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4532
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2231,7 +2846,12 @@
    {
     "day": "2026-02-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8334
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2249,7 +2869,12 @@
    {
     "day": "2026-02-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2285
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2267,7 +2892,12 @@
    {
     "day": "2026-02-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2285,7 +2915,12 @@
    {
     "day": "2026-02-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5619
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2303,7 +2938,12 @@
    {
     "day": "2026-02-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2321,7 +2961,12 @@
    {
     "day": "2026-02-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0954
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2339,7 +2984,12 @@
    {
     "day": "2026-02-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2368
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2357,7 +3007,12 @@
    {
     "day": "2026-02-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1751
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2375,7 +3030,12 @@
    {
     "day": "2026-02-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5069
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2393,7 +3053,12 @@
    {
     "day": "2026-02-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4594
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2411,7 +3076,12 @@
    {
     "day": "2026-02-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.863
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2429,7 +3099,12 @@
    {
     "day": "2026-02-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4228
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2447,7 +3122,12 @@
    {
     "day": "2026-02-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2444
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2465,7 +3145,12 @@
    {
     "day": "2026-02-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6715
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2483,7 +3168,12 @@
    {
     "day": "2026-02-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2772
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2501,7 +3191,12 @@
    {
     "day": "2026-02-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.3501
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2519,7 +3214,12 @@
    {
     "day": "2026-02-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.3454
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2537,7 +3237,12 @@
    {
     "day": "2026-02-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.2852
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2555,7 +3260,12 @@
    {
     "day": "2026-02-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7542
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2573,7 +3283,12 @@
    {
     "day": "2026-02-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7532
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2591,7 +3306,12 @@
    {
     "day": "2026-02-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7283
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2609,7 +3329,12 @@
    {
     "day": "2026-02-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.4519
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2627,7 +3352,12 @@
    {
     "day": "2026-02-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.5878
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2645,7 +3375,12 @@
    {
     "day": "2026-02-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1884
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2663,7 +3398,12 @@
    {
     "day": "2026-02-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8519
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2681,7 +3421,12 @@
    {
     "day": "2026-02-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7992
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2699,7 +3444,12 @@
    {
     "day": "2026-02-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7967
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2717,7 +3467,12 @@
    {
     "day": "2026-02-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9661
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2735,7 +3490,12 @@
    {
     "day": "2026-03-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6956
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2753,7 +3513,12 @@
    {
     "day": "2026-03-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6487
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2771,7 +3536,12 @@
    {
     "day": "2026-03-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2427
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2789,7 +3559,12 @@
    {
     "day": "2026-03-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6899
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2807,7 +3582,12 @@
    {
     "day": "2026-03-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.823
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2825,7 +3605,12 @@
    {
     "day": "2026-03-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9992
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2843,7 +3628,12 @@
    {
     "day": "2026-03-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2861,7 +3651,12 @@
    {
     "day": "2026-03-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9672
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2879,7 +3674,12 @@
    {
     "day": "2026-03-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9736
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2897,7 +3697,12 @@
    {
     "day": "2026-03-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2915,7 +3720,12 @@
    {
     "day": "2026-03-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.281
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2933,7 +3743,12 @@
    {
     "day": "2026-03-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6718
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2951,7 +3766,12 @@
    {
     "day": "2026-03-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.377
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2969,7 +3789,12 @@
    {
     "day": "2026-03-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.599
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2987,7 +3812,12 @@
    {
     "day": "2026-03-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6464
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3005,7 +3835,12 @@
    {
     "day": "2026-03-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3023,7 +3858,12 @@
    {
     "day": "2026-03-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7078
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3041,7 +3881,12 @@
    {
     "day": "2026-03-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2238
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3059,7 +3904,12 @@
    {
     "day": "2026-03-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3077,7 +3927,12 @@
    {
     "day": "2026-03-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0359
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3095,7 +3950,12 @@
    {
     "day": "2026-03-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3113,7 +3973,12 @@
    {
     "day": "2026-03-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4822
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3131,7 +3996,12 @@
    {
     "day": "2026-03-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3149,7 +4019,12 @@
    {
     "day": "2026-03-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8799
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3167,7 +4042,12 @@
    {
     "day": "2026-03-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9268
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3185,7 +4065,12 @@
    {
     "day": "2026-03-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.323
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3203,7 +4088,12 @@
    {
     "day": "2026-03-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0898
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3221,7 +4111,12 @@
    {
     "day": "2026-03-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5949
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3239,7 +4134,12 @@
    {
     "day": "2026-03-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3257,7 +4157,12 @@
    {
     "day": "2026-03-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8139
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3275,7 +4180,12 @@
    {
     "day": "2026-03-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3713
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3293,7 +4203,12 @@
    {
     "day": "2026-04-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4207
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3311,7 +4226,12 @@
    {
     "day": "2026-04-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3955
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3329,7 +4249,12 @@
    {
     "day": "2026-04-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8478
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3347,7 +4272,12 @@
    {
     "day": "2026-04-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0359
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3365,7 +4295,12 @@
    {
     "day": "2026-04-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.174
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3383,7 +4318,12 @@
    {
     "day": "2026-04-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6143
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3401,7 +4341,12 @@
    {
     "day": "2026-04-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3091
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3419,7 +4364,12 @@
    {
     "day": "2026-04-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4716
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3437,7 +4387,12 @@
    {
     "day": "2026-04-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5046
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3455,7 +4410,12 @@
    {
     "day": "2026-04-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6467
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3473,7 +4433,12 @@
    {
     "day": "2026-04-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2487
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3491,7 +4456,12 @@
    {
     "day": "2026-04-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6289
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3509,7 +4479,12 @@
    {
     "day": "2026-04-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1621
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3527,7 +4502,12 @@
    {
     "day": "2026-04-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1758
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3545,7 +4525,12 @@
    {
     "day": "2026-04-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7881
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3563,7 +4548,12 @@
    {
     "day": "2026-04-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9201
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3581,7 +4571,12 @@
    {
     "day": "2026-04-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5261
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3599,7 +4594,12 @@
    {
     "day": "2026-04-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2483
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3617,7 +4617,12 @@
    {
     "day": "2026-04-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6787
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3635,7 +4640,12 @@
    {
     "day": "2026-04-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8451
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3653,7 +4663,12 @@
    {
     "day": "2026-04-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5642
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3671,7 +4686,12 @@
    {
     "day": "2026-04-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7401
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3689,7 +4709,12 @@
    {
     "day": "2026-04-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5125
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3707,7 +4732,12 @@
    {
     "day": "2026-04-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7856
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3725,7 +4755,12 @@
    {
     "day": "2026-04-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3211
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3743,7 +4778,12 @@
    {
     "day": "2026-04-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3761,7 +4801,12 @@
    {
     "day": "2026-04-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.571
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3779,7 +4824,12 @@
    {
     "day": "2026-04-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5721
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3797,7 +4847,12 @@
    {
     "day": "2026-04-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7267
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3815,7 +4870,12 @@
    {
     "day": "2026-04-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1148
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3833,7 +4893,12 @@
    {
     "day": "2026-05-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4195
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3851,7 +4916,12 @@
    {
     "day": "2026-05-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3869,7 +4939,12 @@
    {
     "day": "2026-05-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.649
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3887,7 +4962,12 @@
    {
     "day": "2026-05-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2969
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3905,7 +4985,12 @@
    {
     "day": "2026-05-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3319
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3923,7 +5008,12 @@
    {
     "day": "2026-05-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7974
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3941,7 +5031,12 @@
    {
     "day": "2026-05-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8378
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3959,7 +5054,12 @@
    {
     "day": "2026-05-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2678
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3977,7 +5077,12 @@
    {
     "day": "2026-05-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6697
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3995,7 +5100,12 @@
    {
     "day": "2026-05-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2961
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4013,7 +5123,12 @@
    {
     "day": "2026-05-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9846
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4031,7 +5146,12 @@
    {
     "day": "2026-05-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9357
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4049,7 +5169,12 @@
    {
     "day": "2026-05-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.2403
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4067,7 +5192,12 @@
    {
     "day": "2026-05-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.9488
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4085,7 +5215,12 @@
    {
     "day": "2026-05-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8639
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4103,7 +5238,12 @@
    {
     "day": "2026-05-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4835
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4121,7 +5261,12 @@
    {
     "day": "2026-05-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.854
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4139,7 +5284,12 @@
    {
     "day": "2026-05-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9282
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4157,7 +5307,12 @@
    {
     "day": "2026-05-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.83
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4175,7 +5330,12 @@
    {
     "day": "2026-05-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4889
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4193,7 +5353,12 @@
    {
     "day": "2026-05-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6531
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4211,7 +5376,12 @@
    {
     "day": "2026-05-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.2688
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4229,7 +5399,12 @@
    {
     "day": "2026-05-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1605
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4247,7 +5422,12 @@
    {
     "day": "2026-05-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6425
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4265,7 +5445,12 @@
    {
     "day": "2026-05-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3132
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4283,7 +5468,12 @@
    {
     "day": "2026-05-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.227
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4301,7 +5491,12 @@
    {
     "day": "2026-05-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.8921
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4319,7 +5514,12 @@
    {
     "day": "2026-05-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7435
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4337,7 +5537,12 @@
    {
     "day": "2026-05-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8115
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4355,7 +5560,12 @@
    {
     "day": "2026-05-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.8096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4373,7 +5583,12 @@
    {
     "day": "2026-05-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5708
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4391,7 +5606,12 @@
    {
     "day": "2026-06-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8684
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4409,7 +5629,12 @@
    {
     "day": "2026-06-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2244
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4427,7 +5652,12 @@
    {
     "day": "2026-06-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.178
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4445,7 +5675,12 @@
    {
     "day": "2026-06-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6002
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4463,7 +5698,12 @@
    {
     "day": "2026-06-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9298
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4481,7 +5721,12 @@
    {
     "day": "2026-06-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.468
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4499,7 +5744,12 @@
    {
     "day": "2026-06-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3062
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4517,7 +5767,12 @@
    {
     "day": "2026-06-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7915
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4535,7 +5790,12 @@
    {
     "day": "2026-06-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6038
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4553,7 +5813,12 @@
    {
     "day": "2026-06-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.0053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4571,7 +5836,12 @@
    {
     "day": "2026-06-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3435
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4589,7 +5859,12 @@
    {
     "day": "2026-06-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8354
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4607,7 +5882,12 @@
    {
     "day": "2026-06-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8234
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4625,7 +5905,12 @@
    {
     "day": "2026-06-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2004
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4643,7 +5928,12 @@
    {
     "day": "2026-06-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0233
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4661,7 +5951,12 @@
    {
     "day": "2026-06-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.1743
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4679,7 +5974,12 @@
    {
     "day": "2026-06-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.7779
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4697,7 +5997,12 @@
    {
     "day": "2026-06-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.6887
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4715,7 +6020,12 @@
    {
     "day": "2026-06-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.4924
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4733,7 +6043,12 @@
    {
     "day": "2026-06-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6839
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4751,7 +6066,12 @@
    {
     "day": "2026-06-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8568
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4769,7 +6089,12 @@
    {
     "day": "2026-06-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.033
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4787,7 +6112,12 @@
    {
     "day": "2026-06-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5837
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4805,7 +6135,12 @@
    {
     "day": "2026-06-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5858
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4823,7 +6158,12 @@
    {
     "day": "2026-06-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.182
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4841,7 +6181,12 @@
    {
     "day": "2026-06-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1355
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4859,7 +6204,12 @@
    {
     "day": "2026-06-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9972
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4877,7 +6227,12 @@
    {
     "day": "2026-06-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5701
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4895,7 +6250,12 @@
    {
     "day": "2026-06-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9713
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4913,7 +6273,12 @@
    {
     "day": "2026-06-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.9429
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4931,7 +6296,12 @@
    {
     "day": "2026-07-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4949,7 +6319,12 @@
    {
     "day": "2026-07-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6529
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4967,7 +6342,12 @@
    {
     "day": "2026-07-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4985,7 +6365,12 @@
    {
     "day": "2026-07-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1619
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5003,7 +6388,12 @@
    {
     "day": "2026-07-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7706
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5021,7 +6411,12 @@
    {
     "day": "2026-07-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.775
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5039,7 +6434,12 @@
    {
     "day": "2026-07-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5057,7 +6457,12 @@
    {
     "day": "2026-07-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6693
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5075,7 +6480,12 @@
    {
     "day": "2026-07-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9107
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5093,7 +6503,12 @@
    {
     "day": "2026-07-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0334
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5111,7 +6526,12 @@
    {
     "day": "2026-07-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3392
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5129,7 +6549,12 @@
    {
     "day": "2026-07-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0446
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5147,7 +6572,12 @@
    {
     "day": "2026-07-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5339
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5165,7 +6595,12 @@
    {
     "day": "2026-07-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1978
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5188,7 +6623,12 @@
    {
     "day": "2026-07-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4757
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5211,7 +6651,12 @@
    {
     "day": "2026-07-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5044
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5234,7 +6679,12 @@
    {
     "day": "2026-07-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8951
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5257,7 +6707,12 @@
    {
     "day": "2026-07-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2376
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5280,7 +6735,12 @@
    {
     "day": "2026-07-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2161
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5303,7 +6763,12 @@
    {
     "day": "2026-07-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8833
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5326,7 +6791,12 @@
    {
     "day": "2026-07-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4624
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5349,7 +6819,12 @@
    {
     "day": "2026-07-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2358
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5372,7 +6847,12 @@
    {
     "day": "2026-07-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9005
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5395,7 +6875,12 @@
    {
     "day": "2026-07-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5418,7 +6903,12 @@
    {
     "day": "2026-07-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.15
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5441,7 +6931,12 @@
    {
     "day": "2026-07-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2016
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5464,7 +6959,12 @@
    {
     "day": "2026-07-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7612
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5487,7 +6987,12 @@
    {
     "day": "2026-07-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3331
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5510,7 +7015,12 @@
    {
     "day": "2026-07-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.945
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5533,7 +7043,12 @@
    {
     "day": "2026-07-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3028
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5556,7 +7071,12 @@
    {
     "day": "2026-07-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.4678
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5579,7 +7099,12 @@
    {
     "day": "2026-08-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.6578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5602,7 +7127,12 @@
    {
     "day": "2026-08-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.7848
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5625,7 +7155,12 @@
    {
     "day": "2026-08-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.7682
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5648,7 +7183,12 @@
    {
     "day": "2026-08-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.6675
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5671,7 +7211,12 @@
    {
     "day": "2026-08-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.123
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5694,7 +7239,12 @@
    {
     "day": "2026-08-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.7046
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5717,7 +7267,12 @@
    {
     "day": "2026-08-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.184
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5740,7 +7295,12 @@
    {
     "day": "2026-08-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.4872
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5763,7 +7323,12 @@
    {
     "day": "2026-08-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      15.2096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5786,7 +7351,12 @@
    {
     "day": "2026-08-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.3068
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5809,7 +7379,12 @@
    {
     "day": "2026-08-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.2234
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5832,7 +7407,12 @@
    {
     "day": "2026-08-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.6215
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5855,7 +7435,12 @@
    {
     "day": "2026-08-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4676
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5878,13 +7463,23 @@
    {
     "day": "2026-08-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4855
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-14",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.141
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5901,13 +7496,23 @@
    {
     "day": "2026-08-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9143
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-15",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.3097
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5924,13 +7529,23 @@
    {
     "day": "2026-08-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5277
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-16",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.2908
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5947,13 +7562,23 @@
    {
     "day": "2026-08-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8241
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-17",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.2039
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5970,13 +7595,23 @@
    {
     "day": "2026-08-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5428
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-18",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.2195
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5993,13 +7628,23 @@
    {
     "day": "2026-08-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5685
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-19",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.6243
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6016,13 +7661,23 @@
    {
     "day": "2026-08-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7912
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-20",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.7714
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6039,13 +7694,23 @@
    {
     "day": "2026-08-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9902
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-21",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.821
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6062,13 +7727,23 @@
    {
     "day": "2026-08-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5918
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-22",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.8431
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6085,13 +7760,23 @@
    {
     "day": "2026-08-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.012
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-23",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.7867
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6108,13 +7793,23 @@
    {
     "day": "2026-08-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9342
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-24",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.9277
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6131,13 +7826,23 @@
    {
     "day": "2026-08-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5873
+     ]
+    ],
     "others_share": 0
    },
    {
     "day": "2026-08-25",
     "metric": "tokens",
-    "shares": [],
+    "shares": [
+     [
+      "GLM 5.3",
+      0.7947
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6147,6 +7852,10 @@
      [
       "Kimi K3",
       8.3375
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.0804
      ]
     ],
     "others_share": 0
@@ -6155,6 +7864,10 @@
     "day": "2026-08-26",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.7897
+     ],
      [
       "GLM 5.3 Flash",
       0.6542
@@ -6169,6 +7882,10 @@
      [
       "GLM 5.3 Flash",
       1.7981
+     ],
+     [
+      "GLM 5.3",
+      0.6442
      ]
     ],
     "others_share": 0
@@ -6180,6 +7897,10 @@
      [
       "Kimi K3",
       1.7418
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.3696
      ]
     ],
     "others_share": 0
@@ -6188,6 +7909,10 @@
     "day": "2026-08-27",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.9974
+     ],
      [
       "GLM 5.3 Flash",
       2.3187
@@ -6202,6 +7927,10 @@
      [
       "GLM 5.3 Flash",
       5.7138
+     ],
+     [
+      "GLM 5.3",
+      0.693
      ]
     ],
     "others_share": 0
@@ -6213,6 +7942,10 @@
      [
       "Kimi K3",
       1.7748
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.3387
      ]
     ],
     "others_share": 0
@@ -6221,6 +7954,10 @@
     "day": "2026-08-28",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.9153
+     ],
      [
       "GLM 5.3 Flash",
       1.588
@@ -6235,6 +7972,10 @@
      [
       "GLM 5.3 Flash",
       4.8067
+     ],
+     [
+      "GLM 5.3",
+      0.7362
      ]
     ],
     "others_share": 0
@@ -6246,6 +7987,10 @@
      [
       "Kimi K3",
       1.2562
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5374
      ]
     ],
     "others_share": 0
@@ -6254,6 +7999,10 @@
     "day": "2026-08-29",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.2542
+     ],
      [
       "GLM 5.3 Flash",
       1.9299
@@ -6268,6 +8017,10 @@
      [
       "GLM 5.3 Flash",
       5.7832
+     ],
+     [
+      "GLM 5.3",
+      0.7923
      ]
     ],
     "others_share": 0
@@ -6279,6 +8032,10 @@
      [
       "Kimi K3",
       1.5152
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.545
      ]
     ],
     "others_share": 0
@@ -6287,6 +8044,10 @@
     "day": "2026-08-30",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.7232
+     ],
      [
       "GLM 5.3 Flash",
       1.8224
@@ -6301,6 +8062,10 @@
      [
       "GLM 5.3 Flash",
       6.0007
+     ],
+     [
+      "GLM 5.3",
+      0.5872
      ]
     ],
     "others_share": 0
@@ -6312,6 +8077,10 @@
      [
       "Kimi K3",
       1.278
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4744
      ]
     ],
     "others_share": 0
@@ -6320,6 +8089,10 @@
     "day": "2026-08-31",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.4306
+     ],
      [
       "GLM 5.3 Flash",
       2.096
@@ -6334,6 +8107,10 @@
      [
       "GLM 5.3 Flash",
       6.07
+     ],
+     [
+      "GLM 5.3",
+      0.7319
      ]
     ],
     "others_share": 0
@@ -6345,6 +8122,10 @@
      [
       "Kimi K3",
       7.0775
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4927
      ]
     ],
     "others_share": 0
@@ -6353,6 +8134,10 @@
     "day": "2026-09-01",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.7159
+     ],
      [
       "GLM 5.3 Flash",
       2.1428
@@ -6367,6 +8152,10 @@
      [
       "GLM 5.3 Flash",
       6.4298
+     ],
+     [
+      "GLM 5.3",
+      0.8868
      ]
     ],
     "others_share": 0
@@ -6378,6 +8167,10 @@
      [
       "Kimi K3",
       11.0221
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4353
      ]
     ],
     "others_share": 0
@@ -6386,6 +8179,10 @@
     "day": "2026-09-02",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.1402
+     ],
      [
       "GLM 5.3 Flash",
       2.0715
@@ -6400,6 +8197,10 @@
      [
       "GLM 5.3 Flash",
       6.0743
+     ],
+     [
+      "GLM 5.3",
+      0.9724
      ]
     ],
     "others_share": 0
@@ -6411,6 +8212,10 @@
      [
       "Kimi K3",
       17.1365
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4182
      ]
     ],
     "others_share": 0
@@ -6419,6 +8224,10 @@
     "day": "2026-09-03",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.8099
+     ],
      [
       "GLM 5.3 Flash",
       2.1145
@@ -6433,6 +8242,10 @@
      [
       "GLM 5.3 Flash",
       5.5555
+     ],
+     [
+      "GLM 5.3",
+      0.9631
      ]
     ],
     "others_share": 0
@@ -6444,6 +8257,10 @@
      [
       "Kimi K3",
       11.2877
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.412
      ]
     ],
     "others_share": 0
@@ -6452,6 +8269,10 @@
     "day": "2026-09-04",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.0995
+     ],
      [
       "GLM 5.3 Flash",
       2.3904
@@ -6466,6 +8287,10 @@
      [
       "GLM 5.3 Flash",
       5.9089
+     ],
+     [
+      "GLM 5.3",
+      0.7921
      ]
     ],
     "others_share": 0
@@ -6477,6 +8302,10 @@
      [
       "Kimi K3",
       15.8149
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6219
      ]
     ],
     "others_share": 0
@@ -6485,6 +8314,10 @@
     "day": "2026-09-05",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.2268
+     ],
      [
       "GLM 5.3 Flash",
       3.8654
@@ -6499,6 +8332,10 @@
      [
       "GLM 5.3 Flash",
       6.2009
+     ],
+     [
+      "GLM 5.3",
+      0.7528
      ]
     ],
     "others_share": 0
@@ -6510,6 +8347,10 @@
      [
       "Kimi K3",
       3.6602
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5695
      ]
     ],
     "others_share": 0
@@ -6518,6 +8359,10 @@
     "day": "2026-09-06",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.302
+     ],
      [
       "GLM 5.3 Flash",
       2.6057
@@ -6532,6 +8377,10 @@
      [
       "GLM 5.3 Flash",
       5.9302
+     ],
+     [
+      "GLM 5.3",
+      0.517
      ]
     ],
     "others_share": 0
@@ -6543,6 +8392,10 @@
      [
       "Kimi K3",
       3.0475
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6741
      ]
     ],
     "others_share": 0
@@ -6551,6 +8404,10 @@
     "day": "2026-09-07",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.3008
+     ],
      [
       "GLM 5.3 Flash",
       3.0963
@@ -6565,6 +8422,10 @@
      [
       "GLM 5.3 Flash",
       6.9194
+     ],
+     [
+      "GLM 5.3",
+      0.6704
      ]
     ],
     "others_share": 0
@@ -6576,6 +8437,10 @@
      [
       "Kimi K3",
       3.4505
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7149
      ]
     ],
     "others_share": 0
@@ -6584,6 +8449,10 @@
     "day": "2026-09-08",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.3564
+     ],
      [
       "GLM 5.3 Flash",
       2.9029
@@ -6604,6 +8473,10 @@
       6.7549
      ],
      [
+      "GLM 5.3",
+      0.8299
+     ],
+     [
       "DeepSeek V4.1 Flash",
       0.0016
      ]
@@ -6617,6 +8490,10 @@
      [
       "Kimi K3",
       2.7562
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5822
      ]
     ],
     "others_share": 0
@@ -6625,6 +8502,10 @@
     "day": "2026-09-09",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.1053
+     ],
      [
       "GLM 5.3 Flash",
       2.8001
@@ -6639,6 +8520,10 @@
      [
       "GLM 5.3 Flash",
       6.6914
+     ],
+     [
+      "GLM 5.3",
+      0.9324
      ]
     ],
     "others_share": 0
@@ -6650,6 +8535,10 @@
      [
       "Kimi K3",
       2.0729
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7863
      ]
     ],
     "others_share": 0
@@ -6661,6 +8550,10 @@
      [
       "DeepSeek V4.1 Flash",
       9.9566
+     ],
+     [
+      "text-embedding-3-small",
+      3.0742
      ],
      [
       "GLM 5.3 Flash",
@@ -6680,6 +8573,10 @@
      [
       "GLM 5.3 Flash",
       5.7369
+     ],
+     [
+      "GLM 5.3",
+      0.914
      ]
     ],
     "others_share": 0
@@ -6691,6 +8588,10 @@
      [
       "Kimi K3",
       8.4853
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5884
      ]
     ],
     "others_share": 0
@@ -6702,6 +8603,10 @@
      [
       "DeepSeek V4.1 Flash",
       15.8344
+     ],
+     [
+      "text-embedding-3-small",
+      2.6513
      ],
      [
       "GLM 5.3 Flash",
@@ -6721,6 +8626,10 @@
      [
       "GLM 5.3 Flash",
       3.842
+     ],
+     [
+      "GLM 5.3",
+      0.6847
      ]
     ],
     "others_share": 0
@@ -6732,6 +8641,10 @@
      [
       "Kimi K3",
       11.4478
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6716
      ]
     ],
     "others_share": 0
@@ -6743,6 +8656,10 @@
      [
       "DeepSeek V4.1 Flash",
       23.225
+     ],
+     [
+      "text-embedding-3-small",
+      2.9006
      ],
      [
       "GLM 5.3 Flash",
@@ -6762,6 +8679,10 @@
      [
       "GLM 5.3 Flash",
       3.4114
+     ],
+     [
+      "GLM 5.3",
+      0.5968
      ]
     ],
     "others_share": 0
@@ -6773,6 +8694,10 @@
      [
       "Kimi K3",
       4.3489
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8703
      ]
     ],
     "others_share": 0
@@ -6784,6 +8709,10 @@
      [
       "DeepSeek V4.1 Flash",
       23.8642
+     ],
+     [
+      "text-embedding-3-small",
+      3.2324
      ],
      [
       "GLM 5.3 Flash",
@@ -6803,6 +8732,10 @@
      [
       "GLM 5.3 Flash",
       3.3627
+     ],
+     [
+      "GLM 5.3",
+      0.4292
      ]
     ],
     "others_share": 0
@@ -6814,6 +8747,10 @@
      [
       "Kimi K3",
       4.2018
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8081
      ]
     ],
     "others_share": 0
@@ -6825,6 +8762,10 @@
      [
       "DeepSeek V4.1 Flash",
       17.6212
+     ],
+     [
+      "text-embedding-3-small",
+      2.4048
      ],
      [
       "GLM 5.3 Flash",
@@ -6844,6 +8785,10 @@
      [
       "GLM 5.3 Flash",
       4.437
+     ],
+     [
+      "GLM 5.3",
+      0.6901
      ]
     ],
     "others_share": 0
@@ -6855,6 +8800,10 @@
      [
       "Kimi K3",
       12.666
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7922
      ]
     ],
     "others_share": 0
@@ -6870,6 +8819,10 @@
      [
       "GLM 5.3 Flash",
       2.3307
+     ],
+     [
+      "text-embedding-3-small",
+      2.27
      ]
     ],
     "others_share": 0
@@ -6885,6 +8838,10 @@
      [
       "GLM 5.3 Flash",
       4.0718
+     ],
+     [
+      "GLM 5.3",
+      0.7152
      ]
     ],
     "others_share": 0
@@ -6896,6 +8853,14 @@
      [
       "Kimi K3",
       3.1786
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9183
+     ],
+     [
+      "Jev",
+      0.0
      ]
     ],
     "others_share": 0
@@ -6911,6 +8876,10 @@
      [
       "GLM 5.3 Flash",
       3.1828
+     ],
+     [
+      "text-embedding-3-small",
+      2.1017
      ],
      [
       "Jev",
@@ -6932,6 +8901,10 @@
       4.0765
      ],
      [
+      "GLM 5.3",
+      0.5719
+     ],
+     [
       "Jev",
       0.0
      ]
@@ -6945,6 +8918,14 @@
      [
       "Kimi K3",
       6.0669
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.3716
+     ],
+     [
+      "Jev",
+      0.0554
      ]
     ],
     "others_share": 0
@@ -6964,6 +8945,10 @@
      [
       "GLM 5.3 Flash",
       5.0964
+     ],
+     [
+      "text-embedding-3-small",
+      2.2769
      ]
     ],
     "others_share": 0
@@ -6981,6 +8966,10 @@
       5.9529
      ],
      [
+      "GLM 5.3",
+      0.623
+     ],
+     [
       "Jev",
       0.3426
      ]
@@ -6994,6 +8983,14 @@
      [
       "Kimi K3",
       9.3165
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6045
+     ],
+     [
+      "Jev",
+      0.1231
      ]
     ],
     "others_share": 0
@@ -7013,6 +9010,10 @@
      [
       "GLM 5.3 Flash",
       6.5786
+     ],
+     [
+      "text-embedding-3-small",
+      2.1058
      ]
     ],
     "others_share": 0
@@ -7030,6 +9031,10 @@
       7.58
      ],
      [
+      "GLM 5.3",
+      1.1
+     ],
+     [
       "Jev",
       0.772
      ]
@@ -7043,6 +9048,14 @@
      [
       "Kimi K3",
       12.9142
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9626
+     ],
+     [
+      "Jev",
+      0.2802
      ]
     ],
     "others_share": 0
@@ -7062,6 +9075,10 @@
      [
       "GLM 5.3 Flash",
       4.1525
+     ],
+     [
+      "text-embedding-3-small",
+      1.8116
      ]
     ],
     "others_share": 0
@@ -7081,6 +9098,10 @@
      [
       "Jev",
       1.7967
+     ],
+     [
+      "GLM 5.3",
+      0.5172
      ]
     ],
     "others_share": 0
@@ -7092,6 +9113,14 @@
      [
       "Kimi K3",
       13.653
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9688
+     ],
+     [
+      "Jev",
+      0.3094
      ],
      [
       "Grok 4.7",
@@ -7115,6 +9144,10 @@
      [
       "GLM 5.3 Flash",
       4.286
+     ],
+     [
+      "text-embedding-3-small",
+      1.691
      ]
     ],
     "others_share": 0
@@ -7134,6 +9167,10 @@
      [
       "Jev",
       2.0133
+     ],
+     [
+      "GLM 5.3",
+      0.4322
      ]
     ],
     "others_share": 0
@@ -7145,6 +9182,14 @@
      [
       "Kimi K3",
       14.8398
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9471
+     ],
+     [
+      "Jev",
+      0.263
      ],
      [
       "Grok 4.7",
@@ -7168,6 +9213,10 @@
      [
       "GLM 5.3 Flash",
       4.4594
+     ],
+     [
+      "text-embedding-3-small",
+      1.7766
      ]
     ],
     "others_share": 0
@@ -7187,6 +9236,10 @@
      [
       "Jev",
       2.048
+     ],
+     [
+      "GLM 5.3",
+      0.7644
      ]
     ],
     "others_share": 0
@@ -7200,8 +9253,16 @@
       18.5382
      ],
      [
+      "GLM 5.3 Flash",
+      1.0132
+     ],
+     [
       "Claude Opus 5.5",
       0.8543
+     ],
+     [
+      "Jev",
+      0.2494
      ],
      [
       "Grok 4.7",
@@ -7227,12 +9288,12 @@
       4.1136
      ],
      [
-      "GPT-6 Luna",
-      0.1755
+      "text-embedding-3-small",
+      1.7551
      ],
      [
-      "Claude Opus 5.5",
-      0.087
+      "GPT-6 Luna",
+      0.1755
      ]
     ],
     "others_share": 0
@@ -7252,6 +9313,10 @@
      [
       "Jev",
       1.758
+     ],
+     [
+      "GLM 5.3",
+      0.815
      ],
      [
       "Claude Opus 5.5",
@@ -7277,8 +9342,16 @@
       6.0923
      ],
      [
+      "GLM 5.3 Flash",
+      0.9892
+     ],
+     [
       "Grok 4.7",
       0.4127
+     ],
+     [
+      "Jev",
+      0.2775
      ]
     ],
     "others_share": 0
@@ -7304,8 +9377,8 @@
       3.1736
      ],
      [
-      "Claude Opus 5.5",
-      0.4942
+      "text-embedding-3-small",
+      1.7076
      ]
     ],
     "others_share": 0
@@ -7333,6 +9406,10 @@
      [
       "Claude Opus 5.5",
       1.3377
+     ],
+     [
+      "GLM 5.3",
+      0.5661
      ]
     ],
     "others_share": 0
@@ -7350,8 +9427,16 @@
       9.8372
      ],
      [
+      "GLM 5.3 Flash",
+      0.8864
+     ],
+     [
       "Grok 4.7",
       0.3246
+     ],
+     [
+      "Jev",
+      0.3022
      ]
     ],
     "others_share": 0
@@ -7377,8 +9462,8 @@
       3.6407
      ],
      [
-      "Claude Opus 5.5",
-      0.7022
+      "text-embedding-3-small",
+      1.8675
      ]
     ],
     "others_share": 0
@@ -7406,6 +9491,10 @@
      [
       "Jev",
       2.0296
+     ],
+     [
+      "GLM 5.3",
+      0.6701
      ]
     ],
     "others_share": 0
@@ -7423,8 +9512,16 @@
       10.5135
      ],
      [
+      "GLM 5.3 Flash",
+      1.4603
+     ],
+     [
       "Grok 4.7",
       0.3832
+     ],
+     [
+      "Jev",
+      0.3672
      ]
     ],
     "others_share": 0
@@ -7450,8 +9547,8 @@
       4.281
      ],
      [
-      "Claude Opus 5.5",
-      0.8653
+      "text-embedding-3-small",
+      2.0028
      ]
     ],
     "others_share": 0
@@ -7479,6 +9576,10 @@
      [
       "Jev",
       2.5132
+     ],
+     [
+      "GLM 5.3",
+      0.99
      ]
     ],
     "others_share": 0
@@ -7494,6 +9595,14 @@
      [
       "Claude Opus 5.5",
       11.6389
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6576
+     ],
+     [
+      "Jev",
+      0.3983
      ],
      [
       "Grok 4.7",
@@ -7523,8 +9632,8 @@
       4.5621
      ],
      [
-      "Claude Opus 5.5",
-      0.7897
+      "text-embedding-3-small",
+      2.1236
      ]
     ],
     "others_share": 0
@@ -7552,6 +9661,10 @@
      [
       "Claude Opus 5.5",
       1.8274
+     ],
+     [
+      "GLM 5.3",
+      0.7297
      ]
     ],
     "others_share": 0
@@ -7569,8 +9682,16 @@
       13.4558
      ],
      [
+      "GLM 5.3 Flash",
+      1.5322
+     ],
+     [
       "Grok 4.7",
       0.3695
+     ],
+     [
+      "Jev",
+      0.3024
      ]
     ],
     "others_share": 0
@@ -7596,8 +9717,8 @@
       4.9158
      ],
      [
-      "Claude Opus 5.5",
-      0.8441
+      "text-embedding-3-small",
+      2.4069
      ]
     ],
     "others_share": 0
@@ -7625,6 +9746,10 @@
      [
       "Jev",
       1.3955
+     ],
+     [
+      "GLM 5.3",
+      0.7464
      ]
     ],
     "others_share": 0
@@ -7642,12 +9767,20 @@
       10.0882
      ],
      [
+      "GLM 5.3 Flash",
+      1.589
+     ],
+     [
       "Grok 4.7",
       0.5715
      ],
      [
       "Claude Sonnet 5.5",
       0.2886
+     ],
+     [
+      "Jev",
+      0.2633
      ]
     ],
     "others_share": 0
@@ -7673,12 +9806,8 @@
       5.0561
      ],
      [
-      "Claude Opus 5.5",
-      1.4766
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.0668
+      "text-embedding-3-small",
+      2.3037
      ]
     ],
     "others_share": 0
@@ -7708,6 +9837,10 @@
       2.4221
      ],
      [
+      "GLM 5.3",
+      1.5824
+     ],
+     [
       "Claude Sonnet 5.5",
       0.1289
      ]
@@ -7731,8 +9864,16 @@
       1.5421
      ],
      [
+      "GLM 5.3 Flash",
+      1.2968
+     ],
+     [
       "Grok 4.7",
       1.0678
+     ],
+     [
+      "Jev",
+      0.2664
      ],
      [
       "GPT-6.1 Sol",
@@ -7762,12 +9903,8 @@
       3.7015
      ],
      [
-      "Claude Opus 5.5",
-      1.2671
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.6584
+      "text-embedding-3-small",
+      2.031
      ]
     ],
     "others_share": 0
@@ -7797,6 +9934,10 @@
       2.5528
      ],
      [
+      "GLM 5.3",
+      1.2951
+     ],
+     [
       "Claude Sonnet 5.5",
       0.7305
      ]
@@ -7824,8 +9965,16 @@
       1.5352
      ],
      [
+      "GLM 5.3 Flash",
+      1.2254
+     ],
+     [
       "Grok 4.7",
       0.5074
+     ],
+     [
+      "Jev",
+      0.2313
      ]
     ],
     "others_share": 0
@@ -7851,12 +10000,8 @@
       2.8174
      ],
      [
-      "Claude Opus 5.5",
-      1.3232
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.6309
+      "text-embedding-3-small",
+      2.0766
      ]
     ],
     "others_share": 0
@@ -7884,6 +10029,10 @@
      [
       "Jev",
       2.2827
+     ],
+     [
+      "GLM 5.3",
+      1.4447
      ],
      [
       "Claude Sonnet 5.5",
@@ -7915,6 +10064,14 @@
      [
       "Grok 4.7",
       1.6513
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.3308
+     ],
+     [
+      "Jev",
+      0.2822
      ]
     ],
     "others_share": 0
@@ -7940,12 +10097,8 @@
       3.104
      ],
      [
-      "Claude Opus 5.5",
-      1.1342
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.4877
+      "text-embedding-3-small",
+      2.2146
      ]
     ],
     "others_share": 0
@@ -7973,6 +10126,10 @@
      [
       "Jev",
       2.5873
+     ],
+     [
+      "GLM 5.3",
+      1.7277
      ],
      [
       "Claude Sonnet 5.5",
@@ -8004,6 +10161,14 @@
      [
       "GPT-6.1 Sol",
       1.9705
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8779
+     ],
+     [
+      "Jev",
+      0.2405
      ]
     ],
     "others_share": 0
@@ -8029,12 +10194,8 @@
       2.9501
      ],
      [
-      "Claude Opus 5.5",
-      1.1104
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.667
+      "text-embedding-3-small",
+      2.1386
      ]
     ],
     "others_share": 0
@@ -8064,6 +10225,10 @@
       2.737
      ],
      [
+      "GLM 5.3",
+      2.3012
+     ],
+     [
       "Claude Sonnet 5.5",
       1.3476
      ]
@@ -8091,8 +10256,16 @@
       2.477
      ],
      [
+      "GLM 5.3 Flash",
+      1.1486
+     ],
+     [
       "Grok 4.7",
       0.3498
+     ],
+     [
+      "Jev",
+      0.3405
      ]
     ],
     "others_share": 0
@@ -8118,12 +10291,8 @@
       3.1258
      ],
      [
-      "Claude Opus 5.5",
-      0.827
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.5716
+      "text-embedding-3-small",
+      2.2899
      ]
     ],
     "others_share": 0
@@ -8153,6 +10322,10 @@
       2.8531
      ],
      [
+      "GLM 5.3",
+      2.1447
+     ],
+     [
       "Claude Sonnet 5.5",
       1.318
      ]
@@ -8178,6 +10351,14 @@
      [
       "Claude Sonnet 5.5",
       2.7026
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6152
+     ],
+     [
+      "Jev",
+      0.3824
      ],
      [
       "Grok 4.7",
@@ -8207,12 +10388,8 @@
       4.2256
      ],
      [
-      "Claude Opus 5.5",
-      0.8261
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.6743
+      "text-embedding-3-small",
+      2.4602
      ]
     ],
     "others_share": 0
@@ -8236,6 +10413,10 @@
      [
       "Claude Opus 5.5",
       4.1104
+     ],
+     [
+      "GLM 5.3",
+      2.832
      ],
      [
       "Jev",
@@ -8269,8 +10450,16 @@
       3.7356
      ],
      [
+      "GLM 5.3 Flash",
+      1.5524
+     ],
+     [
       "Grok 4.7",
       0.795
+     ],
+     [
+      "Jev",
+      0.3032
      ]
     ],
     "others_share": 0
@@ -8296,12 +10485,8 @@
       4.047
      ],
      [
-      "Claude Opus 5.5",
-      1.2565
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.9923
+      "text-embedding-3-small",
+      2.5901
      ]
     ],
     "others_share": 0
@@ -8331,6 +10516,10 @@
       2.875
      ],
      [
+      "GLM 5.3",
+      2.0814
+     ],
+     [
       "Claude Sonnet 5.5",
       1.8787
      ]
@@ -8358,8 +10547,16 @@
       3.8261
      ],
      [
+      "GLM 5.3 Flash",
+      1.254
+     ],
+     [
       "Grok 4.7",
       1.0152
+     ],
+     [
+      "Jev",
+      0.2942
      ]
     ],
     "others_share": 0
@@ -8385,12 +10582,8 @@
       2.7671
      ],
      [
-      "Claude Opus 5.5",
-      1.2167
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.1402
+      "text-embedding-3-small",
+      2.4915
      ]
     ],
     "others_share": 0
@@ -8422,6 +10615,10 @@
      [
       "Claude Sonnet 5.5",
       2.0523
+     ],
+     [
+      "GLM 5.3",
+      1.8908
      ]
     ],
     "others_share": 0
@@ -8447,8 +10644,16 @@
       4.2413
      ],
      [
+      "GLM 5.3 Flash",
+      1.6377
+     ],
+     [
       "Grok 4.7",
       0.8039
+     ],
+     [
+      "Jev",
+      0.4575
      ]
     ],
     "others_share": 0
@@ -8470,16 +10675,12 @@
       5.8163
      ],
      [
+      "text-embedding-3-small",
+      3.2685
+     ],
+     [
       "GLM 5.3 Flash",
       3.2128
-     ],
-     [
-      "Claude Opus 5.5",
-      1.1919
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.1428
      ],
      [
       "Claude Haiku 5.5",
@@ -8513,12 +10714,12 @@
       4.222
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0735
+      "GLM 5.3",
+      2.8795
      ],
      [
-      "Claude Haiku 5.5",
-      0.3418
+      "Claude Sonnet 5.5",
+      2.0735
      ]
     ],
     "others_share": 0
@@ -8546,6 +10747,14 @@
      [
       "Grok 4.7",
       1.8446
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.5644
+     ],
+     [
+      "Jev",
+      0.4434
      ]
     ],
     "others_share": 0
@@ -8571,16 +10780,12 @@
       3.7161
      ],
      [
+      "text-embedding-3-small",
+      3.004
+     ],
+     [
       "Claude Haiku 5.5",
       1.2994
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.1937
-     ],
-     [
-      "Claude Opus 5.5",
-      1.171
      ]
     ],
     "others_share": 0
@@ -8610,12 +10815,12 @@
       4.098
      ],
      [
-      "Claude Sonnet 5.5",
-      2.1295
+      "GLM 5.3",
+      3.5492
      ],
      [
-      "Claude Haiku 5.5",
-      0.8971
+      "Claude Sonnet 5.5",
+      2.1295
      ]
     ],
     "others_share": 0
@@ -8641,8 +10846,16 @@
       4.0455
      ],
      [
+      "GLM 5.3 Flash",
+      2.1758
+     ],
+     [
       "Grok 4.7",
       1.3505
+     ],
+     [
+      "Jev",
+      0.3892
      ]
     ],
     "others_share": 0
@@ -8668,16 +10881,12 @@
       4.6364
      ],
      [
+      "text-embedding-3-small",
+      2.902
+     ],
+     [
       "Claude Haiku 5.5",
       1.2901
-     ],
-     [
-      "Claude Opus 5.5",
-      1.2454
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.1528
      ]
     ],
     "others_share": 0
@@ -8707,12 +10916,12 @@
       3.4846
      ],
      [
-      "Claude Sonnet 5.5",
-      2.1246
+      "GLM 5.3",
+      2.8577
      ],
      [
-      "Claude Haiku 5.5",
-      0.883
+      "Claude Sonnet 5.5",
+      2.1246
      ]
     ],
     "others_share": 0
@@ -8738,8 +10947,16 @@
       3.8587
      ],
      [
+      "GLM 5.3 Flash",
+      2.4209
+     ],
+     [
       "Grok 4.7",
       1.6763
+     ],
+     [
+      "Jev",
+      0.5187
      ]
     ],
     "others_share": 0
@@ -8765,12 +10982,8 @@
       5.1973
      ],
      [
-      "Claude Sonnet 5.5",
-      1.2428
-     ],
-     [
-      "Claude Opus 5.5",
-      1.0837
+      "text-embedding-3-small",
+      3.7832
      ],
      [
       "Claude Haiku 5.5",
@@ -8800,16 +11013,16 @@
       5.6521
      ],
      [
+      "GLM 5.3",
+      4.2401
+     ],
+     [
       "Jev",
       3.88
      ],
      [
       "Claude Sonnet 5.5",
       1.8513
-     ],
-     [
-      "Claude Haiku 5.5",
-      0.9254
      ]
     ],
     "others_share": 0
@@ -8837,6 +11050,14 @@
      [
       "GPT-6.1 Sol",
       3.3595
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.2578
+     ],
+     [
+      "Jev",
+      0.397
      ]
     ],
     "others_share": 0
@@ -8862,16 +11083,12 @@
       5.0926
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1105
+      "text-embedding-3-small",
+      2.7125
      ],
      [
       "Claude Haiku 5.5",
       1.003
-     ],
-     [
-      "Claude Opus 5.5",
-      0.8188
      ]
     ],
     "others_share": 0
@@ -8889,6 +11106,10 @@
       10.8601
      ],
      [
+      "GLM 5.3",
+      10.5879
+     ],
+     [
       "GPT-6 Luna",
       4.9842
      ],
@@ -8903,10 +11124,6 @@
      [
       "Claude Sonnet 5.5",
       1.6505
-     ],
-     [
-      "Claude Haiku 5.5",
-      0.6789
      ]
     ],
     "others_share": 0
@@ -8934,6 +11151,14 @@
      [
       "Grok 4.7",
       2.5542
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.9252
+     ],
+     [
+      "Jev",
+      0.3561
      ]
     ],
     "others_share": 0
@@ -8959,16 +11184,12 @@
       4.401
      ],
      [
+      "text-embedding-3-small",
+      2.4458
+     ],
+     [
       "Claude Haiku 5.5",
       1.3764
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.2953
-     ],
-     [
-      "Claude Opus 5.5",
-      1.2399
      ]
     ],
     "others_share": 0
@@ -8986,6 +11207,10 @@
       9.9631
      ],
      [
+      "GLM 5.3",
+      7.9598
+     ],
+     [
       "Claude Opus 5.5",
       7.2597
      ],
@@ -9000,10 +11225,6 @@
      [
       "Claude Sonnet 5.5",
       2.4185
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2408
      ]
     ],
     "others_share": 0
@@ -9031,6 +11252,14 @@
      [
       "Grok 4.7",
       2.2258
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.382
+     ],
+     [
+      "Jev",
+      0.3449
      ]
     ],
     "others_share": 0
@@ -9056,16 +11285,12 @@
       3.7039
      ],
      [
+      "text-embedding-3-small",
+      2.5611
+     ],
+     [
       "Claude Haiku 5.5",
       1.4548
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.4505
-     ],
-     [
-      "Claude Opus 5.5",
-      1.288
      ]
     ],
     "others_share": 0
@@ -9077,6 +11302,10 @@
      [
       "DeepSeek V4.1 Flash",
       25.1419
+     ],
+     [
+      "GLM 5.3",
+      11.3026
      ],
      [
       "GPT-6 Luna",
@@ -9097,10 +11326,6 @@
      [
       "Claude Sonnet 5.5",
       2.7177
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.0281
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9132,6 +11357,14 @@
      [
       "Grok 4.7",
       2.3528
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4254
+     ],
+     [
+      "Jev",
+      0.3312
      ]
     ],
     "others_share": 0
@@ -9157,12 +11390,8 @@
       3.6785
      ],
      [
-      "Claude Sonnet 5.5",
-      1.5906
-     ],
-     [
-      "Claude Opus 5.5",
-      1.5644
+      "text-embedding-3-small",
+      3.3755
      ],
      [
       "Claude Haiku 5.5",
@@ -9178,6 +11407,10 @@
      [
       "DeepSeek V4.1 Flash",
       21.3703
+     ],
+     [
+      "GLM 5.3",
+      10.8689
      ],
      [
       "Claude Opus 5.5",
@@ -9198,10 +11431,6 @@
      [
       "Claude Sonnet 5.5",
       3.1434
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.1031
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9233,6 +11462,14 @@
      [
       "GPT-6.1 Sol",
       3.7189
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4816
+     ],
+     [
+      "Jev",
+      0.3334
      ]
     ],
     "others_share": 0
@@ -9258,12 +11495,8 @@
       4.0825
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6093
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4026
+      "text-embedding-3-small",
+      2.363
      ],
      [
       "Claude Haiku 5.5",
@@ -9289,6 +11522,10 @@
       18.1936
      ],
      [
+      "GLM 5.3",
+      11.0363
+     ],
+     [
       "GLM 5.3 Flash",
       9.5817
      ],
@@ -9307,10 +11544,6 @@
      [
       "Claude Sonnet 5.5",
       3.089
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2467
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9342,6 +11575,14 @@
      [
       "GPT-6.1 Sol",
       4.0418
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6134
+     ],
+     [
+      "Jev",
+      0.2629
      ]
     ],
     "others_share": 0
@@ -9371,16 +11612,12 @@
       2.7136
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7271
+      "text-embedding-3-small",
+      2.6438
      ],
      [
       "Claude Haiku 5.5",
       1.4183
-     ],
-     [
-      "Claude Opus 5.5",
-      1.3916
      ],
      [
       "Jev 1.13.0",
@@ -9396,6 +11633,10 @@
      [
       "DeepSeek V4.1 Flash",
       25.5283
+     ],
+     [
+      "GLM 5.3",
+      13.2926
      ],
      [
       "GLM 5.3 Flash",
@@ -9416,10 +11657,6 @@
      [
       "Jev",
       2.6164
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.1741
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9449,8 +11686,16 @@
       3.1509
      ],
      [
+      "GLM 5.3 Flash",
+      2.4774
+     ],
+     [
       "Grok 4.7",
       1.9389
+     ],
+     [
+      "Jev",
+      0.3874
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9484,16 +11729,12 @@
       4.7644
      ],
      [
-      "Claude Sonnet 5.5",
-      1.4919
+      "text-embedding-3-small",
+      2.7064
      ],
      [
       "Claude Haiku 5.5",
       1.4872
-     ],
-     [
-      "Claude Opus 5.5",
-      1.0156
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9519,6 +11760,10 @@
       9.7398
      ],
      [
+      "GLM 5.3",
+      9.645
+     ],
+     [
       "Claude Opus 5.5",
       5.0419
      ],
@@ -9537,10 +11782,6 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.9844
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.6792
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9574,8 +11815,16 @@
       3.1236
      ],
      [
+      "GLM 5.3 Flash",
+      1.8397
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       0.5245
+     ],
+     [
+      "Jev",
+      0.4152
      ]
     ],
     "others_share": 0
@@ -9605,20 +11854,16 @@
       4.4757
      ],
      [
+      "text-embedding-3-small",
+      2.949
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       2.392
      ],
      [
       "Claude Haiku 5.5",
       1.3555
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.2728
-     ],
-     [
-      "Claude Opus 5.5",
-      0.9693
      ],
      [
       "Jev 1.13.0",
@@ -9634,6 +11879,10 @@
      [
       "DeepSeek V4.1 Flash",
       25.9428
+     ],
+     [
+      "GLM 5.3",
+      11.818
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9658,10 +11907,6 @@
      [
       "Claude Sonnet 5.5",
       1.9024
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.0722
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9695,8 +11940,16 @@
       2.055
      ],
      [
+      "GLM 5.3 Flash",
+      1.53
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.2302
+     ],
+     [
+      "Jev",
+      0.3844
      ]
     ],
     "others_share": 0
@@ -9730,16 +11983,12 @@
       3.3377
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6776
+      "text-embedding-3-small",
+      2.726
      ],
      [
       "Claude Haiku 5.5",
       1.5033
-     ],
-     [
-      "Claude Opus 5.5",
-      1.2897
      ],
      [
       "Jev 1.13.0",
@@ -9761,6 +12010,10 @@
       15.2064
      ],
      [
+      "GLM 5.3",
+      9.7621
+     ],
+     [
       "GLM 5.3 Flash",
       6.2037
      ],
@@ -9779,10 +12032,6 @@
      [
       "Claude Sonnet 5.5",
       2.664
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2651
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9818,6 +12067,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.8916
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.0564
+     ],
+     [
+      "Jev",
+      0.3081
      ]
     ],
     "others_share": 0
@@ -9855,12 +12112,8 @@
       2.5276
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0653
-     ],
-     [
-      "Claude Opus 5.5",
-      1.3013
+      "text-embedding-3-small",
+      2.4743
      ],
      [
       "Jev 1.13.0",
@@ -9882,6 +12135,10 @@
       12.6728
      ],
      [
+      "GLM 5.3",
+      11.6518
+     ],
+     [
       "Claude Opus 5.5",
       5.0054
      ],
@@ -9900,10 +12157,6 @@
      [
       "Jev",
       2.0863
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.0172
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9939,6 +12192,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.6101
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.1021
+     ],
+     [
+      "Jev",
+      0.3741
      ]
     ],
     "others_share": 0
@@ -9968,20 +12229,16 @@
       4.7994
      ],
      [
+      "text-embedding-3-small",
+      2.8098
+     ],
+     [
       "GLM 5.3 Flash",
       2.4982
      ],
      [
       "Claude Haiku 5.5",
       1.8117
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5805
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4049
      ],
      [
       "Jev 1.13.0",
@@ -10003,6 +12260,10 @@
       12.4471
      ],
      [
+      "GLM 5.3",
+      9.3826
+     ],
+     [
       "GPT-6 Luna",
       5.0065
      ],
@@ -10021,10 +12282,6 @@
      [
       "Claude Sonnet 5.5",
       2.2144
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2711
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10058,8 +12315,16 @@
       4.3358
      ],
      [
+      "GLM 5.3 Flash",
+      2.2615
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.4574
+     ],
+     [
+      "Jev",
+      0.3979
      ]
     ],
     "others_share": 0
@@ -10093,16 +12358,12 @@
       4.335
      ],
      [
+      "text-embedding-3-small",
+      2.9972
+     ],
+     [
       "Claude Haiku 5.5",
       1.9431
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6625
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4398
      ],
      [
       "Jev 1.13.0",
@@ -10122,6 +12383,10 @@
      [
       "DeepSeek V4.1 Flash",
       9.7625
+     ],
+     [
+      "GLM 5.3",
+      9.7544
      ],
      [
       "GLM 5.3 Flash",
@@ -10146,10 +12411,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.3635
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2502
      ]
     ],
     "others_share": 0
@@ -10175,12 +12436,20 @@
       5.0886
      ],
      [
+      "GLM 5.3 Flash",
+      3.6612
+     ],
+     [
       "Grok 4.7",
       1.8088
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       1.4798
+     ],
+     [
+      "Jev",
+      0.4368
      ]
     ],
     "others_share": 0
@@ -10214,16 +12483,12 @@
       4.4668
      ],
      [
+      "text-embedding-3-small",
+      2.9381
+     ],
+     [
       "Claude Haiku 5.5",
       1.8772
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5505
-     ],
-     [
-      "Claude Opus 5.5",
-      1.495
      ],
      [
       "Jev 1.13.0",
@@ -10249,6 +12514,10 @@
       11.5039
      ],
      [
+      "GLM 5.3",
+      10.0355
+     ],
+     [
       "Claude Opus 5.5",
       6.5767
      ],
@@ -10267,10 +12536,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7957
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4874
      ]
     ],
     "others_share": 0
@@ -10288,6 +12553,10 @@
       8.4878
      ],
      [
+      "GLM 5.3 Flash",
+      5.0881
+     ],
+     [
       "Claude Sonnet 5.5",
       4.9432
      ],
@@ -10302,6 +12571,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.405
+     ],
+     [
+      "Jev",
+      0.5345
      ]
     ],
     "others_share": 0
@@ -10335,20 +12608,16 @@
       3.3475
      ],
      [
+      "text-embedding-3-small",
+      3.2434
+     ],
+     [
       "Claude Haiku 5.5",
       2.0162
      ],
      [
-      "Claude Sonnet 5.5",
-      1.2303
-     ],
-     [
       "Jev 1.13.0",
       1.1723
-     ],
-     [
-      "Claude Opus 5.5",
-      1.1093
      ]
     ],
     "others_share": 0
@@ -10357,6 +12626,10 @@
     "day": "2026-10-24",
     "metric": "tokens",
     "shares": [
+     [
+      "GLM 5.3",
+      15.5808
+     ],
      [
       "DeepSeek V4.1 Flash 1017",
       15.1111
@@ -10388,10 +12661,6 @@
      [
       "Claude Sonnet 5.5",
       1.7218
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.3021
      ]
     ],
     "others_share": 0
@@ -10423,6 +12692,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.1505
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7224
+     ],
+     [
+      "Jev",
+      0.4631
      ]
     ],
     "others_share": 0
@@ -10452,6 +12729,10 @@
       5.0764
      ],
      [
+      "text-embedding-3-small",
+      3.4786
+     ],
+     [
       "Claude Haiku 5.5",
       2.7779
      ],
@@ -10462,14 +12743,6 @@
      [
       "Jev 1.13.0",
       1.6619
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.2111
-     ],
-     [
-      "Claude Opus 5.5",
-      1.1247
      ]
     ],
     "others_share": 0
@@ -10481,6 +12754,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       19.5818
+     ],
+     [
+      "GLM 5.3",
+      16.3198
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -10505,10 +12782,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.3786
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.7204
      ],
      [
       "Claude Sonnet 5.5",
@@ -10544,6 +12817,14 @@
      [
       "Grok 4.7",
       2.1552
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.1084
+     ],
+     [
+      "Jev",
+      0.5342
      ]
     ],
     "others_share": 0
@@ -10573,20 +12854,16 @@
       4.5693
      ],
      [
+      "text-embedding-3-small",
+      3.3284
+     ],
+     [
       "Claude Haiku 5.5",
       2.8613
      ],
      [
       "GLM 5.3 Flash",
       2.2797
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5215
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4414
      ],
      [
       "Jev 1.13.0",
@@ -10608,6 +12885,10 @@
       13.8855
      ],
      [
+      "GLM 5.3",
+      10.2504
+     ],
+     [
       "Claude Opus 5.5",
       6.3442
      ],
@@ -10626,10 +12907,6 @@
      [
       "Claude Sonnet 5.5",
       2.529
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.3516
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10663,8 +12940,16 @@
       4.3974
      ],
      [
+      "GLM 5.3 Flash",
+      2.4667
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.5423
+     ],
+     [
+      "Jev",
+      0.4878
      ]
     ],
     "others_share": 0
@@ -10702,12 +12987,8 @@
       3.4476
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6213
-     ],
-     [
-      "Claude Opus 5.5",
-      1.5524
+      "text-embedding-3-small",
+      3.2443
      ],
      [
       "Jev 1.13.0",
@@ -10733,6 +13014,10 @@
       9.43
      ],
      [
+      "GLM 5.3",
+      8.2462
+     ],
+     [
       "Claude Opus 5.5",
       5.8898
      ],
@@ -10747,10 +13032,6 @@
      [
       "Claude Sonnet 5.5",
       2.4216
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.2739
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10784,8 +13065,16 @@
       3.5791
      ],
      [
+      "GLM 5.3 Flash",
+      2.2984
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.3334
+     ],
+     [
+      "Jev",
+      0.4041
      ]
     ],
     "others_share": 0
@@ -10819,20 +13108,16 @@
       4.1093
      ],
      [
+      "text-embedding-3-small",
+      3.4047
+     ],
+     [
       "Jev 1.13.0",
       2.559
      ],
      [
       "Claude Haiku 5.5",
       1.9196
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6994
-     ],
-     [
-      "Claude Opus 5.5",
-      1.5724
      ]
     ],
     "others_share": 0
@@ -10854,6 +13139,10 @@
       10.1519
      ],
      [
+      "GLM 5.3",
+      6.4848
+     ],
+     [
       "Claude Opus 5.5",
       5.2533
      ],
@@ -10872,10 +13161,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.5016
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.363
      ]
     ],
     "others_share": 0
@@ -10905,8 +13190,16 @@
       4.2374
      ],
      [
+      "GLM 5.3 Flash",
+      1.8568
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.433
+     ],
+     [
+      "Jev",
+      0.5548
      ]
     ],
     "others_share": 0
@@ -10940,20 +13233,16 @@
       3.8462
      ],
      [
+      "text-embedding-3-small",
+      3.0445
+     ],
+     [
       "Jev 1.13.0",
       2.3229
      ],
      [
       "Claude Haiku 5.5",
       2.1256
-     ],
-     [
-      "Claude Opus 5.5",
-      1.7579
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6778
      ]
     ],
     "others_share": 0
@@ -10983,6 +13272,10 @@
       5.0344
      ],
      [
+      "GLM 5.3",
+      3.8176
+     ],
+     [
       "Jev",
       3.4898
      ],
@@ -10993,10 +13286,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7909
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.3808
      ]
     ],
     "others_share": 0
@@ -11026,8 +13315,16 @@
       4.0306
      ],
      [
+      "GLM 5.3 Flash",
+      2.336
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.868
+     ],
+     [
+      "Jev",
+      0.517
      ]
     ],
     "others_share": 0
@@ -11061,20 +13358,16 @@
       4.484
      ],
      [
+      "text-embedding-3-small",
+      3.7477
+     ],
+     [
       "Jev 1.13.0",
       2.4194
      ],
      [
       "Claude Haiku 5.5",
       2.3106
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.7947
-     ],
-     [
-      "Claude Opus 5.5",
-      1.6191
      ]
     ],
     "others_share": 0
@@ -11090,6 +13383,10 @@
      [
       "GLM 5.3 Flash",
       9.4992
+     ],
+     [
+      "GLM 5.3",
+      9.1497
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11110,10 +13407,6 @@
      [
       "Claude Sonnet 5.5",
       1.973
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4569
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11149,6 +13442,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.5251
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.8771
+     ],
+     [
+      "Jev",
+      0.7022
      ]
     ],
     "others_share": 0
@@ -11182,20 +13483,16 @@
       4.2043
      ],
      [
+      "text-embedding-3-small",
+      3.6101
+     ],
+     [
       "Jev 1.13.0",
       2.9869
      ],
      [
       "Claude Haiku 5.5",
       2.0552
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6649
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4382
      ]
     ],
     "others_share": 0
@@ -11211,6 +13508,10 @@
      [
       "DeepSeek V4.1 Flash",
       12.8601
+     ],
+     [
+      "GLM 5.3",
+      9.343
      ],
      [
       "GLM 5.3 Flash",
@@ -11235,10 +13536,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.5452
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2897
      ]
     ],
     "others_share": 0
@@ -11268,8 +13565,16 @@
       3.5665
      ],
      [
+      "GLM 5.3 Flash",
+      2.4679
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       2.2056
+     ],
+     [
+      "Jev",
+      0.5993
      ]
     ],
     "others_share": 0
@@ -11303,20 +13608,16 @@
       4.6057
      ],
      [
+      "text-embedding-3-small",
+      4.1428
+     ],
+     [
       "Jev 1.13.0",
       2.9981
      ],
      [
       "Claude Haiku 5.5",
       2.0911
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.4062
-     ],
-     [
-      "Claude Opus 5.5",
-      1.2377
      ]
     ],
     "others_share": 0
@@ -11332,6 +13633,10 @@
      [
       "DeepSeek V4.1 Flash",
       12.8343
+     ],
+     [
+      "GLM 5.3",
+      8.8062
      ],
      [
       "GLM 5.3 Flash",
@@ -11356,10 +13661,6 @@
      [
       "Claude Sonnet 5.5",
       1.6633
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.5029
      ]
     ],
     "others_share": 0
@@ -11389,8 +13690,16 @@
       4.3336
      ],
      [
+      "GLM 5.3 Flash",
+      2.4085
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.782
+     ],
+     [
+      "Jev",
+      0.5116
      ]
     ],
     "others_share": 0
@@ -11428,16 +13737,12 @@
       4.3042
      ],
      [
+      "text-embedding-3-small",
+      2.8013
+     ],
+     [
       "Claude Haiku 5.5",
       2.1308
-     ],
-     [
-      "Claude Opus 5.5",
-      1.7353
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5777
      ]
     ],
     "others_share": 0
@@ -11467,16 +13772,16 @@
       5.4999
      ],
      [
+      "GLM 5.3",
+      4.4639
+     ],
+     [
       "Jev",
       2.8503
      ],
      [
       "Claude Sonnet 5.5",
       2.1235
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.7699
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11510,8 +13815,16 @@
       4.4278
      ],
      [
+      "GLM 5.3 Flash",
+      1.8813
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       1.5857
+     ],
+     [
+      "Jev",
+      0.5623
      ]
     ],
     "others_share": 0
@@ -11553,12 +13866,8 @@
       2.1544
      ],
      [
-      "Claude Opus 5.5",
-      1.9406
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8506
+      "text-embedding-3-small",
+      2.1183
      ]
     ],
     "others_share": 0
@@ -11588,16 +13897,16 @@
       6.917
      ],
      [
+      "GLM 5.3",
+      6.0817
+     ],
+     [
       "Jev",
       3.5217
      ],
      [
       "Claude Sonnet 5.5",
       2.6693
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.8946
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11633,6 +13942,14 @@
      [
       "Grok 4.7",
       1.6043
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9639
+     ],
+     [
+      "Jev",
+      0.6486
      ]
     ],
     "others_share": 0
@@ -11674,12 +13991,8 @@
       2.2408
      ],
      [
-      "Claude Sonnet 5.5",
-      1.974
-     ],
-     [
-      "Claude Opus 5.5",
-      1.9418
+      "text-embedding-3-small",
+      2.206
      ]
     ],
     "others_share": 0
@@ -11717,12 +14030,12 @@
       3.2501
      ],
      [
-      "Claude Haiku 5.5",
-      2.4477
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.842
+     ],
+     [
+      "GLM 5.3",
+      1.7335
      ]
     ],
     "others_share": 0
@@ -11754,6 +14067,14 @@
      [
       "Grok 4.7",
       2.5806
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9957
+     ],
+     [
+      "Jev",
+      0.5598
      ]
     ],
     "others_share": 0
@@ -11795,12 +14116,8 @@
       2.4925
      ],
      [
-      "Claude Opus 5.5",
-      2.0153
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8979
+      "text-embedding-3-small",
+      1.8435
      ]
     ],
     "others_share": 0
@@ -11834,12 +14151,12 @@
       3.609
      ],
      [
-      "Claude Sonnet 5.5",
-      2.6587
+      "GLM 5.3",
+      3.0471
      ],
      [
-      "Claude Haiku 5.5",
-      2.1573
+      "Claude Sonnet 5.5",
+      2.6587
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11875,6 +14192,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.4083
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4075
+     ],
+     [
+      "Jev",
+      0.6828
      ]
     ],
     "others_share": 0
@@ -11916,12 +14241,8 @@
       2.4021
      ],
      [
-      "Claude Opus 5.5",
-      1.9866
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.7909
+      "text-embedding-3-small",
+      2.0294
      ]
     ],
     "others_share": 0
@@ -11951,16 +14272,16 @@
       6.0241
      ],
      [
+      "GLM 5.3",
+      4.5676
+     ],
+     [
       "Jev",
       3.901
      ],
      [
       "Claude Sonnet 5.5",
       2.6712
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.3454
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11996,6 +14317,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       3.9949
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.1051
+     ],
+     [
+      "Jev",
+      0.7832
      ]
     ],
     "others_share": 0
@@ -12037,12 +14366,8 @@
       2.0971
      ],
      [
-      "Claude Opus 5.5",
-      1.436
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.4312
+      "text-embedding-3-small",
+      1.9665
      ]
     ],
     "others_share": 0
@@ -12054,6 +14379,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       20.4426
+     ],
+     [
+      "GLM 5.3",
+      9.7631
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12082,10 +14411,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.7803
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4873
      ]
     ],
     "others_share": 0
@@ -12117,6 +14442,14 @@
      [
       "Grok 4.7",
       1.6778
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.153
+     ],
+     [
+      "Jev",
+      0.9762
      ]
     ],
     "others_share": 0
@@ -12154,16 +14487,12 @@
       2.7514
      ],
      [
+      "text-embedding-3-small",
+      2.5143
+     ],
+     [
       "GLM 5.3 Flash",
       2.0932
-     ],
-     [
-      "Claude Opus 5.5",
-      1.4905
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.4633
      ]
     ],
     "others_share": 0
@@ -12185,6 +14514,10 @@
       5.4158
      ],
      [
+      "GLM 5.3",
+      4.7306
+     ],
+     [
       "Jev",
       3.9164
      ],
@@ -12199,10 +14532,6 @@
      [
       "Claude Sonnet 5.5",
       2.1663
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.0632
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12242,6 +14571,14 @@
      [
       "Claude Fable 5.2",
       0.8748
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6261
+     ],
+     [
+      "Jev",
+      0.5442
      ]
     ],
     "others_share": 0
@@ -12279,12 +14616,8 @@
       2.185
      ],
      [
-      "Claude Sonnet 5.5",
-      2.1163
-     ],
-     [
-      "Claude Opus 5.5",
-      1.9529
+      "text-embedding-3-small",
+      2.0935
      ],
      [
       "GLM 5.3 Flash",
@@ -12300,6 +14633,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       15.6788
+     ],
+     [
+      "GLM 5.3",
+      7.6738
      ],
      [
       "GPT-6 Luna",
@@ -12328,10 +14665,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.9255
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4314
      ]
     ],
     "others_share": 0
@@ -12367,6 +14700,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.965
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7865
+     ],
+     [
+      "Jev",
+      0.4417
      ]
     ],
     "others_share": 0
@@ -12408,12 +14749,8 @@
       2.5244
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0176
-     ],
-     [
-      "Claude Opus 5.5",
-      1.9613
+      "text-embedding-3-small",
+      2.0551
      ]
     ],
     "others_share": 0
@@ -12425,6 +14762,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       13.3272
+     ],
+     [
+      "GLM 5.3",
+      9.8383
      ],
      [
       "Claude Opus 5.5",
@@ -12453,10 +14794,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.4078
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.7426
      ]
     ],
     "others_share": 0
@@ -12492,6 +14829,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       1.8278
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.1249
+     ],
+     [
+      "Jev",
+      0.3894
      ]
     ],
     "others_share": 0
@@ -12533,12 +14878,8 @@
       3.1399
      ],
      [
-      "Claude Opus 5.5",
-      2.325
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.7488
+      "text-embedding-3-small",
+      2.0972
      ]
     ],
     "others_share": 0
@@ -12550,6 +14891,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       13.5
+     ],
+     [
+      "GLM 5.3",
+      11.3675
      ],
      [
       "Claude Opus 5.5",
@@ -12574,10 +14919,6 @@
      [
       "Claude Sonnet 5.5",
       2.5187
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.2773
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12617,6 +14958,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.635
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.5305
+     ],
+     [
+      "Jev",
+      0.356
      ]
     ],
     "others_share": 0
@@ -12658,12 +15007,8 @@
       3.1066
      ],
      [
-      "Claude Opus 5.5",
-      2.5997
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8675
+      "text-embedding-3-small",
+      1.7645
      ]
     ],
     "others_share": 0
@@ -12675,6 +15020,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       15.2508
+     ],
+     [
+      "GLM 5.3",
+      11.4657
      ],
      [
       "GLM 5.3 Flash",
@@ -12699,10 +15048,6 @@
      [
       "Claude Sonnet 5.5",
       2.4292
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.25
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12742,6 +15087,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.2557
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.8399
+     ],
+     [
+      "Jev",
+      0.6113
      ]
     ],
     "others_share": 0
@@ -12779,16 +15132,12 @@
       2.979
      ],
      [
-      "Claude Opus 5.5",
-      2.8806
-     ],
-     [
       "Claude Haiku 5.5",
       2.808
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9941
+      "text-embedding-3-small",
+      1.6092
      ]
     ],
     "others_share": 0
@@ -12800,6 +15149,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       15.9742
+     ],
+     [
+      "GLM 5.3",
+      11.2911
      ],
      [
       "GLM 5.3 Flash",
@@ -12816,10 +15169,6 @@
      [
       "Jev",
       3.8871
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.4938
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12867,6 +15216,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.3139
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.1396
+     ],
+     [
+      "Jev",
+      0.7798
      ]
     ],
     "others_share": 0
@@ -12904,16 +15261,12 @@
       3.2372
      ],
      [
-      "Claude Opus 5.5",
-      2.6695
-     ],
-     [
       "Claude Haiku 5.5",
       1.9716
      ],
      [
-      "Claude Sonnet 5.5",
-      1.782
+      "text-embedding-3-small",
+      1.6702
      ]
     ],
     "others_share": 0
@@ -12925,6 +15278,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       16.8973
+     ],
+     [
+      "GLM 5.3",
+      11.6568
      ],
      [
       "GLM 5.3 Flash",
@@ -12949,10 +15306,6 @@
      [
       "Claude Sonnet 5.5",
       1.8631
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.3832
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12992,6 +15345,14 @@
      [
       "DeepSeek V4.1 Flash 1017",
       2.4542
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6641
+     ],
+     [
+      "Jev",
+      1.0951
      ]
     ],
     "others_share": 0
@@ -13029,16 +15390,12 @@
       3.1576
      ],
      [
+      "text-embedding-3-small",
+      1.9687
+     ],
+     [
       "Claude Haiku 5.5",
       1.9327
-     ],
-     [
-      "Claude Opus 5.5",
-      1.8974
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.4148
      ]
     ],
     "others_share": 0
@@ -13050,6 +15407,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       17.6121
+     ],
+     [
+      "GLM 5.3",
+      6.964
      ],
      [
       "GLM 5.3 Flash",
@@ -13078,10 +15439,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.5071
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.1321
      ]
     ],
     "others_share": 0
@@ -13117,6 +15474,14 @@
      [
       "Grok 4.7",
       1.6508
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6249
+     ],
+     [
+      "Jev",
+      0.7864
      ]
     ],
     "others_share": 0
@@ -13154,16 +15519,12 @@
       3.2708
      ],
      [
-      "Claude Opus 5.5",
-      2.7637
-     ],
-     [
       "Claude Haiku 5.5",
       2.3858
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0754
+      "text-embedding-3-small",
+      2.0304
      ]
     ],
     "others_share": 0
@@ -13185,6 +15546,10 @@
       6.3164
      ],
      [
+      "GLM 5.3",
+      5.9659
+     ],
+     [
       "GPT-6 Luna",
       5.3559
      ],
@@ -13199,10 +15564,6 @@
      [
       "Claude Sonnet 5.5",
       2.7632
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.8398
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13244,12 +15605,12 @@
       1.9467
      ],
      [
-      "GPT-6.2 Astra",
-      0.4832
+      "GLM 5.3 Flash",
+      1.702
      ],
      [
-      "GPT-6.2 Sol",
-      0.1923
+      "Jev",
+      0.4448
      ]
     ],
     "others_share": 0
@@ -13291,12 +15652,8 @@
       2.6204
      ],
      [
-      "Claude Opus 5.5",
-      2.2703
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.2685
+      "text-embedding-3-small",
+      2.0311
      ]
     ],
     "others_share": 0
@@ -13318,6 +15675,10 @@
       5.7619
      ],
      [
+      "GLM 5.3",
+      5.5707
+     ],
+     [
       "GPT-6 Luna",
       5.2824
      ],
@@ -13332,10 +15693,6 @@
      [
       "Jev",
       2.2802
-     ],
-     [
-      "Claude Haiku 5.5",
-      2.1022
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13369,6 +15726,10 @@
       4.3809
      ],
      [
+      "GLM 5.3 Flash",
+      2.1284
+     ],
+     [
       "Grok 4.7",
       2.0609
      ],
@@ -13377,12 +15738,8 @@
       2.0343
      ],
      [
-      "GPT-6.2 Astra",
-      1.4447
-     ],
-     [
-      "GPT-6.2 Sol",
-      1.0323
+      "Jev",
+      0.3519
      ],
      [
       "Gemini 4 Neon",
@@ -13424,16 +15781,12 @@
       2.5283
      ],
      [
-      "Claude Opus 5.5",
-      2.4722
-     ],
-     [
       "Claude Haiku 5.5",
       2.3974
      ],
      [
-      "Claude Sonnet 5.5",
-      2.3137
+      "text-embedding-3-small",
+      1.9156
      ]
     ],
     "others_share": 0
@@ -13445,6 +15798,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       18.1858
+     ],
+     [
+      "GLM 5.3",
+      9.809
      ],
      [
       "GLM 5.3 Flash",
@@ -13469,10 +15826,6 @@
      [
       "DeepSeek V4.1 Flash",
       1.9919
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.7311
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13510,12 +15863,8 @@
       3.9397
      ],
      [
-      "GPT-6.2 Astra",
-      3.1703
-     ],
-     [
-      "GPT-6.2 Sol",
-      1.2183
+      "GLM 5.3 Flash",
+      1.9699
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -13524,6 +15873,10 @@
      [
       "Gemini 4 Neon",
       0.5226
+     ],
+     [
+      "Jev",
+      0.2665
      ]
     ],
     "others_share": 0
@@ -13557,20 +15910,16 @@
       3.0863
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8499
-     ],
-     [
-      "Claude Opus 5.5",
-      2.6426
-     ],
-     [
       "Claude Haiku 5.5",
       2.5165
      ],
      [
       "DeepSeek V4.1 Flash",
       2.2652
+     ],
+     [
+      "text-embedding-3-small",
+      1.5175
      ]
     ],
     "others_share": 0
@@ -13582,6 +15931,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       12.6632
+     ],
+     [
+      "GLM 5.3",
+      9.3976
      ],
      [
       "GLM 5.3 Flash",
@@ -13606,10 +15959,6 @@
      [
       "Jev",
       1.9606
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4924
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13647,20 +15996,20 @@
       3.8346
      ],
      [
-      "GPT-6.2 Astra",
-      2.7747
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       1.9763
      ],
      [
-      "GPT-6.2 Sol",
-      1.5672
+      "GLM 5.3 Flash",
+      1.6735
      ],
      [
       "Gemini 4 Neon",
       0.8198
+     ],
+     [
+      "Jev",
+      0.2998
      ]
     ],
     "others_share": 0
@@ -13694,20 +16043,16 @@
       3.5127
      ],
      [
-      "Claude Sonnet 5.5",
-      3.3082
-     ],
-     [
-      "Claude Opus 5.5",
-      2.6277
-     ],
-     [
       "Claude Haiku 5.5",
       2.5525
      ],
      [
       "DeepSeek V4.1 Flash",
       2.5461
+     ],
+     [
+      "text-embedding-3-small",
+      1.448
      ]
     ],
     "others_share": 0
@@ -13723,6 +16068,10 @@
      [
       "GLM 5.3 Flash",
       9.632
+     ],
+     [
+      "GLM 5.3",
+      8.8302
      ],
      [
       "Claude Opus 5.5",
@@ -13743,10 +16092,6 @@
      [
       "Jev",
       1.8553
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.5758
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -13788,16 +16133,16 @@
       2.207
      ],
      [
+      "GLM 5.3 Flash",
+      1.5854
+     ],
+     [
       "Gemini 4 Neon",
       1.4493
      ],
      [
-      "GPT-6.2 Sol",
-      0.9305
-     ],
-     [
-      "GPT-6.2 Astra",
-      0.8837
+      "Jev",
+      0.3333
      ]
     ],
     "others_share": 0
@@ -13831,10 +16176,6 @@
       3.5093
      ],
      [
-      "Claude Sonnet 5.5",
-      3.1851
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9661
      ],
@@ -13843,8 +16184,8 @@
       2.1986
      ],
      [
-      "Claude Opus 5.5",
-      2.1048
+      "text-embedding-3-small",
+      1.9099
      ]
     ],
     "others_share": 0
@@ -13856,6 +16197,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       19.8931
+     ],
+     [
+      "GLM 5.3",
+      11.3026
      ],
      [
       "GLM 5.3 Flash",
@@ -13884,10 +16229,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.8365
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.2508
      ]
     ],
     "others_share": 0
@@ -13925,16 +16266,16 @@
       4.0572
      ],
      [
-      "GPT-6.2 Sol",
-      1.1691
+      "GLM 5.3 Flash",
+      1.8877
      ],
      [
       "Gemini 4 Neon",
       1.0597
      ],
      [
-      "GPT-6.2 Astra",
-      1.0558
+      "Jev",
+      0.4386
      ]
     ],
     "others_share": 0
@@ -13968,10 +16309,6 @@
       3.169
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8749
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.8219
      ],
@@ -13980,8 +16317,8 @@
       2.0418
      ],
      [
-      "Claude Opus 5.5",
-      1.6936
+      "text-embedding-3-small",
+      1.7354
      ]
     ],
     "others_share": 0
@@ -13993,6 +16330,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       30.017
+     ],
+     [
+      "GLM 5.3",
+      8.4557
      ],
      [
       "GLM 5.3 Flash",
@@ -14021,10 +16362,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.9281
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.1872
      ]
     ],
     "others_share": 0
@@ -14062,16 +16399,16 @@
       1.9872
      ],
      [
+      "GLM 5.3 Flash",
+      1.8799
+     ],
+     [
       "Gemini 4 Neon",
       1.5537
      ],
      [
-      "GPT-6.2 Sol",
-      1.4897
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.0349
+      "Jev",
+      0.4674
      ]
     ],
     "others_share": 0
@@ -14105,10 +16442,6 @@
       3.454
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0841
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.0311
      ],
@@ -14117,8 +16450,8 @@
       2.3253
      ],
      [
-      "Claude Opus 5.5",
-      1.9895
+      "text-embedding-3-small",
+      1.8843
      ]
     ],
     "others_share": 0
@@ -14134,6 +16467,10 @@
      [
       "GLM 5.3 Flash",
       8.4133
+     ],
+     [
+      "GLM 5.3",
+      6.3431
      ],
      [
       "Claude Opus 5.5",
@@ -14158,10 +16495,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.4889
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.51
      ]
     ],
     "others_share": 0
@@ -14195,20 +16528,20 @@
       1.8928
      ],
      [
-      "Gemini 4 Neon",
-      1.6313
+      "GLM 5.3 Flash",
+      1.7881
      ],
      [
-      "GPT-6.2 Astra",
-      1.6212
+      "Gemini 4 Neon",
+      1.6313
      ],
      [
       "Grok 4.7",
       1.6187
      ],
      [
-      "GPT-6.2 Sol",
-      1.5468
+      "Jev",
+      0.5253
      ]
     ],
     "others_share": 0
@@ -14246,16 +16579,12 @@
       3.0564
      ],
      [
-      "Claude Sonnet 5.5",
-      2.391
-     ],
-     [
       "Claude Haiku 5.5",
       2.0656
      ],
      [
-      "Claude Opus 5.5",
-      1.8861
+      "text-embedding-3-small",
+      2.0404
      ]
     ],
     "others_share": 0
@@ -14281,6 +16610,10 @@
       5.1864
      ],
      [
+      "GLM 5.3",
+      4.5594
+     ],
+     [
       "Claude Sonnet 5.5",
       3.2724
      ],
@@ -14295,10 +16628,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.6653
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.4905
      ]
     ],
     "others_share": 0
@@ -14328,10 +16657,6 @@
       4.3548
      ],
      [
-      "GPT-6.2 Sol",
-      3.6308
-     ],
-     [
       "Gemini 4 Neon",
       3.2031
      ],
@@ -14344,8 +16669,12 @@
       2.0387
      ],
      [
-      "GPT-6.2 Astra",
-      1.0101
+      "GLM 5.3 Flash",
+      1.9138
+     ],
+     [
+      "Jev",
+      0.774
      ]
     ],
     "others_share": 0
@@ -14387,12 +16716,8 @@
       2.3675
      ],
      [
-      "Claude Sonnet 5.5",
-      1.974
-     ],
-     [
-      "Claude Opus 5.5",
-      1.9558
+      "text-embedding-3-small",
+      2.0309
      ]
     ],
     "others_share": 0
@@ -14418,6 +16743,10 @@
       5.6031
      ],
      [
+      "GLM 5.3",
+      4.4958
+     ],
+     [
       "Jev",
       4.4745
      ],
@@ -14432,10 +16761,6 @@
      [
       "DeepSeek V4.1 Flash",
       2.1344
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.5183
      ]
     ],
     "others_share": 0
@@ -14469,20 +16794,20 @@
       4.1882
      ],
      [
-      "GPT-6.2 Sol",
-      3.2154
+      "GLM 5.3 Flash",
+      3.1431
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       2.3763
      ],
      [
-      "GPT-6.2 Astra",
-      1.3739
-     ],
-     [
       "Grok 4.7",
       1.1425
+     ],
+     [
+      "Jev",
+      0.4805
      ]
     ],
     "others_share": 0
@@ -14524,12 +16849,8 @@
       2.6951
      ],
      [
-      "Claude Opus 5.5",
-      2.4123
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.0068
+      "text-embedding-3-small",
+      2.4153
      ]
     ],
     "others_share": 0
@@ -14563,16 +16884,16 @@
       3.0023
      ],
      [
+      "GLM 5.3",
+      2.718
+     ],
+     [
       "Jev",
       2.3701
      ],
      [
       "DeepSeek V4.1 Flash",
       2.2402
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.6758
      ]
     ],
     "others_share": 0
@@ -14602,8 +16923,8 @@
       3.8611
      ],
      [
-      "GPT-6.2 Sol",
-      2.9526
+      "GLM 5.3 Flash",
+      2.9567
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14618,8 +16939,8 @@
       2.0645
      ],
      [
-      "GPT-6.2 Astra",
-      1.1112
+      "Jev",
+      0.4404
      ]
     ],
     "others_share": 0
@@ -14653,10 +16974,6 @@
       3.8575
      ],
      [
-      "Claude Opus 5.5",
-      3.2963
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9564
      ],
@@ -14665,8 +16982,8 @@
       2.4305
      ],
      [
-      "Claude Sonnet 5.5",
-      2.2906
+      "text-embedding-3-small",
+      2.1611
      ]
     ],
     "others_share": 0
@@ -14696,6 +17013,10 @@
       4.905
      ],
      [
+      "GLM 5.3",
+      2.9004
+     ],
+     [
       "Claude Sonnet 5.5",
       2.8849
      ],
@@ -14706,10 +17027,6 @@
      [
       "Jev",
       1.9177
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.5554
      ]
     ],
     "others_share": 0
@@ -14739,6 +17056,10 @@
       3.4579
      ],
      [
+      "GLM 5.3 Flash",
+      3.38
+     ],
+     [
       "GPT-6.1 Sol",
       2.916
      ],
@@ -14747,16 +17068,12 @@
       2.2819
      ],
      [
-      "GPT-6.2 Sol",
-      1.9554
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.4263
-     ],
-     [
       "Grok 4.7",
       1.134
+     ],
+     [
+      "Jev",
+      0.725
      ]
     ],
     "others_share": 0
@@ -14794,16 +17111,12 @@
       3.4445
      ],
      [
-      "Claude Opus 5.5",
-      3.2123
+      "text-embedding-3-small",
+      2.3814
      ],
      [
       "Claude Haiku 5.5",
       2.1388
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8851
      ]
     ],
     "others_share": 0
@@ -14833,6 +17146,10 @@
       4.2731
      ],
      [
+      "GLM 5.3",
+      3.3697
+     ],
+     [
       "Jev",
       2.9342
      ],
@@ -14843,10 +17160,6 @@
      [
       "DeepSeek V4.1 Flash",
       2.6764
-     ],
-     [
-      "Claude Haiku 5.5",
-      1.6005
      ]
     ],
     "others_share": 0
@@ -14872,20 +17185,16 @@
       3.4244
      ],
      [
-      "GPT-6.2 Astra",
-      3.0231
-     ],
-     [
       "Gemini 4 Neon",
       2.9558
      ],
      [
-      "Kimi K3",
-      2.1479
+      "GLM 5.3 Flash",
+      2.6527
      ],
      [
-      "GPT-6.2 Sol",
-      2.1384
+      "Kimi K3",
+      2.1479
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14894,6 +17203,10 @@
      [
       "Grok 4.7",
       0.8437
+     ],
+     [
+      "Jev",
+      0.5465
      ]
     ],
     "others_share": 0
@@ -14931,16 +17244,12 @@
       3.6596
      ],
      [
-      "Claude Opus 5.5",
-      2.9222
+      "text-embedding-3-small",
+      2.8818
      ],
      [
       "Claude Haiku 5.5",
       2.422
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.7922
      ]
     ],
     "others_share": 0
@@ -14982,8 +17291,8 @@
       2.2897
      ],
      [
-      "Claude Haiku 5.5",
-      1.7216
+      "GLM 5.3",
+      0.8558
      ]
     ],
     "others_share": 0
@@ -15009,20 +17318,20 @@
       4.7633
      ],
      [
-      "GPT-6.2 Astra",
-      3.3385
-     ],
-     [
       "Gemini 4 Neon",
       2.722
      ],
      [
-      "GPT-6.2 Sol",
-      2.5654
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       1.4045
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6545
+     ],
+     [
+      "Jev",
+      0.5097
      ],
      [
       "Grok 4.7",
@@ -15060,16 +17369,12 @@
       5.7754
      ],
      [
-      "Claude Opus 5.5",
-      4.7595
-     ],
-     [
-      "Claude Sonnet 5.5",
-      3.0245
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.982
+     ],
+     [
+      "text-embedding-3-small",
+      2.6097
      ],
      [
       "Claude Haiku 5.5",
@@ -15119,8 +17424,8 @@
       2.5371
      ],
      [
-      "Claude Haiku 5.5",
-      2.222
+      "GLM 5.3",
+      0.2737
      ]
     ],
     "others_share": 0
@@ -15146,10 +17451,6 @@
       4.5381
      ],
      [
-      "GPT-6.2 Astra",
-      3.5014
-     ],
-     [
       "Gemini 4 Neon",
       3.1343
      ],
@@ -15158,8 +17459,12 @@
       2.5949
      ],
      [
-      "GPT-6.2 Sol",
-      2.5926
+      "GLM 5.3 Flash",
+      0.5509
+     ],
+     [
+      "Jev",
+      0.4621
      ],
      [
       "Grok 4.7",
@@ -15193,10 +17498,6 @@
       6.0996
      ],
      [
-      "Claude Opus 5.5",
-      4.9388
-     ],
-     [
       "Jev 1.13.0",
       4.7896
      ],
@@ -15205,16 +17506,20 @@
       3.1877
      ],
      [
-      "Claude Sonnet 5.5",
-      3.162
-     ],
-     [
       "Claude Haiku 5.5",
       2.6431
      ],
      [
+      "text-embedding-3-small",
+      2.4598
+     ],
+     [
       "GLM 5.3 Flash",
       1.5417
+     ],
+     [
+      "Beam 1.0 Contributor",
+      0.0056
      ]
     ],
     "others_share": 0
@@ -15256,8 +17561,8 @@
       2.3383
      ],
      [
-      "Claude Haiku 5.5",
-      2.1754
+      "GLM 5.3",
+      0.2831
      ],
      [
       "Beam 1.0 Contributor",
@@ -15295,16 +17600,16 @@
       2.8332
      ],
      [
-      "GPT-6.2 Sol",
-      2.3258
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.7466
+      "GLM 5.3 Flash",
+      0.6062
      ],
      [
       "Grok 4.7",
       0.5503
+     ],
+     [
+      "Jev",
+      0.4825
      ],
      [
       "Kimi K3",
@@ -15334,20 +17639,16 @@
       5.379
      ],
      [
-      "Claude Opus 5.5",
-      3.6742
-     ],
-     [
       "Jev 1.13.0",
       3.4477
      ],
      [
-      "Claude Sonnet 5.5",
-      3.1481
-     ],
-     [
       "Claude Haiku 5.5",
       3.0255
+     ],
+     [
+      "text-embedding-3-small",
+      2.7163
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15356,6 +17657,10 @@
      [
       "GLM 5.3 Flash",
       1.5745
+     ],
+     [
+      "Beam 1.0 Contributor",
+      1.25
      ]
     ],
     "others_share": 0
@@ -15397,12 +17702,12 @@
       2.4384
      ],
      [
-      "Claude Haiku 5.5",
-      2.0323
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.0048
+     ],
+     [
+      "GLM 5.3",
+      0.3625
      ]
     ],
     "others_share": 0
@@ -15440,16 +17745,16 @@
       3.5845
      ],
      [
-      "GPT-6.2 Sol",
-      2.3819
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       1.7234
      ],
      [
-      "GPT-6.2 Astra",
-      1.3592
+      "GLM 5.3 Flash",
+      1.3453
+     ],
+     [
+      "Jev",
+      0.4021
      ]
     ],
     "others_share": 0
@@ -15487,16 +17792,16 @@
       3.3286
      ],
      [
-      "Claude Sonnet 5.5",
-      2.9816
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9501
      ],
      [
-      "Claude Opus 5.5",
-      2.8987
+      "text-embedding-3-small",
+      2.3433
+     ],
+     [
+      "Beam 1.0 Contributor",
+      1.618
      ]
     ],
     "others_share": 0
@@ -15542,8 +17847,8 @@
       2.3718
      ],
      [
-      "Claude Haiku 5.5",
-      2.2668
+      "GLM 5.3",
+      0.7867
      ]
     ],
     "others_share": 0
@@ -15577,20 +17882,20 @@
       3.9639
      ],
      [
-      "GPT-6.2 Astra",
-      3.4339
-     ],
-     [
-      "GPT-6.2 Sol",
-      2.8866
-     ],
-     [
       "Grok 4.7",
       2.6789
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       2.4103
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.5168
+     ],
+     [
+      "Jev",
+      0.7357
      ]
     ],
     "others_share": 0
@@ -15628,16 +17933,16 @@
       3.1615
      ],
      [
-      "Claude Sonnet 5.5",
-      2.6559
-     ],
-     [
       "Claude Haiku 5.5",
       2.6361
      ],
      [
-      "Claude Opus 5.5",
-      2.1796
+      "text-embedding-3-small",
+      2.0214
+     ],
+     [
+      "Beam 1.0 Contributor",
+      1.7344
      ]
     ],
     "others_share": 0
@@ -15683,8 +17988,149 @@
       2.5382
      ],
      [
+      "GLM 5.3",
+      1.4926
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-05",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      22.8913
+     ],
+     [
+      "Claude Sonnet 5.5",
+      8.0263
+     ],
+     [
+      "Claude Fable 5.2",
+      6.6168
+     ],
+     [
+      "Kimi K3",
+      5.9758
+     ],
+     [
+      "Gemini 4 Neon",
+      4.0089
+     ],
+     [
+      "GLM 5.3 Flash",
+      3.6049
+     ],
+     [
+      "Grok 4.7",
+      3.2746
+     ],
+     [
+      "GPT-6.1 Sol",
+      3.26
+     ],
+     [
+      "Jev",
+      3.2003
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      3.1691
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-05",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      46.6926
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      5.5115
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      5.3874
+     ],
+     [
+      "GPT-6 Luna",
+      5.1594
+     ],
+     [
+      "GLM 5.3 Flash",
+      4.4758
+     ],
+     [
+      "Jev 1.14.0",
+      3.7461
+     ],
+     [
+      "Jev 1.13.0",
+      2.3708
+     ],
+     [
       "Claude Haiku 5.5",
-      1.9478
+      1.6051
+     ],
+     [
+      "text-embedding-3-small",
+      1.453
+     ],
+     [
+      "Beam 1.0 Contributor",
+      1.3217
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-05",
+    "metric": "tokens",
+    "shares": [
+     [
+      "DeepSeek V4.1 Flash 1017",
+      17.4483
+     ],
+     [
+      "Beam 1.0 Contributor",
+      15.4081
+     ],
+     [
+      "Jev",
+      13.8206
+     ],
+     [
+      "GLM 5.3 Flash",
+      11.0851
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      6.0343
+     ],
+     [
+      "Claude Opus 5.5",
+      4.8915
+     ],
+     [
+      "GPT-6 Luna",
+      3.969
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.4482
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.4156
+     ],
+     [
+      "GLM 5.3",
+      2.0169
      ]
     ],
     "others_share": 0
