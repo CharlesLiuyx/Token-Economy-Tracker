@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-07
+    items:
+      - tag: Model
+        text:
+          zh: OpenRouter 上 GPT-6.2 Sol 滚动 7 天用量 12-05 反超上一代 GPT-6.1 Sol（2.18 万亿 vs 2.15 万亿），12-07 为 2.49 万亿 vs 1.91 万亿，旧款连续两天下滑。重点模型名单据此换代为 GPT-6.2 Sol，并移除 12-01 起从 9740 亿一路降到 7070 亿的 Gemini 4 Carbon。
+          en: "On OpenRouter, GPT-6.2 Sol overtook its predecessor GPT-6.1 Sol in rolling 7-day usage on Dec 5 (2.18T vs 2.15T tokens) and led 2.49T to 1.91T on Dec 7, with the older model down two days running. The tracked-model list now swaps in GPT-6.2 Sol and drops Gemini 4 Carbon, which slid from 974B on Dec 1 to 707B."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-07 为 9.22 万亿 token，比 7 天前（6.56 万亿）多 41%；GPT-6 Luna 为 7.46 万亿、7 天持平，Opus 5.5 的领先幅度扩大到约 24%（12-06 为约 17%）。
+          en: "On OpenRouter, Claude Opus 5.5 reached 9.22T tokens of rolling 7-day usage on Dec 7, 41% above 6.56T seven days earlier; GPT-6 Luna was flat over the week at 7.46T, widening Opus 5.5's lead to about 24% (about 17% on Dec 6)."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-07 为 234.7 万亿 token，比 7 天前（252.2 万亿）少 7%；主要来自腾讯 hy4-flash，从 26.6 万亿降到 10.8 万亿（−60%），一家就占了减少量的约九成。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 234.7T tokens on Dec 7, 7% below 252.2T seven days earlier; most of the drop came from Tencent's hy4-flash, which fell from 26.6T to 10.8T (-60%), about nine-tenths of the decline on its own."
+        source_url: "#p-or_tracked"
+      - tag: Model
+        text:
+          zh: Amazon 新模型 Ergo 1.0（OpenRouter 标识 amazon/ergo-1.0-20261201）12-02 起出现在 OpenRouter 用量数据中，到 12-07 滚动 7 天用量已达 2.11 万亿 token，其中 99% 是输入 token。
+          en: "Amazon's new Ergo 1.0 model (OpenRouter slug amazon/ergo-1.0-20261201) first appeared in OpenRouter usage data on Dec 2 and reached 2.11T tokens of rolling 7-day usage by Dec 7, 99% of them input tokens."
+        source_url: "#p-or_tracked"
   - date: 2026-12-06
     items:
       - tag: ARR
