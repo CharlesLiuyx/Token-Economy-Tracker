@@ -1,13 +1,20 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-06",
- "fetched_at": "2026-12-06T03:18:35+00:00",
+ "snapshot_date": "2026-12-07",
+ "fetched_at": "2026-12-07T03:34:18+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "SpaceX's president says data center welders can now make more than entry-level engineers - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjg3ckJwbVBnR2tjcmNwVWNLd1kxc3RpU2hFaExZNF9xUUZ4dTNqZ284Rk5YbmNweGVIZWdiNVltNml3alZFdVAxRVRuS0daWElRS01CZzNNbEZra0ljYmthTExxRkFCRDh5R19xOE9HT1JWdUZRQ0FCQ1hLLS1mQ1Q1UExEUjRod2N3OFhxc2JOYlFPd0F6VXVIRkJRMnhOUWc?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-06T17:24:00+00:00"
+   },
    {
     "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan - Data Center Dynamics",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYWw2Mk1QQmVXd29KNmVtVkcyR1c5cEV5VDFLR19TRHUtUm5rck5kR3Bwa2tkbnV5Z0JRU1UyUmM1eWRpVl9yS19JSE84Y2Q4QjlrYnhQcGszR1YwX2dzbFl1MHdVZGg3LTlvUVFYU2U4VENkRjJFempnZk5tamNKVnNxLV9hT2k4MmdSaVJTZk9aLUctVklIcGpBSXpjR09CN0JUeUI0NE1uQm1OY2pJYVFfbmdtaDdHbGZvVTQzckFNQVZkajNReW53?oc=5",
@@ -44,6 +51,20 @@
     "published": "2026-12-04T19:17:37+00:00"
    },
    {
+    "title": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUxVTUNMUFBIVHh0Ni0zb1N5RzY4aEFva0M0NDZKSWtnTk83S1FQUTlfVEpXQWZUUEJ5ck93cTlMSEo1NHVSZXpiVk94QUhQZ2FHR3I4TUxqalhNYzYyOE1ORkx2cXpSSzk3QU9OZVp6QmtlMWhxcVVfZEh6MHNsSkV5LXNrRjBZTGc?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-04T19:07:00+00:00"
+   },
+   {
+    "title": "DCF Poll: Besides NVIDIA, Where Would You Place Your Next AI Bet? - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXAxN29BS1h1M1R0Qm4wODZKQ3hkaXBfMS13bGlOUFVSYzkxY25BbENwZGtWQjk0bmhKZnluNlhzcTFHZzNkRXFLUTdsOVJkVFlpZWhXOUwzVXhvZWR3UmRJczMxRXlqZ3U1am9nMlpPVUZEMjJtSHp0WmRLSzBjSWFhRzNiZWd5RmhEdTV0X21SYUdUM1VaUk12Ym9IVVVKa3Y0SUktbHZmb2FudnVsdFJ0MUg4TmFDOGVZSnZMMTU4MUlFaUVN?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-04T15:00:42+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling - Data Center Dynamics",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ1o5Um1hV1dXRGJHY0Q1c2RiQVpvNEZZOGRObjNBVHJsUTFzeldkQTl3UlM4OHg3WlJXXzR0aVJFVmptV0JpSVRybzRLZkZmSU1Sb1p2d2FmaFE0Zms5a0hvNzJwQVlrMldRUEVxRm0yTXU2RGJQeXZsaEpjd1l4LTJzSXlTeWpqTVNicE5nRGFhZVlzeFl2YVhLMXc3eFZPc3M3cVQzT19GaXpYQjR2T29kNWtkQThSQjQ5NHBMMXQySWhnSy16bTZteWd4MlVIVzkzZw?oc=5",
     "source_name": "Data Center Dynamics",
@@ -56,6 +77,13 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-12-04T11:47:35+00:00"
+   },
+   {
+    "title": "Microsoft proposes data center campus in Aurora, Colorado - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRlpLcFBucHN0aHBaTDAtNjg1T2QxbXBYcDZDVEJ0Y1gwcFV6NUpoUzExd0laT3pDRWJ3TV94b0xRRG5QUnFNR3JGOXdnYkJpVkhQaVhZcTduYlluVmNSRDBFQUpONHBBclFORUtiNFdxaThUM0FNZ195SUlVaG1leGV5OGxhOVRWUE0zN1dyckJJa2ljdGFIazZ5NmVRd3cwNEE?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-04T11:27:35+00:00"
    },
    {
     "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang - The New York Times",
@@ -2079,34 +2107,6 @@
     "source_name": "Reuters",
     "source_url": "https://www.reuters.com",
     "published": "2026-11-06T21:37:04+00:00"
-   },
-   {
-    "title": "Microsoft is winding down Oracle deal to rent AI cloud capacity, Bloomberg News reports - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN0g4UzRRaV9OckNuUjZYeVcybWl4SnhZUHVRR3pXVTFUdVMtWENOSWRKdjhUQThNTWlRWXd3YVJFTUVaM1hOaFI2UWJ6cDlWZjM4Q3NXTWZDVlJFSTdnS3RqNExHcG93anIxTDhpNXJTRGduSEgxcWNaYnNRYTdOdWF4SzBoZzBLV3o1Wi1ZaEVPWkFXZVJSSWhYZWFSdE9BRFlINGtWWjhhM2FLUEdaYjJQOTBLQ0VCLVIyXw?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-06T19:16:09+00:00"
-   },
-   {
-    "title": "Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlBrMkJ1TjdYY3VXQTVQeWZ3NFBvZE10d25OU1d2UXVLTlhXQWlrUzBDX082T2UyY3dSY2VBX2tnanFYQmRkVmRMMnU1Y2pvcEZ1eHU0WXBNRmZMa1pzaWFrT1FWZkF3cE44QVVkblgwMHFKOXZEZS16UHVNV3RNQUhEbUdmTHBGd3B6NTF4YmpHNEJrUktjdVdyZlgyU1V0ZEstT2hvNWdxQQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-06T18:31:32+00:00"
-   },
-   {
-    "title": "OpenAI, Arm and Qualcomm executives react to post-midterm AI sell-off - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdE1TbUF3dUNNZjVhZlhtOEhPOVRVbkYwV25tWXZzY1Q0LTdfV3pKOTg4bkpBZ3QwaFhlUS1LRjJHczMzelRQRFlFQWtwQlhxaDV3NHVHX2FsVzJ1eXVxR0VBLVBUUllyek1OLXZUNk5wZGxzM1Y2bnA1MGJEanV1MFFqS2ZjUl8wY25kadIBkgFBVV95cUxQc29HQmdLYzRubHlYQnBNMEo1LU5ud1dseElEaDR4bGxXRlJwZngxSnEyMW1IWjF3Yk5DQm9OTkNNQmd2OEJQSnctR3Rzb0ZXTnA2NENaWURQTk4yQ1BQTGMxZ0ZaTEpVTWpZamlLMU12OGlHZUZaT0lvOFd6V3JhUUlwdWtsOVdhQW51SUZZSUpyUQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-06T18:27:19+00:00"
-   },
-   {
-    "title": "Everyone blames data centers for high electricity prices. But these are the real reasons. - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeEFsZllLakk5TDdyajNrbmh0OGdraE5BR09OSGVjWGsyNUJJZFRXaktMT2JwQlk4Mml6RmlPYU1HeUwxLW5KTHZaQ3VxVmVtcW1NSHZnTWlmQUtxZVEwWFlKRFFwN01DaTFhUWU5bE50REFjTGUwNnRRLTBJUVRrc2FPWXdXOVZPVUxxZGlFeWdyTFRFUHBnSGpVeFAtdjY3QmJTVHRSYU1EQm5wVkhnUVh3ZXN1UVROQ1V6RkRBdkNXZmdqZ2NZc2l0S20?oc=5",
-    "source_name": "The Washington Post",
-    "source_url": "https://www.washingtonpost.com",
-    "published": "2026-11-06T18:00:00+00:00"
    }
   ],
   "queries": [
