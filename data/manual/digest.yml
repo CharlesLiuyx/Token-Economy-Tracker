@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-08
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-08 为 226.2 万亿 token，比 7 天前（257.0 万亿）少 12%，连续第三天下降。主因换成了 DeepSeek V4.1 Flash：从 12-02 的 111.0 万亿降到 77.8 万亿（−30%）；腾讯 hy4-flash 同期从 24.5 万亿降到 8.5 万亿，两者合计减少 45.5 万亿，超过全平台净减少的 30.8 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 226.2T tokens on Dec 8, 12% below 257.0T seven days earlier and down for a third straight day. The main driver is now DeepSeek V4.1 Flash, down from 111.0T on Dec 2 to 77.8T (-30%); Tencent's hy4-flash fell from 24.5T to 8.5T over the week, and together the two lost 45.5T, more than the platform's net decline of 30.8T."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: 智谱 GLM-5.4（OpenRouter 标识 z-ai/glm-5.4-20261202）12-03 起出现在用量数据中，12-08 滚动 7 天用量 1.40 万亿 token；上一代 GLM-5.3 同期从 4.45 万亿降到 3.72 万亿，新款尚未反超。Amazon Ergo 1.0 继续上涨，12-08 为 2.51 万亿。
+          en: "Zhipu's GLM-5.4 (OpenRouter slug z-ai/glm-5.4-20261202) first appeared in usage data on Dec 3 and reached 1.40T tokens of rolling 7-day usage on Dec 8; its predecessor GLM-5.3 fell from 4.45T to 3.72T over the week, so the new model has not yet overtaken it. Amazon's Ergo 1.0 kept climbing, to 2.51T on Dec 8."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: H100 租价中位数 12-08 为 $3.33/小时，比 12-01 的 $4.33 低 23%，但仍比一个月前（11-08 的 $2.34）高 43%；同日 A100 为 $0.99，7 天 +23%。
+          en: "The H100 median rental price was $3.33/hr on Dec 8, 23% below $4.33 on Dec 1 but still 43% above $2.34 a month earlier (Nov 8); A100 was $0.99 the same day, up 23% over seven days."
+        source_url: "#p-gpu_table"
+      - tag: DC
+        text:
+          zh: Reuters 12-07 援引 ITV：Amazon 可能成为英国 Teesside 前 Redcar 钢厂 220 英亩地块的数据中心建设方，领先于同样竞标的 Google 和 OpenAI；Anthropic 原本有望牵头，但已退出排他谈判。若由 Amazon 建设，可能把算力租给 Anthropic（双方已有最多 5 GW、为期 10 年的算力合同）。各方均未回应。
+          en: "Reuters, citing ITV, reported on Dec 7 that Amazon is the likely builder of a data center on the 220-acre former Redcar steelworks site in Teesside, England, ahead of Google and OpenAI; Anthropic had been expected to lead the project but pulled out of exclusive talks. If Amazon builds it, it may lease capacity to Anthropic, which already has a 10-year contract with Amazon for up to 5 GW of compute. None of the companies commented."
+        source_url: https://srnnews.com/amazon-expected-to-build-uk-data-center-itv-news-reports/
   - date: 2026-12-07
     items:
       - tag: Model
