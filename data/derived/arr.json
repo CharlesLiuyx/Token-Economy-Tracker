@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:06:50+00:00",
+ "generated_at": "2026-12-08T04:07:05+00:00",
  "build_date": "2026-12-08",
  "model": "damped_trend",
  "backtest_horizon_days": 120,
@@ -29,7 +29,7 @@
       "s_obs": 0.02
      }
     ],
-    "k_per_day": 0.0033233908875191873,
+    "k_per_day": 0.0033233908875194376,
     "mom_implied": 0.1065,
     "mom_at_last_anchor": 0.1363,
     "backtest_rmse_log": 0.2966,
@@ -1595,7 +1595,7 @@
       "s_obs": 0.02
      }
     ],
-    "k_per_day": 0.0017778846895058385,
+    "k_per_day": 0.0017778846895058326,
     "mom_implied": 0.0556,
     "mom_at_last_anchor": 0.0565,
     "backtest_rmse_log": 0.1065,
