@@ -1,13 +1,83 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-07",
- "fetched_at": "2026-12-07T03:34:18+00:00",
+ "snapshot_date": "2026-12-08",
+ "fetched_at": "2026-12-08T04:06:45+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Meta Ends Confidentiality Agreements for Data Center Projects - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OeGgtcy1ZUVhJNHg4eVVOcWdLenBGUHRybjNsN0tXZ1JVWmFZaHZIZmg0RU9KUW02S0JxNTV1b1hBZld3TDJxcFRaN2RzUm1icW1fYjdWazhVRmFfb2o3cHVWdnJHb2haZU9jS3ZSYzNpUkxPMjRyZlJ4UQ?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-12-08T01:06:58+00:00"
+   },
+   {
+    "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVBlUmNpSkFXZmd4U1VPTFE4MUZLQlNONlI0eFVJZzBwa2FScTgtVzVGLXNyVGJZWmNMUWEtMU1WeXJucEdZaTQzQThhd1RJMGVuYWpVWlN2NWlWWkJwejVKZFFyMmZXRDE5MmkwTUZFZllwTGZOSXVTemcwUjE0Yk5YY05FaU9pRUF2M3BxaEIyc3ppallWdDBGdFE?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-12-08T00:29:11+00:00"
+   },
+   {
+    "title": "Read the lawmaker's letter probing Elon Musk's data center deals and use of NDAs - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkZFd1pkbTdHQ1JxR1NyaG53REd4R1ozcDhwTXhKdVpCY1UyWEljM1htVXZncXg0aElyeU9UVXZQcUNRdzJMbGFTR1M0X2ZvTVYxTWFLSERTVjUyMmNRcmpGSHE4MDlLRlNBRlpQSGhrRC05dElvSzVqVkxBUW9OUnRfa2U2MHE4ZmljaFl4VUU4a3hVb0E0dl85ckVkaHp5emFjNDRheDJRUQ?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-07T21:39:00+00:00"
+   },
+   {
+    "title": "VEIR and the Superconducting Future of AI Data Center Power - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOVpSVlZ2Ul84cjlNMWhuOHJERTVfLS0tT3JWZEUwaEdiMW1JMTk0S0JELU5ZWWhHNTRPZ09lbGtPaXhBV0lYNjVKX0pqZUpoWnZEOEpmbWJ0S24taW14dGtLR1djeTd3dW0yUEsxbTNHVWg3T21CbXltYXZBWEMyZWNvV0RHWlplZHlzOXFMQkpOSkRSNXJBazlMQ2hTb0RpVUd1azdFc2NCOTNyV3pjQmptSXlrQXYxU3c?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-07T19:14:19+00:00"
+   },
+   {
+    "title": "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHRMdkFBM2VXTUlpb2ZaTlpGMi1ZS2pWWkdybHc0cUkwRnMtcDhJOVRBaEVhRzVSWmZ3SjBaWHRTSWkwQ24wWFFCZUcxR2pGVFM3bXhKc1lKRGQ3TTRxdDI4VWJveGRHVnEwUGg2SEJpRHRBZWxHcmdULUNTd201OTdzNXBaanNZNU4zZ0xfNlNwODFZRGd0b3MxM2FYbkdzY18tVzZTeHl6MHB3WDhzWkxEOWM?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-07T18:11:58+00:00"
+   },
+   {
+    "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaDBzR2NWaURnd2ZqakxrUDZTY2pGRVRWSHEzQ0Z3bUd2VTR2NzYtTFRsc0pMcDA3eVY0VkVzekhHd013R2FFN282NDVPTWM5Q0IzX09kWXlYekFlaGxiVUpscW1MNS1fSXRpb2lrOVZoOHFhR0ZZaXJTc2NwTHZQVGJVQzF1d1Z4MkNodDNJQWlOUTRWOGh5QzBVUHlxXy1aWEZOR3JJMnJYbEJVNkFLVTZlRXo5OXFadERpSFBlakVCUW1yUHVrMm1xRGd5Zk9JNU41ZURoMk4zUDNV?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-07T16:52:30+00:00"
+   },
+   {
+    "title": "From Substation to Silicon: Texas Instruments Integrated Grid-to-Gate Portfolio for the AI Data Center Power Path - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeTl3ZFdyS1pEYjFjTGNRSGVORElXRERwMU81VVQ1dTZ6YjAtRjZ5YXRiQ2doeXU1R095c041bW1XR2NiVEl5SkNkZjNXQ0hiVFp3S0pWNkl0T1JySXZGUGdMV2ZxTWx5RjZwejN0SlZST0xsWENRa01RRWxwclYzNWdBellsUDl2SzRwbEhqWDhOV1JzcURkM3B3eHBlMUNMbkVXUXFqRndvbENhS3k4SlVfV3FJX21GUUZIdE56a1lVYnZDRXM2akVTWi1jVG1YMmtHVXNjajdGeW10M21HU3hIQ1FGMDBISGNoaFJsM3R3YkNRUjZ3dnRIZHNRVC1FNlZSeA?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-07T16:00:10+00:00"
+   },
+   {
+    "title": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdzl4dF9pT0Zubl9NR2M4bXkwWjJCa2ZxWWdDMmxVcVlyOWY5RFluZm1qSjBPZzhlaV9LVHhCc3ZmVldhVm5GTnNGRmtPcEdyVXlWV3VYbFk5eGw2c3hMT3ZndHhEdTJlR1JnbFRsOXRIckpSUzhhOHdiRFBCc1B4eVQyYll1NEFVVUpRa2p3MzItelNoMEk4WEpYNUZYaGhqWjlpRVFyTzJlWmgzM015eS1zZVZOUHhwOE1RczdOUElsc1J2NVE?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-07T15:12:15+00:00"
+   },
+   {
+    "title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYWlXMFNobnVzNTdPT1NvNElMVVZZc0dxYVo5RV9heFJieVdxT1Y5TnR4dGRUWUppd3luanRtVXFMem9RMF9mODVHdW9ya2s3bl9sMS1JVTVUNTRLamtEU0Q1a0YySWROMFRYQ3VDRjl3MmhuRGhUU2tHeVA2ZVNqZjBDaEFFTTJWS2FqNkVWSzJZQ1RjYWdLbEpEcDZSaVBFNDk2LXdCSmxIV0laaVdScDBUeXlFNHhpQWVhOW9mbXQ3U3RycmVGbGVZTjZuVW5wMV9n?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-07T11:04:33+00:00"
+   },
+   {
+    "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-07T06:43:00+00:00"
+   },
    {
     "title": "SpaceX's president says data center welders can now make more than entry-level engineers - Business Insider",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjg3ckJwbVBnR2tjcmNwVWNLd1kxc3RpU2hFaExZNF9xUUZ4dTNqZ284Rk5YbmNweGVIZWdiNVltNml3alZFdVAxRVRuS0daWElRS01CZzNNbEZra0ljYmthTExxRkFCRDh5R19xOE9HT1JWdUZRQ0FCQ1hLLS1mQ1Q1UExEUjRod2N3OFhxc2JOYlFPd0F6VXVIRkJRMnhOUWc?oc=5",
@@ -2037,76 +2107,6 @@
     "source_name": "Bloomberg",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-11-09T01:31:00+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang admits affair with alleged Chinese spy, board to investigate - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUJyS0tBdVQ1QWthQThEWUlOOUdqR3htQVZ5c0dJSmVpQU9uYTNJQ3VhWG1vZktDM1BKUWlRaFdjdXlQWHdqeHY0YmFUbnBDQnB2cXZHcmp6eVZjcG8xQTFsV0dsUW05dm9lOEloZ0Q0SV9xajg5cXNYclBYOXQ5cjI1U0lsV09xVEJtc3ptQXJRRG9lSU53bHNyVnBPeUtqZ3gweG9WX2huLUVTSFpXbzJ1UlVRX1haeGttTkhmVzQ2OU45S2c?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-08T23:15:22+00:00"
-   },
-   {
-    "title": "Hundreds arrested after Microsoft data center protest turns violent — Stop Dirty Data Centers coalition demands halt to AI data center expansion; Dutch police seize break-in tools, suspected stolen items from construction site - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQSnJkTk1iOUMxUlhJLWRxclRsN3RueFRFUHBILTdGYTJwQVJodEFHUk9yM2NrVG9SazgyMVloRkZ1VmFTRlZhWjk1NUhDaERielU5ajh2eER6WnhLSkRWN0hmSDV6NTE0cUh2eWxlS0oyOTNTRV9LYlk0cEtEZFdVNk5ETWhWeGtidkVwdWpwQjFrcXg5UmpQNUljT2JfdUtXc2hwYi1wc0theWJmSFdOdFBMbVh3N2x6N2FhTmZGdlJkLVc0SkZaT3RnaUh2OTdBYXYxQzEzYXduRjFWeWtfTFZwUENldndjN2p3dHZIcnRVZlA1V0JBT2xLMDlPUWJtcTU4aXRyZlFRdURPRTBBVHR1Ym9rcTVvMVZCZUpFMVBVN281QVRpX3pEVzVnb0RYZUdIY2luX29Wb0RjblpjOENjdEJ2d2RCX0pMOXVtd1hmT2lkR0l6Vk5aLW5uUDdHR3Bic3ZRSmpOYU5ZZzNyRl91RzRaMGVjeW5VQjgxUGt2V0lZSWh4ZzdZeUlLVk0?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-08T13:20:00+00:00"
-   },
-   {
-    "title": "Anthropic strikes $3.4bn deal to generate gas-fired power for data centres - Financial Times",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhoaHlMZk8tNWhZWlFEczhOc1FpNnZjcnlZTF9MUDJrVG5mb2NvUkdzZlBldmx2YkhEMkQtdVRuaXpWYkhTcDd2N3VLWlFvLW81S0ttcWxKTUlkdXBOMWRNZUIzS0o4ZVM1Y1dpbUIxRG4waXdxRVlncjJiVTM2TGtTZ0g?oc=5",
-    "source_name": "Financial Times",
-    "source_url": "https://www.ft.com",
-    "published": "2026-11-08T11:00:09+00:00"
-   },
-   {
-    "title": "Which AI Chatbots Have the Highest Emissions? Here's What We Know - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2I0SW8wX19vQTV5cm9qR2pfUFVDY2dKVXozSTRNOC1aQXRMWVJwbURVWVVkQ0FBYWM1S01Ic3VXdDVfZHgzTl9xTDZaNG9iX1VVTjdpRW5XcUhka19KeHlBTk84WkhpTllkd2dTazB3T2JoVFhkMGJ4dlZmOEl6MTBsUk1kRG9WRTVpUnkzN0dHbmFmM2plaXl2ZXBfQnVncVluVWdJMzBia3BLcnppSGwyck9ib0hJSzN5YlQwLUZrMTJIMnc?oc=5",
-    "source_name": "Bloomberg",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-08T10:00:00+00:00"
-   },
-   {
-    "title": "AI Backlash Spreads Across Europe With Data Center Protests - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHJJd3JlOWFlY0J0Q0g3OXVaMGxlcTIwR2c0cFZxc3ZDRWo0ZmZhZWtxU2NwVnlseEYwX1BDSUFwWHFYaTdYaHpKclYzRlZqZ0c3a1k4Z2V5bzFFci1HSExwR0U1bWk0dVdNbDFDc3BoTEpuRDRDUVpvZ2dkZjR0Xy12ejl3OXpwQVBPTm13WGx2MTdpZ255aDBwRFozMExLbVkyTlRDRFFCSF9nMjFB?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-07T18:20:19+00:00"
-   },
-   {
-    "title": "The Blue Wave May Not Stop Musk’s Texas Data Center Ambitions - The Information",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRVBCX1dpeVRfV1VMaW1HREtQd1JiUGMzOG9nQ1pZR0ZqTGRzNVM5MzBrMTZpNjl3ZG5SN1hQR1pQMmU1VXFTVlJnR0VGSFlPMFVqWFh1a2pXVUdYOTZMbU5URWl0NlhpTGQ4YVJKZEN4ODdGUWZwVlZXN3pnQm43bVhYSG1LbndueVNMWldTRE55WDNmRllMcV9FN19OZFZhRGt5Y1V2d3hwbGVzX05iMTk1TQ?oc=5",
-    "source_name": "The Information",
-    "source_url": "https://www.theinformation.com",
-    "published": "2026-11-07T15:01:00+00:00"
-   },
-   {
-    "title": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFNKdFlSLTl6ZndHZTBvOFFta0JaelYzcldkc21kSVJiSHNOcDVBX19xTVY3clpiekZSWmpRbFdtaHdTbVo1d3lNNXJTa3FfQ2NiWHhJV3Vvb3hEekdfQnJDV2xQcU0wUFo4dnBiM050YnhVOVFfYXo4VW5PRWc?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-07T13:00:01+00:00"
-   },
-   {
-    "title": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVFNKdFlSLTl6ZndHZTBvOFFta0JaelYzcldkc21kSVJiSHNOcDVBX19xTVY3clpiekZSWmpRbFdtaHdTbVo1d3lNNXJTa3FfQ2NiWHhJV3Vvb3hEekdfQnJDV2xQcU0wUFo4dnBiM050YnhVOVFfYXo4VW5PRWfSAYQBQVVfeXFMTTRoaThPZ0Viak11TzZoaWxkenc5WDFGTERUSXk1OFhoanRWaUltX1RiY1I5ejJ4WlkwZHh6aUpxTHdBUXJleW1vQWRDMkt0S3FLd2FfRll1aFJ4clpSdU16ZFV4SngzMHYwZ1AyYWcta09qVHJrOHVaY0FmTGZDbVFlWl9X?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-07T08:00:00+00:00"
-   },
-   {
-    "title": "‘These data centers are destroying our world’: Protesters break into Microsoft data center - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSkVWNjVGeUFVM1FyaWFPR2NKcXFiWGdUeTJVaDBZd3VNcUxyamFrRjNSc3U0YlFVM1l6c3hNU1JJSElNZVFxdlFENDhxaWZuR3ZYcFk1b0xLS0xtblRNcEJfZzBRUWRRMUUtWlV6UTZkREpZU1NKTDJTX1NnUml2dmNXRTRKcG5UOXlxb0l6RHFJUllqUDRMTnozQjA3SlVMQUVzLVFpMHRTRUVfc25EM3A0RkU1OFBVREtpa1MzZEk5a3pVVjY1emQzNGVJbFRxVW1WVlduZXYwbnJ2VThwLVVsNmZ4SkVUdGpXQVpBZkh3eXhLOXMyWkF3OWtIcExMS1pXeDI2cEEzTjIwUDlPYUlpbXdxUlJH?oc=5",
-    "source_name": "The Washington Post",
-    "source_url": "https://www.washingtonpost.com",
-    "published": "2026-11-06T21:40:00+00:00"
-   },
-   {
-    "title": "Protesters slam AI and enter Microsoft data center site in Amsterdam - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRN0d3WkQyN3NPZF9sS1FjMHJkNXVaeTNUZVh2SXdGbGEzVmFoR2txSjV1bF9VRDhTQkJfeXQ3RUY5Rnk3Sk5VaTFPOFlMTWhSZVlpWkp3TmVKM0NLc0ltaEtuemZwMTA?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-06T21:37:04+00:00"
    }
   ],
   "queries": [
