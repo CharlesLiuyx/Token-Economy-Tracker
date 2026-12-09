@@ -1,0 +1,35 @@
+{
+  "checked": "2026-12-09",
+  "summary": "Meta released Muse Ember 1.1 on 2026-12-08 (API muse-ember-1.1): $0.07 / $0.35 per 1M tokens ($0.002 cached), 30% below Muse Ember 1.0, no long-context premium, free trial through 2026-12-15. Artificial Analysis Intelligence Index v5.0.2 = 41 (max), $0.08 per index task (Ember 1.0: 36, about $0.14). Vals Index v2.2 = 61.73% (#14 of 46, $0.142 per test); Vals Terminal-Bench 4.0 = 45.96% (#19 of 74, $0.12 per test). No other tracked vendor shipped a model between 2026-12-06 and 2026-12-09.",
+  "scores": {
+    "muse-ember-1-1": {
+      "aa": {"value": 41, "version": "v5.0.2", "setting": "max", "cost_per_task": 0.08, "source": "https://artificialanalysis.ai/articles/muse-ember-1-1", "confidence": "high", "note": "Same score as GPT-6.2 Sol (low) at $0.18 per task; Muse Wonder (max) 44 at $6.95."},
+      "vals": {"value": 61.73, "pm": 1.33, "rank": "14/46", "cost_per_test": 0.142, "updated": "2026-12-08", "setting": "max", "source": "https://www.vals.ai/models/meta_muse-ember-1-1", "confidence": "high"},
+      "tb4_vals": {"value": 45.96, "pm": 5.23, "rank": "19/74", "cost_per_test": 0.12, "harness": "mini-SWE-agent", "updated": "2026-12-08", "source": "https://vals.ai/benchmarks/terminal-bench-4", "confidence": "high", "note": "Model page says 19th of 73; leaderboard lists 74 models."},
+      "fc2": {"value": 29.7, "label": "FrontierCode 2.0.1-AA (Meta model page)", "source": "https://dev.meta.ai/models/muse-ember", "confidence": "medium", "note": "Same table gives Ember 1.0 27.0, which equals AA's current FrontierCode-AA 2.0 for Ember 1.0; the report's older Ember 1.0 cell (27.2) came from Meta's November launch post under v5.0.1."},
+      "not_in_table": {
+        "Terminal-Bench 4.1-AA (Meta table, max)": {"ember_1_1": 54.0, "ember_1_0": 41.9, "haiku_5_5": 33.3, "gpt_6_luna": 12.6, "why": "version 4.1, the table columns are 4.0"},
+        "Agents' Last Exam (Meta table, version not stated)": {"ember_1_1": 66.4, "ember_1_0": 61.6, "why": "Ember 1.0's 61.6 was the v1.0 Linux subset; the ALE column is v1.1"},
+        "OSWorld 2.1 partial / binary": {"ember_1_1": "75.7 / 39.1", "why": "not the offline subset"},
+        "AutomationBench-AA": {"ember_1_1": 42.2, "ember_1_0": 37.8, "why": "AA's strict-scoring variant, not Zapier's AutomationBench"},
+        "Coding Agent Index-AA": 46, "GDP.pdf-AA": 27.4, "PerceptionBench (w/ tools)": 84.2, "Arena-3D Elo": 1690, "Agent Arena Index": 1125
+      }
+    }
+  },
+  "sources": [
+    {"title": "Meta: Muse Ember 1.1 model page (dev.meta.ai)", "url": "https://dev.meta.ai/models/muse-ember", "accessed": "2026-12-09"},
+    {"title": "Artificial Analysis: Meta's Muse Ember 1.1 scores 41 on the Intelligence Index", "url": "https://artificialanalysis.ai/articles/muse-ember-1-1", "accessed": "2026-12-09", "note": "read via the zh mirror; the en URL failed to load"},
+    {"title": "Vals AI: Muse Ember 1.1 model page", "url": "https://www.vals.ai/models/meta_muse-ember-1-1", "accessed": "2026-12-09"},
+    {"title": "Vals AI: Terminal-Bench 4.0 leaderboard (2026-12-08)", "url": "https://vals.ai/benchmarks/terminal-bench-4", "accessed": "2026-12-09"},
+    {"title": "SiliconANGLE: Meta launches Muse Ember 1.1 (2026-12-08)", "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/", "accessed": "2026-12-09"}
+  ],
+  "checked_no_change": [
+    "Google, Anthropic, OpenAI: no new model 2026-12-06..09 (Opus/Sonnet 5.6, Gemini 4 Krypton, GPT-6.3 Astra are rumors only).",
+    "xAI Grok 4.8: still unreleased.",
+    "DeepSeek, Moonshot Kimi, Zhipu GLM (GLM-5.5 rumored), Alibaba, Amazon, Nvidia, MiniMax, Thinking Machines: no new model found. GLM-5.4 still not on Vals.",
+    "Gemini 4 Carbon / Argon: already at $4 / $20 in the data.",
+    "Epoch AI chip sales changelog: no entry after 2026-09-30 besides the Dec 2 data refresh already checked on 12-05; no new compute data.",
+    "OpenRouter stealth/tinsel-alpha (from 12-06): anonymous, vendor unknown, not added."
+  ],
+  "caveats": ["Context window differs between sources (Meta page 1M, TradingView/Seeking Alpha 256K); not used in the report.", "AA model page for 1.1 was not reachable; the AA score and cost per task come from AA's article."]
+}

@@ -1,7 +1,7 @@
 {
  "_readme": "表 2-1（全部模型）、表 2-2、图 2-1 模型泳道、图 3-1~3-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-06",
+  "snapshot": "2026-12-09",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -3956,6 +3956,86 @@
    }
   },
   {
+   "id": "muse-ember-1-1",
+   "name": "Muse Ember 1.1",
+   "short": "Ember 1.1",
+   "vendor": "meta",
+   "status": "public",
+   "open_weights": false,
+   "release": "2026-12-08",
+   "price": {
+    "in": 0.07,
+    "out": 0.35,
+    "tip": {
+     "zh": "Meta Model API 标准价（muse-ember-1.1）：输入 $0.07 / 缓存 $0.002 / 输出 $0.35，比 1.0 低 30%，超过 200K 输入也不再加价。12 月 15 日前免费试用。Meta 模型页和 Artificial Analysis 文章一致。〔高〕",
+     "en": "Meta Model API standard price (muse-ember-1.1): $0.07 input / $0.002 cached / $0.35 output, 30% below 1.0, with no surcharge above 200K input tokens. Free trial through Dec 15. Meta's model page and Artificial Analysis agree. [high]"
+    }
+   },
+   "license": {
+    "d": {
+     "zh": "否",
+     "en": "No"
+    },
+    "tip": {
+     "zh": "不开放权重，只能通过 API 或自家产品（Muse Code）用。Meta 没提放权重。〔中〕",
+     "en": "Weights are not released; available only through the API or Meta's own products (Muse Code). Meta has said nothing about releasing weights. [medium]"
+    }
+   },
+   "params": {
+    "d": "—",
+    "tip": {
+     "zh": "Meta 没有公布参数量。",
+     "en": "Meta has not disclosed the parameter count."
+    }
+   },
+   "row_tip": {
+    "zh": "Muse Ember 的升级版，12 月 8 日发布，比 1.0 便宜 30%。没填进表的（Meta 模型页的表，max 档）：Terminal-Bench 4.1-AA 54.0%（1.0 是 41.9%，Haiku 5.5 是 33.3%；表里的 TB 4.0 列是 4.0 版）、Agents' Last Exam 66.4%（没写版本，同表 1.0 的 61.6% 是 v1.0 Linux 子集）、OSWorld 2.1 部分分 75.7% / 全对 39.1%（不是离线子集）、AutomationBench-AA 42.2%（AA 的严格计分版）。",
+    "en": "An upgrade of Muse Ember, released Dec 8, 30% cheaper than 1.0. Not in the table (Meta's model page, max setting): Terminal-Bench 4.1-AA 54.0% (1.0: 41.9%, Haiku 5.5: 33.3%; the table's TB 4.0 columns are version 4.0), Agents' Last Exam 66.4% (version not stated; 1.0's 61.6% in the same table is the v1.0 Linux subset), OSWorld 2.1 partial credit 75.7% / fully solved 39.1% (not the offline subset) and AutomationBench-AA 42.2% (AA's strict-scoring variant)."
+   },
+   "scores": {
+    "aa": {
+     "d": "41",
+     "v": 41,
+     "src": "artificial_analysis",
+     "cf": "高",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2（12 月 8 日文章），max 档。跑完整个指数每题 $0.08，1.0 是 36 分、约 $0.14。和 GPT-6.2 Sol（low 档，每题 $0.18）同分。〔高〕",
+      "en": "Artificial Analysis v5.0.2 (Dec 8 article), max setting. $0.08 per task over the full index; 1.0 scored 36 at about $0.14. Level with GPT-6.2 Sol (low setting, $0.18 per task). [high]"
+     }
+    },
+    "vals": {
+     "d": "61.73",
+     "v": 61.73,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals Index v2.2（2026-12-08 更新），Vals 全榜 46 个模型里排第 14，±1.33。max 档。每题成本 $0.14（$0.142）。〔高〕",
+      "en": "Vals Index v2.2 (updated 2026-12-08), #14 of 46 on the full Vals leaderboard, ±1.33. Max setting. Cost per task $0.14 ($0.142). [high]"
+     }
+    },
+    "tb4_vals": {
+     "d": "45.96",
+     "v": 45.96,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-08 上榜），Vals 全榜 74 个模型里排第 19，±5.23。max 档。每题成本 $0.12。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (listed 2026-12-08), #19 of 74 on the full Vals leaderboard, ±5.23. Max setting. Cost per task $0.12. [high]"
+     }
+    },
+    "fc2": {
+     "d": "29.7<sup>AA</sup>",
+     "v": 29.7,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Meta 模型页的表，引用 AA 测的 FrontierCode 2.0.1-AA（即 AA 现行的 FrontierCode-AA 2.0），max 档。同表 1.0 是 27.0，和 AA 模型页现值一致；表里 1.0 的 27.2 是 11 月发布文按 v5.0.1 引的。〔中〕",
+      "en": "Meta's model-page table, citing AA's FrontierCode 2.0.1-AA run (AA's current FrontierCode-AA 2.0), max setting. The same table gives 1.0 27.0, matching AA's model page today; 1.0's 27.2 in this table comes from Meta's November launch post under v5.0.1. [medium]"
+     }
+    }
+   }
+  },
+  {
    "id": "muse-ember",
    "name": "Muse Ember",
    "short": "Ember",
@@ -6733,8 +6813,8 @@
     "en": "Spark 1.3"
    },
    "tip": {
-    "zh": "Muse Spark 1.3。$1.25 / $4.25，AA 36.6。没列进表 2-1（每家最多 4 个）。",
-    "en": "Muse Spark 1.3. $1.25 / $4.25, AA 36.6. Not in Table 2-1 (four models per vendor at most)."
+    "zh": "Muse Spark 1.3。$1.25 / $4.25，AA 36.6。没列进表 2-1。",
+    "en": "Muse Spark 1.3. $1.25 / $4.25, AA 36.6. Not in Table 2-1."
    },
    "open_weights": false
   },
@@ -6774,6 +6854,19 @@
    "tip": {
     "zh": "Muse Ember。$0.10 / $0.50。",
     "en": "Muse Ember. $0.10 / $0.50."
+   },
+   "open_weights": false
+  },
+  {
+   "lane": "meta",
+   "date": "2026-12-08",
+   "label": {
+    "zh": "Ember 1.1",
+    "en": "Ember 1.1"
+   },
+   "tip": {
+    "zh": "Muse Ember 1.1。$0.07 / $0.35，比 1.0 便宜 30%，AA 41。",
+    "en": "Muse Ember 1.1. $0.07 / $0.35, 30% cheaper than 1.0; AA 41."
    },
    "open_weights": false
   },
@@ -9020,6 +9113,30 @@
       "url": "https://research.meta.ai/static/muse-ember-evaluation-report",
       "date": "2026-11",
       "accessed": false
+     },
+     {
+      "title": "Muse Ember 1.1 model page (Meta, 2026-12-08)",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "date": "2026-12-08",
+      "accessed": true
+     },
+     {
+      "title": "Artificial Analysis: Meta's Muse Ember 1.1 scores 41 on the Intelligence Index (2026-12-08)",
+      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+      "date": "2026-12-08",
+      "accessed": true
+     },
+     {
+      "title": "Vals AI: Muse Ember 1.1 model page",
+      "url": "https://www.vals.ai/models/meta_muse-ember-1-1",
+      "date": "2026-12-08",
+      "accessed": true
+     },
+     {
+      "title": "SiliconANGLE: Meta launches Muse Ember 1.1 with major efficiency improvements",
+      "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+      "date": "2026-12-08",
+      "accessed": true
      },
      {
       "title": "Introducing Muse Spark Open (Meta, 2026-10-15)",
