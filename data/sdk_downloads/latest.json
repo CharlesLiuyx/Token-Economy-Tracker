@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "sdk_downloads",
- "snapshot_date": "2026-12-08",
- "fetched_at": "2026-12-08T07:45:23+00:00",
+ "snapshot_date": "2026-12-09",
+ "fetched_at": "2026-12-09T03:46:41+00:00",
  "source_meta": {
   "kind": "official-api"
  },
@@ -10,56 +10,56 @@
   "npm": {
    "openai": {
     "last-day": {
-     "downloads": 6578487,
-     "start": "2026-12-06",
-     "end": "2026-12-06"
+     "downloads": 10718109,
+     "start": "2026-12-07",
+     "end": "2026-12-07"
     },
     "last-week": {
-     "downloads": 68717269,
-     "start": "2026-11-30",
-     "end": "2026-12-06"
+     "downloads": 69117940,
+     "start": "2026-12-01",
+     "end": "2026-12-07"
     }
    },
    "@anthropic-ai/sdk": {
     "last-day": {
-     "downloads": 7896191,
-     "start": "2026-12-06",
-     "end": "2026-12-06"
+     "downloads": 12893401,
+     "start": "2026-12-07",
+     "end": "2026-12-07"
     },
     "last-week": {
-     "downloads": 81360837,
-     "start": "2026-11-30",
-     "end": "2026-12-06"
+     "downloads": 82086832,
+     "start": "2026-12-01",
+     "end": "2026-12-07"
     }
    },
    "@google/genai": {
     "last-day": {
-     "downloads": 4103514,
-     "start": "2026-12-06",
-     "end": "2026-12-06"
+     "downloads": 6060133,
+     "start": "2026-12-07",
+     "end": "2026-12-07"
     },
     "last-week": {
-     "downloads": 38489838,
-     "start": "2026-11-30",
-     "end": "2026-12-06"
+     "downloads": 38883293,
+     "start": "2026-12-01",
+     "end": "2026-12-07"
     }
    }
   },
   "pypi": {
    "openai": {
-    "last_day": 15863019,
-    "last_month": 397417434,
-    "last_week": 102657609
+    "last_day": 15571005,
+    "last_month": 404252574,
+    "last_week": 102177275
    },
    "anthropic": {
-    "last_day": 7992233,
-    "last_month": 214230227,
-    "last_week": 53041036
+    "last_day": 8872208,
+    "last_month": 218094120,
+    "last_week": 52927710
    },
    "google-genai": {
-    "last_day": 6264753,
-    "last_month": 167816528,
-    "last_week": 40764555
+    "last_day": 6748555,
+    "last_month": 170976600,
+    "last_week": 40765216
    }
   }
  }
