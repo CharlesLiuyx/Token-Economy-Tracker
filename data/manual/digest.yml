@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-09
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Claude Opus 5.5 滚动 7 天用量 12-09 为 10.22 万亿 token，首次超过 10 万亿，比 7 天前（7.11 万亿）多 44%；GPT-6 Luna 为 7.79 万亿，Opus 5.5 领先约 31%。
+          en: "On OpenRouter, Claude Opus 5.5 reached 10.22T tokens of rolling 7-day usage on Dec 9, above 10T for the first time and 44% above 7.11T seven days earlier; GPT-6 Luna was at 7.79T, leaving Opus 5.5 about 31% ahead."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-09 为 223.4 万亿 token，连续第四天下降，比 7 天前（257.0 万亿）少 13%；DeepSeek V4.1 Flash 同期从 111.0 万亿降到 72.2 万亿（−35%），一家减少 38.8 万亿，超过全平台净减少的 33.6 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 223.4T tokens on Dec 9, down for a fourth straight day and 13% below 257.0T seven days earlier; DeepSeek V4.1 Flash fell from 111.0T to 72.2T (-35%) over the same week, a 38.8T drop on its own, larger than the platform's net decline of 33.6T."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: 两个新模型进入 OpenRouter 用量数据：匿名模型 stealth/tinsel-alpha 12-06 出现，12-09 滚动 7 天用量 1.01 万亿 token；MiniMax M4（minimax/minimax-m4-20261203）12-04 出现，12-09 为 7700 亿，仍远低于自家 M3.1 Flash 的 4.40 万亿。Amazon Ergo 1.0 继续上涨到 3.16 万亿。
+          en: "Two new models entered OpenRouter usage data: the anonymous stealth/tinsel-alpha appeared on Dec 6 and reached 1.01T tokens of rolling 7-day usage on Dec 9; MiniMax M4 (minimax/minimax-m4-20261203) appeared on Dec 4 and was at 770B on Dec 9, still far below the company's own M3.1 Flash at 4.40T. Amazon's Ergo 1.0 kept climbing, to 3.16T."
+        source_url: "#p-or_tracked"
   - date: 2026-12-08
     items:
       - tag: Token
