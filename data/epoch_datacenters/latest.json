@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-09",
- "fetched_at": "2026-12-09T06:48:10+00:00",
+ "snapshot_date": "2026-12-10",
+ "fetched_at": "2026-12-10T03:45:46+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -98,6 +98,19 @@
      "TPU v5e"
     ],
     "country": "United States"
+   },
+   {
+    "name": "DayOne Nusajaya",
+    "h100_equivalents": 583836.7862556847,
+    "power_mw": 473.0,
+    "capital_cost_busd": 17.918186,
+    "owner": "",
+    "users": [],
+    "chip_types": [
+     "H100",
+     "B300"
+    ],
+    "country": "Malaysia"
    },
    {
     "name": "DayOne Kempas",
@@ -207,6 +220,22 @@
     "users": [],
     "chip_types": [
      "TPU v6e"
+    ],
+    "country": "United States"
+   },
+   {
+    "name": "Colossus 1",
+    "h100_equivalents": 275795.85649317835,
+    "power_mw": 340.0,
+    "capital_cost_busd": 12.87988,
+    "owner": "SpaceXAI",
+    "users": [
+     "Anthropic"
+    ],
+    "chip_types": [
+     "H100",
+     "H200",
+     "B200"
     ],
     "country": "United States"
    },
@@ -396,6 +425,23 @@
     "country": "United States"
    },
    {
+    "name": "Google Omaha",
+    "h100_equivalents": 198585.14401212733,
+    "power_mw": 237.0,
+    "capital_cost_busd": 8.978034,
+    "owner": "Google",
+    "users": [
+     "Google DeepMind"
+    ],
+    "chip_types": [
+     "TPU v5e",
+     "TPU v5p",
+     "TPU v6e",
+     "TPU v7"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Google Lincoln",
     "h100_equivalents": 197574.53259221828,
     "power_mw": 141.0,
@@ -431,6 +477,16 @@
      "TPU v5e",
      "TPU v7"
     ],
+    "country": "United States"
+   },
+   {
+    "name": "QTS Richmond 3",
+    "h100_equivalents": 174835.77564426477,
+    "power_mw": 144.0,
+    "capital_cost_busd": 5.455007999999999,
+    "owner": "",
+    "users": [],
+    "chip_types": [],
     "country": "United States"
    },
    {
@@ -615,6 +671,19 @@
     ],
     "chip_types": [
      "B300"
+    ],
+    "country": "United States"
+   },
+   {
+    "name": "Google Lancaster",
+    "h100_equivalents": 130368.8731682668,
+    "power_mw": 137.0,
+    "capital_cost_busd": 5.189834,
+    "owner": "Google",
+    "users": [],
+    "chip_types": [
+     "TPU v5e",
+     "TPU v6e"
     ],
     "country": "United States"
    },
@@ -884,6 +953,20 @@
     "country": "China"
    },
    {
+    "name": "CoreWeave Norway",
+    "h100_equivalents": 50773.11773623042,
+    "power_mw": 42.0,
+    "capital_cost_busd": 1.5910440000000001,
+    "owner": "CoreWeave",
+    "users": [
+     "OpenAI"
+    ],
+    "chip_types": [
+     "B200"
+    ],
+    "country": "Norway"
+   },
+   {
     "name": "Nebius Mantsala",
     "h100_equivalents": 48527.92066700354,
     "power_mw": 75.0,
@@ -1093,22 +1176,6 @@
     "country": "United States"
    },
    {
-    "name": "Colossus 1",
-    "h100_equivalents": 0.0,
-    "power_mw": 340.0,
-    "capital_cost_busd": 12.87988,
-    "owner": "SpaceXAI",
-    "users": [
-     "Anthropic"
-    ],
-    "chip_types": [
-     "H100",
-     "H200",
-     "B200"
-    ],
-    "country": "United States"
-   },
-   {
     "name": "CoreWeave Lancaster Greenfield site",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
@@ -1133,20 +1200,6 @@
     "country": "United States"
    },
    {
-    "name": "CoreWeave Norway",
-    "h100_equivalents": 0.0,
-    "power_mw": 42.0,
-    "capital_cost_busd": 1.5910440000000001,
-    "owner": "CoreWeave",
-    "users": [
-     "OpenAI"
-    ],
-    "chip_types": [
-     "B200"
-    ],
-    "country": "Norway"
-   },
-   {
     "name": "Crusoe Abilene Expansion",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
@@ -1157,19 +1210,6 @@
     ],
     "chip_types": [],
     "country": "United States"
-   },
-   {
-    "name": "DayOne Nusajaya",
-    "h100_equivalents": 0.0,
-    "power_mw": 50.0,
-    "capital_cost_busd": 1.8941,
-    "owner": "",
-    "users": [],
-    "chip_types": [
-     "H100",
-     "B300"
-    ],
-    "country": "Malaysia"
    },
    {
     "name": "EcoDataCenter 2",
@@ -1205,36 +1245,6 @@
      "Google DeepMind"
     ],
     "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "Google Lancaster",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Google",
-    "users": [],
-    "chip_types": [
-     "TPU v5e",
-     "TPU v6e"
-    ],
-    "country": "United States"
-   },
-   {
-    "name": "Google Omaha",
-    "h100_equivalents": null,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Google",
-    "users": [
-     "Google DeepMind"
-    ],
-    "chip_types": [
-     "TPU v5e",
-     "TPU v5p",
-     "TPU v6e",
-     "TPU v7"
-    ],
     "country": "United States"
    },
    {
@@ -1312,8 +1322,8 @@
    {
     "name": "OpenAI Stargate New Mexico",
     "h100_equivalents": 0.0,
-    "power_mw": null,
-    "capital_cost_busd": null,
+    "power_mw": 0.0,
+    "capital_cost_busd": 0.0,
     "owner": "Oracle",
     "users": [
      "OpenAI"
@@ -1366,16 +1376,6 @@
     "users": [
      "Meta"
     ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "QTS Richmond 3",
-    "h100_equivalents": 0.0,
-    "power_mw": 144.0,
-    "capital_cost_busd": 5.455007999999999,
-    "owner": "",
-    "users": [],
     "chip_types": [],
     "country": "United States"
    }
@@ -1788,6 +1788,41 @@
     "h100_equivalents": 636685.1945426983
    },
    {
+    "site": "DayOne Nusajaya",
+    "date": "2023-06-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "DayOne Nusajaya",
+    "date": "2024-12-31",
+    "it_power_mw": 50.0,
+    "power_mw": 70.0,
+    "h100_equivalents": 34399.727134916626
+   },
+   {
+    "site": "DayOne Nusajaya",
+    "date": "2026-01-22",
+    "it_power_mw": 240.0,
+    "power_mw": 336.0,
+    "h100_equivalents": 281670.4396159676
+   },
+   {
+    "site": "DayOne Nusajaya",
+    "date": "2026-04-05",
+    "it_power_mw": 240.0,
+    "power_mw": 336.0,
+    "h100_equivalents": 281670.4396159676
+   },
+   {
+    "site": "DayOne Nusajaya",
+    "date": "2026-10-02",
+    "it_power_mw": 473.0,
+    "power_mw": 662.0,
+    "h100_equivalents": 583836.7862556847
+   },
+   {
     "site": "DayOne Kempas",
     "date": "2023-11-11",
     "it_power_mw": 0.0,
@@ -2185,6 +2220,97 @@
     "it_power_mw": 154.0,
     "power_mw": 185.0,
     "h100_equivalents": 279434.0576048509
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2024-04-24",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2024-08-11",
+    "it_power_mw": 35.0,
+    "power_mw": 45.0,
+    "h100_equivalents": 25000.0
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2024-09-02",
+    "it_power_mw": 139.0,
+    "power_mw": 181.0,
+    "h100_equivalents": 100000.0
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-02-17",
+    "it_power_mw": 278.0,
+    "power_mw": 361.0,
+    "h100_equivalents": 200000.0
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-03-06",
+    "it_power_mw": 278.0,
+    "power_mw": 361.0,
+    "h100_equivalents": null
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-07-22",
+    "it_power_mw": 340.0,
+    "power_mw": 442.0,
+    "h100_equivalents": 275795.85649317835
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-09-17",
+    "it_power_mw": 268.0,
+    "power_mw": 348.0,
+    "h100_equivalents": 209125.31581606873
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-10-19",
+    "it_power_mw": 268.0,
+    "power_mw": 348.0,
+    "h100_equivalents": 209125.31581606873
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2025-11-07",
+    "it_power_mw": 340.0,
+    "power_mw": 442.0,
+    "h100_equivalents": 275795.85649317835
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2026-02-11",
+    "it_power_mw": 340.0,
+    "power_mw": 425.0,
+    "h100_equivalents": 275795.85649317835
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2026-05-06",
+    "it_power_mw": 340.0,
+    "power_mw": 425.0,
+    "h100_equivalents": 275795.85649317835
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2026-06-01",
+    "it_power_mw": 340.0,
+    "power_mw": 425.0,
+    "h100_equivalents": 275795.85649317835
+   },
+   {
+    "site": "Colossus 1",
+    "date": "2026-06-15",
+    "it_power_mw": 340.0,
+    "power_mw": 425.0,
+    "h100_equivalents": 275795.85649317835
    },
    {
     "site": "Google Council Bluffs (East)",
@@ -2740,6 +2866,83 @@
     "h100_equivalents": 351692.77412834764
    },
    {
+    "site": "Google Omaha",
+    "date": "2021-11-25",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2024-04-08",
+    "it_power_mw": 79.0,
+    "power_mw": 95.0,
+    "h100_equivalents": 39868.62051541182
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2024-07-29",
+    "it_power_mw": 79.0,
+    "power_mw": 95.0,
+    "h100_equivalents": 39868.62051541182
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2024-11-19",
+    "it_power_mw": 158.0,
+    "power_mw": 189.0,
+    "h100_equivalents": 88428.49924204143
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2025-03-16",
+    "it_power_mw": 158.0,
+    "power_mw": 189.0,
+    "h100_equivalents": 88428.49924204143
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2025-04-21",
+    "it_power_mw": 158.0,
+    "power_mw": 189.0,
+    "h100_equivalents": 88428.49924204143
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2025-10-21",
+    "it_power_mw": 158.0,
+    "power_mw": 189.0,
+    "h100_equivalents": 88428.49924204143
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2026-05-15",
+    "it_power_mw": 158.0,
+    "power_mw": 189.0,
+    "h100_equivalents": 88428.49924204143
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2026-06-30",
+    "it_power_mw": 237.0,
+    "power_mw": 284.0,
+    "h100_equivalents": 198585.14401212733
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2028-01-23",
+    "it_power_mw": 316.0,
+    "power_mw": 379.0,
+    "h100_equivalents": 502779.18140474986
+   },
+   {
+    "site": "Google Omaha",
+    "date": "2028-07-23",
+    "it_power_mw": 395.0,
+    "power_mw": 474.0,
+    "h100_equivalents": 904497.2208185953
+   },
+   {
     "site": "Google Lincoln",
     "date": "2023-06-01",
     "it_power_mw": 0.0,
@@ -2843,6 +3046,55 @@
     "it_power_mw": 154.0,
     "power_mw": 185.0,
     "h100_equivalents": 175341.0813542193
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2024-04-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2025-02-04",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2025-11-19",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2025-12-31",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2026-02-13",
+    "it_power_mw": 48.0,
+    "power_mw": 67.0,
+    "h100_equivalents": 58110.15664477008
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2026-05-14",
+    "it_power_mw": 144.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 174835.77564426477
+   },
+   {
+    "site": "QTS Richmond 3",
+    "date": "2027-02-13",
+    "it_power_mw": 240.0,
+    "power_mw": 336.0,
+    "h100_equivalents": 291056.08893380495
    },
    {
     "site": "Meta Montgomery",
@@ -3021,7 +3273,7 @@
    },
    {
     "site": "Coreweave Helios",
-    "date": "2025-05-31",
+    "date": "2025-05-01",
     "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
@@ -3319,6 +3571,41 @@
     "it_power_mw": 218.0,
     "power_mw": 273.0,
     "h100_equivalents": 869125.8211217787
+   },
+   {
+    "site": "Google Lancaster",
+    "date": "2021-10-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Lancaster",
+    "date": "2024-01-01",
+    "it_power_mw": 68.0,
+    "power_mw": 82.0,
+    "h100_equivalents": 34663.97170288024
+   },
+   {
+    "site": "Google Lancaster",
+    "date": "2025-09-11",
+    "it_power_mw": 68.0,
+    "power_mw": 82.0,
+    "h100_equivalents": 34663.97170288024
+   },
+   {
+    "site": "Google Lancaster",
+    "date": "2025-10-31",
+    "it_power_mw": 137.0,
+    "power_mw": 164.0,
+    "h100_equivalents": 130368.8731682668
+   },
+   {
+    "site": "Google Lancaster",
+    "date": "2026-03-12",
+    "it_power_mw": 137.0,
+    "power_mw": 164.0,
+    "h100_equivalents": 130368.8731682668
    },
    {
     "site": "Meta-QTS Hillsboro 2",
@@ -4140,6 +4427,34 @@
     "h100_equivalents": 151419.40373926226
    },
    {
+    "site": "CoreWeave Norway",
+    "date": "2024-01-23",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Norway",
+    "date": "2025-07-27",
+    "it_power_mw": 42.0,
+    "power_mw": 55.0,
+    "h100_equivalents": 50773.11773623042
+   },
+   {
+    "site": "CoreWeave Norway",
+    "date": "2026-04-25",
+    "it_power_mw": 42.0,
+    "power_mw": 55.0,
+    "h100_equivalents": 50773.11773623042
+   },
+   {
+    "site": "CoreWeave Norway",
+    "date": "2026-08-15",
+    "it_power_mw": 42.0,
+    "power_mw": 55.0,
+    "h100_equivalents": 50773.11773623042
+   },
+   {
     "site": "Nebius Mantsala",
     "date": "2024-10-08",
     "it_power_mw": 40.0,
@@ -4714,97 +5029,6 @@
     "h100_equivalents": 341586.6599292572
    },
    {
-    "site": "Colossus 1",
-    "date": "2024-04-24",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2024-08-11",
-    "it_power_mw": 35.0,
-    "power_mw": 45.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2024-09-02",
-    "it_power_mw": 139.0,
-    "power_mw": 181.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-02-17",
-    "it_power_mw": 278.0,
-    "power_mw": 361.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-03-06",
-    "it_power_mw": 278.0,
-    "power_mw": 361.0,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-07-22",
-    "it_power_mw": 340.0,
-    "power_mw": 442.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-09-17",
-    "it_power_mw": 268.0,
-    "power_mw": 348.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-10-19",
-    "it_power_mw": 268.0,
-    "power_mw": 348.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2025-11-07",
-    "it_power_mw": 340.0,
-    "power_mw": 442.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2026-02-11",
-    "it_power_mw": 340.0,
-    "power_mw": 425.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2026-05-06",
-    "it_power_mw": 340.0,
-    "power_mw": 425.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2026-06-01",
-    "it_power_mw": 340.0,
-    "power_mw": 425.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Colossus 1",
-    "date": "2026-06-15",
-    "it_power_mw": 340.0,
-    "power_mw": 425.0,
-    "h100_equivalents": 0.0
-   },
-   {
     "site": "CoreWeave Lancaster Greenfield site",
     "date": "2025-07-15",
     "it_power_mw": 0.0,
@@ -4861,34 +5085,6 @@
     "h100_equivalents": 198079.8383021728
    },
    {
-    "site": "CoreWeave Norway",
-    "date": "2024-01-23",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Norway",
-    "date": "2025-07-27",
-    "it_power_mw": 42.0,
-    "power_mw": 55.0,
-    "h100_equivalents": null
-   },
-   {
-    "site": "CoreWeave Norway",
-    "date": "2026-04-25",
-    "it_power_mw": 42.0,
-    "power_mw": 55.0,
-    "h100_equivalents": null
-   },
-   {
-    "site": "CoreWeave Norway",
-    "date": "2026-08-15",
-    "it_power_mw": 42.0,
-    "power_mw": 55.0,
-    "h100_equivalents": null
-   },
-   {
     "site": "Crusoe Abilene Expansion",
     "date": "2025-11-02",
     "it_power_mw": 0.0,
@@ -4915,41 +5111,6 @@
     "it_power_mw": 672.0,
     "power_mw": 941.0,
     "h100_equivalents": 1707933.299646286
-   },
-   {
-    "site": "DayOne Nusajaya",
-    "date": "2023-06-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "DayOne Nusajaya",
-    "date": "2024-12-31",
-    "it_power_mw": 50.0,
-    "power_mw": 70.0,
-    "h100_equivalents": null
-   },
-   {
-    "site": "DayOne Nusajaya",
-    "date": "2026-01-22",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "DayOne Nusajaya",
-    "date": "2026-04-05",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "DayOne Nusajaya",
-    "date": "2026-10-02",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
    },
    {
     "site": "EcoDataCenter 2",
@@ -5104,118 +5265,6 @@
     "it_power_mw": 582.0,
     "power_mw": 698.0,
     "h100_equivalents": 2484032.339565437
-   },
-   {
-    "site": "Google Lancaster",
-    "date": "2021-10-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Lancaster",
-    "date": "2024-01-01",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Lancaster",
-    "date": "2025-09-11",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Lancaster",
-    "date": "2025-10-31",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Lancaster",
-    "date": "2026-03-12",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2021-11-25",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2024-04-08",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2024-07-29",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2024-11-19",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2025-03-16",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2025-04-21",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2025-10-21",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2026-05-15",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2026-06-30",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2028-01-23",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
-   },
-   {
-    "site": "Google Omaha",
-    "date": "2028-07-23",
-    "it_power_mw": null,
-    "power_mw": null,
-    "h100_equivalents": null
    },
    {
     "site": "Meta Bowling Green",
@@ -5430,30 +5479,30 @@
    {
     "site": "OpenAI Stargate New Mexico",
     "date": "2025-10-01",
-    "it_power_mw": null,
+    "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
    },
    {
     "site": "OpenAI Stargate New Mexico",
     "date": "2026-02-06",
-    "it_power_mw": null,
+    "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
    },
    {
     "site": "OpenAI Stargate New Mexico",
     "date": "2026-06-22",
-    "it_power_mw": null,
+    "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
    },
    {
     "site": "OpenAI Stargate New Mexico",
     "date": "2028-12-31",
-    "it_power_mw": null,
+    "it_power_mw": 1750.0,
     "power_mw": 2450.0,
-    "h100_equivalents": null
+    "h100_equivalents": 5103587.670540676
    },
    {
     "site": "OpenAI Stargate Shackelford",
@@ -5632,7 +5681,7 @@
    },
    {
     "site": "QTS Eagle Mountain",
-    "date": "2025-09-08",
+    "date": "2024-04-01",
     "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
@@ -5657,62 +5706,13 @@
     "it_power_mw": 304.0,
     "power_mw": 411.0,
     "h100_equivalents": 346968.16574027285
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2024-04-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2025-02-04",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2025-11-19",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2025-12-31",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2026-02-13",
-    "it_power_mw": 48.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2026-05-14",
-    "it_power_mw": 144.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Richmond 3",
-    "date": "2027-02-13",
-    "it_power_mw": 240.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
    }
   ],
   "aggregates": {
    "site_count": 101,
-   "total_power_mw": 15488.0,
-   "total_h100_equivalents": 15884421,
-   "total_capital_cost_busd": 586.72
+   "total_power_mw": 16285.0,
+   "total_h100_equivalents": 17298616,
+   "total_capital_cost_busd": 616.91
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-09",
- "fetched_at": "2026-12-09T06:48:33+00:00",
+ "snapshot_date": "2026-12-10",
+ "fetched_at": "2026-12-10T03:46:09+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -17,7 +17,12 @@
    {
     "day": "2025-10-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9235
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -35,7 +40,12 @@
    {
     "day": "2025-10-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.13
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -53,7 +63,12 @@
    {
     "day": "2025-10-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6958
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -71,7 +86,12 @@
    {
     "day": "2025-10-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -89,7 +109,12 @@
    {
     "day": "2025-10-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7072
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -107,7 +132,12 @@
    {
     "day": "2025-10-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      10.0787
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -125,7 +155,12 @@
    {
     "day": "2025-10-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3189
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -143,7 +178,12 @@
    {
     "day": "2025-10-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -161,7 +201,12 @@
    {
     "day": "2025-10-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6843
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -179,7 +224,12 @@
    {
     "day": "2025-10-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.4922
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -197,7 +247,12 @@
    {
     "day": "2025-10-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.5554
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -215,7 +270,12 @@
    {
     "day": "2025-10-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.1183
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -233,7 +293,12 @@
    {
     "day": "2025-10-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3484
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -251,7 +316,12 @@
    {
     "day": "2025-10-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9811
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -269,7 +339,12 @@
    {
     "day": "2025-10-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4819
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -287,7 +362,12 @@
    {
     "day": "2025-10-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8041
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -305,7 +385,12 @@
    {
     "day": "2025-10-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2187
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -323,7 +408,12 @@
    {
     "day": "2025-10-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3882
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -341,7 +431,12 @@
    {
     "day": "2025-10-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6322
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -359,7 +454,12 @@
    {
     "day": "2025-10-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4051
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -377,7 +477,12 @@
    {
     "day": "2025-10-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8227
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -395,7 +500,12 @@
    {
     "day": "2025-10-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1423
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -413,7 +523,12 @@
    {
     "day": "2025-10-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7079
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -431,7 +546,12 @@
    {
     "day": "2025-10-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2054
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -449,7 +569,12 @@
    {
     "day": "2025-10-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7837
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -467,7 +592,12 @@
    {
     "day": "2025-10-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2452
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -485,7 +615,12 @@
    {
     "day": "2025-10-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5711
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -503,7 +638,12 @@
    {
     "day": "2025-10-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7458
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -521,7 +661,12 @@
    {
     "day": "2025-10-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6349
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -539,7 +684,12 @@
    {
     "day": "2025-10-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -557,7 +707,12 @@
    {
     "day": "2025-10-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8502
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -575,7 +730,12 @@
    {
     "day": "2025-11-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4938
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -593,7 +753,12 @@
    {
     "day": "2025-11-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6498
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -611,7 +776,12 @@
    {
     "day": "2025-11-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7018
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -629,7 +799,12 @@
    {
     "day": "2025-11-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6427
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -647,7 +822,12 @@
    {
     "day": "2025-11-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5084
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -665,7 +845,12 @@
    {
     "day": "2025-11-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7733
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -683,7 +868,12 @@
    {
     "day": "2025-11-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2229
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -701,7 +891,12 @@
    {
     "day": "2025-11-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -719,7 +914,12 @@
    {
     "day": "2025-11-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -737,7 +937,12 @@
    {
     "day": "2025-11-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.445
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -755,7 +960,12 @@
    {
     "day": "2025-11-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.534
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -773,7 +983,12 @@
    {
     "day": "2025-11-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8929
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -791,7 +1006,12 @@
    {
     "day": "2025-11-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.0631
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -809,7 +1029,12 @@
    {
     "day": "2025-11-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.5338
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -827,7 +1052,12 @@
    {
     "day": "2025-11-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3622
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -845,7 +1075,12 @@
    {
     "day": "2025-11-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.7548
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -863,7 +1098,12 @@
    {
     "day": "2025-11-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0419
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -881,7 +1121,12 @@
    {
     "day": "2025-11-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3896
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -899,7 +1144,12 @@
    {
     "day": "2025-11-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9963
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -917,7 +1167,12 @@
    {
     "day": "2025-11-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4275
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -935,7 +1190,12 @@
    {
     "day": "2025-11-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9701
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -953,7 +1213,12 @@
    {
     "day": "2025-11-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.37
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -971,7 +1236,12 @@
    {
     "day": "2025-11-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7398
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -989,7 +1259,12 @@
    {
     "day": "2025-11-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6555
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1007,7 +1282,12 @@
    {
     "day": "2025-11-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.7193
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1025,7 +1305,12 @@
    {
     "day": "2025-11-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3874
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1043,7 +1328,12 @@
    {
     "day": "2025-11-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2777
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1061,7 +1351,12 @@
    {
     "day": "2025-11-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3772
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1079,7 +1374,12 @@
    {
     "day": "2025-11-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5401
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1097,7 +1397,12 @@
    {
     "day": "2025-11-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5875
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1115,7 +1420,12 @@
    {
     "day": "2025-12-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3007
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1133,7 +1443,12 @@
    {
     "day": "2025-12-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8177
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1151,7 +1466,12 @@
    {
     "day": "2025-12-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5276
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1169,7 +1489,12 @@
    {
     "day": "2025-12-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.288
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1187,7 +1512,12 @@
    {
     "day": "2025-12-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.7912
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1205,7 +1535,12 @@
    {
     "day": "2025-12-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.013
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1223,7 +1558,12 @@
    {
     "day": "2025-12-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5545
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1241,7 +1581,12 @@
    {
     "day": "2025-12-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9988
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1259,7 +1604,12 @@
    {
     "day": "2025-12-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4524
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1277,7 +1627,12 @@
    {
     "day": "2025-12-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.909
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1295,7 +1650,12 @@
    {
     "day": "2025-12-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2111
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1313,7 +1673,12 @@
    {
     "day": "2025-12-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9547
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1331,7 +1696,12 @@
    {
     "day": "2025-12-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.0047
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1349,7 +1719,12 @@
    {
     "day": "2025-12-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.85
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1367,7 +1742,12 @@
    {
     "day": "2025-12-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4292
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1385,7 +1765,12 @@
    {
     "day": "2025-12-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0914
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1403,7 +1788,12 @@
    {
     "day": "2025-12-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5657
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1421,7 +1811,12 @@
    {
     "day": "2025-12-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6953
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1439,7 +1834,12 @@
    {
     "day": "2025-12-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.214
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1457,7 +1857,12 @@
    {
     "day": "2025-12-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1438
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1475,7 +1880,12 @@
    {
     "day": "2025-12-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1921
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1493,7 +1903,12 @@
    {
     "day": "2025-12-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1131
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1511,7 +1926,12 @@
    {
     "day": "2025-12-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.6096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1529,7 +1949,12 @@
    {
     "day": "2025-12-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1144
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1547,7 +1972,12 @@
    {
     "day": "2025-12-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.3463
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1565,7 +1995,12 @@
    {
     "day": "2025-12-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8607
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1583,7 +2018,12 @@
    {
     "day": "2025-12-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8148
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1601,7 +2041,12 @@
    {
     "day": "2025-12-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.5415
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1619,7 +2064,12 @@
    {
     "day": "2025-12-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4609
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1637,7 +2087,12 @@
    {
     "day": "2025-12-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7806
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1655,7 +2110,12 @@
    {
     "day": "2025-12-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1673,7 +2133,12 @@
    {
     "day": "2026-01-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6607
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1691,7 +2156,12 @@
    {
     "day": "2026-01-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4784
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1709,7 +2179,12 @@
    {
     "day": "2026-01-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.6538
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1727,7 +2202,12 @@
    {
     "day": "2026-01-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.3331
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1745,7 +2225,12 @@
    {
     "day": "2026-01-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.9791
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1763,7 +2248,12 @@
    {
     "day": "2026-01-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8273
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1781,7 +2271,12 @@
    {
     "day": "2026-01-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3376
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1799,7 +2294,12 @@
    {
     "day": "2026-01-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5415
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1817,7 +2317,12 @@
    {
     "day": "2026-01-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.0798
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1835,7 +2340,12 @@
    {
     "day": "2026-01-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1853,7 +2363,12 @@
    {
     "day": "2026-01-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8932
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1871,7 +2386,12 @@
    {
     "day": "2026-01-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2276
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1889,7 +2409,12 @@
    {
     "day": "2026-01-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2361
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1907,7 +2432,12 @@
    {
     "day": "2026-01-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2124
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1925,7 +2455,12 @@
    {
     "day": "2026-01-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9253
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1943,7 +2478,12 @@
    {
     "day": "2026-01-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6796
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1961,7 +2501,12 @@
    {
     "day": "2026-01-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1979,7 +2524,12 @@
    {
     "day": "2026-01-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5758
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1997,7 +2547,12 @@
    {
     "day": "2026-01-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3506
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2015,7 +2570,12 @@
    {
     "day": "2026-01-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7304
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2033,7 +2593,12 @@
    {
     "day": "2026-01-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2506
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2051,7 +2616,12 @@
    {
     "day": "2026-01-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7095
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2069,7 +2639,12 @@
    {
     "day": "2026-01-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7018
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2087,7 +2662,12 @@
    {
     "day": "2026-01-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6636
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2105,7 +2685,12 @@
    {
     "day": "2026-01-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8998
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2123,7 +2708,12 @@
    {
     "day": "2026-01-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1352
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2141,7 +2731,12 @@
    {
     "day": "2026-01-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6514
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2159,7 +2754,12 @@
    {
     "day": "2026-01-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1604
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2177,7 +2777,12 @@
    {
     "day": "2026-01-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.892
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2195,7 +2800,12 @@
    {
     "day": "2026-01-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5406
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2213,7 +2823,12 @@
    {
     "day": "2026-01-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4532
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2231,7 +2846,12 @@
    {
     "day": "2026-02-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8334
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2249,7 +2869,12 @@
    {
     "day": "2026-02-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2285
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2267,7 +2892,12 @@
    {
     "day": "2026-02-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2285,7 +2915,12 @@
    {
     "day": "2026-02-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5619
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2303,7 +2938,12 @@
    {
     "day": "2026-02-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2321,7 +2961,12 @@
    {
     "day": "2026-02-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0954
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2339,7 +2984,12 @@
    {
     "day": "2026-02-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2368
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2357,7 +3007,12 @@
    {
     "day": "2026-02-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1751
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2375,7 +3030,12 @@
    {
     "day": "2026-02-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5069
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2393,7 +3053,12 @@
    {
     "day": "2026-02-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4594
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2411,7 +3076,12 @@
    {
     "day": "2026-02-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.863
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2429,7 +3099,12 @@
    {
     "day": "2026-02-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4228
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2447,7 +3122,12 @@
    {
     "day": "2026-02-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2444
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2465,7 +3145,12 @@
    {
     "day": "2026-02-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6715
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2483,7 +3168,12 @@
    {
     "day": "2026-02-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2772
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2501,7 +3191,12 @@
    {
     "day": "2026-02-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.3501
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2519,7 +3214,12 @@
    {
     "day": "2026-02-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.3454
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2537,7 +3237,12 @@
    {
     "day": "2026-02-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.2852
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2555,7 +3260,12 @@
    {
     "day": "2026-02-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7542
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2573,7 +3283,12 @@
    {
     "day": "2026-02-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7532
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2591,7 +3306,12 @@
    {
     "day": "2026-02-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7283
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2609,7 +3329,12 @@
    {
     "day": "2026-02-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.4519
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2627,7 +3352,12 @@
    {
     "day": "2026-02-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.5878
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2645,7 +3375,12 @@
    {
     "day": "2026-02-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1884
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2663,7 +3398,12 @@
    {
     "day": "2026-02-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8519
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2681,7 +3421,12 @@
    {
     "day": "2026-02-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7992
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2699,7 +3444,12 @@
    {
     "day": "2026-02-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7967
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2717,7 +3467,12 @@
    {
     "day": "2026-02-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9661
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2735,7 +3490,12 @@
    {
     "day": "2026-03-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6956
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2753,7 +3513,12 @@
    {
     "day": "2026-03-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6487
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2771,7 +3536,12 @@
    {
     "day": "2026-03-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2427
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2789,7 +3559,12 @@
    {
     "day": "2026-03-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6899
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2807,7 +3582,12 @@
    {
     "day": "2026-03-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.823
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2825,7 +3605,12 @@
    {
     "day": "2026-03-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9992
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2843,7 +3628,12 @@
    {
     "day": "2026-03-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2861,7 +3651,12 @@
    {
     "day": "2026-03-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9672
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2879,7 +3674,12 @@
    {
     "day": "2026-03-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9736
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2897,7 +3697,12 @@
    {
     "day": "2026-03-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2915,7 +3720,12 @@
    {
     "day": "2026-03-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.281
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2933,7 +3743,12 @@
    {
     "day": "2026-03-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6718
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2951,7 +3766,12 @@
    {
     "day": "2026-03-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.377
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2969,7 +3789,12 @@
    {
     "day": "2026-03-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.599
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2987,7 +3812,12 @@
    {
     "day": "2026-03-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6464
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3005,7 +3835,12 @@
    {
     "day": "2026-03-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3023,7 +3858,12 @@
    {
     "day": "2026-03-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7078
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3041,7 +3881,12 @@
    {
     "day": "2026-03-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2238
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3059,7 +3904,12 @@
    {
     "day": "2026-03-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3077,7 +3927,12 @@
    {
     "day": "2026-03-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0359
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3095,7 +3950,12 @@
    {
     "day": "2026-03-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3113,7 +3973,12 @@
    {
     "day": "2026-03-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4822
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3131,7 +3996,12 @@
    {
     "day": "2026-03-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3149,7 +4019,12 @@
    {
     "day": "2026-03-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8799
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3167,7 +4042,12 @@
    {
     "day": "2026-03-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9268
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3185,7 +4065,12 @@
    {
     "day": "2026-03-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.323
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3203,7 +4088,12 @@
    {
     "day": "2026-03-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0898
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3221,7 +4111,12 @@
    {
     "day": "2026-03-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5949
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3239,7 +4134,12 @@
    {
     "day": "2026-03-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3257,7 +4157,12 @@
    {
     "day": "2026-03-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8139
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3275,7 +4180,12 @@
    {
     "day": "2026-03-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3713
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3293,7 +4203,12 @@
    {
     "day": "2026-04-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4207
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3311,7 +4226,12 @@
    {
     "day": "2026-04-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3955
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3329,7 +4249,12 @@
    {
     "day": "2026-04-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8478
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3347,7 +4272,12 @@
    {
     "day": "2026-04-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0359
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3365,7 +4295,12 @@
    {
     "day": "2026-04-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.174
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3383,7 +4318,12 @@
    {
     "day": "2026-04-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6143
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3401,7 +4341,12 @@
    {
     "day": "2026-04-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3091
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3419,7 +4364,12 @@
    {
     "day": "2026-04-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4716
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3437,7 +4387,12 @@
    {
     "day": "2026-04-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5046
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3455,7 +4410,12 @@
    {
     "day": "2026-04-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6467
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3473,7 +4433,12 @@
    {
     "day": "2026-04-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2487
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3491,7 +4456,12 @@
    {
     "day": "2026-04-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6289
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3509,7 +4479,12 @@
    {
     "day": "2026-04-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1621
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3527,7 +4502,12 @@
    {
     "day": "2026-04-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1758
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3545,7 +4525,12 @@
    {
     "day": "2026-04-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7881
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3563,7 +4548,12 @@
    {
     "day": "2026-04-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9201
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3581,7 +4571,12 @@
    {
     "day": "2026-04-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5261
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3599,7 +4594,12 @@
    {
     "day": "2026-04-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2483
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3617,7 +4617,12 @@
    {
     "day": "2026-04-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6787
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3635,7 +4640,12 @@
    {
     "day": "2026-04-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8451
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3653,7 +4663,12 @@
    {
     "day": "2026-04-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5642
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3671,7 +4686,12 @@
    {
     "day": "2026-04-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7401
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3689,7 +4709,12 @@
    {
     "day": "2026-04-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5125
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3707,7 +4732,12 @@
    {
     "day": "2026-04-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7856
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3725,7 +4755,12 @@
    {
     "day": "2026-04-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3211
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3743,7 +4778,12 @@
    {
     "day": "2026-04-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3761,7 +4801,12 @@
    {
     "day": "2026-04-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.571
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3779,7 +4824,12 @@
    {
     "day": "2026-04-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5721
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3797,7 +4847,12 @@
    {
     "day": "2026-04-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7267
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3815,7 +4870,12 @@
    {
     "day": "2026-04-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1148
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3833,7 +4893,12 @@
    {
     "day": "2026-05-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4195
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3851,7 +4916,12 @@
    {
     "day": "2026-05-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3869,7 +4939,12 @@
    {
     "day": "2026-05-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.649
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3887,7 +4962,12 @@
    {
     "day": "2026-05-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2969
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3905,7 +4985,12 @@
    {
     "day": "2026-05-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3319
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3923,7 +5008,12 @@
    {
     "day": "2026-05-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7974
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3941,7 +5031,12 @@
    {
     "day": "2026-05-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8378
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3959,7 +5054,12 @@
    {
     "day": "2026-05-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2678
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3977,7 +5077,12 @@
    {
     "day": "2026-05-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6697
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3995,7 +5100,12 @@
    {
     "day": "2026-05-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2961
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4013,7 +5123,12 @@
    {
     "day": "2026-05-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9846
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4031,7 +5146,12 @@
    {
     "day": "2026-05-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9357
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4049,7 +5169,12 @@
    {
     "day": "2026-05-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.2403
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4067,7 +5192,12 @@
    {
     "day": "2026-05-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.9488
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4085,7 +5215,12 @@
    {
     "day": "2026-05-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8639
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4103,7 +5238,12 @@
    {
     "day": "2026-05-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4835
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4121,7 +5261,12 @@
    {
     "day": "2026-05-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.854
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4139,7 +5284,12 @@
    {
     "day": "2026-05-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9282
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4157,7 +5307,12 @@
    {
     "day": "2026-05-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.83
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4175,7 +5330,12 @@
    {
     "day": "2026-05-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4889
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4193,7 +5353,12 @@
    {
     "day": "2026-05-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6531
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4211,7 +5376,12 @@
    {
     "day": "2026-05-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.2688
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4229,7 +5399,12 @@
    {
     "day": "2026-05-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1605
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4247,7 +5422,12 @@
    {
     "day": "2026-05-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6425
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4265,7 +5445,12 @@
    {
     "day": "2026-05-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3132
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4283,7 +5468,12 @@
    {
     "day": "2026-05-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.227
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4301,7 +5491,12 @@
    {
     "day": "2026-05-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.8921
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4319,7 +5514,12 @@
    {
     "day": "2026-05-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7435
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4337,7 +5537,12 @@
    {
     "day": "2026-05-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8115
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4355,7 +5560,12 @@
    {
     "day": "2026-05-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.8096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4373,7 +5583,12 @@
    {
     "day": "2026-05-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5708
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4391,7 +5606,12 @@
    {
     "day": "2026-06-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8684
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4409,7 +5629,12 @@
    {
     "day": "2026-06-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2244
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4427,7 +5652,12 @@
    {
     "day": "2026-06-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.178
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4445,7 +5675,12 @@
    {
     "day": "2026-06-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6002
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4463,7 +5698,12 @@
    {
     "day": "2026-06-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9298
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4481,7 +5721,12 @@
    {
     "day": "2026-06-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.468
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4499,7 +5744,12 @@
    {
     "day": "2026-06-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3062
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4517,7 +5767,12 @@
    {
     "day": "2026-06-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7915
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4535,7 +5790,12 @@
    {
     "day": "2026-06-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6038
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4553,7 +5813,12 @@
    {
     "day": "2026-06-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.0053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4571,7 +5836,12 @@
    {
     "day": "2026-06-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3435
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4589,7 +5859,12 @@
    {
     "day": "2026-06-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8354
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4607,7 +5882,12 @@
    {
     "day": "2026-06-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8234
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4625,7 +5905,12 @@
    {
     "day": "2026-06-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2004
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4643,7 +5928,12 @@
    {
     "day": "2026-06-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0233
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4661,7 +5951,12 @@
    {
     "day": "2026-06-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.1743
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4679,7 +5974,12 @@
    {
     "day": "2026-06-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.7779
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4697,7 +5997,12 @@
    {
     "day": "2026-06-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.6887
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4715,7 +6020,12 @@
    {
     "day": "2026-06-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.4924
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4733,7 +6043,12 @@
    {
     "day": "2026-06-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6839
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4751,7 +6066,12 @@
    {
     "day": "2026-06-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8568
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4769,7 +6089,12 @@
    {
     "day": "2026-06-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.033
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4787,7 +6112,12 @@
    {
     "day": "2026-06-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5837
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4805,7 +6135,12 @@
    {
     "day": "2026-06-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5858
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4823,7 +6158,12 @@
    {
     "day": "2026-06-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.182
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4841,7 +6181,12 @@
    {
     "day": "2026-06-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1355
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4859,7 +6204,12 @@
    {
     "day": "2026-06-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9972
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4877,7 +6227,12 @@
    {
     "day": "2026-06-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5701
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4895,7 +6250,12 @@
    {
     "day": "2026-06-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9713
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4913,7 +6273,12 @@
    {
     "day": "2026-06-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.9429
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4931,7 +6296,12 @@
    {
     "day": "2026-07-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4949,7 +6319,12 @@
    {
     "day": "2026-07-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6529
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4967,7 +6342,12 @@
    {
     "day": "2026-07-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4985,7 +6365,12 @@
    {
     "day": "2026-07-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1619
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5003,7 +6388,12 @@
    {
     "day": "2026-07-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7706
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5021,7 +6411,12 @@
    {
     "day": "2026-07-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.775
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5039,7 +6434,12 @@
    {
     "day": "2026-07-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5057,7 +6457,12 @@
    {
     "day": "2026-07-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6693
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5075,7 +6480,12 @@
    {
     "day": "2026-07-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9107
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5093,7 +6503,12 @@
    {
     "day": "2026-07-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0334
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5111,7 +6526,12 @@
    {
     "day": "2026-07-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3392
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5129,7 +6549,12 @@
    {
     "day": "2026-07-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0446
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5147,7 +6572,12 @@
    {
     "day": "2026-07-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5339
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5165,7 +6595,12 @@
    {
     "day": "2026-07-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1978
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5188,7 +6623,12 @@
    {
     "day": "2026-07-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4757
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5216,7 +6656,12 @@
    {
     "day": "2026-07-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5044
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5244,7 +6689,12 @@
    {
     "day": "2026-07-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8951
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5272,7 +6722,12 @@
    {
     "day": "2026-07-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2376
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5300,7 +6755,12 @@
    {
     "day": "2026-07-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2161
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5328,7 +6788,12 @@
    {
     "day": "2026-07-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8833
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5356,7 +6821,12 @@
    {
     "day": "2026-07-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4624
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5384,7 +6854,12 @@
    {
     "day": "2026-07-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2358
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5412,7 +6887,12 @@
    {
     "day": "2026-07-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9005
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5440,7 +6920,12 @@
    {
     "day": "2026-07-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5468,7 +6953,12 @@
    {
     "day": "2026-07-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.15
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5496,7 +6986,12 @@
    {
     "day": "2026-07-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2016
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5524,7 +7019,12 @@
    {
     "day": "2026-07-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7612
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5552,7 +7052,12 @@
    {
     "day": "2026-07-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3331
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5580,7 +7085,12 @@
    {
     "day": "2026-07-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.945
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5608,7 +7118,12 @@
    {
     "day": "2026-07-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3028
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5636,7 +7151,12 @@
    {
     "day": "2026-07-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.4678
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5664,7 +7184,12 @@
    {
     "day": "2026-08-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.6578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5692,7 +7217,12 @@
    {
     "day": "2026-08-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.7848
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5720,7 +7250,12 @@
    {
     "day": "2026-08-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.7682
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5748,7 +7283,12 @@
    {
     "day": "2026-08-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.6675
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5776,7 +7316,12 @@
    {
     "day": "2026-08-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.123
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5804,7 +7349,12 @@
    {
     "day": "2026-08-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.7046
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5832,7 +7382,12 @@
    {
     "day": "2026-08-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.184
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5860,7 +7415,12 @@
    {
     "day": "2026-08-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.4872
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5888,7 +7448,12 @@
    {
     "day": "2026-08-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      15.2096
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5916,7 +7481,12 @@
    {
     "day": "2026-08-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.3068
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5944,7 +7514,12 @@
    {
     "day": "2026-08-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.2234
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5972,7 +7547,12 @@
    {
     "day": "2026-08-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.6215
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6000,7 +7580,12 @@
    {
     "day": "2026-08-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4676
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6028,7 +7613,12 @@
    {
     "day": "2026-08-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4855
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6056,7 +7646,12 @@
    {
     "day": "2026-08-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9143
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6084,7 +7679,12 @@
    {
     "day": "2026-08-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5277
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6112,7 +7712,12 @@
    {
     "day": "2026-08-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8241
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6140,7 +7745,12 @@
    {
     "day": "2026-08-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6168,7 +7778,12 @@
    {
     "day": "2026-08-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5685
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6196,7 +7811,12 @@
    {
     "day": "2026-08-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7912
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6224,7 +7844,12 @@
    {
     "day": "2026-08-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9902
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6252,7 +7877,12 @@
    {
     "day": "2026-08-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5918
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6280,7 +7910,12 @@
    {
     "day": "2026-08-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.012
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6308,7 +7943,12 @@
    {
     "day": "2026-08-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9342
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6336,7 +7976,12 @@
    {
     "day": "2026-08-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5873
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6357,6 +8002,10 @@
      [
       "Kimi K3",
       8.3375
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.0804
      ]
     ],
     "others_share": 0
@@ -6365,6 +8014,10 @@
     "day": "2026-08-26",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.7897
+     ],
      [
       "GLM 5.3 Flash",
       0.6542
@@ -6394,6 +8047,10 @@
      [
       "Kimi K3",
       1.7418
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.3696
      ]
     ],
     "others_share": 0
@@ -6402,6 +8059,10 @@
     "day": "2026-08-27",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.9974
+     ],
      [
       "GLM 5.3 Flash",
       2.3187
@@ -6431,6 +8092,10 @@
      [
       "Kimi K3",
       1.7748
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.3387
      ]
     ],
     "others_share": 0
@@ -6439,6 +8104,10 @@
     "day": "2026-08-28",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.9153
+     ],
      [
       "GLM 5.3 Flash",
       1.588
@@ -6468,6 +8137,10 @@
      [
       "Kimi K3",
       1.2562
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5374
      ]
     ],
     "others_share": 0
@@ -6476,6 +8149,10 @@
     "day": "2026-08-29",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.2542
+     ],
      [
       "GLM 5.3 Flash",
       1.9299
@@ -6505,6 +8182,10 @@
      [
       "Kimi K3",
       1.5152
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.545
      ]
     ],
     "others_share": 0
@@ -6513,6 +8194,10 @@
     "day": "2026-08-30",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.7232
+     ],
      [
       "GLM 5.3 Flash",
       1.8224
@@ -6542,6 +8227,10 @@
      [
       "Kimi K3",
       1.278
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4744
      ]
     ],
     "others_share": 0
@@ -6550,6 +8239,10 @@
     "day": "2026-08-31",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.4306
+     ],
      [
       "GLM 5.3 Flash",
       2.096
@@ -6579,6 +8272,10 @@
      [
       "Kimi K3",
       7.0775
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4927
      ]
     ],
     "others_share": 0
@@ -6587,6 +8284,10 @@
     "day": "2026-09-01",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.7159
+     ],
      [
       "GLM 5.3 Flash",
       2.1428
@@ -6616,6 +8317,10 @@
      [
       "Kimi K3",
       11.0221
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4353
      ]
     ],
     "others_share": 0
@@ -6624,6 +8329,10 @@
     "day": "2026-09-02",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.1402
+     ],
      [
       "GLM 5.3 Flash",
       2.0715
@@ -6653,6 +8362,10 @@
      [
       "Kimi K3",
       17.1365
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.4182
      ]
     ],
     "others_share": 0
@@ -6661,6 +8374,10 @@
     "day": "2026-09-03",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.8099
+     ],
      [
       "GLM 5.3 Flash",
       2.1145
@@ -6690,6 +8407,10 @@
      [
       "Kimi K3",
       11.2877
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.412
      ]
     ],
     "others_share": 0
@@ -6698,6 +8419,10 @@
     "day": "2026-09-04",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.0995
+     ],
      [
       "GLM 5.3 Flash",
       2.3904
@@ -6727,6 +8452,10 @@
      [
       "Kimi K3",
       15.8149
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6219
      ]
     ],
     "others_share": 0
@@ -6735,6 +8464,10 @@
     "day": "2026-09-05",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.2268
+     ],
      [
       "GLM 5.3 Flash",
       3.8654
@@ -6764,6 +8497,10 @@
      [
       "Kimi K3",
       3.6602
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5695
      ]
     ],
     "others_share": 0
@@ -6772,6 +8509,10 @@
     "day": "2026-09-06",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.302
+     ],
      [
       "GLM 5.3 Flash",
       2.6057
@@ -6801,6 +8542,10 @@
      [
       "Kimi K3",
       3.0475
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6741
      ]
     ],
     "others_share": 0
@@ -6809,6 +8554,10 @@
     "day": "2026-09-07",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.3008
+     ],
      [
       "GLM 5.3 Flash",
       3.0963
@@ -6838,6 +8587,10 @@
      [
       "Kimi K3",
       3.4505
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7149
      ]
     ],
     "others_share": 0
@@ -6846,6 +8599,10 @@
     "day": "2026-09-08",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.3564
+     ],
      [
       "GLM 5.3 Flash",
       2.9029
@@ -6883,6 +8640,10 @@
      [
       "Kimi K3",
       2.7562
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5822
      ]
     ],
     "others_share": 0
@@ -6891,6 +8652,10 @@
     "day": "2026-09-09",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.1053
+     ],
      [
       "GLM 5.3 Flash",
       2.8001
@@ -6920,6 +8685,10 @@
      [
       "Kimi K3",
       2.0729
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7863
      ]
     ],
     "others_share": 0
@@ -6931,6 +8700,10 @@
      [
       "DeepSeek V4.1 Flash",
       9.9566
+     ],
+     [
+      "text-embedding-3-small",
+      3.0742
      ],
      [
       "GLM 5.3 Flash",
@@ -6965,6 +8738,10 @@
      [
       "Kimi K3",
       8.4853
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5884
      ]
     ],
     "others_share": 0
@@ -6976,6 +8753,10 @@
      [
       "DeepSeek V4.1 Flash",
       15.8344
+     ],
+     [
+      "text-embedding-3-small",
+      2.6513
      ],
      [
       "GLM 5.3 Flash",
@@ -7010,6 +8791,10 @@
      [
       "Kimi K3",
       11.4478
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6716
      ]
     ],
     "others_share": 0
@@ -7021,6 +8806,10 @@
      [
       "DeepSeek V4.1 Flash",
       23.225
+     ],
+     [
+      "text-embedding-3-small",
+      2.9006
      ],
      [
       "GLM 5.3 Flash",
@@ -7055,6 +8844,10 @@
      [
       "Kimi K3",
       4.3489
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8703
      ]
     ],
     "others_share": 0
@@ -7066,6 +8859,10 @@
      [
       "DeepSeek V4.1 Flash",
       23.8642
+     ],
+     [
+      "text-embedding-3-small",
+      3.2324
      ],
      [
       "GLM 5.3 Flash",
@@ -7100,6 +8897,10 @@
      [
       "Kimi K3",
       4.2018
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8081
      ]
     ],
     "others_share": 0
@@ -7111,6 +8912,10 @@
      [
       "DeepSeek V4.1 Flash",
       17.6212
+     ],
+     [
+      "text-embedding-3-small",
+      2.4048
      ],
      [
       "GLM 5.3 Flash",
@@ -7145,6 +8950,10 @@
      [
       "Kimi K3",
       12.666
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.7922
      ]
     ],
     "others_share": 0
@@ -7160,6 +8969,10 @@
      [
       "GLM 5.3 Flash",
       2.3307
+     ],
+     [
+      "text-embedding-3-small",
+      2.27
      ]
     ],
     "others_share": 0
@@ -7190,6 +9003,10 @@
      [
       "Kimi K3",
       3.1786
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9183
      ]
     ],
     "others_share": 0
@@ -7205,6 +9022,10 @@
      [
       "GLM 5.3 Flash",
       3.1828
+     ],
+     [
+      "text-embedding-3-small",
+      2.1017
      ],
      [
       "Jev",
@@ -7243,6 +9064,10 @@
      [
       "Kimi K3",
       6.0669
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.3716
      ]
     ],
     "others_share": 0
@@ -7262,6 +9087,10 @@
      [
       "GLM 5.3 Flash",
       5.0964
+     ],
+     [
+      "text-embedding-3-small",
+      2.2769
      ]
     ],
     "others_share": 0
@@ -7296,6 +9125,10 @@
      [
       "Kimi K3",
       9.3165
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6045
      ]
     ],
     "others_share": 0
@@ -7315,6 +9148,10 @@
      [
       "GLM 5.3 Flash",
       6.5786
+     ],
+     [
+      "text-embedding-3-small",
+      2.1058
      ]
     ],
     "others_share": 0
@@ -7349,6 +9186,10 @@
      [
       "Kimi K3",
       12.9142
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9626
      ]
     ],
     "others_share": 0
@@ -7368,6 +9209,10 @@
      [
       "GLM 5.3 Flash",
       4.1525
+     ],
+     [
+      "text-embedding-3-small",
+      1.8116
      ]
     ],
     "others_share": 0
@@ -7404,6 +9249,10 @@
       13.653
      ],
      [
+      "GLM 5.3 Flash",
+      0.9688
+     ],
+     [
       "Grok 4.7",
       0.0184
      ]
@@ -7425,6 +9274,10 @@
      [
       "GLM 5.3 Flash",
       4.286
+     ],
+     [
+      "text-embedding-3-small",
+      1.691
      ]
     ],
     "others_share": 0
@@ -7461,6 +9314,10 @@
       14.8398
      ],
      [
+      "GLM 5.3 Flash",
+      0.9471
+     ],
+     [
       "Grok 4.7",
       0.0693
      ]
@@ -7482,6 +9339,10 @@
      [
       "GLM 5.3 Flash",
       4.4594
+     ],
+     [
+      "text-embedding-3-small",
+      1.7766
      ]
     ],
     "others_share": 0
@@ -7518,6 +9379,10 @@
       18.5382
      ],
      [
+      "GLM 5.3 Flash",
+      1.0132
+     ],
+     [
       "Claude Opus 5.5",
       0.8543
      ],
@@ -7543,6 +9408,10 @@
      [
       "GLM 5.3 Flash",
       4.1136
+     ],
+     [
+      "text-embedding-3-small",
+      1.7551
      ],
      [
       "GPT-6 Luna",
@@ -7599,6 +9468,10 @@
       6.0923
      ],
      [
+      "GLM 5.3 Flash",
+      0.9892
+     ],
+     [
       "Grok 4.7",
       0.4127
      ]
@@ -7624,6 +9497,10 @@
      [
       "GPT-6 Luna",
       3.1736
+     ],
+     [
+      "text-embedding-3-small",
+      1.7076
      ],
      [
       "Claude Opus 5.5",
@@ -7676,6 +9553,10 @@
       9.8372
      ],
      [
+      "GLM 5.3 Flash",
+      0.8864
+     ],
+     [
       "Grok 4.7",
       0.3246
      ]
@@ -7701,6 +9582,10 @@
      [
       "GLM 5.3 Flash",
       3.6407
+     ],
+     [
+      "text-embedding-3-small",
+      1.8675
      ],
      [
       "Claude Opus 5.5",
@@ -7753,6 +9638,10 @@
       10.5135
      ],
      [
+      "GLM 5.3 Flash",
+      1.4603
+     ],
+     [
       "Grok 4.7",
       0.3832
      ]
@@ -7778,6 +9667,10 @@
      [
       "GPT-6 Luna",
       4.281
+     ],
+     [
+      "text-embedding-3-small",
+      2.0028
      ],
      [
       "Claude Opus 5.5",
@@ -7830,6 +9723,10 @@
       11.6389
      ],
      [
+      "GLM 5.3 Flash",
+      1.6576
+     ],
+     [
       "Grok 4.7",
       0.2933
      ]
@@ -7855,6 +9752,10 @@
      [
       "GPT-6 Luna",
       4.5621
+     ],
+     [
+      "text-embedding-3-small",
+      2.1236
      ],
      [
       "Claude Opus 5.5",
@@ -7907,6 +9808,10 @@
       13.4558
      ],
      [
+      "GLM 5.3 Flash",
+      1.5322
+     ],
+     [
       "Grok 4.7",
       0.3695
      ]
@@ -7932,6 +9837,10 @@
      [
       "GPT-6 Luna",
       4.9158
+     ],
+     [
+      "text-embedding-3-small",
+      2.4069
      ],
      [
       "Claude Opus 5.5",
@@ -7984,6 +9893,10 @@
       10.0882
      ],
      [
+      "GLM 5.3 Flash",
+      1.589
+     ],
+     [
       "Grok 4.7",
       0.5715
      ],
@@ -8013,6 +9926,10 @@
      [
       "GLM 5.3 Flash",
       5.0561
+     ],
+     [
+      "text-embedding-3-small",
+      2.3037
      ],
      [
       "Claude Opus 5.5",
@@ -8077,6 +9994,10 @@
       1.5421
      ],
      [
+      "GLM 5.3 Flash",
+      1.2968
+     ],
+     [
       "Grok 4.7",
       1.0678
      ],
@@ -8106,6 +10027,10 @@
      [
       "GLM 5.3 Flash",
       3.7015
+     ],
+     [
+      "text-embedding-3-small",
+      2.031
      ],
      [
       "Claude Opus 5.5",
@@ -8174,6 +10099,10 @@
       1.5352
      ],
      [
+      "GLM 5.3 Flash",
+      1.2254
+     ],
+     [
       "Grok 4.7",
       0.5074
      ]
@@ -8199,6 +10128,10 @@
      [
       "GLM 5.3 Flash",
       2.8174
+     ],
+     [
+      "text-embedding-3-small",
+      2.0766
      ],
      [
       "Claude Opus 5.5",
@@ -8269,6 +10202,10 @@
      [
       "Grok 4.7",
       1.6513
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.3308
      ]
     ],
     "others_share": 0
@@ -8292,6 +10229,10 @@
      [
       "GLM 5.3 Flash",
       3.104
+     ],
+     [
+      "text-embedding-3-small",
+      2.2146
      ],
      [
       "Claude Opus 5.5",
@@ -8362,6 +10303,10 @@
      [
       "GPT-6.1 Sol",
       1.9705
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.8779
      ]
     ],
     "others_share": 0
@@ -8385,6 +10330,10 @@
      [
       "GLM 5.3 Flash",
       2.9501
+     ],
+     [
+      "text-embedding-3-small",
+      2.1386
      ],
      [
       "Claude Opus 5.5",
@@ -8453,6 +10402,10 @@
       2.477
      ],
      [
+      "GLM 5.3 Flash",
+      1.1486
+     ],
+     [
       "Grok 4.7",
       0.3498
      ]
@@ -8478,6 +10431,10 @@
      [
       "GLM 5.3 Flash",
       3.1258
+     ],
+     [
+      "text-embedding-3-small",
+      2.2899
      ],
      [
       "Claude Opus 5.5",
@@ -8546,6 +10503,10 @@
       2.7026
      ],
      [
+      "GLM 5.3 Flash",
+      1.6152
+     ],
+     [
       "Grok 4.7",
       0.3148
      ]
@@ -8571,6 +10532,10 @@
      [
       "GLM 5.3 Flash",
       4.2256
+     ],
+     [
+      "text-embedding-3-small",
+      2.4602
      ],
      [
       "Claude Opus 5.5",
@@ -8639,6 +10604,10 @@
       3.7356
      ],
      [
+      "GLM 5.3 Flash",
+      1.5524
+     ],
+     [
       "Grok 4.7",
       0.795
      ]
@@ -8664,6 +10633,10 @@
      [
       "GLM 5.3 Flash",
       4.047
+     ],
+     [
+      "text-embedding-3-small",
+      2.5901
      ],
      [
       "Claude Opus 5.5",
@@ -8732,6 +10705,10 @@
       3.8261
      ],
      [
+      "GLM 5.3 Flash",
+      1.254
+     ],
+     [
       "Grok 4.7",
       1.0152
      ]
@@ -8757,6 +10734,10 @@
      [
       "GLM 5.3 Flash",
       2.7671
+     ],
+     [
+      "text-embedding-3-small",
+      2.4915
      ],
      [
       "Claude Opus 5.5",
@@ -8825,6 +10806,10 @@
       4.2413
      ],
      [
+      "GLM 5.3 Flash",
+      1.6377
+     ],
+     [
       "Grok 4.7",
       0.8039
      ]
@@ -8846,6 +10831,10 @@
      [
       "DeepSeek V4.1 Flash",
       5.8163
+     ],
+     [
+      "text-embedding-3-small",
+      3.2685
      ],
      [
       "GLM 5.3 Flash",
@@ -8924,6 +10913,10 @@
      [
       "Grok 4.7",
       1.8446
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.5644
      ]
     ],
     "others_share": 0
@@ -8947,6 +10940,10 @@
      [
       "GLM 5.3 Flash",
       3.7161
+     ],
+     [
+      "text-embedding-3-small",
+      3.004
      ],
      [
       "Claude Haiku 5.5",
@@ -9019,6 +11016,10 @@
       4.0455
      ],
      [
+      "GLM 5.3 Flash",
+      2.1758
+     ],
+     [
       "Grok 4.7",
       1.3505
      ]
@@ -9044,6 +11045,10 @@
      [
       "GLM 5.3 Flash",
       4.6364
+     ],
+     [
+      "text-embedding-3-small",
+      2.902
      ],
      [
       "Claude Haiku 5.5",
@@ -9116,6 +11121,10 @@
       3.8587
      ],
      [
+      "GLM 5.3 Flash",
+      2.4209
+     ],
+     [
       "Grok 4.7",
       1.6763
      ]
@@ -9141,6 +11150,10 @@
      [
       "GLM 5.3 Flash",
       5.1973
+     ],
+     [
+      "text-embedding-3-small",
+      3.7832
      ],
      [
       "Claude Sonnet 5.5",
@@ -9215,6 +11228,10 @@
      [
       "GPT-6.1 Sol",
       3.3595
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.2578
      ]
     ],
     "others_share": 0
@@ -9238,6 +11255,10 @@
      [
       "GLM 5.3 Flash",
       5.0926
+     ],
+     [
+      "text-embedding-3-small",
+      2.7125
      ],
      [
       "Claude Sonnet 5.5",
@@ -9312,6 +11333,10 @@
      [
       "Grok 4.7",
       2.5542
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.9252
      ]
     ],
     "others_share": 0
@@ -9335,6 +11360,10 @@
      [
       "GLM 5.3 Flash",
       4.401
+     ],
+     [
+      "text-embedding-3-small",
+      2.4458
      ],
      [
       "Claude Haiku 5.5",
@@ -9409,6 +11438,10 @@
      [
       "Grok 4.7",
       2.2258
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.382
      ]
     ],
     "others_share": 0
@@ -9432,6 +11465,10 @@
      [
       "GLM 5.3 Flash",
       3.7039
+     ],
+     [
+      "text-embedding-3-small",
+      2.5611
      ],
      [
       "Claude Haiku 5.5",
@@ -9510,6 +11547,10 @@
      [
       "Grok 4.7",
       2.3528
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4254
      ]
     ],
     "others_share": 0
@@ -9533,6 +11574,10 @@
      [
       "GLM 5.3 Flash",
       3.6785
+     ],
+     [
+      "text-embedding-3-small",
+      3.3755
      ],
      [
       "Claude Sonnet 5.5",
@@ -9611,6 +11656,10 @@
      [
       "GPT-6.1 Sol",
       3.7189
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4816
      ]
     ],
     "others_share": 0
@@ -9636,6 +11685,10 @@
       4.0825
      ],
      [
+      "text-embedding-3-small",
+      2.363
+     ],
+     [
       "Claude Sonnet 5.5",
       1.6093
      ],
@@ -9650,10 +11703,6 @@
      [
       "Jev 1.14.0",
       0.1277
-     ],
-     [
-      "Jev 1.13.0",
-      0.0285
      ]
     ],
     "others_share": 0
@@ -9720,6 +11769,10 @@
      [
       "GPT-6.1 Sol",
       4.0418
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6134
      ]
     ],
     "others_share": 0
@@ -9749,6 +11802,10 @@
       2.7136
      ],
      [
+      "text-embedding-3-small",
+      2.6438
+     ],
+     [
       "Claude Sonnet 5.5",
       1.7271
      ],
@@ -9759,10 +11816,6 @@
      [
       "Claude Opus 5.5",
       1.3916
-     ],
-     [
-      "Jev 1.13.0",
-      0.1517
      ]
     ],
     "others_share": 0
@@ -9827,12 +11880,12 @@
       3.1509
      ],
      [
-      "Grok 4.7",
-      1.9389
+      "GLM 5.3 Flash",
+      2.4774
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      0.1127
+      "Grok 4.7",
+      1.9389
      ]
     ],
     "others_share": 0
@@ -9862,6 +11915,10 @@
       4.7644
      ],
      [
+      "text-embedding-3-small",
+      2.7064
+     ],
+     [
       "Claude Sonnet 5.5",
       1.4919
      ],
@@ -9876,10 +11933,6 @@
      [
       "DeepSeek V4.1 Flash 1017",
       0.5448
-     ],
-     [
-      "Jev 1.13.0",
-      0.2175
      ]
     ],
     "others_share": 0
@@ -9952,8 +12005,8 @@
       3.1236
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      0.5245
+      "GLM 5.3 Flash",
+      1.8397
      ]
     ],
     "others_share": 0
@@ -9983,6 +12036,10 @@
       4.4757
      ],
      [
+      "text-embedding-3-small",
+      2.949
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       2.392
      ],
@@ -9997,10 +12054,6 @@
      [
       "Claude Opus 5.5",
       0.9693
-     ],
-     [
-      "Jev 1.13.0",
-      0.1067
      ]
     ],
     "others_share": 0
@@ -10073,8 +12126,8 @@
       2.055
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.2302
+      "GLM 5.3 Flash",
+      1.53
      ]
     ],
     "others_share": 0
@@ -10108,6 +12161,10 @@
       3.3377
      ],
      [
+      "text-embedding-3-small",
+      2.726
+     ],
+     [
       "Claude Sonnet 5.5",
       1.6776
      ],
@@ -10118,10 +12175,6 @@
      [
       "Claude Opus 5.5",
       1.2897
-     ],
-     [
-      "Jev 1.13.0",
-      0.2677
      ]
     ],
     "others_share": 0
@@ -10194,8 +12247,8 @@
       3.0691
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.8916
+      "GLM 5.3 Flash",
+      1.0564
      ]
     ],
     "others_share": 0
@@ -10233,16 +12286,16 @@
       2.5276
      ],
      [
+      "text-embedding-3-small",
+      2.4743
+     ],
+     [
       "Claude Sonnet 5.5",
       2.0653
      ],
      [
       "Claude Opus 5.5",
       1.3013
-     ],
-     [
-      "Jev 1.13.0",
-      0.7224
      ]
     ],
     "others_share": 0
@@ -10315,8 +12368,8 @@
       3.9951
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.6101
+      "GLM 5.3 Flash",
+      1.1021
      ]
     ],
     "others_share": 0
@@ -10346,6 +12399,10 @@
       4.7994
      ],
      [
+      "text-embedding-3-small",
+      2.8098
+     ],
+     [
       "GLM 5.3 Flash",
       2.4982
      ],
@@ -10360,10 +12417,6 @@
      [
       "Claude Opus 5.5",
       1.4049
-     ],
-     [
-      "Jev 1.13.0",
-      1.0726
      ]
     ],
     "others_share": 0
@@ -10436,8 +12489,8 @@
       4.3358
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.4574
+      "GLM 5.3 Flash",
+      2.2615
      ]
     ],
     "others_share": 0
@@ -10471,6 +12524,10 @@
       4.335
      ],
      [
+      "text-embedding-3-small",
+      2.9972
+     ],
+     [
       "Claude Haiku 5.5",
       1.9431
      ],
@@ -10481,10 +12538,6 @@
      [
       "Claude Opus 5.5",
       1.4398
-     ],
-     [
-      "Jev 1.13.0",
-      0.8509
      ]
     ],
     "others_share": 0
@@ -10553,12 +12606,12 @@
       5.0886
      ],
      [
-      "Grok 4.7",
-      1.8088
+      "GLM 5.3 Flash",
+      3.6612
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.4798
+      "Grok 4.7",
+      1.8088
      ]
     ],
     "others_share": 0
@@ -10592,6 +12645,10 @@
       4.4668
      ],
      [
+      "text-embedding-3-small",
+      2.9381
+     ],
+     [
       "Claude Haiku 5.5",
       1.8772
      ],
@@ -10602,10 +12659,6 @@
      [
       "Claude Opus 5.5",
       1.495
-     ],
-     [
-      "Jev 1.13.0",
-      1.125
      ]
     ],
     "others_share": 0
@@ -10666,6 +12719,10 @@
       8.4878
      ],
      [
+      "GLM 5.3 Flash",
+      5.0881
+     ],
+     [
       "Claude Sonnet 5.5",
       4.9432
      ],
@@ -10676,10 +12733,6 @@
      [
       "Grok 4.7",
       1.8732
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.405
      ]
     ],
     "others_share": 0
@@ -10713,16 +12766,16 @@
       3.3475
      ],
      [
+      "text-embedding-3-small",
+      3.2434
+     ],
+     [
       "Claude Haiku 5.5",
       2.0162
      ],
      [
       "Claude Sonnet 5.5",
       1.2303
-     ],
-     [
-      "Jev 1.13.0",
-      1.1723
      ],
      [
       "Claude Opus 5.5",
@@ -10799,8 +12852,8 @@
       3.7468
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.1505
+      "GLM 5.3 Flash",
+      0.7224
      ]
     ],
     "others_share": 0
@@ -10830,16 +12883,16 @@
       5.0764
      ],
      [
+      "text-embedding-3-small",
+      3.4786
+     ],
+     [
       "Claude Haiku 5.5",
       2.7779
      ],
      [
       "GLM 5.3 Flash",
       1.8489
-     ],
-     [
-      "Jev 1.13.0",
-      1.6619
      ],
      [
       "Claude Sonnet 5.5",
@@ -10916,12 +12969,12 @@
       4.8118
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2398
-     ],
-     [
       "Grok 4.7",
       2.1552
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.1084
      ]
     ],
     "others_share": 0
@@ -10951,6 +13004,10 @@
       4.5693
      ],
      [
+      "text-embedding-3-small",
+      3.3284
+     ],
+     [
       "Claude Haiku 5.5",
       2.8613
      ],
@@ -10965,10 +13022,6 @@
      [
       "Claude Opus 5.5",
       1.4414
-     ],
-     [
-      "Jev 1.13.0",
-      0.6149
      ]
     ],
     "others_share": 0
@@ -11041,8 +13094,8 @@
       4.3974
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.5423
+      "GLM 5.3 Flash",
+      2.4667
      ]
     ],
     "others_share": 0
@@ -11080,16 +13133,16 @@
       3.4476
      ],
      [
+      "text-embedding-3-small",
+      3.2443
+     ],
+     [
       "Claude Sonnet 5.5",
       1.6213
      ],
      [
       "Claude Opus 5.5",
       1.5524
-     ],
-     [
-      "Jev 1.13.0",
-      1.5246
      ]
     ],
     "others_share": 0
@@ -11162,8 +13215,8 @@
       3.5791
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.3334
+      "GLM 5.3 Flash",
+      2.2984
      ]
     ],
     "others_share": 0
@@ -11197,8 +13250,8 @@
       4.1093
      ],
      [
-      "Jev 1.13.0",
-      2.559
+      "text-embedding-3-small",
+      3.4047
      ],
      [
       "Claude Haiku 5.5",
@@ -11283,8 +13336,8 @@
       4.2374
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.433
+      "GLM 5.3 Flash",
+      1.8568
      ]
     ],
     "others_share": 0
@@ -11318,8 +13371,8 @@
       3.8462
      ],
      [
-      "Jev 1.13.0",
-      2.3229
+      "text-embedding-3-small",
+      3.0445
      ],
      [
       "Claude Haiku 5.5",
@@ -11404,8 +13457,8 @@
       4.0306
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.868
+      "GLM 5.3 Flash",
+      2.336
      ]
     ],
     "others_share": 0
@@ -11439,8 +13492,8 @@
       4.484
      ],
      [
-      "Jev 1.13.0",
-      2.4194
+      "text-embedding-3-small",
+      3.7477
      ],
      [
       "Claude Haiku 5.5",
@@ -11525,8 +13578,8 @@
       3.8902
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5251
+      "GLM 5.3 Flash",
+      1.8771
      ]
     ],
     "others_share": 0
@@ -11560,8 +13613,8 @@
       4.2043
      ],
      [
-      "Jev 1.13.0",
-      2.9869
+      "text-embedding-3-small",
+      3.6101
      ],
      [
       "Claude Haiku 5.5",
@@ -11646,8 +13699,8 @@
       3.5665
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2056
+      "GLM 5.3 Flash",
+      2.4679
      ]
     ],
     "others_share": 0
@@ -11681,8 +13734,8 @@
       4.6057
      ],
      [
-      "Jev 1.13.0",
-      2.9981
+      "text-embedding-3-small",
+      4.1428
      ],
      [
       "Claude Haiku 5.5",
@@ -11767,8 +13820,8 @@
       4.3336
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.782
+      "GLM 5.3 Flash",
+      2.4085
      ]
     ],
     "others_share": 0
@@ -11802,8 +13855,8 @@
       4.7746
      ],
      [
-      "Jev 1.13.0",
-      4.3042
+      "text-embedding-3-small",
+      2.8013
      ],
      [
       "Claude Haiku 5.5",
@@ -11888,8 +13941,8 @@
       4.4278
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.5857
+      "GLM 5.3 Flash",
+      1.8813
      ]
     ],
     "others_share": 0
@@ -11923,12 +13976,12 @@
       4.194
      ],
      [
-      "Jev 1.13.0",
-      3.2658
-     ],
-     [
       "Claude Haiku 5.5",
       2.1544
+     ],
+     [
+      "text-embedding-3-small",
+      2.1183
      ],
      [
       "Claude Opus 5.5",
@@ -12005,12 +14058,12 @@
       6.2893
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.997
-     ],
-     [
       "Grok 4.7",
       1.6043
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9639
      ]
     ],
     "others_share": 0
@@ -12040,16 +14093,16 @@
       4.2199
      ],
      [
-      "Jev 1.13.0",
-      3.2793
-     ],
-     [
       "GLM 5.3 Flash",
       2.4666
      ],
      [
       "Claude Haiku 5.5",
       2.2408
+     ],
+     [
+      "text-embedding-3-small",
+      2.206
      ],
      [
       "Claude Sonnet 5.5",
@@ -12126,12 +14179,12 @@
       6.1899
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6508
-     ],
-     [
       "Grok 4.7",
       2.5806
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.9957
      ]
     ],
     "others_share": 0
@@ -12161,10 +14214,6 @@
       3.6826
      ],
      [
-      "Jev 1.13.0",
-      3.1191
-     ],
-     [
       "GLM 5.3 Flash",
       3.1114
      ],
@@ -12179,6 +14228,10 @@
      [
       "Claude Sonnet 5.5",
       1.8979
+     ],
+     [
+      "text-embedding-3-small",
+      1.8435
      ]
     ],
     "others_share": 0
@@ -12251,8 +14304,8 @@
       2.9287
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4083
+      "GLM 5.3 Flash",
+      1.4075
      ]
     ],
     "others_share": 0
@@ -12286,12 +14339,12 @@
       3.8168
      ],
      [
-      "Jev 1.13.0",
-      3.0044
-     ],
-     [
       "Claude Haiku 5.5",
       2.4021
+     ],
+     [
+      "text-embedding-3-small",
+      2.0294
      ],
      [
       "Claude Opus 5.5",
@@ -12372,8 +14425,8 @@
       4.0568
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      3.9949
+      "GLM 5.3 Flash",
+      1.1051
      ]
     ],
     "others_share": 0
@@ -12403,16 +14456,16 @@
       5.1424
      ],
      [
-      "Jev 1.13.0",
-      3.0277
-     ],
-     [
       "GLM 5.3 Flash",
       2.3682
      ],
      [
       "Claude Haiku 5.5",
       2.0971
+     ],
+     [
+      "text-embedding-3-small",
+      1.9665
      ],
      [
       "Claude Opus 5.5",
@@ -12489,12 +14542,12 @@
       3.4948
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.9896
-     ],
-     [
       "Grok 4.7",
       1.6778
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.153
      ]
     ],
     "others_share": 0
@@ -12524,12 +14577,12 @@
       3.5462
      ],
      [
-      "Jev 1.13.0",
-      3.5111
-     ],
-     [
       "Claude Haiku 5.5",
       2.7514
+     ],
+     [
+      "text-embedding-3-small",
+      2.5143
      ],
      [
       "GLM 5.3 Flash",
@@ -12610,16 +14663,16 @@
       4.8451
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5659
-     ],
-     [
       "Grok 4.7",
       1.8025
      ],
      [
       "Claude Fable 5.2",
       0.8748
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.6261
      ]
     ],
     "others_share": 0
@@ -12649,16 +14702,16 @@
       3.8919
      ],
      [
-      "Jev 1.13.0",
-      3.5041
-     ],
-     [
       "Claude Haiku 5.5",
       2.185
      ],
      [
       "Claude Sonnet 5.5",
       2.1163
+     ],
+     [
+      "text-embedding-3-small",
+      2.0935
      ],
      [
       "Claude Opus 5.5",
@@ -12743,8 +14796,8 @@
       2.0885
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.965
+      "GLM 5.3 Flash",
+      0.7865
      ]
     ],
     "others_share": 0
@@ -12766,10 +14819,6 @@
       5.2519
      ],
      [
-      "Jev 1.13.0",
-      4.5466
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       4.4563
      ],
@@ -12784,6 +14833,10 @@
      [
       "GLM 5.3 Flash",
       2.5244
+     ],
+     [
+      "text-embedding-3-small",
+      2.0551
      ],
      [
       "Claude Sonnet 5.5",
@@ -12868,8 +14921,8 @@
       4.4482
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.8278
+      "GLM 5.3 Flash",
+      1.1249
      ]
     ],
     "others_share": 0
@@ -12903,16 +14956,16 @@
       3.6075
      ],
      [
-      "Jev 1.13.0",
-      3.5994
-     ],
-     [
       "Claude Haiku 5.5",
       3.1399
      ],
      [
       "Claude Opus 5.5",
       2.325
+     ],
+     [
+      "text-embedding-3-small",
+      2.0972
      ],
      [
       "Claude Sonnet 5.5",
@@ -12993,8 +15046,8 @@
       3.9758
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.635
+      "GLM 5.3 Flash",
+      1.5305
      ]
     ],
     "others_share": 0
@@ -13024,10 +15077,6 @@
       5.7573
      ],
      [
-      "Jev 1.13.0",
-      3.5196
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.3651
      ],
@@ -13042,6 +15091,10 @@
      [
       "Claude Sonnet 5.5",
       1.8675
+     ],
+     [
+      "text-embedding-3-small",
+      1.7645
      ]
     ],
     "others_share": 0
@@ -13118,8 +15171,8 @@
       3.3914
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2557
+      "GLM 5.3 Flash",
+      1.8399
      ]
     ],
     "others_share": 0
@@ -13153,10 +15206,6 @@
       3.4195
      ],
      [
-      "Jev 1.13.0",
-      2.979
-     ],
-     [
       "Claude Opus 5.5",
       2.8806
      ],
@@ -13167,6 +15216,10 @@
      [
       "Claude Sonnet 5.5",
       1.9941
+     ],
+     [
+      "text-embedding-3-small",
+      1.6092
      ]
     ],
     "others_share": 0
@@ -13243,8 +15296,8 @@
       4.594
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.3139
+      "GLM 5.3 Flash",
+      2.1396
      ]
     ],
     "others_share": 0
@@ -13278,10 +15331,6 @@
       3.2407
      ],
      [
-      "Jev 1.13.0",
-      3.2372
-     ],
-     [
       "Claude Opus 5.5",
       2.6695
      ],
@@ -13292,6 +15341,10 @@
      [
       "Claude Sonnet 5.5",
       1.782
+     ],
+     [
+      "text-embedding-3-small",
+      1.6702
      ]
     ],
     "others_share": 0
@@ -13368,8 +15421,8 @@
       3.2917
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4542
+      "GLM 5.3 Flash",
+      1.6641
      ]
     ],
     "others_share": 0
@@ -13403,8 +15456,8 @@
       3.5178
      ],
      [
-      "Jev 1.13.0",
-      3.1576
+      "text-embedding-3-small",
+      1.9687
      ],
      [
       "Claude Haiku 5.5",
@@ -13489,12 +15542,12 @@
       4.5581
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.3897
-     ],
-     [
       "Grok 4.7",
       1.6508
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.6249
      ]
     ],
     "others_share": 0
@@ -13524,10 +15577,6 @@
       5.0093
      ],
      [
-      "Jev 1.13.0",
-      3.5877
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.2708
      ],
@@ -13542,6 +15591,10 @@
      [
       "Claude Sonnet 5.5",
       2.0754
+     ],
+     [
+      "text-embedding-3-small",
+      2.0304
      ]
     ],
     "others_share": 0
@@ -13614,16 +15667,12 @@
       4.8041
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6604
-     ],
-     [
       "Grok 4.7",
       1.9467
      ],
      [
-      "GPT-6.2 Astra",
-      0.4832
+      "GLM 5.3 Flash",
+      1.702
      ],
      [
       "GPT-6.2 Sol",
@@ -13657,10 +15706,6 @@
       5.6238
      ],
      [
-      "Jev 1.13.0",
-      3.6699
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.7436
      ],
@@ -13675,6 +15720,10 @@
      [
       "Claude Sonnet 5.5",
       2.2685
+     ],
+     [
+      "text-embedding-3-small",
+      2.0311
      ]
     ],
     "others_share": 0
@@ -13747,16 +15796,12 @@
       4.3809
      ],
      [
+      "GLM 5.3 Flash",
+      2.1284
+     ],
+     [
       "Grok 4.7",
       2.0609
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.0343
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.4447
      ],
      [
       "GPT-6.2 Sol",
@@ -13794,10 +15839,6 @@
       5.35
      ],
      [
-      "Jev 1.13.0",
-      3.3756
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.5283
      ],
@@ -13812,6 +15853,10 @@
      [
       "Claude Sonnet 5.5",
       2.3137
+     ],
+     [
+      "text-embedding-3-small",
+      1.9156
      ]
     ],
     "others_share": 0
@@ -13888,16 +15933,12 @@
       3.9397
      ],
      [
-      "GPT-6.2 Astra",
-      3.1703
+      "GLM 5.3 Flash",
+      1.9699
      ],
      [
       "GPT-6.2 Sol",
       1.2183
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.1337
      ],
      [
       "Gemini 4 Neon",
@@ -13931,10 +15972,6 @@
       5.0539
      ],
      [
-      "Jev 1.13.0",
-      3.0863
-     ],
-     [
       "Claude Sonnet 5.5",
       2.8499
      ],
@@ -13949,6 +15986,10 @@
      [
       "DeepSeek V4.1 Flash",
       2.2652
+     ],
+     [
+      "text-embedding-3-small",
+      1.5175
      ]
     ],
     "others_share": 0
@@ -14025,12 +16066,8 @@
       3.8346
      ],
      [
-      "GPT-6.2 Astra",
-      2.7747
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.9763
+      "GLM 5.3 Flash",
+      1.6735
      ],
      [
       "GPT-6.2 Sol",
@@ -14068,10 +16105,6 @@
       5.2992
      ],
      [
-      "Jev 1.13.0",
-      3.5127
-     ],
-     [
       "Claude Sonnet 5.5",
       3.3082
      ],
@@ -14086,6 +16119,10 @@
      [
       "DeepSeek V4.1 Flash",
       2.5461
+     ],
+     [
+      "text-embedding-3-small",
+      1.448
      ]
     ],
     "others_share": 0
@@ -14162,8 +16199,8 @@
       3.4425
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.207
+      "GLM 5.3 Flash",
+      1.5854
      ],
      [
       "Gemini 4 Neon",
@@ -14172,10 +16209,6 @@
      [
       "GPT-6.2 Sol",
       0.9305
-     ],
-     [
-      "GPT-6.2 Astra",
-      0.8837
      ]
     ],
     "others_share": 0
@@ -14205,10 +16238,6 @@
       5.5941
      ],
      [
-      "Jev 1.13.0",
-      3.5093
-     ],
-     [
       "Claude Sonnet 5.5",
       3.1851
      ],
@@ -14223,6 +16252,10 @@
      [
       "Claude Opus 5.5",
       2.1048
+     ],
+     [
+      "text-embedding-3-small",
+      1.9099
      ]
     ],
     "others_share": 0
@@ -14299,8 +16332,8 @@
       4.5108
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      4.0572
+      "GLM 5.3 Flash",
+      1.8877
      ],
      [
       "GPT-6.2 Sol",
@@ -14309,10 +16342,6 @@
      [
       "Gemini 4 Neon",
       1.0597
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.0558
      ]
     ],
     "others_share": 0
@@ -14342,10 +16371,6 @@
       5.5179
      ],
      [
-      "Jev 1.13.0",
-      3.169
-     ],
-     [
       "Claude Sonnet 5.5",
       2.8749
      ],
@@ -14356,6 +16381,10 @@
      [
       "Claude Haiku 5.5",
       2.0418
+     ],
+     [
+      "text-embedding-3-small",
+      1.7354
      ],
      [
       "Claude Opus 5.5",
@@ -14432,12 +16461,12 @@
       4.5199
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      3.4196
-     ],
-     [
       "Grok 4.7",
       1.9872
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.8799
      ],
      [
       "Gemini 4 Neon",
@@ -14446,10 +16475,6 @@
      [
       "GPT-6.2 Sol",
       1.4897
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.0349
      ]
     ],
     "others_share": 0
@@ -14479,10 +16504,6 @@
       5.1359
      ],
      [
-      "Jev 1.13.0",
-      3.454
-     ],
-     [
       "Claude Sonnet 5.5",
       3.0841
      ],
@@ -14497,6 +16518,10 @@
      [
       "Claude Opus 5.5",
       1.9895
+     ],
+     [
+      "text-embedding-3-small",
+      1.8843
      ]
     ],
     "others_share": 0
@@ -14569,16 +16594,12 @@
       4.1632
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.8928
+      "GLM 5.3 Flash",
+      1.7881
      ],
      [
       "Gemini 4 Neon",
       1.6313
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.6212
      ],
      [
       "Grok 4.7",
@@ -14616,10 +16637,6 @@
       5.5818
      ],
      [
-      "Jev 1.13.0",
-      3.6325
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.0564
      ],
@@ -14630,6 +16647,10 @@
      [
       "Claude Haiku 5.5",
       2.0656
+     ],
+     [
+      "text-embedding-3-small",
+      2.0404
      ],
      [
       "Claude Opus 5.5",
@@ -14714,16 +16735,12 @@
       3.2031
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5834
-     ],
-     [
       "Grok 4.7",
       2.0387
      ],
      [
-      "GPT-6.2 Astra",
-      1.0101
+      "GLM 5.3 Flash",
+      1.9138
      ]
     ],
     "others_share": 0
@@ -14753,16 +16770,16 @@
       5.196
      ],
      [
-      "Jev 1.13.0",
-      3.6765
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.628
      ],
      [
       "Claude Haiku 5.5",
       2.3675
+     ],
+     [
+      "text-embedding-3-small",
+      2.0309
      ],
      [
       "Claude Sonnet 5.5",
@@ -14851,12 +16868,8 @@
       3.2154
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.3763
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.3739
+      "GLM 5.3 Flash",
+      3.1431
      ],
      [
       "Grok 4.7",
@@ -14890,16 +16903,16 @@
       6.4579
      ],
      [
-      "Jev 1.13.0",
-      4.2257
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.7337
      ],
      [
       "Claude Haiku 5.5",
       2.6951
+     ],
+     [
+      "text-embedding-3-small",
+      2.4153
      ],
      [
       "Claude Opus 5.5",
@@ -14980,12 +16993,12 @@
       3.8611
      ],
      [
-      "GPT-6.2 Sol",
-      2.9526
+      "GLM 5.3 Flash",
+      2.9567
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5333
+      "GPT-6.2 Sol",
+      2.9526
      ],
      [
       "Grok 4.7",
@@ -14994,10 +17007,6 @@
      [
       "Gemini 4 Neon",
       2.0645
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.1112
      ]
     ],
     "others_share": 0
@@ -15027,10 +17036,6 @@
       4.7759
      ],
      [
-      "Jev 1.13.0",
-      3.8575
-     ],
-     [
       "Claude Opus 5.5",
       3.2963
      ],
@@ -15045,6 +17050,10 @@
      [
       "Claude Sonnet 5.5",
       2.2906
+     ],
+     [
+      "text-embedding-3-small",
+      2.1611
      ]
     ],
     "others_share": 0
@@ -15117,20 +17126,16 @@
       3.4579
      ],
      [
+      "GLM 5.3 Flash",
+      3.38
+     ],
+     [
       "GPT-6.1 Sol",
       2.916
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2819
-     ],
-     [
       "GPT-6.2 Sol",
       1.9554
-     ],
-     [
-      "GPT-6.2 Astra",
-      1.4263
      ],
      [
       "Grok 4.7",
@@ -15164,16 +17169,16 @@
       5.3955
      ],
      [
-      "Jev 1.13.0",
-      3.8173
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.4445
      ],
      [
       "Claude Opus 5.5",
       3.2123
+     ],
+     [
+      "text-embedding-3-small",
+      2.3814
      ],
      [
       "Claude Haiku 5.5",
@@ -15250,12 +17255,12 @@
       3.4244
      ],
      [
-      "GPT-6.2 Astra",
-      3.0231
-     ],
-     [
       "Gemini 4 Neon",
       2.9558
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.6527
      ],
      [
       "Kimi K3",
@@ -15264,10 +17269,6 @@
      [
       "GPT-6.2 Sol",
       2.1384
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.0462
      ],
      [
       "Grok 4.7",
@@ -15305,12 +17306,12 @@
       4.2681
      ],
      [
-      "Jev 1.13.0",
-      3.6596
-     ],
-     [
       "Claude Opus 5.5",
       2.9222
+     ],
+     [
+      "text-embedding-3-small",
+      2.8818
      ],
      [
       "Claude Haiku 5.5",
@@ -15387,10 +17388,6 @@
       4.7633
      ],
      [
-      "GPT-6.2 Astra",
-      3.3385
-     ],
-     [
       "Gemini 4 Neon",
       2.722
      ],
@@ -15399,8 +17396,8 @@
       2.5654
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.4045
+      "GLM 5.3 Flash",
+      0.6545
      ],
      [
       "Grok 4.7",
@@ -15426,10 +17423,6 @@
       10.0967
      ],
      [
-      "Jev 1.13.0",
-      6.2147
-     ],
-     [
       "Jev 1.14.0",
       5.8542
      ],
@@ -15448,6 +17441,10 @@
      [
       "DeepSeek V4.1 Flash",
       2.982
+     ],
+     [
+      "text-embedding-3-small",
+      2.6097
      ],
      [
       "Claude Haiku 5.5",
@@ -15524,20 +17521,16 @@
       4.5381
      ],
      [
-      "GPT-6.2 Astra",
-      3.5014
-     ],
-     [
       "Gemini 4 Neon",
       3.1343
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5949
-     ],
-     [
       "GPT-6.2 Sol",
       2.5926
+     ],
+     [
+      "GLM 5.3 Flash",
+      0.5509
      ],
      [
       "Grok 4.7",
@@ -15575,10 +17568,6 @@
       4.9388
      ],
      [
-      "Jev 1.13.0",
-      4.7896
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.1877
      ],
@@ -15589,6 +17578,10 @@
      [
       "Claude Haiku 5.5",
       2.6431
+     ],
+     [
+      "text-embedding-3-small",
+      2.4598
      ],
      [
       "GLM 5.3 Flash",
@@ -15669,16 +17662,12 @@
       3.6119
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.8332
-     ],
-     [
       "GPT-6.2 Sol",
       2.3258
      ],
      [
-      "GPT-6.2 Astra",
-      1.7466
+      "GLM 5.3 Flash",
+      0.6062
      ],
      [
       "Grok 4.7",
@@ -15687,6 +17676,10 @@
      [
       "Kimi K3",
       0.3566
+     ],
+     [
+      "GLM 5.4",
+      0.0525
      ]
     ],
     "others_share": 0
@@ -15716,16 +17709,16 @@
       3.6742
      ],
      [
-      "Jev 1.13.0",
-      3.4477
-     ],
-     [
       "Claude Sonnet 5.5",
       3.1481
      ],
      [
       "Claude Haiku 5.5",
       3.0255
+     ],
+     [
+      "text-embedding-3-small",
+      2.7163
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15822,12 +17815,12 @@
       2.3819
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.7234
+      "GLM 5.3 Flash",
+      1.3453
      ],
      [
-      "GPT-6.2 Astra",
-      1.3592
+      "GLM 5.4",
+      0.3245
      ]
     ],
     "others_share": 0
@@ -15853,10 +17846,6 @@
       5.8283
      ],
      [
-      "Jev 1.13.0",
-      4.427
-     ],
-     [
       "GLM 5.3 Flash",
       3.3325
      ],
@@ -15875,6 +17864,10 @@
      [
       "Claude Opus 5.5",
       2.8987
+     ],
+     [
+      "text-embedding-3-small",
+      2.3433
      ]
     ],
     "others_share": 0
@@ -15955,10 +17948,6 @@
       3.9639
      ],
      [
-      "GPT-6.2 Astra",
-      3.4339
-     ],
-     [
       "GPT-6.2 Sol",
       2.8866
      ],
@@ -15967,8 +17956,12 @@
       2.6789
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4103
+      "GLM 5.3 Flash",
+      1.5168
+     ],
+     [
+      "GLM 5.4",
+      0.4444
      ]
     ],
     "others_share": 0
@@ -15998,10 +17991,6 @@
       4.7383
      ],
      [
-      "Jev 1.13.0",
-      3.9393
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.1615
      ],
@@ -16016,6 +18005,10 @@
      [
       "Claude Opus 5.5",
       2.1796
+     ],
+     [
+      "text-embedding-3-small",
+      2.0214
      ]
     ],
     "others_share": 0
@@ -16092,6 +18085,10 @@
       4.0089
      ],
      [
+      "GLM 5.3 Flash",
+      3.6049
+     ],
+     [
       "Grok 4.7",
       3.2746
      ],
@@ -16100,16 +18097,12 @@
       3.26
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      3.1691
-     ],
-     [
-      "GPT-6.2 Astra",
-      3.0153
-     ],
-     [
       "GPT-6.2 Sol",
       2.2726
+     ],
+     [
+      "GLM 5.4",
+      0.3982
      ]
     ],
     "others_share": 0
@@ -16143,12 +18136,12 @@
       3.7487
      ],
      [
-      "Jev 1.13.0",
-      2.3724
-     ],
-     [
       "Claude Haiku 5.5",
       1.6062
+     ],
+     [
+      "text-embedding-3-small",
+      1.454
      ],
      [
       "Claude Sonnet 5.5",
@@ -16241,16 +18234,16 @@
       3.1392
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6963
-     ],
-     [
-      "GPT-6.2 Astra",
-      2.3183
+      "GLM 5.3 Flash",
+      2.7467
      ],
      [
       "GPT-6.2 Sol",
       1.9839
+     ],
+     [
+      "GLM 5.4",
+      0.4467
      ]
     ],
     "others_share": 0
@@ -16284,12 +18277,12 @@
       4.5556
      ],
      [
-      "Jev 1.13.0",
-      2.9072
-     ],
-     [
       "Claude Haiku 5.5",
       1.9552
+     ],
+     [
+      "text-embedding-3-small",
+      1.8002
      ],
      [
       "Claude Sonnet 5.5",
@@ -16378,20 +18371,20 @@
       3.4667
      ],
      [
-      "GPT-6.2 Astra",
-      3.3152
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.8584
-     ],
-     [
       "GPT-6.2 Sol",
       1.8461
      ],
      [
       "Grok 4.7",
       1.7057
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4702
+     ],
+     [
+      "GLM 5.4",
+      0.5211
      ]
     ],
     "others_share": 0
@@ -16421,10 +18414,6 @@
       4.3839
      ],
      [
-      "Jev 1.13.0",
-      3.9964
-     ],
-     [
       "GLM 5.3 Flash",
       3.7062
      ],
@@ -16439,6 +18428,10 @@
      [
       "Claude Haiku 5.5",
       3.2788
+     ],
+     [
+      "text-embedding-3-small",
+      1.8242
      ]
     ],
     "others_share": 0
@@ -16523,16 +18516,16 @@
       3.3701
      ],
      [
-      "GPT-6.2 Astra",
-      3.1621
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.7066
-     ],
-     [
       "GPT-6.2 Sol",
       2.0465
+     ],
+     [
+      "GLM 5.3 Flash",
+      1.4332
+     ],
+     [
+      "GLM 5.4",
+      0.8487
      ]
     ],
     "others_share": 0
@@ -16570,16 +18563,16 @@
       2.5409
      ],
      [
-      "Jev 1.13.0",
-      2.519
-     ],
-     [
       "Claude Opus 5.5",
       2.3686
      ],
      [
       "Claude Sonnet 5.5",
       2.3363
+     ],
+     [
+      "text-embedding-3-small",
+      1.9768
      ]
     ],
     "others_share": 0
@@ -16627,6 +18620,147 @@
      [
       "DeepSeek V4.1 Flash",
       2.9966
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-09",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      26.7992
+     ],
+     [
+      "Claude Sonnet 5.5",
+      9.7427
+     ],
+     [
+      "Kimi K3",
+      7.6656
+     ],
+     [
+      "Claude Fable 5.2",
+      6.2785
+     ],
+     [
+      "Gemini 4 Neon",
+      5.9164
+     ],
+     [
+      "Grok 4.7",
+      3.8845
+     ],
+     [
+      "GPT-6.1 Sol",
+      3.6872
+     ],
+     [
+      "GLM 5.4",
+      2.673
+     ],
+     [
+      "GPT-6.2 Sol",
+      2.3451
+     ],
+     [
+      "GLM 5.3 Flash",
+      2.3004
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-09",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      18.389
+     ],
+     [
+      "GPT-6 Luna",
+      10.3784
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      6.626
+     ],
+     [
+      "Jev 1.14.0",
+      5.8933
+     ],
+     [
+      "GLM 5.3 Flash",
+      5.3994
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      3.0696
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.9838
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.7573
+     ],
+     [
+      "Claude Opus 5.5",
+      2.5489
+     ],
+     [
+      "text-embedding-3-small",
+      2.43
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-09",
+    "metric": "tokens",
+    "shares": [
+     [
+      "DeepSeek V4.1 Flash 1017",
+      15.189
+     ],
+     [
+      "Beam 1.0 Contributor",
+      13.0624
+     ],
+     [
+      "GLM 5.3 Flash",
+      10.8764
+     ],
+     [
+      "Claude Opus 5.5",
+      8.121
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.67
+     ],
+     [
+      "GPT-6 Luna",
+      5.6601
+     ],
+     [
+      "Claude Sonnet 5.5",
+      4.4207
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      3.14
+     ],
+     [
+      "Kimi K3",
+      2.6213
+     ],
+     [
+      "Jev",
+      2.1184
      ]
     ],
     "others_share": 0
