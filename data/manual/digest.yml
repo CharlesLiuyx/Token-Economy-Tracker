@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-10
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-10 为 226.9 万亿 token，比 12-09 的 223.4 万亿回升 1.6%，结束连续四天下降，但仍比 7 天前（256.1 万亿）少 11%。Claude Opus 5.5 继续上涨到 10.82 万亿（7 天 +48%），GPT-6 Luna 为 7.93 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 226.9T tokens on Dec 10, up 1.6% from 223.4T on Dec 9 and ending four straight days of decline, though still 11% below 256.1T seven days earlier. Claude Opus 5.5 kept climbing to 10.82T (+48% over seven days); GPT-6 Luna was at 7.93T."
+        source_url: "#p-or_weekly_total"
+      - tag: Token
+        text:
+          zh: OpenRouter 上 Kimi K3.1 Pro 滚动 7 天用量两天内从 4.98 万亿（12-08）涨到 6.72 万亿（12-10），+35%，比 7 天前（4.49 万亿）多 50%；在所有模型中排第 7，超过 MiniMax M3.1 Flash（4.35 万亿）和 Nemotron 3 Ultra（4.51 万亿）。
+          en: "On OpenRouter, Kimi K3.1 Pro's rolling 7-day usage rose from 4.98T tokens on Dec 8 to 6.72T on Dec 10 (+35% in two days), 50% above 4.49T seven days earlier; it now ranks 7th among all models, ahead of MiniMax M3.1 Flash (4.35T) and Nemotron 3 Ultra (4.51T)."
+        source_url: "#p-or_tracked"
+      - tag: Model
+        text:
+          zh: Meta Muse Ember 1.1（12-08 发布）12-09 进入 OpenRouter 用量数据，12-10 滚动 7 天用量已达 1.68 万亿 token，接近上一代 Muse Ember 的 1.75 万亿。智谱 GLM-5.4 升到 2.28 万亿，GLM-5.3 降到 3.25 万亿，差距从 12-08 的 2.32 万亿缩小到 0.97 万亿。
+          en: "Meta's Muse Ember 1.1 (released Dec 8) entered OpenRouter usage data on Dec 9 and reached 1.68T tokens of rolling 7-day usage by Dec 10, close to its predecessor Muse Ember at 1.75T. Zhipu's GLM-5.4 rose to 2.28T while GLM-5.3 fell to 3.25T, narrowing the gap from 2.32T on Dec 8 to 0.97T."
+        source_url: "#p-or_tracked"
+      - tag: DC
+        text:
+          zh: Epoch AI 数据中心库 12-10 站点数仍为 101 个，但修订了已有站点的估算：总功率从 15.5 GW 升到 16.3 GW（+797 MW），H100 等效从 1588 万升到 1730 万，资本开支从 5867 亿美元升到 6169 亿美元。最大一笔是马来西亚 DayOne Nusajaya，从 50 MW 上调到 473 MW；Google Omaha（237 MW）和 Lancaster（137 MW）首次给出功率估算。
+          en: "Epoch AI's data center database still lists 101 sites on Dec 10 but revised estimates for existing ones: total power rose from 15.5 GW to 16.3 GW (+797 MW), H100-equivalents from 15.88M to 17.30M, and capex from $586.7B to $616.9B. The largest change is DayOne Nusajaya in Malaysia, raised from 50 MW to 473 MW; Google Omaha (237 MW) and Google Lancaster (137 MW) got power estimates for the first time."
+        source_url: "#p-dc_growth"
   - date: 2026-12-09
     items:
       - tag: Token
