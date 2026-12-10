@@ -2,12 +2,33 @@
  "schema_version": 1,
  "source": "news",
  "snapshot_date": "2026-12-10",
- "fetched_at": "2026-12-10T03:46:08+00:00",
+ "fetched_at": "2026-12-10T10:29:13+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Meta vows off NDAs for data center projects - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaTVRRWtVMjg1bV9fZS1vUV9kUlNxNklRN0JKLUdZS2dhaXRHUkpWejlQT2RDOEJiRnQ3bGZxSE5OVlJ4XzRLS3RWOXJfcWRfZEstYVo0NTFHLUpzNjVxZ2VhYnpTOWtRb3VMU0xxZ1RiTUFLZVFsT2h6MWN3VTNfRmo4bE9Mal82Z2hQX2VEV0U?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-10T10:11:02+00:00"
+   },
+   {
+    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-12-10T09:28:58+00:00"
+   },
+   {
+    "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+    "source_name": "WSJ",
+    "source_url": "https://www.wsj.com",
+    "published": "2026-12-10T06:20:00+00:00"
+   },
    {
     "title": "Nscale Begins to Pause Work on Large Data Center Project for Anthropic - The Information",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdG5GeWZYWTA4MC1xMHhnNjZwUl9JREpnQjA4dXMyRTNzWW0yT0NEa2FTek5QemNTbWMtcFVpSTNFdGN5UkpTMC1veDZQSFZBekJjVDBKSWlxMUZINDBKTjhYQ1IwUG9LckxTLWV3cWlkQWQwc0NJRHRmMldiczByOTRWb0pBZWQzOHZrMUZWZEpiR0trekxnU0trWWx3MFB0LURF?oc=5",
@@ -42,6 +63,13 @@
     "source_name": "Data Center Frontier",
     "source_url": "https://www.datacenterfrontier.com",
     "published": "2026-12-09T21:38:58+00:00"
+   },
+   {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican - TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmd3SDNMTkZZMmJFMWtQaDJabVdJU1BZeDFnTDZtVG1QX0Nxd0FzRm9LTlhPX0RDVEgyUU9NVTUzbHQ1WkJ5WTZoMUV4S2FxYkRQdHRyTHExa2p3bDdMUFQtSXhfZ2RjWVRUc1M5ODVUYjEyWG92ZXFQQndGRWlzcjYtV2hjMTRESThwTmpqYUFxZmdkWjNsMEZaRk1pdXVfOVJ5LTNyRkU2WlZUTVBQZHNYdWJOdnhYVXc?oc=5",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com",
+    "published": "2026-12-09T20:53:13+00:00"
    },
    {
     "title": "GOP Senator Hawley Presses for Moratorium on AI Data Centers - Bloomberg.com",
@@ -2079,34 +2107,6 @@
     "source_name": "Bloomberg",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-11-11T12:00:00+00:00"
-   },
-   {
-    "title": "Elon Musk wants to build a s $24 billion gas-powered AI supercomputer in Texas company town — massive 10 gigawatt site goes up for approval in December, but could face headwinds from new governor - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNZ1FUb3VmN1NzTnN0TjYtS2g3MUdZd25fcWMwOVlJaVh0ei02MmVhTzVMOHVzQ1hPMkZRWVhWeG1xUUhuR0VnUDh0OGRvY2tHMjlMbVRoXzRjYk1KWHc1TTB2RDVTNVIyOHZTVThmSHVVVjJnM1ZrekM2TEFQTnlHc3F3S3JVU2k5QTB2ZTA3YmRSNTNLaE5rbVZrQUFLcEZzSUE4QjU2VW9UeDlnNVVFd3htMkktMjZ0aUNiX1dCdDRvMmo2WVREaTVDZnFtUWlFY0lPOUhoZWxBOGFPNkpSTGlVTHllZDJUYWhXeUc4OThVdTExRXZ6RkFvdG5hZjJuRks3YmhmZGFkc1NjZlJ6bWlqcFVCazRVekpTQVRrTEVIMEpPWDRvTnJsT2I2Q09JVXNmbjJiOU5LdDJxQ3FSaDQ4dG9jZw?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-11T11:30:00+00:00"
-   },
-   {
-    "title": "Savvy entrepreneurs are driving a surge in data-center RV parks - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVZ3T3pDWWh6d0ctek9yVzdxeUpSLTVUQjRjVGVjbmlndE8zOFVrTUtEdTFSWXh6R01penI0S2tobjI5YjQtVHJFTlhqNEVTbHZ0OF8wTXlra0NDOXVLQWxCc3ZUQzR1ZFhOUFFJWGlXQWJWUkJ6SWtGVEpXc2V5V0FMSkotRnlPZm9ua0x0aDRGLW1JNjJLR1pB?oc=5",
-    "source_name": "Business Insider",
-    "source_url": "https://www.businessinsider.com",
-    "published": "2026-11-11T10:31:00+00:00"
-   },
-   {
-    "title": "SoftBank Logs $7 Billion Loss After US Data Center Costs Swell - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSktxUDVpOWtGcDFyOFMxRGNrbGxGLWFhNkRZMTFTZ2VkWENFblBZM3BGLWtrUHlUdHJtRjBOa2NlT1Q0ekNaQjA2R21ZR3V0UFJYci0zQkZIVUNWbjBtZ2o2Z0xTdzVOU3QtSTB3dGxzVWtrei1hQ1h4UzRuU2JYVWFCRDhGcDRhX09iWm51Q2FmbzZUVkQ3SFBJcTZKSzlra2ZZX2tKSEZiWXdkSUxnMmxxZzIzSDhJdkpZeVFXaElxTy11?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-11T00:21:00+00:00"
-   },
-   {
-    "title": "Alberta's Gigawatt Play: Why Building Data Centers Means Building an Industry - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRlBLc1BvckQzYkdYQlJkVC11WjBOaEhhQ2NEVS1FLWF5dzhYYnowaDhhdEJpMDhIZ2c5bEdteVprdW5hR0JrOVlRREhVd0R5NlVxZGtYNjJxcVpwQk5fcURSNEdVSjZqZVpNdXlyN2VvRXBiS2JRZkhXUnFYWnNlNjlmN1NkcC1RUGN1Z3haWnBTTU4yQmh2M0N4U2JiM05sX3E0UjRlWklmV0xRZUpBMG1ucm0xRnVhUXcxY1hsWXMxalItTDR6dElPaEF0ZFZ3RXRYdQ?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-10T20:48:27+00:00"
    }
   ],
   "queries": [
