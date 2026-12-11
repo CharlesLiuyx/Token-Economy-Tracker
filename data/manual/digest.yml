@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-11
+    items:
+      - tag: Model
+        text:
+          zh: OpenAI 12-11 发布 GPT-6.3 Astra，距 GPT-6.2 Astra 24 天。API 价格不变（$8 / $40，缓存输入 $0.40；超 27.2 万 token 为 $16 / $60），上下文 105 万 token；原生理解音频和视频，新增 Persistent 模式，单题最多跑 24 小时；ChatGPT Plus / Pro / Business 用量为 6.2 Astra 的 3 倍。
+          en: "OpenAI released GPT-6.3 Astra on Dec 11, 24 days after GPT-6.2 Astra. API pricing is unchanged ($8 / $40, cached input $0.40; $16 / $60 above 272K tokens) with a 1.05M-token context; it natively understands audio and video, adds a Persistent mode that runs up to 24 hours on one problem, and gives ChatGPT Plus / Pro / Business 3x the usage of 6.2 Astra."
+        source_url: https://openai.com/index/introducing-gpt-6-3-astra/
+      - tag: Model
+        text:
+          zh: Vals 独立评测：GPT-6.3 Astra 在 Vals Index v2.3（12-11 更新，编码部分换成 Terminal-Bench 4.1）以 71.74% 排第 1，高于 Claude Fable 5.2 的 70.35%，但每题成本 $19.70，比 Fable 的 $17.93 还高；Terminal-Bench 4.1 为 71.72%，也是第 1。Artificial Analysis 尚未上榜，OpenAI 发布表转引 AA 指数 64.0（Fable 5.2 为 64.8）。
+          en: "Independent evals from Vals: GPT-6.3 Astra ranks first on the Vals Index v2.3 (updated Dec 11, coding now on Terminal-Bench 4.1) at 71.74%, ahead of Claude Fable 5.2's 70.35%, but at $19.70 per task versus Fable's $17.93; it is also first on Terminal-Bench 4.1 at 71.72%. Artificial Analysis has not listed it yet; OpenAI's launch table cites an AA Index of 64.0 (Fable 5.2: 64.8)."
+        source_url: https://www.vals.ai/benchmarks/vals_index
+      - tag: Model
+        text:
+          zh: GPT-6.3 Astra System Card：Preparedness 评级与 6.2 Astra 相同（网络安全 Critical，生物化学与 AI 自我改进 High）。Chrome 渲染器任意代码执行利用成功率 90%（6.2 Astra 为 60%）；多轮越狱全程拦住的概率 88.4%（6.2 Astra 80.9%）；但无视警告继续操作的比例升到 29.28%（6.2 Astra 17.41%）。
+          en: "GPT-6.3 Astra System Card: Preparedness ratings match 6.2 Astra (Critical for cybersecurity, High for bio/chem and AI self-improvement). It achieves arbitrary code execution in the Chrome renderer 90% of the time (6.2 Astra: 60%) and withstands multi-turn jailbreaks with 88.4% probability (6.2 Astra: 80.9%), but its rate of proceeding past warnings rose to 29.28% (6.2 Astra: 17.41%)."
+        source_url: https://deploymentsafety.openai.com/gpt-6-3-astra
   - date: 2026-12-10
     items:
       - tag: Token
