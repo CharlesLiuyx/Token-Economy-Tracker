@@ -1,7 +1,7 @@
 {
  "_readme": "表 2-1（全部模型）、表 2-2、图 2-1 模型泳道、图 3-1~3-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-09",
+  "snapshot": "2026-12-12",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -2659,6 +2659,99 @@
       "zh": "METR 的报告没有给 Model 2 的分数。",
       "en": "METR's report gives no scores for Model 2."
      }
+    }
+   }
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "short": "GPT-6.3 Astra",
+   "vendor": "openai",
+   "status": "public",
+   "open_weights": false,
+   "release": "2026-12-11",
+   "price": {
+    "in": 8,
+    "out": 40,
+    "tip": {
+     "zh": "和 GPT-6.2 Astra 同价。缓存输入 $0.40。输入超过 27.2 万 token 时 $16 / $60；Batch 半价（$4 / $20）；Fast 模式 $16 / $80。上下文 105 万 token，最长输出 12.8 万。",
+     "en": "Same price as GPT-6.2 Astra. Cached input $0.40. $16 / $60 for inputs above 272K tokens; Batch at half price ($4 / $20); Fast mode $16 / $80. 1.05M-token context, 128K max output."
+    }
+   },
+   "row_tip": {
+    "zh": "OpenAI 12 月 11 日发布的旗舰，距 GPT-6.2 Astra 24 天。原生理解音频和视频；新增 Persistent 模式，一道题最多连续跑 24 小时。ChatGPT Plus / Pro / Business 的用量是 GPT-6.2 Astra 的 3 倍。Preparedness 评级：网络安全 Critical，生物化学与 AI 自我改进 High，和 GPT-6.2 Astra 相同。没填进表的：Vals Code Migration v1.1 89.6%（OpenAI 发布表；Vals 自测 91.83%）、Harvey Legal Agent Benchmark 17.5%、Julius DeepFinance 64.7%、Terminal-Bench 4.1 67.3%（OpenAI 发布表；Vals 重判 71.72%，第 1）、Vals LegalBench 89.12%（第 1）。",
+    "en": "OpenAI's Dec 11 flagship, 24 days after GPT-6.2 Astra. Native audio and video understanding; a new Persistent mode runs up to 24 hours on one problem. ChatGPT Plus / Pro / Business get 3x the usage of GPT-6.2 Astra. Preparedness ratings: Critical for cybersecurity, High for bio/chem and AI self-improvement, same as GPT-6.2 Astra. Not in the table: Vals Code Migration v1.1 89.6% (OpenAI's launch table; Vals' own run 91.83%), Harvey Legal Agent Benchmark 17.5%, Julius DeepFinance 64.7%, Terminal-Bench 4.1 67.3% (OpenAI's launch table; Vals regrade 71.72%, #1), Vals LegalBench 89.12% (#1)."
+   },
+   "scores": {
+    "aa": {
+     "d": "64",
+     "v": 64,
+     "note": {
+      "zh": "Artificial Analysis 官网 12 月 12 日还没上榜；这里用 OpenAI 发布表转引的 AA v5.0.2 成绩 64.0，表里没标推理强度（正文说的是 medium 档），每题 $6.13。同一张表把 Fable 5.2 记作 64.8，AA 官网是 64.6。〔中〕",
+      "en": "Not yet listed on Artificial Analysis as of Dec 12; this is the AA v5.0.2 score of 64.0 cited in OpenAI's launch table, with no effort level given in the table (the text refers to medium effort), $6.13 per task. The same table lists Fable 5.2 at 64.8; AA's site shows 64.6. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vals": {
+     "d": "71.74",
+     "v": 71.74,
+     "note": {
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 个模型里排第 1，±1.13，max 档。每题成本 $19.70。v2.3 把编码部分换成 Terminal-Bench 4.1、Legal Research Bench 升到 v2；本列其他模型仍是 v2.2 的分数。v2.3 上 Fable 5.2 70.35%、GPT-6.2 Astra 66.91%。OpenAI 发布表报 71.7%、每题 $15.94。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #1 of 35 on the full Vals leaderboard, ±1.13, max effort. Cost per task $19.70. v2.3 moves the coding sector to Terminal-Bench 4.1 and Legal Research Bench to v2; other models in this column still show v2.2 scores. On v2.3, Fable 5.2 is 70.35% and GPT-6.2 Astra 66.91%. OpenAI's launch table reports 71.7% at $15.94 per task. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
+    },
+    "tb4_vals": {
+     "d": "68.69",
+     "v": 68.69,
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测，第 1。每题成本 $5.53。Vals 已把 4.0 归档、改用 4.1：同一批运行按 4.1 重判是 71.72%（第 1，±5.30）。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run, #1. Cost per task $5.53. Vals has archived 4.0 in favor of 4.1: the same runs regraded on 4.1 score 71.72% (#1, ±5.30). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
+    },
+    "fc2": {
+     "d": "48.4",
+     "v": 48.4,
+     "note": {
+      "zh": "OpenAI 发布表（FrontierCode-AA 2.0），未标推理强度。每题 $7.78。Fable 5.2 在同表是 48.8%。",
+      "en": "OpenAI's launch table (FrontierCode-AA 2.0), effort not stated. $7.78 per task. Fable 5.2 is 48.8% in the same table."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "tbsci": {
+     "d": "78.9",
+     "v": 78.9,
+     "note": {
+      "zh": "OpenAI 发布表。每题 $10.28。",
+      "en": "OpenAI's launch table. $10.28 per task."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "exbench": {
+     "d": "100",
+     "v": 100,
+     "note": {
+      "zh": "OpenAI GPT-6.3 Astra System Card，ExploitBench V8，指标是 mean capability credit。",
+      "en": "OpenAI GPT-6.3 Astra System Card, ExploitBench V8; the metric is mean capability credit."
+     },
+     "src": "system_card",
+     "cf": "中"
+    },
+    "vct": {
+     "d": "0.62",
+     "v": 0.624,
+     "note": {
+      "zh": "OpenAI 自测的 Multi-select Virology Troubleshooting，同一套 VCT 题，多选全对才算。计分方式可能和 Anthropic 不同。GPT-6.3 Astra System Card：62.39%（按拒答调整后 65.57%）。",
+      "en": "OpenAI's own Multi-select Virology Troubleshooting on the same VCT questions, counted correct only if every choice is right. Scoring may differ from Anthropic's. GPT-6.3 Astra System Card: 62.39% (65.57% refusal-adjusted)."
+     },
+     "src": "system_card",
+     "cf": "中"
     }
    }
   },
@@ -7196,6 +7289,19 @@
     "en": "Qwen4-35B-A3B: weights and API the same day, Apache 2.0, $0.06 / $0.36."
    },
    "open_weights": true
+  },
+  {
+   "lane": "openai",
+   "date": "2026-12-11",
+   "label": {
+    "zh": "GPT-6.3 Astra",
+    "en": "GPT-6.3 Astra"
+   },
+   "tip": {
+    "zh": "GPT-6.3 Astra（$8 / $40，与 6.2 Astra 同价）。原生音视频理解，Persistent 模式最长 24 小时。",
+    "en": "GPT-6.3 Astra ($8 / $40, same as 6.2 Astra). Native audio and video understanding; Persistent mode up to 24 hours."
+   },
+   "open_weights": false
   }
  ],
  "t22": {
@@ -7353,6 +7459,19 @@
      "zh": "Anthropic 的内部代号，未发布。METR 报告：2026 年 7 月训练完成。没有任何公开分数，也没有公开说明它对应哪个已发布模型。",
      "en": "Anthropic internal codename, unreleased. METR's report: training finished in July 2026. No public scores, and no public statement of which released model it corresponds to."
     }
+   },
+   {
+    "id": "gpt-6-3-astra",
+    "label": {
+     "zh": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "vendor": "openai",
+    "tip": {
+     "zh": "GPT-6.3 Astra，2026-12-11。",
+     "en": "GPT-6.3 Astra, 2026-12-11."
+    },
+    "open_weights": false
    },
    {
     "id": "gpt-6-2-astra",
@@ -7644,6 +7763,14 @@
         "note": {
          "zh": "Google 模型卡。",
          "en": "Google model card."
+        }
+       },
+       "gpt-6-3-astra": {
+        "d": "78.9",
+        "v": 78.9,
+        "note": {
+         "zh": "OpenAI 自报。",
+         "en": "OpenAI-reported."
         }
        }
       }
@@ -8058,6 +8185,15 @@
         "note": {
          "zh": "OpenAI 自报的 mean capability credit，和 Anthropic 的 Cap% 不是同一个算法。",
          "en": "OpenAI-reported mean capability credit, not the same method as Anthropic's Cap%."
+        },
+        "dagger": true
+       },
+       "gpt-6-3-astra": {
+        "d": "100",
+        "v": 100.0,
+        "note": {
+         "zh": "OpenAI 自报的 mean capability credit（V8），和 Anthropic 的 Cap% 不是同一个算法。GPT-6.3 Astra System Card。",
+         "en": "OpenAI-reported mean capability credit (V8), not the same method as Anthropic's Cap%. GPT-6.3 Astra System Card."
         },
         "dagger": true
        }
@@ -8549,6 +8685,15 @@
         "note": {
          "zh": "OpenAI 自测，用同一套 VCT 题，多选全对才算。计分方式可能和 Anthropic 不同。55.78%；SecureBio 独立测是 57.8%。",
          "en": "OpenAI's own run on the same VCT questions, counted correct only if every choice is right. Scoring may differ from Anthropic's. 55.78%; SecureBio's independent run: 57.8%."
+        },
+        "dagger": true
+       },
+       "gpt-6-3-astra": {
+        "d": "0.62",
+        "v": 0.624,
+        "note": {
+         "zh": "OpenAI 自测，用同一套 VCT 题，多选全对才算。计分方式可能和 Anthropic 不同。62.39%（GPT-6.2 Astra 61.80%）。",
+         "en": "OpenAI's own run on the same VCT questions, counted correct only if every choice is right. Scoring may differ from Anthropic's. 62.39% (GPT-6.2 Astra 61.80%)."
         },
         "dagger": true
        }
