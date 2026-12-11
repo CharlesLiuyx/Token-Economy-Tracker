@@ -363,19 +363,19 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Vals Index v2.2，单位 %。第三方机构 Vals AI 用金融、法律、编码等真实工作任务统一测。可以横向比。〔高〕",
-    "en": "Vals Index v2.2, in %. Third-party Vals AI tests every model on real work tasks in finance, law, coding and more. Comparable across vendors. [high]"
+    "zh": "Vals Index v2.3（2026-12-11 更新），单位 %。第三方机构 Vals AI 用金融、法律、编码等真实工作任务统一测；v2.3 把编码部分换成 Terminal-Bench 4.1、Legal Research Bench 升到 v2。没进 v2.3 榜的模型显示「—」，悬停可看 v2.2 分数。可以横向比。〔高〕",
+    "en": "Vals Index v2.3 (updated 2026-12-11), in %. Third-party Vals AI tests every model on real work tasks in finance, law, coding and more; v2.3 moves coding to Terminal-Bench 4.1 and Legal Research Bench to v2. Models not on the v2.3 leaderboard show \"—\"; hover for their v2.2 score. Comparable across vendors. [high]"
    }
   },
   {
    "key": "tb4_vals",
    "label": {
-    "zh": "TB 4.0",
-    "en": "TB 4.0"
+    "zh": "TB 4.1",
+    "en": "TB 4.1"
    },
    "name": {
-    "zh": "Terminal-Bench 4.0（Vals 独立测）",
-    "en": "Terminal-Bench 4.0 (independent, Vals)"
+    "zh": "Terminal-Bench 4.1（Vals 独立测）",
+    "en": "Terminal-Bench 4.1 (independent, Vals)"
    },
    "unit": {
     "zh": "%",
@@ -385,8 +385,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.0，单位 %。在命令行里完成真实工程任务。这一列是 Vals AI 用同一个工具（mini-SWE-agent）统一测的，2026-11-18。可以横向比。〔高〕",
-    "en": "Terminal-Bench 4.0, in %. Real engineering tasks done in a terminal. This column was run by Vals AI with one harness (mini-SWE-agent), 2026-11-18. Comparable across vendors. [high]"
+    "zh": "Terminal-Bench 4.1，单位 %。在命令行里完成真实工程任务。这一列是 Vals AI 用同一个工具（mini-SWE-agent）统一测的，2026-12-11 更新；4.1 是把 4.0 的运行按新判分重判，成本不变。没进 4.1 榜的模型显示「—」，悬停可看 4.0 分数。可以横向比。〔高〕",
+    "en": "Terminal-Bench 4.1, in %. Real engineering tasks done in a terminal. This column was run by Vals AI with one harness (mini-SWE-agent), updated 2026-12-11; 4.1 regrades the 4.0 runs with new verifiers, so costs are unchanged. Models not on the 4.1 leaderboard show \"—\"; hover for their 4.0 score. Comparable across vendors. [high]"
    }
   },
   {
@@ -539,8 +539,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.0，单位 %。这一列是厂商自己报的，或官方榜上厂商自家工具的成绩。各家工具不同，和左边 Vals 那一列不能混着比。〔中〕",
-    "en": "Terminal-Bench 4.0, in %. This column is vendor-reported, or the vendor's own harness on the official leaderboard. Harnesses differ, so do not mix it with the Vals column to the left. [medium]"
+    "zh": "Terminal-Bench 4.0，单位 %。这一列是厂商自己报的，或官方榜上厂商自家工具的成绩。各家工具不同，版本也和左边 Vals 那一列（4.1）不同，不能混着比。〔中〕",
+    "en": "Terminal-Bench 4.0, in %. This column is vendor-reported, or the vendor's own harness on the official leaderboard. Harnesses differ and the version differs from the Vals column to the left (4.1), so do not mix them. [medium]"
    }
   },
   {
@@ -1057,21 +1057,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "69.23",
-     "v": 69.23,
+     "d": "69.76",
+     "v": 69.76,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 3。每题成本 $7.40。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #3 of 45 on the full Vals leaderboard. Cost per task $7.40. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 3。每题成本 $7.36。v2.2 是 69.23%（每题 $7.40）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #3 of 35 rows on the full Vals leaderboard. Cost per task $7.36. v2.2: 69.23% ($7.40 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "61.62",
-     "v": 61.62,
+     "d": "63.64",
+     "v": 63.64,
      "note": {
-      "zh": "每题成本 $6.42。",
-      "en": "Cost per task $6.42."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 8。每题成本 $6.42。4.0 是 61.62%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #8 of 46 rows. Cost per task $6.42. 4.0: 61.62%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1156,21 +1156,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "67.07",
-     "v": 67.07,
+     "d": "67.30",
+     "v": 67.3,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 7。每题成本 $7.75。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #7 of 45 on the full Vals leaderboard. Cost per task $7.75. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 9。每题成本 $7.69。v2.2 是 67.07%（每题 $7.75）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #9 of 35 rows on the full Vals leaderboard. Cost per task $7.69. v2.2: 67.07% ($7.75 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "54.04",
-     "v": 54.04,
+     "d": "53.53",
+     "v": 53.53,
      "note": {
-      "zh": "每题成本 $7.56。",
-      "en": "Cost per task $7.56."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 15。每题成本 $7.56。4.0 是 54.04%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #15 of 46 rows. Cost per task $7.56. 4.0: 54.04%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1250,21 +1250,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "68.83",
-     "v": 68.83,
+     "d": "69.27",
+     "v": 69.27,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 4。每题成本 $10.51。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #4 of 45 on the full Vals leaderboard. Cost per task $10.51. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 5。每题成本 $10.51。v2.2 是 68.83%（每题 $10.51）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #5 of 35 rows on the full Vals leaderboard. Cost per task $10.51. v2.2: 68.83% ($10.51 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "63.13",
-     "v": 63.13,
+     "d": "64.14",
+     "v": 64.14,
      "note": {
-      "zh": "每题成本 $7.45。",
-      "en": "Cost per task $7.45."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 6。每题成本 $7.45。4.0 是 63.13%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #6 of 46 rows. Cost per task $7.45. 4.0: 63.13%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1383,26 +1383,6 @@
      "src": "artificial_analysis",
      "cf": "中"
     },
-    "vals": {
-     "d": "67.37",
-     "v": 67.37,
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 6。每题成本 $10.58。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #6 of 45 on the full Vals leaderboard. Cost per task $10.58. [high]"
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
-    "tb4_vals": {
-     "d": "57.58",
-     "v": 57.58,
-     "note": {
-      "zh": "每题成本 $17.64。",
-      "en": "Cost per task $17.64."
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
     "ale": {
      "d": "69.0",
      "v": 69.0,
@@ -1467,6 +1447,28 @@
    "row_tip": {
     "zh": "Google 的 Gemini 4 第一个型号。Gemini API 弃用表定 12 月 15 日停用，之后 API 请求自动转到 Gemini 4 Carbon，AI Studio 里不能再选；Google 提醒 Carbon 在难题上会多花思考 token（经 US Tech Automations、Implicator 转述，Google 原页未能直接打开）。〔中〕",
     "en": "Google's first Gemini 4 model. The Gemini API deprecations table sets a Dec 15 shutdown, after which API requests route automatically to Gemini 4 Carbon and it can no longer be picked in AI Studio; Google warns that Carbon can spend more thinking tokens on hard tasks (via US Tech Automations and Implicator; Google's own page could not be opened directly). [medium]"
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 67.37%（每题 $10.58），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 67.37% on v2.2 ($10.58 per task); the two versions should not be mixed."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 57.58%（每题 $17.64），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 57.58% on 4.0 ($17.64 per task); the two versions should not be mixed."
+     }
+    }
    }
   },
   {
@@ -1497,21 +1499,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "70.06",
-     "v": 70.06,
+     "d": "70.35",
+     "v": 70.35,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 1。每题成本 $17.94。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #1 of 45 on the full Vals leaderboard. Cost per task $17.94. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 2。每题成本 $17.93。v2.2 是 70.06%（每题 $17.94）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #2 of 35 rows on the full Vals leaderboard. Cost per task $17.93. v2.2: 70.06% ($17.94 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "65.15",
-     "v": 65.15,
+     "d": "66.16",
+     "v": 66.16,
      "note": {
-      "zh": "并列第 1。每题成本 $14.56。",
-      "en": "Tied #1. Cost per task $14.56."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 3。每题成本 $14.56。4.0 是 65.15%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #3 of 46 rows. Cost per task $14.56. 4.0: 65.15%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1837,21 +1839,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "57.04",
-     "v": 57.04,
+     "d": "57.18",
+     "v": 57.18,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 23。每题成本 $3.17。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #23 of 45 on the full Vals leaderboard. Cost per task $3.17. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 20。每题成本 $3.17。v2.2 是 57.04%（每题 $3.17）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #20 of 35 rows on the full Vals leaderboard. Cost per task $3.17. v2.2: 57.04% ($3.17 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "36.36",
-     "v": 36.36,
+     "d": "35.86",
+     "v": 35.86,
      "note": {
-      "zh": "每题成本 $3.12。",
-      "en": "Cost per task $3.12."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 28。每题成本 $3.12。4.0 是 36.36%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #28 of 46 rows. Cost per task $3.12. 4.0: 36.36%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1912,21 +1914,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "69.45",
-     "v": 69.45,
+     "d": "69.67",
+     "v": 69.67,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 2。每题成本 $16.18。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #2 of 45 on the full Vals leaderboard. Cost per task $16.18. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 4。每题成本 $16.17。v2.2 是 69.45%（每题 $16.18）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #4 of 35 rows on the full Vals leaderboard. Cost per task $16.17. v2.2: 69.45% ($16.18 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "64.14",
-     "v": 64.14,
+     "d": "63.64",
+     "v": 63.64,
      "note": {
-      "zh": "每题成本 $10.75。",
-      "en": "Cost per task $10.75."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 9。每题成本 $10.75。4.0 是 64.14%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #9 of 46 rows. Cost per task $10.75. 4.0: 64.14%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -1975,8 +1977,8 @@
      "d": "70.6",
      "v": 70.6,
      "note": {
-      "zh": "Anthropic 发布表。带防护，最高推理强度，Claude Code。Vals 独立测是 64.14%。",
-      "en": "Anthropic's launch table. With safeguards, highest reasoning effort, Claude Code. Vals's independent run: 64.14%."
+      "zh": "Anthropic 发布表。带防护，最高推理强度，Claude Code。Vals 独立测 4.0 是 64.14%。",
+      "en": "Anthropic's launch table. With safeguards, highest reasoning effort, Claude Code. Vals' independent 4.0 run: 64.14%."
      },
      "src": "release_table",
      "cf": "中"
@@ -2107,21 +2109,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "68.70",
-     "v": 68.7,
+     "d": "68.60",
+     "v": 68.6,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 5。每题成本 $24.77。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #5 of 45 on the full Vals leaderboard. Cost per task $24.77. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 7。每题成本 $24.93。v2.2 是 68.70%（每题 $24.77）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #7 of 35 rows on the full Vals leaderboard. Cost per task $24.93. v2.2: 68.70% ($24.77 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "65.15",
-     "v": 65.15,
+     "d": "62.12",
+     "v": 62.12,
      "note": {
-      "zh": "并列第 1。每题成本 $12.04。",
-      "en": "Tied #1. Cost per task $12.04."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 10。每题成本 $13.48。4.0 是 65.15%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #10 of 46 rows. Cost per task $13.48. 4.0: 65.15%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2375,16 +2377,6 @@
      "src": "artificial_analysis",
      "cf": "高"
     },
-    "tb4_vals": {
-     "d": "58.08",
-     "v": 58.08,
-     "note": {
-      "zh": "每题成本 $17.18。",
-      "en": "Cost per task $17.18."
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
     "fc2": {
      "d": "32.4",
      "v": 32.4,
@@ -2439,8 +2431,8 @@
      "d": "55.8",
      "v": 55.8,
      "note": {
-      "zh": "Anthropic 的 Fable 5.1 发布表（9 月 1 日）。Google 的表里给 Fable 5.1 的是 57.9%。Vals 独立测是 58.08%。",
-      "en": "Anthropic's Fable 5.1 launch table (Sep 1). Google's table gives Fable 5.1 57.9%. Vals's independent run: 58.08%."
+      "zh": "Anthropic 的 Fable 5.1 发布表（9 月 1 日）。Google 的表里给 Fable 5.1 的是 57.9%。Vals 独立测 4.0 是 58.08%。",
+      "en": "Anthropic's Fable 5.1 launch table (Sep 1). Google's table gives Fable 5.1 57.9%. Vals' independent 4.0 run: 58.08%."
      },
      "src": "release_table",
      "cf": "中"
@@ -2453,8 +2445,18 @@
       "en": "—"
      },
      "tip": {
-      "zh": "Vals Index v2.2 的榜单没有列 Fable 5.1。它在旧版指数上是 67.87%（9 月 1 日），不能和 v2.2 混用。",
-      "en": "Fable 5.1 is not listed on the Vals Index v2.2 leaderboard. It scored 67.87% on the old index (Sep 1); do not mix with v2.2."
+      "zh": "Vals Index v2.3 的榜单没有列 Fable 5.1。它在旧版指数上是 67.87%（9 月 1 日），不能和 v2.3 混用。",
+      "en": "Fable 5.1 is not listed on the Vals Index v2.3 leaderboard. It scored 67.87% on the old index (Sep 1); do not mix with v2.3."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 58.08%（每题 $17.18），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 58.08% on 4.0 ($17.18 per task); the two versions should not be mixed."
      }
     }
    }
@@ -2476,16 +2478,6 @@
     }
    },
    "scores": {
-    "tb4_vals": {
-     "d": "41.41",
-     "v": 41.41,
-     "note": {
-      "zh": "每题成本 $30.34。",
-      "en": "Cost per task $30.34."
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
     "tbsci": {
      "d": "24.7",
      "v": 24.7,
@@ -2510,8 +2502,8 @@
      "d": "42.0",
      "v": 42.0,
      "note": {
-      "zh": "Anthropic 的 Fable 5.1 发布表里给 Fable 5 的对照分数。Vals 独立测是 41.41%。",
-      "en": "Comparison score for Fable 5 in Anthropic's Fable 5.1 launch table. Vals's independent run: 41.41%."
+      "zh": "Anthropic 的 Fable 5.1 发布表里给 Fable 5 的对照分数。Vals 独立测 4.0 是 41.41%。",
+      "en": "Comparison score for Fable 5 in Anthropic's Fable 5.1 launch table. Vals' independent 4.0 run: 41.41%."
      },
      "src": "release_table",
      "cf": "中"
@@ -2534,8 +2526,18 @@
       "en": "—"
      },
      "tip": {
-      "zh": "Vals Index v2.2 的榜单没有列 Fable 5。它在旧版指数上的分数（6 月 75.15%，9 月 66.04%）不能和 v2.2 混用。",
-      "en": "Fable 5 is not listed on the Vals Index v2.2 leaderboard. Its old-index scores (75.15% in June, 66.04% in September) should not be mixed with v2.2."
+      "zh": "Vals Index v2.3 的榜单没有列 Fable 5。它在旧版指数上的分数（6 月 75.15%，9 月 66.04%）不能和 v2.3 混用。",
+      "en": "Fable 5 is not listed on the Vals Index v2.3 leaderboard. Its old-index scores (75.15% in June, 66.04% in September) should not be mixed with v2.3."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 41.41%（每题 $30.34），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 41.41% on 4.0 ($30.34 per task); the two versions should not be mixed."
      }
     }
    }
@@ -2697,18 +2699,18 @@
      "d": "71.74",
      "v": 71.74,
      "note": {
-      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 个模型里排第 1，±1.13，max 档。每题成本 $19.70。v2.3 把编码部分换成 Terminal-Bench 4.1、Legal Research Bench 升到 v2；本列其他模型仍是 v2.2 的分数。v2.3 上 Fable 5.2 70.35%、GPT-6.2 Astra 66.91%。OpenAI 发布表报 71.7%、每题 $15.94。〔高〕",
-      "en": "Vals Index v2.3 (updated 2026-12-11), #1 of 35 on the full Vals leaderboard, ±1.13, max effort. Cost per task $19.70. v2.3 moves the coding sector to Terminal-Bench 4.1 and Legal Research Bench to v2; other models in this column still show v2.2 scores. On v2.3, Fable 5.2 is 70.35% and GPT-6.2 Astra 66.91%. OpenAI's launch table reports 71.7% at $15.94 per task. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 1。每题成本 $19.70。±1.13，max 档。OpenAI 发布表报 71.7%、每题 $15.94。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #1 of 35 rows on the full Vals leaderboard. Cost per task $19.70. ±1.13, max effort. OpenAI's launch table reports 71.7% at $15.94 per task. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "68.69",
-     "v": 68.69,
+     "d": "71.72",
+     "v": 71.72,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测，第 1。每题成本 $5.53。Vals 已把 4.0 归档、改用 4.1：同一批运行按 4.1 重判是 71.72%（第 1，±5.30）。〔高〕",
-      "en": "Vals' uniform mini-SWE-agent run, #1. Cost per task $5.53. Vals has archived 4.0 in favor of 4.1: the same runs regraded on 4.1 score 71.72% (#1, ±5.30). [high]"
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 1。每题成本 $5.53。±5.30。4.0 是 68.69%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #1 of 46 rows. Cost per task $5.53. ±5.30. 4.0: 68.69%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2834,21 +2836,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "66.36",
-     "v": 66.36,
+     "d": "66.91",
+     "v": 66.91,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 8。每题成本 $10.68。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #8 of 45 on the full Vals leaderboard. Cost per task $10.68. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 10。每题成本 $10.66。v2.2 是 66.36%（每题 $10.68）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #10 of 35 rows on the full Vals leaderboard. Cost per task $10.66. v2.2: 66.36% ($10.68 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "63.13",
-     "v": 63.13,
+     "d": "65.66",
+     "v": 65.66,
      "note": {
-      "zh": "每题成本 $4.69。",
-      "en": "Cost per task $4.69."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 4。每题成本 $4.69。4.0 是 63.13%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #4 of 46 rows. Cost per task $4.69. 4.0: 63.13%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -2953,21 +2955,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "65.07",
-     "v": 65.07,
+     "d": "65.00",
+     "v": 65.0,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 9。每题成本 $3.18。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #9 of 45 on the full Vals leaderboard. Cost per task $3.18. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 12。每题成本 $3.17。v2.2 是 65.07%（每题 $3.18）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #12 of 35 rows on the full Vals leaderboard. Cost per task $3.17. v2.2: 65.07% ($3.18 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "60.61",
-     "v": 60.61,
+     "d": "58.08",
+     "v": 58.08,
      "note": {
-      "zh": "每题成本 $1.13。",
-      "en": "Cost per task $1.13."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 12。每题成本 $1.13。4.0 是 60.61%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #12 of 46 rows. Cost per task $1.13. 4.0: 60.61%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3155,21 +3157,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "59.50",
-     "v": 59.5,
+     "d": "59.84",
+     "v": 59.84,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 18。每题成本 $2.94。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #18 of 45 on the full Vals leaderboard. Cost per task $2.94. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 17。每题成本 $2.93。v2.2 是 59.50%（每题 $2.94）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #17 of 35 rows on the full Vals leaderboard. Cost per task $2.93. v2.2: 59.50% ($2.94 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "49.49",
-     "v": 49.49,
+     "d": "51.01",
+     "v": 51.01,
      "note": {
-      "zh": "每题成本 $2.16。",
-      "en": "Cost per task $2.16."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 16。每题成本 $2.16。4.0 是 49.49%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #16 of 46 rows. Cost per task $2.16. 4.0: 49.49%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3260,21 +3262,21 @@
      "cf": "高"
     },
     "vals": {
-     "d": "62.26",
-     "v": 62.26,
+     "d": "62.55",
+     "v": 62.55,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 13。每题成本 $3.61。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #13 of 45 on the full Vals leaderboard. Cost per task $3.61. [high]"
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 14。每题成本 $3.45。v2.2 是 62.26%（每题 $3.61）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #14 of 35 rows on the full Vals leaderboard. Cost per task $3.45. v2.2: 62.26% ($3.61 per task). [high]"
      },
      "src": "vals_ai",
      "cf": "高"
     },
     "tb4_vals": {
-     "d": "55.05",
-     "v": 55.05,
+     "d": "55.56",
+     "v": 55.56,
      "note": {
-      "zh": "每题成本 $1.72。",
-      "en": "Cost per task $1.72."
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 14。每题成本 $1.72。4.0 是 55.05%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #14 of 46 rows. Cost per task $1.72. 4.0: 55.05%. [high]"
      },
      "src": "vals_ai",
      "cf": "高"
@@ -3384,26 +3386,6 @@
      "src": "artificial_analysis",
      "cf": "高"
     },
-    "vals": {
-     "d": "50.33",
-     "v": 50.33,
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 36。每题成本 $0.45。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #36 of 45 on the full Vals leaderboard. Cost per task $0.45. [high]"
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
-    "tb4_vals": {
-     "d": "13.64",
-     "v": 13.64,
-     "note": {
-      "zh": "每题成本 $0.35。",
-      "en": "Cost per task $0.35."
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
     "tb4_vendor": {
      "d": "16.4",
      "v": 16.4,
@@ -3434,6 +3416,28 @@
      "src": "system_card",
      "cf": "中"
     }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 50.33%（每题 $0.45），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 50.33% on v2.2 ($0.45 per task); the two versions should not be mixed."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 13.64%（每题 $0.35），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 13.64% on 4.0 ($0.35 per task); the two versions should not be mixed."
+     }
+    }
    }
   },
   {
@@ -3453,16 +3457,6 @@
     }
    },
    "scores": {
-    "tb4_vals": {
-     "d": "44.44",
-     "v": 44.44,
-     "note": {
-      "zh": "每题成本 $5.79。",
-      "en": "Cost per task $5.79."
-     },
-     "src": "vals_ai",
-     "cf": "高"
-    },
     "tb4_vendor": {
      "d": "49.4",
      "v": 49.4,
@@ -3492,6 +3486,18 @@
      },
      "src": "system_card",
      "cf": "中"
+    }
+   },
+   "blank": {
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 44.44%（每题 $5.79），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 44.44% on 4.0 ($5.79 per task); the two versions should not be mixed."
+     }
     }
    }
   },
@@ -3543,34 +3549,14 @@
       "en": "Artificial Analysis v5.0.1, xhigh setting (high 35.21, low 31.13), exact 35.49. About $7.77 per task over the full index. AA's launch-day article used the older index, where it scored 46; do not mix. Unchanged at 35 on v5.0.2 (from Nov 24). [high]"
      }
     },
-    "vals": {
-     "d": "56.53",
-     "v": 56.53,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 24。每题成本 $11.63。发布当天 Vals 在旧版指数上测得 60.22%。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #24 of 45 on the full Vals leaderboard. Cost per task $11.63. On launch day Vals measured 60.22% on the older index. [high]"
-     }
-    },
-    "tb4_vals": {
-     "d": "28.79",
-     "v": 28.79,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 34。每题成本 $18.01。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #34 of 72 on the full Vals leaderboard. Cost per task $18.01. [high]"
-     }
-    },
     "tb4_vendor": {
      "d": "37.6",
      "v": 37.6,
      "src": "release_table",
      "cf": "中",
      "note": {
-      "zh": "xAI 的 Grok 4.7 发布文（9 月 21 日）分数表，xhigh 档；没写用的什么工具。AA 在 Grok Build 里测是 33%，Vals 测是 28.79%。〔中〕",
-      "en": "Benchmark table in xAI's Grok 4.7 launch post (Sep 21), xhigh setting; harness not stated. AA measured 33% in Grok Build and Vals 28.79%. [medium]"
+      "zh": "xAI 的 Grok 4.7 发布文（9 月 21 日）分数表，xhigh 档；没写用的什么工具。AA 在 Grok Build 里测是 33%，Vals 测 4.0 是 28.79%。〔中〕",
+      "en": "Benchmark table in xAI's Grok 4.7 launch post (Sep 21), xhigh setting; harness not stated. AA measured 33% in Grok Build and Vals 28.79% on 4.0. [medium]"
      }
     },
     "deepswe": {
@@ -3581,6 +3567,28 @@
      "note": {
       "zh": "xAI 的 Grok 4.7 发布文，high 档（表里打了星号，其余各项是 xhigh）。〔中〕",
       "en": "xAI's Grok 4.7 launch post, high setting (starred in the table; the other rows are xhigh). [medium]"
+     }
+    }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 56.53%（每题 $11.63），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 56.53% on v2.2 ($11.63 per task); the two versions should not be mixed."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 28.79%（每题 $18.01），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 28.79% on 4.0 ($18.01 per task); the two versions should not be mixed."
      }
     }
    }
@@ -3631,16 +3639,6 @@
      "note": {
       "zh": "Artificial Analysis v5.0.1，xhigh 档，精确值 31.03。跑完整个指数每题约 $4.68。xAI 发布时引用的是旧版 AA 指数 61。AA 11 月 24 日换成 v5.0.2 后，排行榜上没有这个模型（11 月 25 日查），这里仍是 v5.0.1 的分数。〔高〕",
       "en": "Artificial Analysis v5.0.1, xhigh setting, exact 31.03. About $4.68 per task over the full index. xAI's launch post cited 61 on an older AA index. After AA moved to v5.0.2 on Nov 24, this model is not on the leaderboard (checked Nov 25), so this is still the v5.0.1 score. [high]"
-     }
-    },
-    "tb4_vals": {
-     "d": "17.17",
-     "v": 17.17,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 46。每题成本 $5.06。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #46 of 72 on the full Vals leaderboard. Cost per task $5.06. [high]"
      }
     },
     "tb4_vendor": {
@@ -3701,8 +3699,18 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上。Vals 9 月 21 日的更新里引用旧版指数 59.17%，不能和 v2.2 混用。",
-      "en": "Not on the Vals Index v2.2 leaderboard. Vals' Sep 21 update cites 59.17% on the older index; do not mix with v2.2."
+      "zh": "不在 Vals Index v2.3 榜上。Vals 9 月 21 日的更新里引用旧版指数 59.17%，不能和 v2.3 混用。",
+      "en": "Not on the Vals Index v2.3 leaderboard. Vals' Sep 21 update cites 59.17% on the older index; do not mix with v2.3."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 17.17%（每题 $5.06），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 17.17% on 4.0 ($5.06 per task); the two versions should not be mixed."
      }
     }
    }
@@ -3750,16 +3758,6 @@
     "en": "xAI's first text model since June. Not in the table: DeepSWE v1.0 at 62.0% (not v1.1), SWE-Marathon 29.0% (version not stated), ProgramBench 57.2% (share of tests passed, not the \"almost solved\" metric) and Terminal-Bench 2.1 at 83.3%."
    },
    "scores": {
-    "tb4_vals": {
-     "d": "8.59",
-     "v": 8.59,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 57。每题成本 $5.52。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #57 of 72 on the full Vals leaderboard. Cost per task $5.52. [high]"
-     }
-    },
     "deepswe": {
      "d": "53.0",
      "v": 53.0,
@@ -3808,8 +3806,18 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上；旧版指数是 51.53%（Vals 9 月 21 日的更新）。",
-      "en": "Not on the Vals Index v2.2 leaderboard; 51.53% on the older index (Vals' Sep 21 update)."
+      "zh": "不在 Vals Index v2.3 榜上；旧版指数是 51.53%（Vals 9 月 21 日的更新）。",
+      "en": "Not on the Vals Index v2.3 leaderboard; 51.53% on the older index (Vals' Sep 21 update)."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 8.59%（每题 $5.52），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 8.59% on 4.0 ($5.52 per task); the two versions should not be mixed."
      }
     }
    }
@@ -3864,25 +3872,15 @@
       "en": "Artificial Analysis v5.0.1, max setting, exact 50.08. No API price, so AA gives no cost per task. Unchanged at 50 on v5.0.2 (from Nov 24). [high]"
      }
     },
-    "vals": {
-     "d": "64.67",
-     "v": 64.67,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 10。每题成本 $6.81。Vals 按 $4 / $20 算成本。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #10 of 45 on the full Vals leaderboard. Cost per task $6.81. Vals prices it at $4 / $20. [high]"
-     }
-    },
     "tb4_vals": {
-     "d": "58.08",
-     "v": 58.08,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "56.57",
+     "v": 56.57,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 11。每题成本 $10.53。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #11 of 72 on the full Vals leaderboard. Cost per task $10.53. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 13。每题成本 $10.53。4.0 是 58.08%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #13 of 46 rows. Cost per task $10.53. 4.0: 58.08%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "57.1",
@@ -3945,6 +3943,16 @@
       "zh": "没有 API：只在 Muse Code 的 Power Usage / Maximum Usage 订阅里提供。Vals 按 $4 / $20（与 Muse Wonder 相同）算成本，AA 页没有价格。〔中〕",
       "en": "No API: offered only in the Muse Code Power Usage / Maximum Usage plans. Vals prices it at $4 / $20 (same as Muse Wonder); AA lists no price. [medium]"
      }
+    },
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 64.67%（每题 $6.81），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 64.67% on v2.2 ($6.81 per task); the two versions should not be mixed."
+     }
     }
    }
   },
@@ -3997,24 +4005,24 @@
      }
     },
     "vals": {
-     "d": "62.92",
-     "v": 62.92,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "63.27",
+     "v": 63.27,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 12。每题成本 $10.65。发布当天旧版指数是 61.06%。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #12 of 45 on the full Vals leaderboard. Cost per task $10.65. 61.06% on the older index at launch. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 13。每题成本 $10.64。v2.2 是 62.92%（每题 $10.65）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #13 of 35 rows on the full Vals leaderboard. Cost per task $10.64. v2.2: 62.92% ($10.65 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "49.49",
-     "v": 49.49,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "50.51",
+     "v": 50.51,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 17。每题成本 $14.66。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #17 of 72 on the full Vals leaderboard. Cost per task $14.66. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 17。每题成本 $14.66。4.0 是 49.49%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #17 of 46 rows. Cost per task $14.66. 4.0: 49.49%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "52.0",
@@ -4082,8 +4090,8 @@
     }
    },
    "row_tip": {
-    "zh": "Muse Ember 的升级版，12 月 8 日发布，比 1.0 便宜 30%。没填进表的（Meta 模型页的表，max 档）：Terminal-Bench 4.1-AA 54.0%（1.0 是 41.9%，Haiku 5.5 是 33.3%；表里的 TB 4.0 列是 4.0 版）、Agents' Last Exam 66.4%（没写版本，同表 1.0 的 61.6% 是 v1.0 Linux 子集）、OSWorld 2.1 部分分 75.7% / 全对 39.1%（不是离线子集）、AutomationBench-AA 42.2%（AA 的严格计分版）。",
-    "en": "An upgrade of Muse Ember, released Dec 8, 30% cheaper than 1.0. Not in the table (Meta's model page, max setting): Terminal-Bench 4.1-AA 54.0% (1.0: 41.9%, Haiku 5.5: 33.3%; the table's TB 4.0 columns are version 4.0), Agents' Last Exam 66.4% (version not stated; 1.0's 61.6% in the same table is the v1.0 Linux subset), OSWorld 2.1 partial credit 75.7% / fully solved 39.1% (not the offline subset) and AutomationBench-AA 42.2% (AA's strict-scoring variant)."
+    "zh": "Muse Ember 的升级版，12 月 8 日发布，比 1.0 便宜 30%。没填进表的（Meta 模型页的表，max 档）：Terminal-Bench 4.1-AA 54.0%（1.0 是 41.9%，Haiku 5.5 是 33.3%；表里 Vals 那列是 Vals 测的 4.1，自报那列是 4.0）、Agents' Last Exam 66.4%（没写版本，同表 1.0 的 61.6% 是 v1.0 Linux 子集）、OSWorld 2.1 部分分 75.7% / 全对 39.1%（不是离线子集）、AutomationBench-AA 42.2%（AA 的严格计分版）。",
+    "en": "An upgrade of Muse Ember, released Dec 8, 30% cheaper than 1.0. Not in the table (Meta's model page, max setting): Terminal-Bench 4.1-AA 54.0% (1.0: 41.9%, Haiku 5.5: 33.3%; the table's Vals column is Vals' own 4.1 run and the vendor column is 4.0), Agents' Last Exam 66.4% (version not stated; 1.0's 61.6% in the same table is the v1.0 Linux subset), OSWorld 2.1 partial credit 75.7% / fully solved 39.1% (not the offline subset) and AutomationBench-AA 42.2% (AA's strict-scoring variant)."
    },
    "scores": {
     "aa": {
@@ -4096,25 +4104,15 @@
       "en": "Artificial Analysis v5.0.2 (Dec 8 article), max setting. $0.08 per task over the full index; 1.0 scored 36 at about $0.14. Level with GPT-6.2 Sol (low setting, $0.18 per task). [high]"
      }
     },
-    "vals": {
-     "d": "61.73",
-     "v": 61.73,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-08 更新），Vals 全榜 46 个模型里排第 14，±1.33。max 档。每题成本 $0.14（$0.142）。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-08), #14 of 46 on the full Vals leaderboard, ±1.33. Max setting. Cost per task $0.14 ($0.142). [high]"
-     }
-    },
     "tb4_vals": {
-     "d": "45.96",
-     "v": 45.96,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "44.95",
+     "v": 44.95,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-08 上榜），Vals 全榜 74 个模型里排第 19，±5.23。max 档。每题成本 $0.12。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (listed 2026-12-08), #19 of 74 on the full Vals leaderboard, ±5.23. Max setting. Cost per task $0.12. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 20。每题成本 $0.12。4.0 是 45.96%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #20 of 46 rows. Cost per task $0.12. 4.0: 45.96%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "fc2": {
      "d": "29.7<sup>AA</sup>",
@@ -4124,6 +4122,18 @@
      "note": {
       "zh": "Meta 模型页的表，引用 AA 测的 FrontierCode 2.0.1-AA（即 AA 现行的 FrontierCode-AA 2.0），max 档。同表 1.0 是 27.0，和 AA 模型页现值一致；表里 1.0 的 27.2 是 11 月发布文按 v5.0.1 引的。〔中〕",
       "en": "Meta's model-page table, citing AA's FrontierCode 2.0.1-AA run (AA's current FrontierCode-AA 2.0), max setting. The same table gives 1.0 27.0, matching AA's model page today; 1.0's 27.2 in this table comes from Meta's November launch post under v5.0.1. [medium]"
+     }
+    }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 61.73%（每题 $0.14），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 61.73% on v2.2 ($0.14 per task); the two versions should not be mixed."
      }
     }
    }
@@ -4177,24 +4187,24 @@
      }
     },
     "vals": {
-     "d": "58.07",
-     "v": 58.07,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "58.41",
+     "v": 58.41,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 20。每题成本 $0.15。11-19 版里它每题成本最低；11-21 版里更低的只有 Hy4 Flash（$0.07）。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #20 of 45 on the full Vals leaderboard. Cost per task $0.15. It was the cheapest per test in the Nov 19 release; in the Nov 21 release only Hy4 Flash ($0.07) is cheaper. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 19。每题成本 $0.15。v2.2 是 58.07%（每题 $0.15）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #19 of 35 rows on the full Vals leaderboard. Cost per task $0.15. v2.2: 58.07% ($0.15 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "39.39",
-     "v": 39.39,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "41.41",
+     "v": 41.41,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 23。每题成本 $0.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #23 of 72 on the full Vals leaderboard. Cost per task $0.22. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 23。每题成本 $0.22。4.0 是 39.39%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #23 of 46 rows. Cost per task $0.22. 4.0: 39.39%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "40.9",
@@ -4252,8 +4262,8 @@
     }
    },
    "row_tip": {
-    "zh": "Meta 第一个大尺寸开放权重模型。没填进表的：OSWorld-Verified 80.4%（另一个测试集）、Terminal-Bench 2.1 76.4%、HLE 不带工具的 26.1%（Diamond 子集）。Vals 测的 Terminal-Bench 4.0 只有 6.57%，可能是第三方托管或接入问题。",
-    "en": "Meta's first large open-weight model. Not in the table: OSWorld-Verified 80.4% (a different test set), Terminal-Bench 2.1 at 76.4% and HLE without tools at 26.1% (Diamond subset). Vals' Terminal-Bench 4.0 run gives only 6.57%, possibly a hosting or integration issue."
+    "zh": "Meta 第一个大尺寸开放权重模型。没填进表的：OSWorld-Verified 80.4%（另一个测试集）、Terminal-Bench 2.1 76.4%、HLE 不带工具的 26.1%（Diamond 子集）。Vals 测的 Terminal-Bench 4.1 只有 6.57%，可能是第三方托管或接入问题。",
+    "en": "Meta's first large open-weight model. Not in the table: OSWorld-Verified 80.4% (a different test set), Terminal-Bench 2.1 at 76.4% and HLE without tools at 26.1% (Diamond subset). Vals' Terminal-Bench 4.1 run gives only 6.57%, possibly a hosting or integration issue."
    },
    "scores": {
     "aa": {
@@ -4266,25 +4276,15 @@
       "en": "Artificial Analysis v5.0.1, xhigh setting, exact 24.88. About $2.02 per task over the full index. Meta's launch cited 39 on the older v4.3; the two versions are not comparable. Unchanged at 25 on v5.0.2 (from Nov 24). [high]"
      }
     },
-    "vals": {
-     "d": "45.43",
-     "v": 45.43,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 39。每题成本 $4.72。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #39 of 45 on the full Vals leaderboard. Cost per task $4.72. [high]"
-     }
-    },
     "tb4_vals": {
      "d": "6.57",
      "v": 6.57,
-     "src": "vals_ai",
-     "cf": "低",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 60。每题成本 $7.26。远低于同家其他型号（Ember 39.39%），可能是第三方托管或接入问题。〔低〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #60 of 72 on the full Vals leaderboard. Cost per task $7.26. Far below the rest of the family (Ember scores 39.39%); possibly a third-party hosting or integration issue. [low]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 40。每题成本 $7.26。4.0 是 6.57%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #40 of 46 rows. Cost per task $7.26. 4.0: 6.57%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "deepswe": {
      "d": "60",
@@ -4314,6 +4314,18 @@
      "note": {
       "zh": "Muse Spark Open 模型卡，v2，xhigh 档，AA 测。〔中〕",
       "en": "Muse Spark Open model card, v2, xhigh setting, run by AA. [medium]"
+     }
+    }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 45.43%（每题 $4.72），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 45.43% on v2.2 ($4.72 per task); the two versions should not be mixed."
      }
     }
    }
@@ -4367,24 +4379,24 @@
      }
     },
     "vals": {
-     "d": "59.66",
-     "v": 59.66,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "59.70",
+     "v": 59.7,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 17。每题成本 $0.66。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #17 of 45 on the full Vals leaderboard. Cost per task $0.66. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 18。每题成本 $0.66。v2.2 是 59.66%（每题 $0.66）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #18 of 35 rows on the full Vals leaderboard. Cost per task $0.66. v2.2: 59.66% ($0.66 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "31.82",
-     "v": 31.82,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "30.30",
+     "v": 30.3,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 31。每题成本 $0.54。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #31 of 72 on the full Vals leaderboard. Cost per task $0.54. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 30。每题成本 $0.54。4.0 是 31.82%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #30 of 46 rows. Cost per task $0.54. 4.0: 31.82%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "42.3",
@@ -4536,16 +4548,6 @@
     "en": "The version before -1017; weights and API shipped the same day. Not in the table: Agents' Last Exam 31.8% (version not stated) and HLE without tools at 36.8%. Also left out: Chartography 78.9% (DeepSeek's model card, run with tools / a Python sandbox; the Table 2-1 column is not a with-tools measure, so it stays out)."
    },
    "scores": {
-    "tb4_vals": {
-     "d": "19.70",
-     "v": 19.7,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 43。每题成本 $0.50。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #43 of 72 on the full Vals leaderboard. Cost per task $0.50. [high]"
-     }
-    },
     "tb4_vendor": {
      "d": "31.2",
      "v": 31.2,
@@ -4634,8 +4636,18 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上。",
-      "en": "Not on the Vals Index v2.2 leaderboard."
+      "zh": "不在 Vals Index v2.3 榜上。",
+      "en": "Not on the Vals Index v2.3 leaderboard."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 19.70%（每题 $0.50），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 19.70% on 4.0 ($0.50 per task); the two versions should not be mixed."
      }
     }
    }
@@ -4686,26 +4698,6 @@
      "note": {
       "zh": "Artificial Analysis v5.0.1，max 档（high 20.8），精确值 23.06。跑完整个指数每题约 $1.77。v5.0.2（11 月 24 日起）仍是 23。〔高〕",
       "en": "Artificial Analysis v5.0.1, max setting (high 20.8), exact 23.06. About $1.77 per task over the full index. Unchanged at 23 on v5.0.2 (from Nov 24). [high]"
-     }
-    },
-    "vals": {
-     "d": "50.81",
-     "v": 50.81,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 35。每题成本 $2.50。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #35 of 45 on the full Vals leaderboard. Cost per task $2.50. [high]"
-     }
-    },
-    "tb4_vals": {
-     "d": "14.14",
-     "v": 14.14,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 49。每题成本 $3.31。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #49 of 72 on the full Vals leaderboard. Cost per task $3.31. [high]"
      }
     },
     "tb4_vendor": {
@@ -4788,6 +4780,28 @@
       "en": "DeepSeek's model card. [medium]"
      }
     }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 50.81%（每题 $2.50），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 50.81% on v2.2 ($2.50 per task); the two versions should not be mixed."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 14.14%（每题 $3.31），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 14.14% on 4.0 ($3.31 per task); the two versions should not be mixed."
+     }
+    }
    }
   },
   {
@@ -4828,8 +4842,8 @@
     }
    },
    "row_tip": {
-    "zh": "开放权重里 AA 第一，Vals 测的 Terminal-Bench 4.0 排第 4。没填进表的：OSWorld V2.1 79.6%（模型卡没说是不是离线子集）、AutomationBench-AA 73.3%（AA 的部分分口径，不是 v1.0.6）。另外 Chartography 90.2%（Moonshot 模型卡，带工具 / Python 沙箱测的；表 2-1 那列不按带工具算，从严不填）。",
-    "en": "Top open-weight model on the AA Index, and fourth on Vals' Terminal-Bench 4.0. Not in the table: OSWorld V2.1 79.6% (the card does not say whether it is the offline subset) and AutomationBench-AA 73.3% (AA's partial-credit variant, not v1.0.6). Also left out: Chartography 90.2% (Moonshot's model card, run with tools / a Python sandbox; the Table 2-1 column is not a with-tools measure, so it stays out)."
+    "zh": "开放权重里 AA 第一，Vals 测的 Terminal-Bench 4.1 排第 7。没填进表的：OSWorld V2.1 79.6%（模型卡没说是不是离线子集）、AutomationBench-AA 73.3%（AA 的部分分口径，不是 v1.0.6）。另外 Chartography 90.2%（Moonshot 模型卡，带工具 / Python 沙箱测的；表 2-1 那列不按带工具算，从严不填）。",
+    "en": "Top open-weight model on the AA Index, and seventh on Vals' Terminal-Bench 4.1. Not in the table: OSWorld V2.1 79.6% (the card does not say whether it is the offline subset) and AutomationBench-AA 73.3% (AA's partial-credit variant, not v1.0.6). Also left out: Chartography 90.2% (Moonshot's model card, run with tools / a Python sandbox; the Table 2-1 column is not a with-tools measure, so it stays out)."
    },
    "scores": {
     "aa": {
@@ -4843,24 +4857,24 @@
      }
     },
     "vals": {
-     "d": "60.88",
-     "v": 60.88,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "61.15",
+     "v": 61.15,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 16。每题成本 $6.44。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #16 of 45 on the full Vals leaderboard. Cost per task $6.44. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 16。每题成本 $6.42。v2.2 是 60.88%（每题 $6.44）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #16 of 35 rows on the full Vals leaderboard. Cost per task $6.42. v2.2: 60.88% ($6.44 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "63.64",
-     "v": 63.64,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "64.14",
+     "v": 64.14,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 4。每题成本 $4.57。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #4 of 72 on the full Vals leaderboard. Cost per task $4.57. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 7。每题成本 $4.57。4.0 是 63.64%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #7 of 46 rows. Cost per task $4.57. 4.0: 63.64%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "65.7",
@@ -4997,24 +5011,24 @@
    },
    "scores": {
     "vals": {
-     "d": "50.95",
-     "v": 50.95,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "51.15",
+     "v": 51.15,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 34。每题成本 $7.17。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #34 of 45 on the full Vals leaderboard. Cost per task $7.17. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 28。每题成本 $6.97。v2.2 是 50.95%（每题 $7.17）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #28 of 35 rows on the full Vals leaderboard. Cost per task $6.97. v2.2: 50.95% ($7.17 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "17.17",
-     "v": 17.17,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "16.67",
+     "v": 16.67,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 47。每题成本 $12.48。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #47 of 72 on the full Vals leaderboard. Cost per task $12.48. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 35。每题成本 $12.48。4.0 是 17.17%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #35 of 46 rows. Cost per task $12.48. 4.0: 17.17%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "12.6",
@@ -5175,8 +5189,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上。",
-      "en": "Not on the Vals Index v2.2 leaderboard."
+      "zh": "不在 Vals Index v2.3 榜上。",
+      "en": "Not on the Vals Index v2.3 leaderboard."
      }
     },
     "tb4_vals": {
@@ -5185,8 +5199,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上。",
-      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard."
+      "zh": "不在 Vals 的 Terminal-Bench 4.1 榜上。",
+      "en": "Not on Vals' Terminal-Bench 4.1 leaderboard."
      }
     }
    }
@@ -5230,8 +5244,8 @@
     }
    },
    "row_tip": {
-    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 还没测。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（和表里两列 TB 4.0 版本不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、HLE-Diamond 36.9%（不是 HLE 全集）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
-    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals has not tested it yet. Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different version from the two TB 4.0 columns), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant), HLE-Diamond at 36.9% (not the full HLE) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
+    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 12 月 11 日已上榜（Vals Index v2.3 56.09%，Terminal-Bench 4.1 39.90%）。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（AA 的测法和表里 Vals 那列不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、HLE-Diamond 36.9%（不是 HLE 全集）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
+    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals listed it by Dec 11 (Vals Index v2.3 56.09%, Terminal-Bench 4.1 39.90%). Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different harness from the table's Vals column), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant), HLE-Diamond at 36.9% (not the full HLE) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
    },
    "scores": {
     "aa": {
@@ -5253,28 +5267,26 @@
       "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），max 档，12 月 5 日读。Z.ai 自己没报。〔中〕",
       "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), max setting, read Dec 5. Z.ai did not report it. [medium]"
      }
-    }
-   },
-   "blank": {
+    },
     "vals": {
-     "d": {
-      "zh": "—",
-      "en": "—"
+     "d": "56.09",
+     "v": 56.09,
+     "note": {
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 23。每题成本 $6.39。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #23 of 35 rows on the full Vals leaderboard. Cost per task $6.39. [high]"
      },
-     "tip": {
-      "zh": "不在 Vals Index v2.2 榜上（12 月 3 日版；Vals 12 月 2 日之后没有新上榜，12 月 6 日查）。",
-      "en": "Not on the Vals Index v2.2 leaderboard (Dec 3 update; Vals has listed no new model since Dec 2, checked Dec 6)."
-     }
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": {
-      "zh": "—",
-      "en": "—"
+     "d": "39.90",
+     "v": 39.9,
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 24。每题成本 $4.86。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #24 of 46 rows. Cost per task $4.86. [high]"
      },
-     "tip": {
-      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上（12 月 6 日查）。",
-      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard (checked Dec 6)."
-     }
+     "src": "vals_ai",
+     "cf": "高"
     }
    }
   },
@@ -5329,26 +5341,6 @@
      "note": {
       "zh": "Artificial Analysis v5.0.1，max 档（low 23.11），精确值 31.65。跑完整个指数每题约 $5.01。v5.0.2（11 月 24 日起）仍是 32。〔高〕",
       "en": "Artificial Analysis v5.0.1, max setting (low 23.11), exact 31.65. About $5.01 per task over the full index. Unchanged at 32 on v5.0.2 (from Nov 24). [high]"
-     }
-    },
-    "vals": {
-     "d": "58.40",
-     "v": 58.4,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 19。每题成本 $8.52。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #19 of 45 on the full Vals leaderboard. Cost per task $8.52. [high]"
-     }
-    },
-    "tb4_vals": {
-     "d": "38.89",
-     "v": 38.89,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 25。每题成本 $9.37。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #25 of 72 on the full Vals leaderboard. Cost per task $9.37. [high]"
      }
     },
     "tb4_vendor": {
@@ -5461,6 +5453,28 @@
       "en": "Z.ai's model card, Claude Code, max setting, no web tools, one pass over 1,507 tasks. [medium]"
      }
     }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 58.40%（每题 $8.52），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 58.40% on v2.2 ($8.52 per task); the two versions should not be mixed."
+     }
+    },
+    "tb4_vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals 的 Terminal-Bench 4.1 榜（12-11 更新）没有列它。4.0 上是 38.89%（每题 $9.37），两版不能混用。",
+      "en": "Not listed on Vals' Terminal-Bench 4.1 leaderboard (updated Dec 11). It scored 38.89% on 4.0 ($9.37 per task); the two versions should not be mixed."
+     }
+    }
    }
   },
   {
@@ -5512,24 +5526,24 @@
      }
     },
     "vals": {
-     "d": "49.48",
-     "v": 49.48,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "49.57",
+     "v": 49.57,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 37。每题成本 $2.05。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #37 of 45 on the full Vals leaderboard. Cost per task $2.05. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 29。每题成本 $2.05。v2.2 是 49.48%（每题 $2.05）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #29 of 35 rows on the full Vals leaderboard. Cost per task $2.05. v2.2: 49.48% ($2.05 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
      "d": "37.37",
      "v": 37.37,
-     "src": "vals_ai",
-     "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 28。每题成本 $1.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #28 of 72 on the full Vals leaderboard. Cost per task $1.22. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 27。每题成本 $1.22。4.0 是 37.37%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #27 of 46 rows. Cost per task $1.22. 4.0: 37.37%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "auto": {
      "d": "48.8",
@@ -5709,8 +5723,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals Index v2.2 榜上。",
-      "en": "Not on the Vals Index v2.2 leaderboard."
+      "zh": "不在 Vals Index v2.3 榜上。",
+      "en": "Not on the Vals Index v2.3 leaderboard."
      }
     },
     "tb4_vals": {
@@ -5719,8 +5733,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "不在 Vals 的 Terminal-Bench 4.0 榜上。",
-      "en": "Not on Vals' Terminal-Bench 4.0 leaderboard."
+      "zh": "不在 Vals 的 Terminal-Bench 4.1 榜上。",
+      "en": "Not on Vals' Terminal-Bench 4.1 leaderboard."
      }
     }
    }
@@ -5806,24 +5820,24 @@
      }
     },
     "vals": {
-     "d": "54.28",
-     "v": 54.28,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "54.39",
+     "v": 54.39,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 28。每题成本 $3.51。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #28 of 45 on the full Vals leaderboard. Cost per task $3.51. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 25。每题成本 $3.51。v2.2 是 54.28%（每题 $3.51）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #25 of 35 rows on the full Vals leaderboard. Cost per task $3.51. v2.2: 54.28% ($3.51 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "12.63",
-     "v": 12.63,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "12.12",
+     "v": 12.12,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 51。每题成本 $8.22。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #51 of 72 on the full Vals leaderboard. Cost per task $8.22. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 37。每题成本 $8.22。4.0 是 12.63%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #37 of 46 rows. Cost per task $8.22. 4.0: 12.63%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "13.1",
@@ -5953,24 +5967,24 @@
      }
     },
     "vals": {
-     "d": "44.03",
-     "v": 44.03,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "44.10",
+     "v": 44.1,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 40。每题成本 $3.20。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #40 of 45 on the full Vals leaderboard. Cost per task $3.20. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 30。每题成本 $3.20。v2.2 是 44.03%（每题 $3.20）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #30 of 35 rows on the full Vals leaderboard. Cost per task $3.20. v2.2: 44.03% ($3.20 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
      "d": "6.57",
      "v": 6.57,
-     "src": "vals_ai",
-     "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 更新），Vals 全榜 72 个模型里排第 59。每题成本 $3.46。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (updated 2026-12-03), #59 of 72 on the full Vals leaderboard. Cost per task $3.46. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 39。每题成本 $3.46。4.0 是 6.57%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #39 of 46 rows. Cost per task $3.46. 4.0: 6.57%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "fc2": {
      "d": "15.1<sup>AA</sup>",
@@ -6032,8 +6046,8 @@
     }
    },
    "row_tip": {
-    "zh": "MiniMax 的新旗舰，主打长程编码和智能体任务，推理一直开着（low 到 max 五档，默认 max），在华为昇腾 950DT 上部署。AA 12 月 4 日上榜：指数 47，和 Kimi K3.1 Pro 持平，每题成本不到它的一半。没填进表的（除注明外都来自 MiniMax 技术报告表 2，max 档）：Terminal-Bench 4.1 是 56.6%，AA 独立测 56.1%（和表里两列 TB 4.0 版本不同）；SWE-Marathon v1.2 是 44.0%（本列只收 v1.1）；OSWorld v2.1 全集 80.0%（本列是离线子集）；Agent Arena 1194、Code Arena WebDev 1725（M4 用 AutoEval）、DesignArena HTML 1440；Vibe Code Bench v1.1.1 76.4%（Vals 测 76.43%）、Finance Agent v2.1 66.7%、Posttrain Bench v1.2 38.2%、Frontier SWE-v2 38.8%——本表没有这几列。",
-    "en": "MiniMax's new flagship, aimed at long-horizon coding and agentic work. Reasoning is always on (five settings, low to max, default max), and it is served on Huawei Ascend 950DT chips. Listed by AA on Dec 4 at Index 47, level with Kimi K3.1 Pro at less than half the cost per task. Not in the table (from Table 2 of MiniMax's technical report, max setting, unless noted): Terminal-Bench 4.1 at 56.6%, 56.1% in AA's own run (a different version from the two TB 4.0 columns); SWE-Marathon v1.2 at 44.0% (this column takes v1.1 only); OSWorld v2.1 full set at 80.0% (this column is the offline subset); Agent Arena 1194, Code Arena WebDev 1725 (M4 rated by AutoEval) and DesignArena HTML 1440; Vibe Code Bench v1.1.1 76.4% (Vals measured 76.43%), Finance Agent v2.1 66.7%, Posttrain Bench v1.2 38.2% and Frontier SWE-v2 38.8% have no column here."
+    "zh": "MiniMax 的新旗舰，主打长程编码和智能体任务，推理一直开着（low 到 max 五档，默认 max），在华为昇腾 950DT 上部署。AA 12 月 4 日上榜：指数 47，和 Kimi K3.1 Pro 持平，每题成本不到它的一半。没填进表的（除注明外都来自 MiniMax 技术报告表 2，max 档）：Terminal-Bench 4.1 是 56.6%，AA 独立测 56.1%（AA 的测法和表里 Vals 那列不同）；SWE-Marathon v1.2 是 44.0%（本列只收 v1.1）；OSWorld v2.1 全集 80.0%（本列是离线子集）；Agent Arena 1194、Code Arena WebDev 1725（M4 用 AutoEval）、DesignArena HTML 1440；Vibe Code Bench v1.1.1 76.4%（Vals 测 76.43%）、Finance Agent v2.1 66.7%、Posttrain Bench v1.2 38.2%、Frontier SWE-v2 38.8%——本表没有这几列。",
+    "en": "MiniMax's new flagship, aimed at long-horizon coding and agentic work. Reasoning is always on (five settings, low to max, default max), and it is served on Huawei Ascend 950DT chips. Listed by AA on Dec 4 at Index 47, level with Kimi K3.1 Pro at less than half the cost per task. Not in the table (from Table 2 of MiniMax's technical report, max setting, unless noted): Terminal-Bench 4.1 at 56.6%, 56.1% in AA's own run (a different harness from the table's Vals column); SWE-Marathon v1.2 at 44.0% (this column takes v1.1 only); OSWorld v2.1 full set at 80.0% (this column is the offline subset); Agent Arena 1194, Code Arena WebDev 1725 (M4 rated by AutoEval) and DesignArena HTML 1440; Vibe Code Bench v1.1.1 76.4% (Vals measured 76.43%), Finance Agent v2.1 66.7%, Posttrain Bench v1.2 38.2% and Frontier SWE-v2 38.8% have no column here."
    },
    "scores": {
     "aa": {
@@ -6047,24 +6061,24 @@
      }
     },
     "vals": {
-     "d": "61.65",
-     "v": 61.65,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "61.90",
+     "v": 61.9,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 15，略高于 Kimi K3.1 Pro（60.88%），开放权重类第一。max 档。每题成本 $2.35。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #15 of 45 on the full Vals leaderboard, just ahead of Kimi K3.1 Pro (60.88%) and first among open-weight models. Max setting. Cost per task $2.35. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 15。每题成本 $2.35。v2.2 是 61.65%（每题 $2.35）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #15 of 35 rows on the full Vals leaderboard. Cost per task $2.35. v2.2: 61.65% ($2.35 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
      "d": "44.95",
      "v": 44.95,
-     "src": "vals_ai",
-     "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-03 上榜），Vals 全榜 72 个模型里排第 19。max 档。每题成本 $3.65。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (listed 2026-12-03), #19 of 72 on the full Vals leaderboard. Max setting. Cost per task $3.65. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 21。每题成本 $3.65。4.0 是 44.95%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #21 of 46 rows. Cost per task $3.65. 4.0: 44.95%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "fc2": {
      "d": "32.9<sup>AA</sup>",
@@ -6151,24 +6165,24 @@
      }
     },
     "vals": {
-     "d": "56.24",
-     "v": 56.24,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "56.59",
+     "v": 56.59,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 25（12-02 版是 44 个里第 24），max 档。每题成本 $2.18。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #25 of 45 on the full Vals leaderboard (#24 of 44 in the 12-02 release), max setting. Cost per task $2.18. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 21。每题成本 $2.18。v2.2 是 56.24%（每题 $2.18）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #21 of 35 rows on the full Vals leaderboard. Cost per task $2.18. v2.2: 56.24% ($2.18 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
-     "d": "42.93",
-     "v": 42.93,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "43.94",
+     "v": 43.94,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 上榜），Vals 全榜 72 个模型里排第 21，max 档，3 次平均。每题成本 $2.49。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (listed 2026-12-02), #21 of 72 on the full Vals leaderboard, max setting, average of 3 runs. Cost per task $2.49. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 22。每题成本 $2.49。4.0 是 42.93%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #22 of 46 rows. Cost per task $2.49. 4.0: 42.93%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "46.2",
@@ -6176,8 +6190,8 @@
      "src": "release_table",
      "cf": "中",
      "note": {
-      "zh": "Amazon 发布表（Hugging Face 模型卡），Amazon 自己跑，pass@1，没写工具和推理设置。同表 Kimi K3.1 Pro 63.3%（本列 65.7%）、Inkling 2 Small 12.9%（本列 13.1%），Amazon 的跑法略严。Vals 测 42.93%，AA 测 TB 4.1 是 49.0%。〔中〕",
-      "en": "Amazon's launch table (Hugging Face card), run by Amazon, pass@1, harness and reasoning setting not stated. The same table gives Kimi K3.1 Pro 63.3% (65.7% here) and Inkling 2 Small 12.9% (13.1% here), so Amazon's runs are slightly stricter. Vals measured 42.93%; AA measured 49.0% on TB 4.1. [medium]"
+      "zh": "Amazon 发布表（Hugging Face 模型卡），Amazon 自己跑，pass@1，没写工具和推理设置。同表 Kimi K3.1 Pro 63.3%（本列 65.7%）、Inkling 2 Small 12.9%（本列 13.1%），Amazon 的跑法略严。Vals 测 4.0 是 42.93%，AA 测 TB 4.1 是 49.0%。〔中〕",
+      "en": "Amazon's launch table (Hugging Face card), run by Amazon, pass@1, harness and reasoning setting not stated. The same table gives Kimi K3.1 Pro 63.3% (65.7% here) and Inkling 2 Small 12.9% (13.1% here), so Amazon's runs are slightly stricter. Vals measured 42.93% on 4.0; AA measured 49.0% on TB 4.1. [medium]"
      }
     },
     "fc2": {
@@ -6276,24 +6290,24 @@
      }
     },
     "vals": {
-     "d": "29.69",
-     "v": 29.69,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "29.68",
+     "v": 29.68,
      "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 43，high 档，经 Baseten 调用。每题成本 $0.63。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #43 of 45 on the full Vals leaderboard, high setting, served via Baseten. Cost per task $0.63. [high]"
-     }
+      "zh": "Vals Index v2.3（2026-12-11 更新），Vals 全榜 35 行里排第 33。high 档，经 Baseten 调用。每题成本 $0.63。v2.2 是 29.69%（每题 $0.63）。〔高〕",
+      "en": "Vals Index v2.3 (updated 2026-12-11), #33 of 35 rows on the full Vals leaderboard. High effort, via Baseten. Cost per task $0.63. v2.2: 29.69% ($0.63 per task). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vals": {
      "d": "0.00",
      "v": 0.0,
-     "src": "vals_ai",
-     "cf": "高",
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测，Vals 全榜 72 个模型里排第 71，一题都没做出来。每题成本 $0.86。AA 测 TB 4.1 也是 0.0%。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent, #71 of 72 on the full Vals leaderboard, with no task solved. Cost per task $0.86. AA also measured 0.0% on TB 4.1. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 46。每题成本 $0.86。4.0 是 0.00%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #46 of 46 rows. Cost per task $0.86. 4.0: 0.00%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "fc2": {
      "d": "6.1<sup>AA</sup>",
@@ -6370,25 +6384,15 @@
       "en": "Artificial Analysis v5.0.2 model page, xhigh setting. $3.27 per task over the full index. [high]"
      }
     },
-    "vals": {
-     "d": "61.66",
-     "v": 61.66,
-     "src": "vals_ai",
-     "cf": "高",
-     "note": {
-      "zh": "Vals Index v2.2（2026-12-03 更新），Vals 全榜 45 个模型里排第 14，比 MiniMax M4（61.65%）高 0.01。xhigh 档。每题成本 $9.33。11 月 15 日上榜时是 63.20%（38 个里第 11），之后重测。〔高〕",
-      "en": "Vals Index v2.2 (updated 2026-12-03), #14 of 45 on the full Vals leaderboard, 0.01 ahead of MiniMax M4 (61.65%). Xhigh setting. Cost per task $9.33. It was 63.20% (#11 of 38) when first listed on Nov 15, before a re-run. [high]"
-     }
-    },
     "tb4_vals": {
-     "d": "48.48",
-     "v": 48.48,
-     "src": "vals_ai",
-     "cf": "高",
+     "d": "49.49",
+     "v": 49.49,
      "note": {
-      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-02 版），Vals 全榜 72 个模型里排第 18，xhigh 档。每题成本 $3.90。〔高〕",
-      "en": "Run by Vals with mini-SWE-agent (2026-12-02 release), #18 of 72 on the full Vals leaderboard, xhigh setting. Cost per task $3.90. [high]"
-     }
+      "zh": "Vals 用 mini-SWE-agent 统一测（2026-12-11 更新，由 4.0 的运行按 4.1 重新判分），全榜 46 行里排第 18。每题成本 $3.90。4.0 是 48.48%。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated 2026-12-11; the 4.0 runs regraded on 4.1), #18 of 46 rows. Cost per task $3.90. 4.0: 48.48%. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     },
     "tb4_vendor": {
      "d": "48.5",
@@ -6396,8 +6400,8 @@
      "src": "release_table",
      "cf": "中",
      "note": {
-      "zh": "Qwen 发布表（Qwen 官方博客页面没能读到正文，经 LLM Stats 转录），xhigh 档。和 AA 模型页的 TB 4.0 48.5% 相同；同表 Kimi K3.1 Pro 67.2% 也是 AA 测的值，看来这一行用的是 AA 的测试。Vals 测 48.48%。〔中〕",
-      "en": "Qwen's launch table (the Qwen blog body did not render; via LLM Stats' transcription), xhigh setting. It matches the 48.5% TB 4.0 on AA's model page, and the same table's Kimi K3.1 Pro 67.2% is also AA's figure, so this row appears to use AA's runs. Vals measured 48.48%. [medium]"
+      "zh": "Qwen 发布表（Qwen 官方博客页面没能读到正文，经 LLM Stats 转录），xhigh 档。和 AA 模型页的 TB 4.0 48.5% 相同；同表 Kimi K3.1 Pro 67.2% 也是 AA 测的值，看来这一行用的是 AA 的测试。Vals 测 4.0 是 48.48%。〔中〕",
+      "en": "Qwen's launch table (the Qwen blog body did not render; via LLM Stats' transcription), xhigh setting. It matches the 48.5% TB 4.0 on AA's model page, and the same table's Kimi K3.1 Pro 67.2% is also AA's figure, so this row appears to use AA's runs. Vals measured 48.48% on 4.0. [medium]"
      }
     },
     "fc2": {
@@ -6438,6 +6442,18 @@
      "note": {
       "zh": "Artificial Analysis 模型页，AA 现在把这项标作 v2.1（和本列其他模型同一个 AA 榜）。xhigh 档。〔中〕",
       "en": "Artificial Analysis model page, which now labels this v2.1 (the same AA leaderboard as the rest of this column). Xhigh setting. [medium]"
+     }
+    }
+   },
+   "blank": {
+    "vals": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Vals Index v2.3（12-11 更新）没有列它。v2.2 是 61.66%（每题 $9.33），两版不能混用。",
+      "en": "Not listed on the Vals Index v2.3 (updated Dec 11). It scored 61.66% on v2.2 ($9.33 per task); the two versions should not be mixed."
      }
     }
    }
@@ -7625,8 +7641,8 @@
         "d": "70.6",
         "v": 70.6,
         "note": {
-         "zh": "带防护，最高推理强度。Vals 独立测是 64.14%。",
-         "en": "With safeguards, highest reasoning effort. Vals's independent run: 64.14%."
+         "zh": "带防护，最高推理强度。Vals 独立测 4.0 是 64.14%。",
+         "en": "With safeguards, highest reasoning effort. Vals' independent 4.0 run: 64.14%."
         }
        },
        "haiku-5-5": {
@@ -8793,8 +8809,8 @@
     "en": "Fig 3-2 Vals Index (independent, all models)"
    },
    "source_tip": {
-    "zh": "<b>来源</b>Vals AI 榜单，v2.2，全部模型取 2026-12-03 版（12-03 新上榜 MiniMax-M4；其余模型分数与 11-25 版相同，Amazon Ergo 1.0、Qwen 4 Max 等不在本报告范围）。<br>横轴从 {min}% 起，所以用点不用条。〔高〕",
-    "en": "<b>Source</b>Vals AI leaderboard, v2.2; every model from the 2026-12-03 release (MiniMax-M4 newly listed on Dec 3; other models score the same as in the 11-25 release; Amazon Ergo 1.0, Qwen 4 Max and others are outside this report's scope).<br>The axis starts at {min}%, so dots rather than bars. [high]"
+    "zh": "<b>来源</b>Vals AI 榜单 v2.3，全部取 2026-12-11 版（35 行，含 GPT-6.3 Astra 的 4 个低档；Gemini 4 Argon、Grok 4.7、Muse Wonder Full、Muse Ember 1.1、Qwen 4 Max 等没进 v2.3 榜，不画）。<br>横轴从 {min}% 起，所以用点不用条。〔高〕",
+    "en": "<b>Source</b>Vals AI leaderboard v2.3, all from the 2026-12-11 release (35 rows, including four lower-effort GPT-6.3 Astra rows; Gemini 4 Argon, Grok 4.7, Muse Wonder Full, Muse Ember 1.1, Qwen 4 Max and others are not on v2.3 and are not drawn).<br>The axis starts at {min}%, so dots rather than bars. [high]"
    },
    "label": {
     "zh": "Vals Index",
@@ -8833,20 +8849,20 @@
   "f43": {
    "bench": "tb4_vals",
    "caption": {
-    "zh": "图 3-3　Terminal-Bench 4.0（Vals 独立测，全部模型）",
-    "en": "Fig 3-3 Terminal-Bench 4.0 (independent, Vals; all models)"
+    "zh": "图 3-3　Terminal-Bench 4.1（Vals 独立测，全部模型）",
+    "en": "Fig 3-3 Terminal-Bench 4.1 (independent, Vals; all models)"
    },
    "source_tip": {
-    "zh": "<b>来源</b>Vals AI 的 Terminal-Bench 4.0 榜，所有模型用同一个工具 mini-SWE-agent 测，全部取 2026-12-04 读到的版本（页面仍标 12-02，已含 12-03 上榜的 MiniMax-M4；其余分数与 11-18 / 11-19 版相同）。<br>厂商自报的 TB 4.0 各用各的工具，不在这张图里。〔高〕",
-    "en": "<b>Source</b>Vals AI's Terminal-Bench 4.0 leaderboard, every model run with the same mini-SWE-agent harness, all from the version read on 2026-12-04 (the page is still dated 12-02 but already lists MiniMax-M4, added Dec 3; other scores match the 11-18 / 11-19 releases).<br>Vendor-reported TB 4.0 scores use each vendor's own harness and are not in this chart. [high]"
+    "zh": "<b>来源</b>Vals AI 的 Terminal-Bench 4.1 榜（2026-12-11 更新，46 行），所有模型用同一个工具 mini-SWE-agent 测；4.1 是把 4.0 的运行重新判分。没进 4.1 榜的（Gemini 4 Argon、Fable 5.1、Grok 4.7 等）不画。<br>厂商自报的 TB 4.0 各用各的工具，不在这张图里。〔高〕",
+    "en": "<b>Source</b>Vals AI's Terminal-Bench 4.1 leaderboard (updated 2026-12-11, 46 rows), every model run with the same mini-SWE-agent harness; 4.1 regrades the 4.0 runs. Models not on the 4.1 board (Gemini 4 Argon, Fable 5.1, Grok 4.7 and others) are not drawn.<br>Vendor-reported TB 4.0 scores use each vendor's own harness and are not in this chart. [high]"
    },
    "label": {
-    "zh": "Terminal-Bench 4.0",
-    "en": "Terminal-Bench 4.0"
+    "zh": "Terminal-Bench 4.1",
+    "en": "Terminal-Bench 4.1"
    },
    "axis": {
     "min": 0,
-    "max": 70,
+    "max": 80,
     "step": 10
    },
    "head": [
@@ -8855,8 +8871,8 @@
      "en": "Model"
     },
     {
-     "zh": "TB 4.0（0–{max}%）",
-     "en": "TB 4.0 (0–{max}%)"
+     "zh": "TB 4.1（0–{max}%）",
+     "en": "TB 4.1 (0–{max}%)"
     },
     {
      "zh": "%",
@@ -8869,8 +8885,8 @@
    ],
    "mark": "bar",
    "toc": {
-    "zh": "图 3-3 Terminal-Bench 4.0 排名",
-    "en": "Fig 3-3 Terminal-Bench 4.0 ranking"
+    "zh": "图 3-3 Terminal-Bench 4.1 排名",
+    "en": "Fig 3-3 Terminal-Bench 4.1 ranking"
    },
    "xcol": "cost"
   },
