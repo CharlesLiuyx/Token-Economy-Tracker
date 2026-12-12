@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-12
+    items:
+      - tag: Model
+        text:
+          zh: Anthropic 12-10 更新 8 月风险报告中的两项评估：AI 自动化 AI 研发的灾难性风险从「低」改为「不确定」，失准（misalignment）风险仍为「低」但较 8 月上升；原因是内部当前最强模型「Model 7」能力大幅提升。下一代前沿模型的预训练推迟到 1 月，进展不满意还会继续推迟。
+          en: "On Dec 10 Anthropic updated two assessments from its August Risk Report: catastrophic risk from automated AI R&D moved from \"low\" to \"uncertain\", and misalignment risk stays \"low\" but has increased since August, driven by the capabilities of its current best internal model, \"Model 7\". Pretraining of its next frontier model is delayed until January and may slip further if progress is unsatisfactory."
+        source_url: https://www.anthropic.com/news/risk-report-updates
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-12 为 234.4 万亿 token，比 12-11 的 228.0 万亿多 2.8%，连续第三天回升，但仍比 7 天前少 8%。Claude Opus 5.5 升到 11.62 万亿（7 天 +42%），GPT-6 Luna 为 8.09 万亿、与前一天持平。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 234.4T tokens on Dec 12, up 2.8% from 228.0T on Dec 11 and a third straight daily rise, though still 8% below a week earlier. Claude Opus 5.5 rose to 11.62T (+42% over seven days); GPT-6 Luna was flat day over day at 8.09T."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: GPT-6.3 Astra（12-11 发布）12-12 进入 OpenRouter 用量数据，首日滚动 7 天用量 163 亿 token。同档对手 Claude Fable 5.2 三天内从 1.24 万亿（12-09）涨到 1.74 万亿（+41%），上一代 GPT-6.2 Astra 同期从 8981 亿降到 7308 亿（−19%）。
+          en: "GPT-6.3 Astra (released Dec 11) entered OpenRouter usage data on Dec 12 with 16.3B tokens of rolling 7-day usage. Over the prior three days its rival Claude Fable 5.2 rose from 1.24T (Dec 9) to 1.74T (+41%), while the previous GPT-6.2 Astra fell from 898.1B to 730.8B (-19%)."
+        source_url: "#p-or_tracked"
   - date: 2026-12-11
     items:
       - tag: Model
