@@ -53,7 +53,7 @@ json.dump(V, open(os.path.join(DD, 'vendors.json'), 'w', encoding='utf-8'), ensu
 py = sys.executable; comp = os.path.join(ROOT, 'compute', 'build.py')
 last = {}
 for rnd in (1, 2):
-    for cmd in ([os.path.join(ROOT, 'build_tables.py'), after, '--data', DD, '--no-ch1-check'], [comp, after, '--data', DD]):
+    for cmd in ([os.path.join(ROOT, 'build_tables.py'), after, '--data', DD], [comp, after, '--data', DD]):
         log = subprocess.run([py] + cmd, capture_output=True, text=True)
         if log.returncode: print(log.stdout, log.stderr); sys.exit(1)
         if rnd == 1: print(log.stdout.strip())
@@ -86,13 +86,14 @@ res = {
     'f44_points': [len(re.findall(r'class="spt', fig(B, 'f44'))), len(re.findall(r'class="spt', fig(A, 'f44')))],
     'meta': re.search(r'<p class="meta">.*?</p>', A).group(0),
     'missing_open_weights': missing_ow,
-    'test_model_closed_tag': re.search(r'TEST Model<span class="tag ow-c"', t21a) is not None,
-    'test_open_open_tag': re.search(r'TEST Open<span class="tag ow-o"', t21a) is not None,
+    'test_model_closed_tag': re.search(r'TEST Model<span class="tag ow-c"', A) is not None,     # 2026-12-12 起开源 / 闭源标签只在第 2 章图里，表 1-1 靠「开放权重」列
+    'test_open_open_tag': re.search(r'TEST Open<span class="tag ow-o"', A) is not None,
+    't21_no_ow_tag': 'class="tag ow-' not in t21a,
 }
 ok = (idem and res['t21_rows'][1] == res['t21_rows'][0] + 2 and res['t21_cols'][1] == res['t21_cols'][0] + 1 and res['testb_header']
       and len(res['testb_cells']) == 2 and res['t21_testv_group'] and res['t21_test_model_tags'] and '>72<' in res['t21_test_model_aa']
       and res['f21_lanes'][1] == res['f21_lanes'][0] + ['testv'] and res['testv_css'] and res['f41_legend_testv_in_open_group'] and res['f44_points'][1] == res['f44_points'][0] + 2
-      and not missing_ow and res['test_model_closed_tag'] and res['test_open_open_tag'])
+      and not missing_ow and res['test_model_closed_tag'] and res['test_open_open_tag'] and res['t21_no_ow_tag'])
 res['ok'] = ok
 json.dump(res, open(os.path.join(OUT, 'result.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(res, ensure_ascii=False, indent=1))

@@ -18,7 +18,7 @@
 | `大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM.html` | 正式报告（单文件，中英双语） |
 | `data/models.json` | 模型、Bench 列、分数、价格、许可证、参数、发布日、时间轴节点、表 2-1 列配置、表 2-2、图 3-x 配置、快照日期、大厂与开源来源（`sources_ch3`） |
 | `data/vendors.json` | 厂商表：顺序、颜色、泳道顺序、主分组 `group` 与筛选标签 `tags`（groups：前沿 / 大厂 / 开源；一家可多个标签，Google＝前沿＋大厂，Amazon、Nvidia、Alibaba＝大厂＋开源） |
-| `i18n/static.json` | 不属于上面两个文件的全部固定文字：顶栏控件、目录头、各章标题、第 1 章结论、第 4 章（怎么读）、附录手写来源、图 2-1 图注图例、术语表 TERMS、页面 JS 的界面字 |
+| `i18n/static.json` | 不属于上面两个文件的全部固定文字：顶栏控件、目录头、各章标题、第 3 章（怎么读）、附录手写来源、图 1-1 图注图例、术语表 TERMS、页面 JS 的界面字 |
 | `research/` | 加模型前的调研底稿（每份 JSON 带分数、价格、出处与 caveats）、官方品牌色调研 `2026-11-22-brand-colors.json` 和改章裁定 `decisions-ch3.md`。构建不读它；第 3 章数据由 `qa/oneoff/ch3_import.py` 从这里一次性导入 |
 | `bilingual.py` | 两个构建脚本共用：双语输出规则、图 2-1 横轴推导 |
 | `build_tables.py` | 读 data/ 和 i18n/，重写报告里 `<!--data:…-->` 标记之间的内容 |
@@ -42,8 +42,9 @@
     第 2 章 `t21hints`、`t21`（全部模型）、`f21hl`（图 2-1 的 `<div class="hl">`，带横轴起点和天数）、`f21lanes`（全部厂商泳道）、`f21axis`、`t22hints`、`t22`；
     第 3 章 `f41`…`f45`；附录 `appendix`、`src3`（大厂与开源来源）；
     页面脚本 `c34js`（JS 里写成 `/*<!--data:c34js:…-->*/`：散点标签避让 fitScatter，接在 relayout 后面；标签筛选）。
-  - 固定文字块（来自 `i18n/static.json`，名字带 `s-` 前缀）：`s-chrome`（顶栏按钮、语言切换、更多菜单、目录头）、`s-hd-*`（各章标题：h1、h2、h4、h5、h6、h21/h22、h41–h45）、`s-ch1`、`s-ch5`、`s-src`、`s-f21cap` / `s-f21leg1` / `s-f21leg2`（图 2-1 图注与图例）、`s-css`（随语言变的 CSS 文字）、`s-terms`（TERMS / ALIAS / ALIAS_EN）、`s-ui`（I18N 界面字）。
-  - 章节（2026-11-24 起）：1 结论｜2 模型：前沿 · 大厂 · 开源（2.1 表 2-1 全部模型 / 图 2-1 全部厂商泳道 + 算力、2.2 表 2-2、2.3 算力）｜3 全部模型对比（3.1 AA、3.2 Vals、3.3 TB 4.1 Vals（2026-12-12 起；bench key 仍叫 `tb4_vals`，不改名）、3.4 价格与得分散点、3.5 厂商自报六项）｜4 怎么读这些数｜附录 来源。
+  - 固定文字块（来自 `i18n/static.json`，名字带 `s-` 前缀）：`s-chrome`（顶栏按钮、语言切换、更多菜单、目录头）、`s-hd-*`（各章标题：h2、h4、h5、h6、h21/h22、h41–h45）、`s-ch5`、`s-src`、`s-f21cap` / `s-f21leg1` / `s-f21leg2`（图 1-1 图注与图例）、`s-css`（随语言变的 CSS 文字）、`s-terms`（TERMS / ALIAS / ALIAS_EN）、`s-ui`（I18N 界面字）。
+  - 章节（2026-12-12 起，用户要求去掉「结论」章、首屏直接是表格，可见编号整体前移一位）：1 模型：前沿 · 大厂 · 开源（1.1 表 1-1 全部模型 / 图 1-1 全部厂商泳道 + 算力、1.2 表 1-2、1.3 算力，图 1-2 / 1-3、表 1-3）｜2 全部模型对比（2.1 AA、2.2 Vals、2.3 TB 4.1 Vals（bench key 仍叫 `tb4_vals`）、2.4 价格与得分散点、2.5 厂商自报六项，图 2-1…2-5）｜3 怎么读这些数｜附录 来源。**本文其余处、代码注释、qa 脚本名（`ch2_equiv.py`）里的「第 2 章 / 表 2-1 / 图 3-x」是旧编号**：旧第 2 章＝现第 1 章，旧第 3 章＝现第 2 章，旧第 4 章＝现第 3 章（表、图、小节号同样减一）。
+  - 首屏（2026-12-12 起）：正文 `h1` 只给读屏（标题与快照日已在顶栏），首屏只有一行 `meta`＝模型计数，不再有 `meta_prefix`。全局不写重复信息：图注不重复小节标题，表 1-1 模型名后不挂开源 / 闭源标签（「开放权重」列已写明；第 2 章图里仍挂）。
   - **HTML id 沿用旧名**：第 3 章是 `section#s4`（标题 `h4`、`h41`…`h45`，图 `f41`…`f45`），第 4 章是 `section#s5`（`h5`、`s-ch5`）。只改了可见编号（`static.json` 的 `templates.hd-h4/hd-h5` 与 `strings.hd_h4x`），免得 compute 与 qa 的选择器跟着变。
   - 标签筛选器（表 2-1 模型列表头右上角，由 `t21()` 输出）：见第 13.1 节。
 - `compute/build.py` 只改 `<!--compute:…-->`：图 2-1 顶部刻度、三条算力泳道、图 2-1 的算力图例和「怎么读」、2.3 节（含图 2-2 / 2-3、表 2-3）、算力来源、算力术语、相关 JS（其中时间轴指示线 / 磁吸和底部快照标签避让 fitSnap 对页面里所有 `.hl` 生效）。
@@ -91,7 +92,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 | 字段 | 说明 |
 |---|---|
 | `meta.snapshot` | 快照日期 `YYYY-MM-DD`。顶栏、首屏、图 3-x 来源提示、附录「核对方式」、**图 2-1 的整个横轴**（第 7 节）都从这里来 |
-| `meta.title` / `meta_prefix` / `appendix_hints` | 报告标题（h1、顶栏、`<title>` 同源）、首屏前缀、附录提示（`{snapshot}` 会被替换） |
+| `meta.title` / `appendix_hints` | 报告标题（h1、顶栏、`<title>` 同源）、附录提示（`{snapshot}` 会被替换） |
 | `layout.t21` / `layout.t22` | 列宽（em），中英共用一套。t21：`model`、各基本列、`bench`（Bench 列默认宽），也可按 bench key 单独设（现在 `progb`、`swem`）。原值是浏览器实测的；新列沿用同组宽度。脚本按中英两种文字估算放不下时会打印提示，这时调大这里的值或把英文写短 |
 | `t21` | 表 2-1（全部模型）的列配置，见第 13.2 节：`toc`、`c0`、`groups[]`（`key`＝basic / indep / general / ext / cyber / life、`label`、`short`（「怎么读」提示里用）、`tip`、**`cols`**）、`basic`（release / price_in / price_out / license / params 的表头文字与提示，`{max}`＝公开模型最高价）、`hints`（占位 `{n_models}` `{n_bench}` `{n_groups_zh}`（中文「四」/ 英文 four，取自 `ui.groups_zh_digits`）`{group_names}` `{price_in_max}` `{price_out_max}`） |
 | `benches[]` | 每个 Bench 一列；表 2-1 的列序由 `t21.groups[].cols` 决定，每个 bench 都必须被某组点名。`key`、`label`、`name`、`unit`（`%`、` 个` / ` hijacks`、空）、`group`、`direction`（`higher` / `lower`）、`bar`（`auto` / `zero` / `minmax`，见 build_tables.py 开头）、`desc`（表头提示；脚本会自动接上「有分数的模型：N 个。」） |
@@ -123,7 +124,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 |---|---|
 | `strings` | 短文字（菜单、标题、图注、图例）。模板里用 `{{t:键}}` 输出文字，`{{a:属性:键}}` 输出属性 |
 | `templates` | 带占位的 HTML 片段（顶栏、各章标题、图 2-1 图注图例）。结构改动改这里；`{{lang}}` 是语言切换按钮，`{{flt}}` 是标签筛选器（由 `vendors.json` 的 groups / tags 生成） |
-| `blocks` | 整段 HTML，中英各一份（`ch1` 第 1 章结论、`ch5` 第 4 章「怎么读」（键名沿用旧名）、`src` 附录手写来源）。两份结构要对应（同样的条目、同样的链接） |
+| `blocks` | 整段 HTML，中英各一份（`ch5` 第 3 章「怎么读」（键名沿用旧名）、`src` 附录手写来源）。两份结构要对应（同样的条目、同样的链接） |
 | `terms` | 术语表：`n` 名称、`d` 释义，各 `{zh, en}`。算力相关术语在 `compute/build.py` 的 `C_TERMS` |
 | `alias` | 正文里自动加术语下划线的词：`zh` 管中文和两种语言共用的文字，`en` 管英文文字。长词优先、英文按词边界 |
 | `js_ui` | 页面 JS 用的界面字（返回按钮等）；标题自动取 `models.json` 的 `meta.title` |
@@ -140,7 +141,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 4. 在 `timeline_events` 里加节点：先宣布后开放的，加一个 `hollow: true` 的宣布节点和一个开放节点，模型的 `release` 写开放日，`release_star: true`，`release_tip` 写两个日期。同一天同一家发多个模型，合成一个节点（label 用「A · B」）。
 5. 有 System Card 专项分数的，在 `t22` 里加列或补格子。
 6. 跑第 3 节的命令。看提示行：列宽、轴外扩、节点在横轴外、英文缺失都会提示。
-7. **人工判断**：第 1 章结论要不要改（`i18n/static.json → blocks.ch1`，中英两份一起改；后 3 条由 `check_ch1()` 核对，数据一变构建就失败并告诉你缺哪句）；第 4 章（`blocks.ch5`）是否还成立；附录来源（`blocks.src`，中英两份都加新链接；大厂与开源的来源加到 `models.json → sources_ch3`）。
+7. **人工判断**：第 3 章「怎么读」（`blocks.ch5`）是否还成立（原第 1 章结论与 `check_ch1()` 已于 2026-12-12 删除）；附录来源（`blocks.src`，中英两份都加新链接；大厂与开源的来源加到 `models.json → sources_ch3`）。
 8. **大厂与开源的模型**（厂商不带「前沿」标签）另外要写 `license`、`params`、`row_tip`（前沿模型也可以写 `row_tip`）。厂商自报分数只填版本、单位、子集都和那一列一致的；不一致的不填，写进 `row_tip`（「没填进表的：…」）。同一个数各家表里不一样时，先用模型自家的表，再用别家表里口径一致的，note 里写清是谁报的、别家是多少。先整理成 `research/` 下的 JSON（出处、条件、caveats），再进 `models.json`。
 
 ## 6. 加一个新 Bench 列
@@ -160,7 +161,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 4. 算力月柱需要 `compute/model.json` 覆盖横轴的 6 个月（现在到 2027-06）。快照日超过 2027-06 前要先扩 `model.py` 的季度表，否则 `compute/build.py` 会断言失败。
 5. 换月前先演练：`python3 qa/rehearse_snapshot.py 2027-01-10 /tmp/rehearse /usr/bin/google-chrome`（在临时副本里改快照日、构建两遍、检查横轴首月 / 末柱 / 竖线位置 / 越界 / 重叠并截图，不碰正式文件）。
 6. 2.3 节的结论文字（Rubin 过半的月份等）有断言保护：数据变了会构建失败，届时要人工改结论再改断言。
-7. 正文里还有手写的日期（第 1 章、Vals「2026-11-16」、Epoch「2026-11-19 版」等），不是快照日期，不要批量替换。
+7. 正文里还有手写的日期（Vals「2026-11-16」、Epoch「2026-11-19 版」等），不是快照日期，不要批量替换。
 8. 2026-11-24 起全报告只有一个快照日：原第 3 章的单独快照（`meta.chapters.ch3`）随章节合并删掉了。
 
 ## 8. 版本与备份
@@ -228,7 +229,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 - 模型列宽也跟着算（`fitCols.c0`，每次 relayout 先跑）：取当前语言、当前筛选下可见模型名格（含受限 / 闭源小标签）的最宽内容，和表头需要的宽度（「模型」+ 筛选器 + 间距）取大者（Range 实测，模型名不折行），按语言 + 筛选 + 字号缓存。`layout.t21.model` 只是无 JS 时的初值。
 - 不受筛选影响：表 2-2（Mythos 专项）、2.3 节算力、图 2-1 的算力泳道。名次、色条、价格色条的最高价都按全部模型算，不随筛选变（「怎么读」提示里写了）。
 - `qa/browser_check.py` 每种组合都 Shift 点「开源」，断言表 2-1、图 2-1、图 3-1 只剩开源厂商，恢复后行数还原，并存 `flt` 截图。图 3-1 只画有 AA 分数的模型，所以图 3-1 只要求「全开时在图里出现的开源厂商」都还在（2026-12-04 起：MiniMax M4 还没有 AA）。
-- 首屏计数「前沿 N 个 + 大厂与开源 M 个」：带 / 不带「前沿」标签的厂商（Google 算前沿）。第 1 章 `check_ch1()` 同样按这个分。
+- 首屏计数「前沿 N 个 + 大厂与开源 M 个」：带 / 不带「前沿」标签的厂商（Google 算前沿）。
 
 ### 13.2 表 2-1 的列配置怎么写
 `models.json → t21.groups[]` 每组一个 `cols` 列表，列名两种：
@@ -252,7 +253,7 @@ FrontierCode 2.0 列里带 `<sup>AA</sup>` 角标的是 Artificial Analysis 自�
 
 ### 13.4 散点图（图 3-4）规则
 - 横轴输出价（对数），纵轴 AA v5.0.2（2026-11-25 起；AA 新榜上没有的 Fable 5.1、GPT-6.1 Sol、Grok 4.6 仍是 v5.0.1，格子提示写明）。只画同时有 AA 和 API 价的模型；有 AA 没价格的进图注（现在是 Muse Wonder Full）。
-- 点色＝厂商色；实心＝不开放权重，空心＝开放权重（2026-12-05 起按 `open_weights`，与模型名后的开源 / 闭源小标签一致；许可证格写「未放出」的 GLM-5.4、MiniMax M4 算闭源、画实心。第 1 章 `check_ch1()` 的「开放权重第一 / 第二」同样按 `open_weights`）。完全重合的点左右错开 12px。
+- 点色＝厂商色；实心＝不开放权重，空心＝开放权重（2026-12-05 起按 `open_weights`，与第 2 章图里模型名后的开源 / 闭源小标签一致；许可证格写「未放出」的 GLM-5.4、MiniMax M4 算闭源、画实心）。完全重合的点左右错开 12px。
 - 标签：页面 JS `fitScatter` 按 AA 从高到低依次在 12 个候选位置里找不压点、不压别的标签、不出绘图区的位置；找不到就隐藏标签（悬停仍有完整提示）。`qa/browser_check.py` 断言可见标签互不重叠、不压点，并打印被隐藏的标签。
 - 横轴刻度在 `figures.f44.xaxis.ticks`；有模型的输出价超出 `min` / `max` 时构建打印提示，去改范围。
 

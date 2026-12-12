@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 compute/model.json 写进报告 HTML（图 2-1 到卡三行、2.3 节、术语、来源）。
+"""把 compute/model.json 写进报告 HTML（图 1-1 到卡三行、1.3 节、术语、来源）。
 幂等：每块内容包在 <!--compute:NAME:start--> … <!--compute:NAME:end--> 里（JS / CSS 里写成 /*<!--…-->*/）。
 标记必须已在报告里（第一次插入的锚点逻辑保留在下面，只在标记缺失时用）；之后只替换标记之间的内容。重复跑结果逐字节一致。
 双语：所有文字都写成 L('中文', 'English')，输出规则见 ../bilingual.py；页面按 :root[data-lang] 显示其一。
@@ -62,7 +62,7 @@ def en_m(v):
     """英文、单位已在轴上写明为 M 时：12.6 / 4.37 / 0.30"""
     m = v / 1e6; return ('%.1f' % m) if m >= 10 else ('%.2f' % m)
 def amt(v): return Bi(wan(v), en_num(v))                 # 带单位：436 万 / 4.36M
-def amt_n(v): return Bi(wan(v, False), en_m(v))          # 不带单位（图 2-2 柱顶）：436 / 4.36
+def amt_n(v): return Bi(wan(v, False), en_m(v))          # 不带单位（图 1-2 柱顶）：436 / 4.36
 def cnum(n):
     return format(int(round(n)), ',')
 def coef(x):
@@ -116,7 +116,7 @@ def stack_html(segs, am, cls='stk', tot_tip=''):
             k, ' ht' if sg['hatch'] else '', k, LANE_KEY[SK[k]['lane']], sg['h8'], sg['h4'], sg['units'], att('data-tiph', seg_tip(sg, am))))
     return out
 
-# ------------------------------------------------------------------ fig 2-1 lanes
+# ------------------------------------------------------------------ fig 1-1 lanes
 # 算力泳道上的事件节点（日期决定位置；落在横轴外的不画）
 PIN_EVENTS = {
     'nvidia': [('2026-08-26', 'nvidia',
@@ -195,12 +195,12 @@ def f21_hints():
     r8 = '%.1f' % (SK['r200']['f8'] / SK['b300']['f8']); r4 = '%.1f' % (SK['r200']['f4'] / SK['b300']['f4'])
     how = L('<b>怎么读</b>方块的左右位置就是日期；上下错开只是为了不重叠。<br>鼠标在图上移动，顶部刻度行读出日期；离节点 5 像素以内时，竖线和日期吸到节点上，同一天的节点一起放大。<br>内部代号模型画的是训练完成的时间段，时间来自 METR 的报告。<br>下面三行是每月到卡的算力：每月一根柱，按型号分段，柱顶是当月合计。三行用同一个纵轴，高度可以直接比。斜线段是预测或推算。',
             '<b>How to read</b>A marker\'s horizontal position is its date; vertical offsets only keep labels from overlapping.<br>Move the pointer across the chart and the sticky scale at the top reads out the date; within 5 px of a node, the line and date snap to it and every node on that day is enlarged.<br>Internal codenamed models are drawn as the period when training finished, taken from METR\'s report.<br>The three rows below show compute arriving each month: one bar per month, segmented by model, with the monthly total on top. All three rows share one vertical scale, so heights compare directly. Hatched segments are forecasts or estimates.')
-    lane = L('<b>算力行：每月到卡多少 H100 等效</b>到卡＝出货后往后挪 1–2 个月：Rubin、TPU、Trainium 挪 1 个月，Blackwell、Hopper、AMD 挪 2 个月。Nvidia 11 月 17 日说，大客户约 1 个月就能把 Rubin 投入生产，是 Grace Blackwell 的一半。<br>H100 等效＝颗数 × 每颗折合几颗 H100。按 8 位算力：每颗卡的稠密 FP8（或 INT8）÷ H100 的 1,979 TFLOPS；按 4 位算力：稠密 FP4 ÷ 同一个分母。<br>Rubin 和 GB300 不能按颗数比：一颗 Rubin 按 8 位约等于 %s 颗 GB300，按 4 位约 %s 颗。<br>出货数：到 2026 年 10 月以 Epoch AI（2026-11-19 版）为主；Rubin 下半年以 Nvidia 财季（7/27–10/25）的 Epoch 合计为锚、按爬坡拆到月；11 月起的出货用 SemiAnalysis（2026-11-13）的预测，两家都没有的由本报告推算。做法与假设见 2.3 节。〔中〕',
+    lane = L('<b>算力行：每月到卡多少 H100 等效</b>到卡＝出货后往后挪 1–2 个月：Rubin、TPU、Trainium 挪 1 个月，Blackwell、Hopper、AMD 挪 2 个月。Nvidia 11 月 17 日说，大客户约 1 个月就能把 Rubin 投入生产，是 Grace Blackwell 的一半。<br>H100 等效＝颗数 × 每颗折合几颗 H100。按 8 位算力：每颗卡的稠密 FP8（或 INT8）÷ H100 的 1,979 TFLOPS；按 4 位算力：稠密 FP4 ÷ 同一个分母。<br>Rubin 和 GB300 不能按颗数比：一颗 Rubin 按 8 位约等于 %s 颗 GB300，按 4 位约 %s 颗。<br>出货数：到 2026 年 10 月以 Epoch AI（2026-11-19 版）为主；Rubin 下半年以 Nvidia 财季（7/27–10/25）的 Epoch 合计为锚、按爬坡拆到月；11 月起的出货用 SemiAnalysis（2026-11-13）的预测，两家都没有的由本报告推算。做法与假设见 1.3 节。〔中〕',
              '<b>Compute rows: H100-equivalents arriving each month</b>Arrival = shipment shifted forward 1–2 months: 1 month for Rubin, TPU and Trainium; 2 months for Blackwell, Hopper and AMD. On Nov 17 Nvidia said large customers put Rubin into production in about 1 month, half the time Grace Blackwell took.<br>H100-equivalents = units × H100s per unit. 8-bit: each chip\'s dense FP8 (or INT8) ÷ the H100\'s 1,979 TFLOPS; 4-bit: dense FP4 ÷ the same denominator.<br>Rubin and GB300 cannot be compared unit for unit: one Rubin is about %s GB300s at 8-bit and about %s at 4-bit.<br>Shipments: through October 2026 mainly Epoch AI (2026-11-19 release); Rubin in the second half is anchored on Epoch\'s total for Nvidia\'s fiscal quarter (Jul 27–Oct 25) and spread by month along the ramp; shipments from November use SemiAnalysis forecasts (2026-11-13), and anything neither covers is our estimate. Method and assumptions in Section 2.3. [medium]') % (r8, r4)
     return ('<span class="hint"%s>%s<i>?</i></span><span class="hint"%s>%s<i>?</i></span>' % (
         att('data-tiph', how), TX(L('怎么读', 'How to read')), att('data-tiph', lane), TX(L('算力行', 'Compute rows'))))
 
-# ------------------------------------------------------------------ fig 2-2 quarterly
+# ------------------------------------------------------------------ fig 1-2 quarterly
 Q = M['arrive_quarterly']
 OTHER_TIP = L('其他＝AWS Trainium＋AMD', 'Other = AWS Trainium + AMD')
 def f22():
@@ -241,16 +241,16 @@ def f22():
                       q['quarter'], t['h8'], t['h4'], t['units'],
                       att('data-tip', L('%s 三条泳道合计到卡：%s 颗；%s（8 位）／%s（4 位）H100 等效。', '%s, all three rows: %s units arrived; %s (8-bit) / %s (4-bit) H100e.') % (q['quarter'], cnum(t['units']), amt(t['h8']), amt(t['h4']))),
                       TX(L('合计 %s', 'Total %s') % amt_n(t['h8']))))
-    how = L('<b>怎么读</b>每季三根柱，从左到右：Nvidia、Google TPU、其他（＝AWS Trainium＋AMD）。每根按型号分段，柱顶是这一季到卡的合计，季度下面是三家合计。<br>到卡季度＝出货月往后挪 1–2 个月之后所在的季度。<br>2027 年两季全部是预测或推算。<br>图例悬停只看一个型号；用上面的按钮切换换算方式，图 2-1 同步切换。',
-            '<b>How to read</b>Three bars per quarter, left to right: Nvidia, Google TPU, Other (= AWS Trainium + AMD). Each bar is segmented by model with the quarter\'s arrivals on top; the figure under each quarter is the three-row total.<br>Arrival quarter = the quarter a shipment lands in after shifting it forward 1–2 months.<br>Both 2027 quarters are entirely forecasts or estimates.<br>Hover the legend to isolate one model; the buttons above switch the conversion, and Fig 2-1 switches with it.')
-    return ('<figure id="f22" class="cmpfig"%s>' % att('data-toc', L('图 2-2 按季到卡', 'Fig 2-2 Quarterly arrivals')) +
-            '<figcaption>%s<span class="hint"%s>%s<i>?</i></span></figcaption>' % (TX(L('图 2-2　按季到卡：三家各多少 H100 等效（2025Q4–2027Q2）', 'Fig 2-2 Quarterly arrivals: H100-equivalents by supplier (2025Q4–2027Q2)')), att('data-tiph', how), TX(L('怎么读', 'How to read'))) +
+    how = L('<b>怎么读</b>每季三根柱，从左到右：Nvidia、Google TPU、其他（＝AWS Trainium＋AMD）。每根按型号分段，柱顶是这一季到卡的合计，季度下面是三家合计。<br>到卡季度＝出货月往后挪 1–2 个月之后所在的季度。<br>2027 年两季全部是预测或推算。<br>图例悬停只看一个型号；用上面的按钮切换换算方式，图 1-1 同步切换。',
+            '<b>How to read</b>Three bars per quarter, left to right: Nvidia, Google TPU, Other (= AWS Trainium + AMD). Each bar is segmented by model with the quarter\'s arrivals on top; the figure under each quarter is the three-row total.<br>Arrival quarter = the quarter a shipment lands in after shifting it forward 1–2 months.<br>Both 2027 quarters are entirely forecasts or estimates.<br>Hover the legend to isolate one model; the buttons above switch the conversion, and Fig 1-1 switches with it.')
+    return ('<figure id="f22" class="cmpfig"%s>' % att('data-toc', L('图 1-2 按季到卡', 'Fig 1-2 Quarterly arrivals')) +
+            '<figcaption>%s<span class="hint"%s>%s<i>?</i></span></figcaption>' % (TX(L('图 1-2　按季到卡：三家各多少 H100 等效（2025Q4–2027Q2）', 'Fig 1-2 Quarterly arrivals: H100-equivalents by supplier (2025Q4–2027Q2)')), att('data-tiph', how), TX(L('怎么读', 'How to read'))) +
             '<div class="legend">%s<span class="li2"><i class="htl"></i><span>%s</span></span>%s</div>' % (''.join(leg), TX(L('斜线：预测或推算', 'Hatched: forecast or estimate')), SWITCH) +
             '<div class="qc" data-cmax="%d,%d,%d"><div class="qc-unit cm-unit">%s</div><div class="qc-y"></div><div class="qc-plot"><div class="qc-grid"></div>%s</div><div class="qc-x">%s</div></div>' % (
                 QMAX['h8'], QMAX['h4'], QMAX['units'], TX(L('单位：万 H100 等效（8 位）', 'Unit: million H100e (8-bit)')), ''.join(groups), ''.join(xl)) +
             '</figure>')
 
-# ------------------------------------------------------------------ fig 2-3 coefficients
+# ------------------------------------------------------------------ fig 1-3 coefficients
 def f23():
     rows = sorted(M['skus'], key=lambda s: (-s['f8'], ORDER.index(s['key'])))
     mx = 36.0
@@ -276,8 +276,8 @@ def f23():
             '<b>How to read</b>Two bars per model: the upper bar is 8-bit compute, the lower bar 4-bit, both in "H100s per unit".<br>8-bit = the larger of dense FP8 and INT8, ÷ the H100\'s 1,979 TFLOPS. 4-bit = dense FP4 ÷ the same denominator; chips without FP4 get two equal bars.<br>The GB300 and Rubin rows are shaded: both count as "one chip", yet compute differs by 2–3.5×.<br>Hatched: the TPU v8i / v8t 8-bit figures are estimated as FP4 ÷ 2; both Rubin Ultra factors assume Rubin × 2.')
     rtip = L('一颗 Rubin 按 8 位算力是 %s ÷ %s ≈ %.1f 颗 GB300，按 4 位是 %s ÷ %s ≈ %.1f 颗。只数颗数，会把一颗 Rubin 当成一颗 GB300。',
              'At 8-bit, one Rubin is %s ÷ %s ≈ %.1f GB300s; at 4-bit it is %s ÷ %s ≈ %.1f. Counting units alone treats one Rubin as one GB300.') % (coefs(SK['r200']['f8']), coefs(SK['b300']['f8']), ratio8, coefs(SK['r200']['f4']), coefs(SK['b300']['f4']), ratio4)
-    return ('<figure id="f23" class="cmpfig"%s>' % att('data-toc', L('图 2-3 一颗卡折合几颗 H100', 'Fig 2-3 H100s per chip')) +
-            '<figcaption>%s<span class="hint"%s>%s<i>?</i></span></figcaption>' % (TX(L('图 2-3　一颗卡折合几颗 H100（按 8 位算力排序）', 'Fig 2-3 How many H100s one chip is worth (sorted by 8-bit compute)')), att('data-tiph', how), TX(L('怎么读', 'How to read'))) +
+    return ('<figure id="f23" class="cmpfig"%s>' % att('data-toc', L('图 1-3 一颗卡折合几颗 H100', 'Fig 1-3 H100s per chip')) +
+            '<figcaption>%s<span class="hint"%s>%s<i>?</i></span></figcaption>' % (TX(L('图 1-3　一颗卡折合几颗 H100（按 8 位算力排序）', 'Fig 1-3 How many H100s one chip is worth (sorted by 8-bit compute)')), att('data-tiph', how), TX(L('怎么读', 'How to read'))) +
             '<div class="legend"><span class="li2"><i class="c8l"></i><span>%s</span></span><span class="li2"><i class="c4l"></i><span>%s</span></span><span class="li2"><i class="htl"></i><span>%s</span></span>' % (
                 TX(L('上条：按 8 位算力', 'Upper bar: 8-bit')), TX(L('下条：按 4 位算力', 'Lower bar: 4-bit')), TX(L('斜线：推算或假设的系数', 'Hatched: estimated or assumed factor'))) +
             '<span class="li2 rnote"%s><span>%s</span></span></div>' % (att('data-tip', rtip), TX(L('Rubin ≈ %.1f 个 GB300（8 位）／≈ %.1f 个（4 位）', 'Rubin ≈ %.1f GB300s (8-bit) / ≈ %.1f (4-bit)') % (ratio8, ratio4))) +
@@ -311,7 +311,7 @@ def t23():
                 att('data-tip', L('%s：每颗折合 %s 颗 H100（8 位）／%s 颗（4 位）。', '%s: %s H100 per unit (8-bit) / %s (4-bit).') % (NAME(k), coefs(SK[k]['f8']), coefs(SK[k]['f4']))), k, TX(E(NAME(k))), ''.join(tds)))
     width = 13.5 + 6.2 * len(QS)
     return ('<div class="tblwrap wide" id="t23"%s><table style="width:%.1fem"><colgroup>%s</colgroup><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>') % (
-        att('data-toc', L('表 2-3 按季出货颗数', 'Table 2-3 Quarterly shipments (units)')), width, cols, th, ''.join(body))
+        att('data-toc', L('表 1-3 按季出货颗数', 'Table 1-3 Quarterly shipments (units)')), width, cols, th, ''.join(body))
 
 # ------------------------------------------------------------------ section 2.3
 def s23():
@@ -360,8 +360,8 @@ def s23():
                                        'Rubin and Rubin Ultra: 1 month after shipment; Blackwell and Hopper: 2 months. Source: Nvidia\'s Nov 17 earnings call, where large customers put Rubin into production in about 1 month, half the time Grace Blackwell took [medium]. TPU 1 month (Google\'s own data centers), Trainium 1 month, AMD 2 months are all assumptions [low]. For comparison, Epoch AI itself assumes a median of about one quarter from sale to operation.')),
         (L('拆到月', 'Monthly split'), L('没有特别说明的季度，三个月平分。Rubin 2026 年下半年：以 Nvidia 2027 财年三季度（7/27–10/25）的 Epoch 合计 201,961 颗为锚，按爬坡分 7 月 2,000、8 月 46,500、9 月 68,700、10/1–10/25 84,761 颗；10 月再加 10/26–31 的 4 万颗〔低〕；11、12 月按 42%／58% 分四季度其余。Blackwell 和 Hopper 2026 年四季度：Epoch 的 10 月只算到 10/25，按 × 31/25 补满整月，11、12 月按 45%／55% 分其余。TPU v7、v8i 2026 年三季度：7 月取 Epoch 已有的数（到 8 月 2 日为止），8、9 月平分其余；v8t 8 月 30%、9 月 70%。TPU v7、v8i 2026 年四季度：按博通约 10 月 33 万、11–12 月 80 万颗分。Trainium 和 AMD 每季平分。',
                                      'Unless noted, a quarter is split evenly across its three months. Rubin, second half of 2026: anchored on Epoch\'s total of 201,961 units for Nvidia fiscal Q3 FY27 (Jul 27–Oct 25) and spread along the ramp as Jul 2,000, Aug 46,500, Sep 68,700 and Oct 1–25 84,761; October adds 40K for Oct 26–31 [low]; the rest of Q4 is split 42% / 58% across November and December. Blackwell and Hopper, 2026 Q4: Epoch\'s October stops at Oct 25, so it is scaled by 31/25 to a full month, and the rest is split 45% / 55% across November and December. TPU v7 and v8i, 2026 Q3: July takes Epoch\'s figure (through Aug 2) and August and September split the rest evenly; v8t is 30% August, 70% September. TPU v7 and v8i, 2026 Q4: split by Broadcom\'s roughly 330K in October and 800K in Nov–Dec. Trainium and AMD are split evenly within each quarter.')),
-        (L('出货数从哪来', 'Where shipments come from'), L('2025 年三季度到 2026 年三季度用 Epoch AI Chip Sales（2026-11-19 版，取中位数）；2026 年四季度起用 SemiAnalysis Accelerator Outlook（2026-11-13）；两家都没有的由本报告推算〔低〕，表 2-3 里浅色底的格。Epoch 把财季收入按天平均摊到日历季，所以 Rubin 爬坡被摊平；本报告把日历三季度改成 117,200 颗，差额 29,277 颗移到四季度，下半年合计不变（SemiAnalysis 三季度是 220,752 颗，不用）。SemiAnalysis 只给 Blackwell 合计，按 B200 10%／B300 90% 拆。',
-                                                    '2025 Q3 through 2026 Q3 use Epoch AI Chip Sales (2026-11-19 release, medians); from 2026 Q4, SemiAnalysis Accelerator Outlook (2026-11-13); anything neither covers is our estimate [low], shown as shaded cells in Table 2-3. Epoch spreads fiscal-quarter revenue evenly by day into calendar quarters, which flattens the Rubin ramp; we set calendar Q3 to 117,200 units and move the 29,277 difference into Q4, leaving the second-half total unchanged (SemiAnalysis has 220,752 for Q3; not used). SemiAnalysis gives only a Blackwell total, split 10% B200 / 90% B300.')),
+        (L('出货数从哪来', 'Where shipments come from'), L('2025 年三季度到 2026 年三季度用 Epoch AI Chip Sales（2026-11-19 版，取中位数）；2026 年四季度起用 SemiAnalysis Accelerator Outlook（2026-11-13）；两家都没有的由本报告推算〔低〕，表 1-3 里浅色底的格。Epoch 把财季收入按天平均摊到日历季，所以 Rubin 爬坡被摊平；本报告把日历三季度改成 117,200 颗，差额 29,277 颗移到四季度，下半年合计不变（SemiAnalysis 三季度是 220,752 颗，不用）。SemiAnalysis 只给 Blackwell 合计，按 B200 10%／B300 90% 拆。',
+                                                    '2025 Q3 through 2026 Q3 use Epoch AI Chip Sales (2026-11-19 release, medians); from 2026 Q4, SemiAnalysis Accelerator Outlook (2026-11-13); anything neither covers is our estimate [low], shown as shaded cells in Table 1-3. Epoch spreads fiscal-quarter revenue evenly by day into calendar quarters, which flattens the Rubin ramp; we set calendar Q3 to 117,200 units and move the 29,277 difference into Q4, leaving the second-half total unchanged (SemiAnalysis has 220,752 for Q3; not used). SemiAnalysis gives only a Blackwell total, split 10% B200 / 90% B300.')),
         (L('不计入', 'Excluded'), L('华为昇腾、寒武纪（中国国内供给，和这三家实验室的算力无关）；Nvidia H20 和 AMD MI308X（中国特供）；Meta MTIA、微软 Maia、OpenAI 自研芯片（量小或还没量产）；SemiAnalysis 表里每季 45 万颗的「Other Blackwell」（推测是 RTX Pro 这类非训练卡）。',
                                   'Huawei Ascend and Cambricon (domestic China supply, unrelated to these three labs\' compute); Nvidia H20 and AMD MI308X (China-only parts); Meta MTIA, Microsoft Maia and OpenAI in-house chips (low volume or not yet in volume production); the 450K-a-quarter "Other Blackwell" line in SemiAnalysis\'s table (likely RTX Pro-class, non-training cards).')),
         (L('换算系数', 'Conversion factors'), L('8 位＝稠密 FP8 或 INT8 取大 ÷ H100 的 1,979 TFLOPS，与 Epoch AI 一致。4 位＝稠密 FP4 ÷ 同一个分母，没有 FP4 的卡按 8 位算。Rubin 的 4 位取 NVFP4 训练算力 35 PF；Nvidia 另报的推理 50 PF 没有说明是不是稠密，不用。MI350X 和 MI355X 合并，按 MI355X 的 2.54 算（Epoch 给 MI350X 的是 2.33）。Rubin Ultra 按 Rubin × 2 假设〔低〕。',
@@ -373,14 +373,14 @@ def s23():
     intro = L('这一节把各家芯片的出货量换算成「每月有多少算力真正到了机房」。做法分四步：先取按季的出货颗数（按封装算）；再拆到每个月；再按型号往后挪 1–2 个月，当作到卡并投入使用的时间；最后乘以「每颗折合几颗 H100」，得到 H100 等效。'
               '出货数到 2026 年 10 月以 Epoch AI（2026-11-19 版）为主，11 月起来自 SemiAnalysis（2026-11-13）的预测，两家都没有的由本报告推算。'
               '只算 Nvidia、Google TPU、AWS Trainium 和 AMD 卖进数据中心的训练和推理卡；华为、寒武纪和各家还没量产的自研芯片不计入。'
-              '同样是「一颗卡」，算力能差几倍，所以图 2-1 和图 2-2 默认按 8 位算力画，也可以切到按 4 位算力或按颗数。',
+              '同样是「一颗卡」，算力能差几倍，所以图 1-1 和图 1-2 默认按 8 位算力画，也可以切到按 4 位算力或按颗数。',
               'This section converts each vendor\'s chip shipments into how much compute actually lands in data centers each month. Four steps: take quarterly shipments (counted in packages); split them into months; shift each model forward 1–2 months to when it arrives and enters service; then multiply by H100s per chip to get H100-equivalents. '
               'Shipments through October 2026 come mainly from Epoch AI (2026-11-19 release), from November on from SemiAnalysis forecasts (2026-11-13), and anything neither covers is our estimate. '
               'Only training and inference chips sold into data centers by Nvidia, Google TPU, AWS Trainium and AMD are counted; Huawei, Cambricon and in-house chips not yet in volume production are excluded. '
-              'Since "one chip" can differ several-fold in compute, Figs 2-1 and 2-2 default to 8-bit compute and can switch to 4-bit compute or unit counts.')
+              'Since "one chip" can differ several-fold in compute, Figs 1-1 and 1-2 default to 8-bit compute and can switch to 4-bit compute or unit counts.')
     t23how = L('<b>怎么读</b>单位是封装颗数（一颗能单独插上的芯片）。<br>组标题那一行是这一组的合计。<br>浅色底＝本报告推算〔低〕；2026Q4 起 SemiAnalysis 的数是预测。<br>悬停每格看来源和可信度。',
                '<b>How to read</b>Units are packages (a chip that mounts on its own).<br>Group heading rows are group totals.<br>Shaded cells = our estimate [low]; SemiAnalysis figures from 2026Q4 on are forecasts.<br>Hover any cell for its source and confidence.')
-    return ('<h3 id="h23">%s</h3>' % TX(L('2.3 算力到卡：建模与 H100 等效', '2.3 Compute arrivals: model and H100-equivalents')) +
+    return ('<h3 id="h23">%s</h3>' % TX(L('1.3 算力到卡：建模与 H100 等效', '1.3 Compute arrivals: model and H100-equivalents')) +
             '<p>%s</p>' % TX(intro) +
             BLOCK('<ol class="key">%s</ol>' % ''.join(c.zh for c in concl), '<ol class="key">%s</ol>' % ''.join(c.en for c in concl)) + f22() + f23() +
             '<div class="hints"><span>%s</span><span class="hint"%s>%s<i>?</i></span></div>' % (
@@ -390,7 +390,7 @@ def s23():
 
 # ------------------------------------------------------------------ sources
 SRC = [
-    (L('算力到卡（2.3 节）', 'Compute arrivals (Section 2.3)'), [
+    (L('算力到卡（1.3 节）', 'Compute arrivals (Section 1.3)'), [
         ('https://epoch.ai/data/ai-chip-sales', L('Epoch AI：AI Chip Sales 数据集', 'Epoch AI: AI Chip Sales dataset'), L('2026-11-19 快照；2025Q3–2026Q3 出货颗数与 H100 等效，及 2026 年 10 月的 Nvidia 部分', '2026-11-19 snapshot; 2025Q3–2026Q3 units and H100e, plus Nvidia\'s October 2026 portion')),
         ('https://epoch.ai/data/ai-chip-sales-documentation/methodology', L('Epoch AI：AI Chip Sales 方法说明', 'Epoch AI: AI Chip Sales methodology'), L('H100 等效＝稠密 8 位算力 ÷ 1,979 TFLOPS；颗数按收入 ÷ 单价反推', 'H100e = dense 8-bit compute ÷ 1,979 TFLOPS; units backed out as revenue ÷ unit price')),
         ('https://epoch.ai/data/ai_chip_sales_chip_types.csv', L('Epoch AI：chip types 表（CSV）', 'Epoch AI: chip types table (CSV)'), L('H100、TPU v6e、Trainium2、MI300X 的系数', 'Factors for H100, TPU v6e, Trainium2, MI300X')),
@@ -431,7 +431,7 @@ def css():
     spot += ',\n'.join('figure[data-hl=%s] .li[data-key~=%s]' % (k, k) for k in keys) + '{background:var(--hover);color:var(--ink)}\n'
     spot += ',\n'.join('figure[data-hl=%s] .sg[data-key~=%s]' % (k, k) for k in ORDER) + '{outline:1px solid var(--ink);outline-offset:-1px}\n'
     return '''<style id="compute-css">
-/* 算力到卡：图 2-1 到卡三行、图 2-2、图 2-3、表 2-3（由 compute/build.py 生成） */
+/* 算力到卡：图 1-1 到卡三行、图 1-2、图 1-3、表 1-3（由 compute/build.py 生成） */
 :root{--n:%s;--ot:%s;%s--hatch:rgba(255,255,255,.62)}
 :root[data-theme=dark]{--n:%s;--ot:%s;%s--hatch:rgba(26,26,25,.62)}
 %s
@@ -469,7 +469,7 @@ def css():
 .msw button:first-child{border-left:0}
 .msw button.on{background:var(--ink);color:var(--bg)}
 .msw button:not(.on):hover{background:var(--hover);color:var(--ink)}
-/* fig 2-2 */
+/* fig 1-2 */
 .cmpfig .legend{align-items:center}
 .lg-grp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0 2px}
 .lg-grp .lg-h{font-weight:650;color:var(--ink)}
@@ -490,7 +490,7 @@ def css():
 .qc.stag .qln i:nth-child(2){transform:translateY(1.45em)}
 .qq{font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
 .qt{color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap;cursor:help}
-/* fig 2-3 */
+/* fig 1-3 */
 .cg{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;column-gap:10px}
 .cr{grid-column:1 / -1;display:grid;grid-template-columns:subgrid;align-items:center;height:24px;padding:0 4px;font-size:13px;line-height:20px}
 .cr .cn{white-space:nowrap;cursor:help}
@@ -654,7 +654,7 @@ $$('.hl',main).forEach(function(hl){
 '''
 
 JS_CMP = r'''
-/* ---- compute: arrival bars (fig 2-1, 2-2) with a shared 8-bit / 4-bit / units switch; text follows the page language ---- */
+/* ---- compute: arrival bars (fig 1-1, 1-2) with a shared 8-bit / 4-bit / units switch; text follows the page language ---- */
 var cmp=(function(){
   var IDX={h8:0,h4:1,units:2},mode='h8',roots=$$('[data-cmax]',main);
   var TXT=%s;
@@ -694,7 +694,7 @@ var cmp=(function(){
     var m=b.getAttribute('data-cmode');if(m===mode)return;
     hideTip();apply(m);try{localStorage.setItem('mdl-cmode',m)}catch(x){}
   });
-  /* fig 2-2: lane names under bars; stagger the middle one when a name is wider than its bar */
+  /* fig 1-2: lane names under bars; stagger the middle one when a name is wider than its bar */
   function fitQ(){
     $$('.qc',main).forEach(function(q){
       var ls=$$('.qln i',q),rg=D.createRange(),rs;q.classList.remove('stag');
@@ -702,7 +702,7 @@ var cmp=(function(){
       for(var j=0;j+1<rs.length;j++){if(rs[j].right+3>rs[j+1].left){q.classList.add('stag');break}}
     });
   }
-  /* timeline bottom axes (fig 2-1, 3-2): the snapshot label must not collide with the last month tick; fall back to the short label (data-short*) */
+  /* timeline bottom axes (fig 1-1, 2-2): the snapshot label must not collide with the last month tick; fall back to the short label (data-short*) */
   function fitSnap(){$$('.hl .hl-axis:not(.top) .mt.vm',main).forEach(fitSnap1)}
   function fitSnap1(el){
     if(el._h==null){el._h=el.innerHTML;el._tip=el.getAttribute('data-tip')||'';el._tipe=el.getAttribute('data-tip-en')}

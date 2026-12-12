@@ -10,7 +10,7 @@
       属性   → att('data-tip', x)：输出 data-tip="中文"，不同时再加 data-tip-en="English"；页面 JS 按当前语言取。
                aria-label 例外：英文写进 data-aria-en，切换语言时由页面 JS 换掉 aria-label 本身。
   · 英文缺失时退回中文并记一条提示（qa/i18n_check.py 会判失败）。
-另含图 2-1 横轴的推导（两个构建脚本共用，见 axis()）。
+另含图 1-1 横轴的推导（两个构建脚本共用，见 axis()）。
 """
 import datetime as dt, html, re
 
@@ -101,7 +101,7 @@ def att(name, x, f=esc):
     return s
 
 
-# ---------------------------------------------------------------- 图 2-1 横轴（两个构建脚本共用）
+# ---------------------------------------------------------------- 图 1-1 横轴（两个构建脚本共用）
 MONTH_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
 

@@ -1,31 +1,30 @@
 #!/usr/bin/env python3
 """把 data/models.json + data/vendors.json 写进报告 HTML：
-  顶栏与首屏的快照日期 / 分组模型计数、第 2 章的表 2-1（全部模型）、表 2-2、
-  图 2-1 的模型泳道（全部厂商）、第 3 章（全部模型）的图 3-1…3-5、附录「核对方式」与大厂 / 开源来源、
+  顶栏与首屏的快照日期 / 分组模型计数、第 1 章的表 1-1（全部模型）、表 1-2、
+  图 1-1 的模型泳道（全部厂商）、第 2 章（全部模型）的图 2-1…2-5、附录「核对方式」与大厂 / 开源来源、
   新厂商的配色 CSS、样式块（c34css，含筛选 CSS）与页面脚本（c34js：散点标签避让、标签筛选）。
-2026-11-24：原第 2 章（前沿）和第 3 章（大厂与开源）合并成第 2 章；原第 4、5 章改为第 3、4 章。
+2026-11-24：原第 1 章（前沿）和第 2 章（大厂与开源）合并成第 1 章；原第 4、5 章改为第 3、4 章。
   HTML 里的 id 沿用旧名（section s4 / s5、h41…h45、f41…f45），只改可见编号，免得 compute 与 qa 的选择器跟着变。
 标签：vendors.json 的 vendors[].tags（一家可多个，Google＝前沿＋大厂），group＝主分组（图例按它分组）。
-  每个表行、组标题行、时间轴泳道、图 3-x 的行 / 点 / 图例项都带 data-tags="…"（按 groups 顺序、空格分隔）；
-  表 2-1 模型列表头的筛选器把关掉的标签写进 <html data-off="…">，flt_css() 生成的规则隐藏「全部标签都被关掉」的元素（标签之间是「或」）。
-  表 2-1 的列跟着筛选动态隐藏：可见行里全是 .na 格的列整列隐藏（页面 JS fitCols）。
+  每个表行、组标题行、时间轴泳道、图 2-x 的行 / 点 / 图例项都带 data-tags="…"（按 groups 顺序、空格分隔）；
+  表 1-1 模型列表头的筛选器把关掉的标签写进 <html data-off="…">，flt_css() 生成的规则隐藏「全部标签都被关掉」的元素（标签之间是「或」）。
+  表 1-1 的列跟着筛选动态隐藏：可见行里全是 .na 格的列整列隐藏（页面 JS fitCols）。
   模型列宽＝当前语言与筛选下可见模型名的最宽内容（fitCols.c0，layout.t21.model 只是初值）。
-  表 2-2 与 2.3 节算力不带标签、不受筛选影响。名次与色条按全部模型算，不随筛选变。
-算力三条泳道、图 2-2 / 2-3、表 2-3 归 compute/build.py 管（标记 <!--compute:…-->），本脚本只认 <!--data:…-->，互不覆盖。
+  表 1-2 与 1.3 节算力不带标签、不受筛选影响。名次与色条按全部模型算，不随筛选变。
+算力三条泳道、图 1-2 / 1-3、表 1-3 归 compute/build.py 管（标记 <!--compute:…-->），本脚本只认 <!--data:…-->，互不覆盖。
 
 幂等：每块包在 <!--data:NAME:start--> … <!--data:NAME:end--> 里，只替换标记之间的内容。重复跑结果逐字节一致。
 
 另外输出 i18n/static.json 里的固定文字块（<!--data:s-NAME:…-->：顶栏控件与目录头、各章标题、第 1 章结论、
-第 4 章（怎么读）、附录手写来源、图 2-1 图注与图例、TERMS 术语表与页面 JS 的界面字），以及 h1、图 2-1 的 <div class="hl">（横轴）。
+第 3 章（怎么读）、附录手写来源、图 1-1 图注与图例、TERMS 术语表与页面 JS 的界面字），以及 h1、图 1-1 的 <div class="hl">（横轴）。
 所有文字都输出中英两份（见 bilingual.py 开头的约定），页面按 :root[data-lang] 显示其一。
 
-用法：python3 build_tables.py [报告路径] [--data 数据目录] [--check] [--no-ch1-check]
+用法：python3 build_tables.py [报告路径] [--data 数据目录] [--check]
   报告路径默认＝本脚本旁边的正式报告；--data 默认＝本脚本旁的 data/；--check 只校验不写盘；
-  --no-ch1-check 跳过第 1 章新增结论的数字核对（只给 qa/rehearsal.py 这类虚构数据的演练用）。
 只用 Python 标准库。
 
 ====================================================================== 规则
-表 2-1（全部模型；2026-11-24 由原表 2-1 与表 3-1 合并）
+表 1-1（全部模型；2026-11-24 由原表 1-1 与表 2-1 合并）
   · 行序：厂商按 vendors.json 的顺序分组（没有模型的厂商不出组标题行）；组内先放已发布与受限模型，按发布日从新到旧，
     同日按 JSON 里的先后；再放内部代号模型，按训练完成日从新到旧（发布列写训练完成时间）。
     组标题行在厂商名后列出它的全部标签（前沿 / 大厂 / 开源）。
@@ -42,12 +41,12 @@
   · 开放权重 / 参数：模型的 license / params（{d, tip}）；没写的闭源模型（前沿三家）显示「否」/「—」（ui.license_closed / params_na_tip）。
   · 模型名格子挂 row_tip（简介＋没填进表的分数）；格子显示值可带角标（<sup>AA</sup>），提示文字里去掉角标。
   · 表头 data-tip：desc + 「 有分数的模型：N 个。」。table 的 width＝各列之和，3 位小数。
-表 2-2
+表 1-2
   · 列＝t22.columns，按 vendor 连续合并成分组表头；每个分组第一列加 gs。行＝sections → rows。
-  · 每行单独算：色条 v / 本行最高 × 100（1 位小数）；本行前三名同表 2-1 的密集名次。
+  · 每行单独算：色条 v / 本行最高 × 100（1 位小数）；本行前三名同表 1-1 的密集名次。
   · 格子 data-tip：「{列名} · {测试名}：{显示值}{单位}。本行第 N 名。{note}」；dagger=true 时显示值后加 <sup>†</sup>。
   · 单元格厂商类：vendors.json 的 t22_class（va / vo / vg …）。
-图 2-1（模型泳道，全部厂商；算力泳道归 compute）
+图 1-1（模型泳道，全部厂商；算力泳道归 compute）
   · 横轴由快照日推导（bilingual.axis）：快照日所在月往前 5 个月的月初 t0 → 快照月最后一天（落在 100%），span＝两者相差的天数。
     compute/build.py 用同一个函数，所以两边永远一致。
   · 泳道顺序＝vendors.json 的 timeline_lanes；没有（落在横轴内的）事件的泳道不出。left＝（日期 − t0）/ span × 100，3 位小数。
@@ -56,21 +55,20 @@
   · 每条泳道的竖线：每月 1 日（不含 t0）一条 ml；快照日一条 vl。泳道内节点按 date 排序（同日按 JSON 先后）。
   · 节点 data-tip：「YYYY-MM-DD：{tip}」；区间节点直接用 tip。hollow=true → 空心（mu，只是宣布）。
   · 事件 before=true 且早于横轴起点：不画节点，写在泳道名下的小字（← M/D 名称，悬停看全文）。
-图 3-1 / 3-2 / 3-3（id f41 / f42 / f43）
-  · 取对应 bench 有分数的全部模型，按 v 从高到低；同分按表 2-1 的行序。
+图 2-1 / 2-2 / 2-3（id f41 / f42 / f43）
+  · 取对应 bench 有分数的全部模型，按 v 从高到低；同分按表 1-1 的行序。
   · mark＝bar：条长＝v / 轴最大值；mark＝dot：点位置＝（v − 轴最小值）/（轴最大 − 轴最小）。数值保留 2 位小数并去掉末尾 0。
     轴：figures.*.axis 的 min / max / step；数据超出时自动按 step 外扩并打印提示。刻度类 dN＝（max − min）/ step。
   · xcol＝price：第 4 列＝输出价；xcol＝cost：第 4 列＝note 里「每题成本 $X」的 $X（Vals 两列的 note 必须写这一句，中英一致）。
   · 行名一律用完整的 name（不自造缩写）；名字长的在窄屏折成两行，不截断。
-图 3-4（散点，id f44）
+图 2-4（散点，id f44）
   · 横轴＝输出价（对数，figures.f44.xaxis 的 min / max / ticks），纵轴＝AA（yaxis，超出自动外扩）。有 AA 但没有 price 的模型不画，列进图注。
   · 实心＝不开放权重，空心（.spt.ow）＝开放权重（license 不是「否」）。价格与 AA 都相同的点左右错开 12px（--dx）。
   · 点按 AA 从高到低排在 DOM 里，页面 JS fitScatter 依次给标签找位置（右、左、上、下、四角…），放不下就隐藏标签（悬停仍有提示）。
-图 3-5（id f45）
+图 2-5（id f45）
   · 每个 panel 一个 bench，规则同 3-1，横轴 0–100；没有分数的模型不画，整个 panel 没有分数时不出。行名用完整 name，放不下折两行。
-图例（图 3-x）：只列这张图里出现的厂商，按 vendors.json 的 groups（主分组）分组（组名在前），组内按 vendors.json 顺序。
+图例（图 2-x）：只列这张图里出现的厂商，按 vendors.json 的 groups（主分组）分组（组名在前），组内按 vendors.json 顺序。
 计数：首屏「前沿 N 个 + 大厂与开源 M 个已发布模型」＝带 / 不带「前沿」标签的厂商里 status≠internal 的模型数；内部代号模型单独计。
-第 1 章后 3 条结论：check_ch1() 用数据重算关键数字，与 i18n/static.json 的 blocks.ch1 对不上就构建失败。
 """
 import datetime as dt, html, itertools, json, math, os, re, sys
 
@@ -82,8 +80,6 @@ REPORT_NAME = '大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT �
 args = [a for a in sys.argv[1:]]
 CHECK = '--check' in args
 if CHECK: args.remove('--check')
-NO_CH1 = '--no-ch1-check' in args                                  # 只给演练用：数据是虚构的，第 1 章结论核对必然不过
-if NO_CH1: args.remove('--no-ch1-check')
 DATA = os.path.join(HERE, 'data')
 if '--data' in args:
     i = args.index('--data'); DATA = args[i + 1]; del args[i:i + 2]
@@ -123,7 +119,7 @@ def tags_of(vk): return ' '.join(t for t in TAGS if t in VK[vk]['tags'])   # 按
 def dtags(vk): return ' data-tags="%s"' % tags_of(vk)
 def is_frontier(vk): return 'frontier' in VK[vk]['tags']
 BEN = D['benches']; BK = {b['key']: b for b in BEN}
-ALLM = D['models']                                                # 全部模型（第 4 章）
+ALLM = D['models']                                                # 全部模型（第 3 章）
 for m in ALLM:
     assert m['vendor'] in VK, ('vendors.json 里没有这个厂商', m['vendor'], m['name'])
     for k in m.get('scores', {}): assert k in BK, ('models.json 里没有这个 bench', k, m['name'])
@@ -139,7 +135,7 @@ def ndigit(n):
         return d[n] if n < len(d) else str(n)
     return by(one)
 
-# ------------------------------------------------------------------ row order (表 2-1)
+# ------------------------------------------------------------------ row order (表 1-1)
 def row_order(models):
     out = []
     for vk in VORD:
@@ -149,8 +145,8 @@ def row_order(models):
         inn.sort(key=lambda m: -day(m['trained']['end']).toordinal())
         if pub or inn: out.append((vk, pub + inn))
     return out
-ROWS = row_order(ALLM)                                            # 表 2-1：全部模型，按厂商分组
-FLAT_ALL = [m for _, ms in ROWS for m in ms]                      # 第 3 章（图 3-x）：同分时按表 2-1 的行序
+ROWS = row_order(ALLM)                                            # 表 1-1：全部模型，按厂商分组
+FLAT_ALL = [m for _, ms in ROWS for m in ms]                      # 第 2 章（图 2-x）：同分时按表 1-1 的行序
 
 def dense_rank(vals, lower=False):
     u = sorted(set(vals), reverse=not lower)[:3]
@@ -165,7 +161,7 @@ def price_plain(p):
 T21_BASIC = ('release', 'price_in', 'price_out', 'license', 'params')
 T21_COLS = [k for g in D['t21']['groups'] for k in g['cols']]
 for k in T21_COLS: assert k in T21_BASIC or k in BK, ('t21.groups[].cols 里有不认识的列', k)
-for b in BEN: assert b['key'] in T21_COLS, ('bench 不在 t21.groups[].cols 里（表 2-1 不出这一列）', b['key'])
+for b in BEN: assert b['key'] in T21_COLS, ('bench 不在 t21.groups[].cols 里（表 1-1 不出这一列）', b['key'])
 
 def price_max(side, models=None):
     v = [m['price'][side] for m in (ALLM if models is None else models) if m['status'] == 'public' and 'price' in m]
@@ -190,7 +186,7 @@ def ow_tag(m):
     if o is None: return ''
     return '<span class="tag ow-%s"%s>%s</span>' % ('o' if o else 'c', att('data-tip', ui('ow_open_tip' if o else 'ow_closed_tip')), TX(ui('ow_open' if o else 'ow_closed')))
 def ow_suffix(x):
-    """提示文字末尾补一句开源 / 闭源（时间轴节点、表 2-2 列头这类放不下标签的地方）。字段缺失时不补。"""
+    """提示文字末尾补一句开源 / 闭源（时间轴节点、表 1-2 列头这类放不下标签的地方）。字段缺失时不补。"""
     if 'open_weights' not in x: return ''
     return ui('ow_tip_open' if x['open_weights'] else 'ow_tip_closed')
 
@@ -202,7 +198,7 @@ def hints(items, mp):
     out.append('</div>')
     return ''.join(out)
 
-# ------------------------------------------------------------------ 表 2-2
+# ------------------------------------------------------------------ 表 1-2
 def t22():
     T = D['t22']; L_ = D['layout']['t22']; cols = T['columns']
     runs = []
@@ -246,7 +242,7 @@ def t22_hints():
     ncmp = sum(1 for s in T['sections'] for r in s['rows'] for k, c in r['cells'].items() if k != first_id and not c.get('blank'))
     return hints(T['hints'], {'n_rows': nrows, 'n_cmp': len(T['columns']) - 1, 'n_cmp_scores': ncmp})
 
-# ------------------------------------------------------------------ 时间轴泳道（图 2-1 模型泳道 / 图 3-2）
+# ------------------------------------------------------------------ 时间轴泳道（图 1-1 模型泳道 / 图 2-2）
 def pos(d): return (day(d) - T0).days / SPAN * 100
 def f21_hl():
     return '<div class="hl" data-t0="%s" data-span="%d">' % (T0.isoformat(), SPAN)
@@ -292,7 +288,7 @@ def lanes_html(snap, fig):
                     ('<span class="tag">%s</span>' % TX(e['tag'])) if e.get('tag') else ''))
         out.append('</div>')
     return ''.join(out)
-def f21_lanes(): return lanes_html(SNAP, '图 2-1')
+def f21_lanes(): return lanes_html(SNAP, '图 1-1')
 
 def axis_html(snap, tip='snap_tip', short_tip='snap_short_tip'):
     """时间轴底部刻度行：每月 1 日一个刻度（含 t0），快照日一个「M/D 快照」标签。
@@ -309,19 +305,19 @@ def axis_html(snap, tip='snap_tip', short_tip='snap_short_tip'):
     return ''.join(out)
 def f21_axis(): return axis_html(SNAP)
 
-# ------------------------------------------------------------------ 表 2-1（全部模型；2026-11-24 由原表 2-1、表 3-1 合并）
+# ------------------------------------------------------------------ 表 1-1（全部模型；2026-11-24 由原表 1-1、表 2-1 合并）
 def dplain(d):
     """格子显示值去掉角标（<sup>AA</sup> 等），给提示文字用。"""
     return bi(d).map(lambda x: re.sub(r'<sup>.*?</sup>', '', x))
 def t21_layout():
-    """表 2-1 实际出的列：配置里点名的列，去掉一个分数都没有的 bench 列；组里没有列时整组不出。"""
+    """表 1-1 实际出的列：配置里点名的列，去掉一个分数都没有的 bench 列；组里没有列时整组不出。"""
     T = D['t21']; gs = []
     for g in T['groups']:
         ks = []
         for k in g['cols']:
             if k in T21_BASIC: ks.append(k); continue
             if not any(k in m.get('scores', {}) for m in FLAT_ALL):
-                warn('表 2-1 列「%s」没有任何分数，不出（数据里有了分数会自动出现）' % bi(BK[k]['name']).zh); continue
+                warn('表 1-1 列「%s」没有任何分数，不出（数据里有了分数会自动出现）' % bi(BK[k]['name']).zh); continue
             ks.append(k)
         if ks: gs.append((g, ks))
     return gs
@@ -353,7 +349,7 @@ def t21():
         else:
             b = BK[k]
             h.append('<th class="num%s"%s>%s</th>' % (gs, att('data-tip', bi(b['desc']) + ui('count_suffix', n=len(colv[k]))), TX(b['label'])))
-            if est_bi(b['label'], 0.93) > L_.get(k, L_['bench']): warn('表 2-1 列「%s」表头可能放不下（估 %.2fem > %.3fem）' % (bi(b['label']).zh, est_bi(b['label'], .93), L_.get(k, L_['bench'])))
+            if est_bi(b['label'], 0.93) > L_.get(k, L_['bench']): warn('表 1-1 列「%s」表头可能放不下（估 %.2fem > %.3fem）' % (bi(b['label']).zh, est_bi(b['label'], .93), L_.get(k, L_['bench'])))
     h.append('</tr></thead><tbody>')
     for vk, ms in ROWS:
         v = VK[vk]
@@ -361,9 +357,9 @@ def t21():
         h.append('<tr class="grp"%s><td colspan="%d"><span class="gl"><span class="sw k-%s"></span>%s%s</span></td></tr>' % (dtags(vk), ncol, vk, TX(v['name']), gk))
         for m in ms:
             tag = m.get('tag')
-            nm = TX(m['name']) + ('<span class="tag"%s>%s</span>' % (att('data-tip', tag['tip']), TX(tag['text'])) if tag else '') + ow_tag(m)
-            if max(est_em(bi(m['name']).get(l)) + (est_em(bi(tag['text']).get(l), 0.78) if tag else 0) + (est_em(bi(ui('ow_closed')).get(l), 0.78) if ow_of(m) is not None else 0) for l in ('zh', 'en')) + 0.4 > L_['model']:
-                warn('表 2-1 模型名「%s」可能放不下模型列' % bi(m['name']).zh)
+            nm = TX(m['name']) + ('<span class="tag"%s>%s</span>' % (att('data-tip', tag['tip']), TX(tag['text'])) if tag else '')     # 表 1-1 不挂开源 / 闭源标签：「开放权重」列已写明
+            if max(est_em(bi(m['name']).get(l)) + (est_em(bi(tag['text']).get(l), 0.78) if tag else 0) for l in ('zh', 'en')) + 0.4 > L_['model']:
+                warn('表 1-1 模型名「%s」可能放不下模型列' % bi(m['name']).zh)
             h.append('<tr class="v-%s"%s><td class="mn c0 noterm"%s><span class="sw k-%s"></span>%s</td>' % (vk, dtags(vk), att('data-tip', m['row_tip']) if m.get('row_tip') else '', vk, nm))
             for k in order:
                 gs = ' gs' if k in first else ''
@@ -394,7 +390,7 @@ def t21():
                     if not x: h.append('<td class="num na%s">—</td>' % gs); continue
                     na = ' na' if (k == 'license' and bi(x['d']).en == 'No') or bi(x['d']).zh == '—' else ''
                     h.append('<td class="num%s%s"%s>%s</td>' % (na, gs, att('data-tip', x['tip']), TX(x['d'])))
-                    if est_bi(x['d'], 1.0) > L_[k]: warn('表 2-1「%s」的%s「%s」可能放不下' % (bi(m['name']).zh, k, bi(x['d']).en))
+                    if est_bi(x['d'], 1.0) > L_[k]: warn('表 1-1「%s」的%s「%s」可能放不下' % (bi(m['name']).zh, k, bi(x['d']).en))
                 else:
                     b = BK[k]; c = m.get('scores', {}).get(k)
                     if c is None:
@@ -418,7 +414,7 @@ def t21_hints():
     names = [bi(g['short']) for g, ks in GROUPS if g['key'] != 'basic']
     return hints(D['t21']['hints'], {'n_models': len(FLAT_ALL), 'n_bench': len(BENCH_ORDER), 'n_groups_zh': ndigit(len(names)), 'group_names': join(L('、', ', '), names),
                                      'price_in_max': price_plain(price_max('in')), 'price_out_max': price_plain(price_max('out'))})
-# ------------------------------------------------------------------ 第 4 章：图 4-1…4-5（全部模型）
+# ------------------------------------------------------------------ 第 2 章：图 2-1…2-5（全部模型）
 def legend(keys, extra=''):
     """图例按厂商分组（vendors.json 的 groups 顺序）：组名 + 组内厂商色块。只列这张图里出现的厂商。"""
     parts = []
@@ -446,7 +442,7 @@ def ticks(a, extra_cols):
     return '<span></span><span class="ticks">%s</span>%s' % (''.join(out), '<span></span>' * extra_cols)
 def ranked(k):
     rows = [m for m in FLAT_ALL if k in m.get('scores', {})]
-    return sorted(rows, key=lambda m: -m['scores'][k]['v'])      # sorted() 稳定：同分保留 表 2-1 → 表 3-1 的行序
+    return sorted(rows, key=lambda m: -m['scores'][k]['v'])      # sorted() 稳定：同分保留 表 1-1 → 表 2-1 的行序
 def price_pair(p):
     # 原文写法：输入「$2 →$4」、输出「$10 → $20」（两边空格不一致，按原样保留）
     pi = price_plain(p['in']) + (' →%s' % price_plain(p['in_next']) if 'in_next' in p else '')
@@ -465,7 +461,7 @@ def cost_of(m, k, fig):
     elif not cme or cme.group(1) != cm.group(1): warn('%s：%s 的英文 note 里没有与中文一致的「Cost per task $X」' % (fig, bi(m['name']).zh))
     return cm.group(1) if cm else '—'
 def rank_fig(fid):
-    """图 4-1 / 4-2 / 4-3：一个 bench 的全部模型排名。mark＝bar（条长＝v / 轴最大）或 dot（点位＝（v − 轴最小）/ 轴宽）；
+    """图 2-1 / 3-2 / 3-3：一个 bench 的全部模型排名。mark＝bar（条长＝v / 轴最大）或 dot（点位＝（v − 轴最小）/ 轴宽）；
     xcol＝price（第 4 列输出价）或 cost（第 4 列取 note 里的「每题成本 $X」）。"""
     F = D['figures'][fid]; k = F['bench']; rows = ranked(k); fig = '图 %s-%s' % (fid[1], fid[2])
     a = axis_of(F, [m['scores'][k]['v'] for m in rows], fig)
@@ -490,7 +486,7 @@ def f45():
     keys = {m['vendor'] for p in panels for m in ranked(p['bench'])}
     h = [fig_head('f45', F), legend(keys), '<div class="sm">']
     for p in panels:
-        k = p['bench']; rows = ranked(k); a = axis_of(F, [m['scores'][k]['v'] for m in rows], '图 4-5 ' + bi(p['title']).zh)
+        k = p['bench']; rows = ranked(k); a = axis_of(F, [m['scores'][k]['v'] for m in rows], '图 2-5 ' + bi(p['title']).zh)
         h.append('<div class="panel"><div class="pt noterm">%s<span class="pn">%s</span></div>' % (TX(p['title'], apos), TX(p['sub'], apos)))
         for m in rows:
             c = m['scores'][k]
@@ -501,7 +497,7 @@ def f45():
     h.append('</div></figure>')
     return ''.join(h)
 def f44():
-    """图 4-4 散点：横轴输出价（对数），纵轴 AA。实心＝不开放权重，空心＝开放权重。没有 API 价的不画、写进图注。
+    """图 2-4 散点：横轴输出价（对数），纵轴 AA。实心＝不开放权重，空心＝开放权重。没有 API 价的不画、写进图注。
     价格与 AA 都相同的点左右错开几像素（--dx），免得完全重合；标签位置由页面 JS（fitScatter）避让。"""
     F = D['figures']['f44']; k = F['y']
     pts, miss = [], []
@@ -509,10 +505,10 @@ def f44():
         if k not in m.get('scores', {}): continue
         (pts if m.get('price') else miss).append(m)
     pts.sort(key=lambda m: -m['scores'][k]['v'])                  # 标签按 AA 从高到低优先占位
-    xa = dict(F['xaxis']); ya = axis_of({'axis': F['yaxis']}, [m['scores'][k]['v'] for m in pts], '图 4-4 纵轴')
+    xa = dict(F['xaxis']); ya = axis_of({'axis': F['yaxis']}, [m['scores'][k]['v'] for m in pts], '图 2-4 纵轴')
     outs = [m['price']['out'] for m in pts]
-    if max(outs) > xa['max']: warn('图 4-4 横轴：最高输出价 %s 超出 %s，改 figures.f44.xaxis' % (max(outs), xa['max']))
-    if min(outs) < xa['min']: warn('图 4-4 横轴：最低输出价 %s 低于 %s，改 figures.f44.xaxis' % (min(outs), xa['min']))
+    if max(outs) > xa['max']: warn('图 2-4 横轴：最高输出价 %s 超出 %s，改 figures.f44.xaxis' % (max(outs), xa['max']))
+    if min(outs) < xa['min']: warn('图 2-4 横轴：最低输出价 %s 低于 %s，改 figures.f44.xaxis' % (min(outs), xa['min']))
     lg0, lg1 = math.log10(xa['min']), math.log10(xa['max'])
     def px(v): return (math.log10(v) - lg0) / (lg1 - lg0) * 100
     def py(v): return (v - ya['min']) / (ya['max'] - ya['min']) * 100
@@ -539,7 +535,7 @@ def f44():
     h.append('</figure>')
     return ''.join(h)
 
-# ------------------------------------------------------------------ 附录：第 3 章来源（research/ 两份研究文件，去重、分组）
+# ------------------------------------------------------------------ 附录：第 2 章来源（research/ 两份研究文件，去重、分组）
 def src3():
     S = D['sources_ch3']; out = ['<p class="note">%s</p>' % TX(S['note'])]
     for g in S['groups']:
@@ -563,12 +559,12 @@ def meta_line():
     inn = [m for m in ALLM if m['status'] == 'internal']
     ivs = sorted({m['vendor'] for m in inn})
     cnt = ui('count_groups', n_front=npub, n_other=n3) if n3 else ui('published', n=npub)   # 分组计数：前沿 N + 大厂与开源 M（+ 内部代号）
-    s = L('%s｜%s %s｜%s', '%s | %s %s | %s') % (D['meta']['meta_prefix'], ui('snapshot'), SNAP, cnt)
+    s = cnt                                                       # 2026-12-12 起首屏只留模型计数：标题与快照日已在顶栏
     if inn: s = s + (ui('internal_one', n=len(inn), vendor=VK[ivs[0]]['name']) if len(ivs) == 1 else ui('internal_many', n=len(inn)))
     return '<p class="meta">%s</p>' % TX(s)
 def appendix(): return hints(D['meta']['appendix_hints'], {'snapshot': SNAP})
 # ------------------------------------------------------------------ 格内色条的深浅上限（保证压在色条上的数字可读）
-# 表 2-1 / 2-2 / 3-1 的分数格：色条＝厂商色以透明度 --al 叠在页面底色上（td.cb 的 --bc），数字照常用 --ink。
+# 表 1-1 / 1-2 / 2-1 的分数格：色条＝厂商色以透明度 --al 叠在页面底色上（td.cb 的 --bc），数字照常用 --ink。
 # 对每家、每个主题二分求「最深允许的透明度」A：底色混入色条、再叠上行悬停的 --hover 后，与 --ink 的对比度仍 ≥ 6.0（检查门槛 4.5；
 # 4.5 刚好及格的深蓝 / 海军蓝底配黑字读起来仍吃力，所以构建时留到 6.0）。
 # 名次分档在这个上限内按原比例缩放：r1＝min(74%, A)，r2、r3、普通格按 48 / 30 / 14 ÷ 74 同比缩小；A ≥ 74% 时保持原值。
@@ -636,7 +632,7 @@ def vendor_css():
     c.append('</style>')
     return '\n'.join(c)
 
-# ------------------------------------------------------------------ 第 3、4 章的样式与页面脚本（表 3-1、图 3-2、分组图例、图 4-4 散点）
+# ------------------------------------------------------------------ 第 2 章的样式与页面脚本（表 1-1、图 1-1、分组图例、图 2-4 散点）
 C34_CSS = """.tag.ow-o{border-color:var(--ink3);color:var(--ink2)}
 .tag.ow-c{border-color:transparent;background:var(--soft);color:var(--ink3)}
 tr.grp .gk{font-weight:400;color:var(--ink3);font-size:.9em;margin-left:8px;cursor:help}
@@ -690,9 +686,9 @@ def flt_css():
     return ',\n'.join(out) + '{display:none!important}'
 def c34_css():
     ks = ''.join('.sc .spt[data-key=%s]{--vc:var(%s)}' % (v['key'], v['css_var']) for v in VEN)
-    return '<style id="c34-css">\n/* build_tables.py 生成：表 2-1 组标题标签、图 2-1 泳道小字、标签筛选器、图 3-x 分组图例、图 3-4 散点的样式 */\n%s\n%s\n%s\n</style>' % (C34_CSS, ks, flt_css())
+    return '<style id="c34-css">\n/* build_tables.py 生成：表 1-1 组标题标签、图 1-1 泳道小字、标签筛选器、图 2-x 分组图例、图 2-4 散点的样式 */\n%s\n%s\n%s\n</style>' % (C34_CSS, ks, flt_css())
 C34_JS = r"""
-/* ---- fig 4-4 scatter: place point labels without overlaps (read everything, then write); a label with no free slot is hidden, the tooltip still has it ---- */
+/* ---- fig 3-4 scatter: place point labels without overlaps (read everything, then write); a label with no free slot is hidden, the tooltip still has it ---- */
 function fitScatter(){
   $$('.sc-plot',main).forEach(function(pl){
     if(!pl.getClientRects().length)return;
@@ -805,7 +801,7 @@ relayout=function(){fitCols.c0();relayout2()};
 STR = SJ['strings']
 LANG_SWITCH = '<span id="lang" role="group" data-i18n-skip%s%s><button data-set="lang:zh" lang="zh-CN">中文</button><button data-set="lang:en" lang="en">EN</button></span>\n  '
 def flt_html():
-    """表 2-1 模型列表头右上角的标签筛选器（作用于全页）：每个标签一个开关按钮（默认全开）。状态写在 <html data-off="…">，CSS 按它隐藏（c34css 的 flt_css）。"""
+    """表 1-1 模型列表头右上角的标签筛选器（作用于全页）：每个标签一个开关按钮（默认全开）。状态写在 <html data-off="…">，CSS 按它隐藏（c34css 的 flt_css）。"""
     bs = ''.join('<button data-flt="%s" class="on" aria-pressed="true">%s</button>' % (g['key'], TX(g['label'])) for g in VGROUPS)
     def who(l):
         sep, colon = ('、', '：') if l == 'zh' else (', ', ': ')
@@ -865,38 +861,6 @@ def after(anchor):
         assert src.count(anchor) == 1, anchor; a = src.index(anchor) + len(anchor); return src[:a] + block + src[a:]
     return f
 
-# ------------------------------------------------------------------ 第 1 章后 3 条结论的数字核对（数据变了而结论没改时构建失败，提示人工改 blocks.ch1）
-def check_ch1():
-    z, e = SJ['blocks']['ch1']['zh'], SJ['blocks']['ch1']['en']
-    def aa(m): return m['scores']['aa']['v']
-    has = lambda ms: [m for m in ms if 'aa' in m.get('scores', {})]
-    top2 = max(has(MODELS), key=aa); top3 = max(has(M3), key=aa)
-    api3 = max([m for m in has(M3) if m.get('price')], key=aa)
-    ow = sorted([m for m in has(M3) if ow_of(m)], key=lambda m: -aa(m))      # 开放权重：按 open_weights，权重未放出的（GLM-5.4、MiniMax M4）不算
-    mit = max([m for m in ow if bi(m['license']['d']).en == 'MIT'], key=aa)
-    tier = [m for m in has(ALLM) if m.get('price') and (m['price']['in'], m['price']['out']) == (0.1, 0.5)]     # 最便宜一档 $0.10 / $0.50
-    cheap = sorted(tier, key=lambda m: (-aa(m), m['name']))[:2]                                          # 这一档 AA 最高的两个（2026-11-25 起 Haiku 37 > Ember 36，不再打平）
-    need = [
-        ('%s，AA %d' % (top3['name'], aa(top3)), '%s, AA %d' % (top3['name'], aa(top3))),
-        ('%s（%d）低 %d' % (top2['name'].replace('Claude ', ''), aa(top2), aa(top2) - aa(top3)), '%d points behind the frontier leader, %s (%d)' % (aa(top2) - aa(top3), top2['name'].replace('Claude ', ''), aa(top2))),
-        ('%s（%d），低 %d' % (api3['name'], aa(api3), aa(top2) - aa(api3)), '%s (%d), %d behind' % (api3['name'], aa(api3), aa(top2) - aa(api3))),
-        (('AA 都是 %d' % aa(cheap[0]), 'Both score %d on AA' % aa(cheap[0])) if aa(cheap[0]) == aa(cheap[1]) else
-         ('AA 是 %d 对 %d' % (aa(cheap[0]), aa(cheap[1])), 'AA %d to %d' % (aa(cheap[0]), aa(cheap[1])))),
-        ('%s，AA %d' % (ow[0]['name'], aa(ow[0])), '%s, AA %d' % (ow[0]['name'], aa(ow[0]))),
-        ('%s（%d）高 %d' % (ow[1]['name'], aa(ow[1]), aa(ow[0]) - aa(ow[1])), '%d ahead of the runner-up, %s (%d)' % (aa(ow[0]) - aa(ow[1]), ow[1]['name'], aa(ow[1]))),
-        ('MIT 许可里最强的是 %s' % mit['short'], 'strongest MIT-licensed model is %s' % mit['short']),
-    ]
-    assert len(cheap) == 2 and all('vals' in m['scores'] for m in cheap), ('第 1 章第 10 条：最便宜一档的前两名变了', [(m['name'], aa(m)) for m in cheap])
-    need.append((cheap[0]['name'].replace('Claude ', ''), cheap[0]['name'].replace('Claude ', '')))       # 两个名字都要出现在这一条里（近似：全文出现）
-    need.append((cheap[1]['name'].replace('Claude ', ''), cheap[1]['name'].replace('Claude ', '')))
-    for m in cheap:
-        v = m['scores']['vals']; c = re.search(bi(UI['cost_re']).zh, bi(v['note']).zh).group(1)
-        need.append(('%s%%' % v['d'], '%s%%' % v['d']))
-        need.append(('$%.2f' % float(c[1:]), '$%.2f' % float(c[1:])))
-    for a, b in need:
-        assert a in z and b in e, ('第 1 章新增结论与数据不一致，请改 i18n/static.json 的 blocks.ch1（中英两份）：缺「%s」/「%s」' % (a, b))
-if NO_CH1: print('提示：跳过第 1 章结论核对（--no-ch1-check，只用于演练）')
-else: check_ch1()
 
 src = open(REPORT, encoding='utf-8').read()
 before = src
@@ -932,7 +896,7 @@ src = put(src, 's-ui', ui_js(), js=True, first=after('/*<!--data:s-terms:end-->*
 # 与 compute/build.py 的横轴核对（两边都用 bilingual.axis，正常不会不一致）
 m = re.search(r'<div class="hl-track cmp"[^>]*>.*?<i class="vl" style="left:([0-9.]+)%"', src)
 if m and abs(float(m.group(1)) - pos(SNAP)) > 0.01:
-    warn('图 2-1 算力泳道的快照竖线在 %s%%，与 models.json 的快照日 %s（%s%%）不一致：接着跑 compute/build.py 即可（改了快照日后先跑 build_tables.py 时出现这条是正常的）' % (m.group(1), SNAP, f3(pos(SNAP))))
+    warn('图 1-1 算力泳道的快照竖线在 %s%%，与 models.json 的快照日 %s（%s%%）不一致：接着跑 compute/build.py 即可（改了快照日后先跑 build_tables.py 时出现这条是正常的）' % (m.group(1), SNAP, f3(pos(SNAP))))
 for w in WARN: print('提示：' + w)
 report_missing()
 if CHECK:
