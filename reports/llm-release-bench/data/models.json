@@ -2685,11 +2685,11 @@
      "d": "64",
      "v": 64,
      "note": {
-      "zh": "Artificial Analysis 官网 12 月 12 日还没上榜；这里用 OpenAI 发布表转引的 AA v5.0.2 成绩 64.0，表里没标推理强度（正文说的是 medium 档），每题 $6.13。同一张表把 Fable 5.2 记作 64.8，AA 官网是 64.6。〔中〕",
-      "en": "Not yet listed on Artificial Analysis as of Dec 12; this is the AA v5.0.2 score of 64.0 cited in OpenAI's launch table, with no effort level given in the table (the text refers to medium effort), $6.13 per task. The same table lists Fable 5.2 at 64.8; AA's site shows 64.6. [medium]"
+      "zh": "Artificial Analysis v5.0.2（12 月 11 日上榜），max 档，跑完整个指数每题 $6.13（缓存读写 $4.28）。各档：Persistent 63、xhigh 62、high 61、medium 57、low 43。全榜第二，比 Fable 5.2（65，每题 $26.54）低 1。OpenAI 发布表转引的是 64.0。〔高〕",
+      "en": "Artificial Analysis v5.0.2 (listed Dec 11), max setting, $6.13 per task over the full index ($4.28 of it cache reads and writes). By setting: Persistent 63, xhigh 62, high 61, medium 57, low 43. Second overall, 1 behind Fable 5.2 (65, $26.54 per task). OpenAI's launch table cites 64.0. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "artificial_analysis",
+     "cf": "高"
     },
     "vals": {
      "d": "71.74",

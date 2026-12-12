@@ -1,0 +1,11 @@
+{
+  "checked": "2026-12-12",
+  "summary": "Artificial Analysis listed GPT-6.3 Astra on 2026-12-11: Intelligence Index v5.0.2 max 64 (#2, 1 behind Fable 5.2 at 65), $6.13 per task ($4.28 cache). Settings: Persistent 63, xhigh 62, high 61, medium 57, low 43. Replaces the launch-table citation in the AA cell. No new model from tracked vendors 2026-12-10..12 beyond GPT-6.3 Astra (already added 12-12 by a local session).",
+  "scores": {"gpt-6-3-astra": {"aa": {"value": 64, "setting": "max", "cost_per_task": 6.13, "source": "https://artificialanalysis.ai/models/gpt-6-3-astra", "article": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence", "confidence": "high"},
+    "not_in_table": {"FrontierCode-AA 2.0 (AA, Persistent)": 48.1, "Terminal-Bench 4.1 (AA, Persistent)": 63.6, "Terminal-Bench-Science 0.1 (AA, max)": 83, "AutomationBench-AA": 74.8}}},
+  "compute": {
+    "broadcom_q4_fy26": {"reported": "2026-12-09", "quarter_end": "2026-11-01", "ai_revenue_usd_b": 22.3, "ai_yoy": "+245%", "xpu_share_of_ai": "about 75%", "q1_fy27_ai_guide_usd_b": 26.0, "fy27_ai_guide_usd_b": 125, "units_disclosed": false,
+      "sources": ["https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/", "https://www.benzinga.com/content/64020567/broadcom-q4-2026-earnings-call-transcript"],
+      "decision": "Not applied: Broadcom gave revenue only, no TPU unit counts, so the model's Aug-Oct estimate (~1M units, [low]) cannot be checked against it. An analyst report (Nov 20) says Google cut 2027 TPU 8i orders ~20%; unconfirmed by Broadcom or Google, not applied."}
+  }
+}
