@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-11",
- "fetched_at": "2026-12-11T11:36:00+00:00",
+ "snapshot_date": "2026-12-12",
+ "fetched_at": "2026-12-12T03:45:55+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -632,7 +632,7 @@
    },
    {
     "name": "Google Midlothian",
-    "h100_equivalents": 143580.85118746842,
+    "h100_equivalents": 143581.1015664477,
     "power_mw": 103.0,
     "capital_cost_busd": 3.901846,
     "owner": "Google",
@@ -1908,17 +1908,31 @@
    },
    {
     "site": "Microsoft Fairwater Wisconsin",
-    "date": "2027-02-20",
-    "it_power_mw": 737.0,
-    "power_mw": 885.0,
-    "h100_equivalents": 889338.0495199596
+    "date": "2026-10-23",
+    "it_power_mw": 369.0,
+    "power_mw": 442.0,
+    "h100_equivalents": 445679.63617988885
    },
    {
     "site": "Microsoft Fairwater Wisconsin",
-    "date": "2028-05-13",
-    "it_power_mw": 2263.0,
-    "power_mw": 2715.0,
-    "h100_equivalents": 4527539.161192521
+    "date": "2028-09-01",
+    "it_power_mw": 737.0,
+    "power_mw": 885.0,
+    "h100_equivalents": 1379484.5881758465
+   },
+   {
+    "site": "Microsoft Fairwater Wisconsin",
+    "date": "2029-02-01",
+    "it_power_mw": 1657.0,
+    "power_mw": 1988.0,
+    "h100_equivalents": 4133400.707427994
+   },
+   {
+    "site": "Microsoft Fairwater Wisconsin",
+    "date": "2030-03-30",
+    "it_power_mw": 2347.0,
+    "power_mw": 2816.0,
+    "h100_equivalents": 7124810.510358767
    },
    {
     "site": "Google Fort Wayne",
@@ -3462,7 +3476,7 @@
    },
    {
     "site": "Google Midlothian",
-    "date": "2023-04-01",
+    "date": "2023-11-28",
     "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
@@ -3479,14 +3493,14 @@
     "date": "2026-04-19",
     "it_power_mw": 69.0,
     "power_mw": 82.0,
-    "h100_equivalents": 95743.48069732188
+    "h100_equivalents": 95743.3046993431
    },
    {
     "site": "Google Midlothian",
     "date": "2026-07-01",
     "it_power_mw": 103.0,
     "power_mw": 123.0,
-    "h100_equivalents": 143580.85118746842
+    "h100_equivalents": 143581.1015664477
    },
    {
     "site": "Google Storey County",
@@ -5171,6 +5185,13 @@
    {
     "site": "Goodnight",
     "date": "2026-04-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Goodnight",
+    "date": "2026-09-20",
     "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
