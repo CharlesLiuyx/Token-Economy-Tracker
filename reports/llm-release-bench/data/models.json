@@ -289,7 +289,7 @@
    {
     "label": {
      "zh": "OSWorld 与 Chartography",
-     "en": "OSWorld and Chartography"
+     "en": "OSWorld & Chartography"
     },
     "tip": {
      "zh": "<b>OSWorld 2.1 和 Chartography 两列</b>OSWorld 2.1 只收离线子集。大厂和开源厂商报的要么是 108 题全集（Meta），要么没说是不是离线子集（Moonshot），要么是 OSWorld-Verified / 2.0，都没有填。<br>Chartography 只收不带工具的分数；带工具（Python 沙箱）测的从严不填，写在各模型名的悬停说明里。<br>一列都没有分数时整列不出。",
@@ -299,7 +299,7 @@
    {
     "label": {
      "zh": "内部代号",
-     "en": "Internal codenames"
+     "en": "Codenames"
     },
     "tip": {
      "zh": "<b>Model 2 / 3 / 4</b>Anthropic 的内部代号，出自 METR 11 月 5 日的独立评估报告。<br>没有价格；「发布」列写的是训练完成的时间。<br>Model 4 就是 System Card 里的「内部模型」，只有 AECI 一个分数（178.78）。<br>Model 3 被认为是 Mythos 5.2 和 Fable 5.2 的底层模型。<br>Model 2 没有公开分数。",
@@ -309,7 +309,7 @@
    {
     "label": {
      "zh": "右边为什么空格多",
-     "en": "Why the right side is sparse"
+     "en": "Sparse right side"
     },
     "tip": {
      "zh": "<b>右边为什么空格多</b>网络安全和生命科学的测试多数是 Anthropic 内部的，Google 和 OpenAI 没有公布同一套题的分数。<br>VCT 的 OpenAI 分数是 OpenAI 用同一套题自测的，计分可能不同。<br>GPT-6 Rosalind 只有 OpenAI 自己的三项：MedChemBench v7 49.6%，GeneBench Pro v13 37.7%，LifeSciBench Gold 61.3%。不是同一套题，没有填。<br>ExploitGym 和 CyScenarioBench 各家的限时或题目不同，只能看大致位置。",

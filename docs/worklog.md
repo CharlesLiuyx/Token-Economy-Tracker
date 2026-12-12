@@ -111,3 +111,4 @@
 2026-12-12 | Claude Code（Opus 5.5，本机） | llm-release-bench 首屏改版：删「结论」章（含 blocks.ch1 与 check_ch1），章 / 节 / 表 / 图编号整体前移一位（外部 System Card 节号不动）；h1 只给读屏、首屏只留一行模型计数；去重复信息：图注不重复小节名、表 1-1 去开源 / 闭源标签、来源提示去快照日 | 代码注释与 qa 脚本名仍用旧编号，MAINTAIN 第 2 节已写对照
 2026-12-12 | Claude Code（Opus 5.5，本机） | llm-release-bench 行名一律一行：图 2-x 名字列改 max-content＋subgrid（全图共用最长名字宽度），图 2-5 面板最小 380px，图 1-1 泳道名列 136px，表 1-2 测试名列 / 表 1-3 首列加宽，图 2-5 一个冗余副标题缩短；browser_check 新增「不折行」断言 | 表 1-2 的 17 个模型列头仍两行，待用户定
 2026-12-12 | Claude Code（Opus 5.5，本机） | llm-release-bench 表 1-2 模型列头改一行（含「Model 4 内部代号」），每列按列头估算宽，表宽约 1700px，宽表容器撑满可用宽度、放不下横向滚动；browser_check 不折行断言覆盖表 1-2 列头 | 无
+2026-12-12 | Claude Code（Opus 5.5，本机） | llm-release-bench 提示行与图注一律一行：英文提示标签写短（OSWorld & Chartography / Codenames / Sparse right side）、间距 16→12px，.hints 与 figcaption 不折行、放不下横向滚动；browser_check 断言覆盖 | 无

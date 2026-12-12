@@ -39,8 +39,9 @@ JS = r'''() => {
      Lb.forEach((m,j)=>{ if(j>i&&!m.classList.contains('hid')&&ov(a,tr(m),0.5)) R.push('散点标签重叠 '+l.textContent+' / '+m.textContent); }); });}
  /* 第 3 章（section#s4）：模型名不截断（允许折行） */
  q('#s4 .row .nm').forEach(e=>{ if(e.scrollWidth>e.clientWidth+1) R.push('图 2-x 模型名被截断 '+e.textContent); });
+ q('main .hints:not(.col), main figcaption').forEach(e=>{ if(e.offsetParent && e.getBoundingClientRect().height>32) R.push('提示行 / 图注折行 '+e.innerText.slice(0,40)); });
  /* 2026-12-12 起行名 / 列名一律一行（表格放不下时横向滚动）：同一文本节点跨了不同行就算折行 */
- q('#s4 .row .nm, #s4 .pt, #f21 .hl-lab, #t22 td.c0, #t22 thead tr.h2 th, #t23 td.c0').forEach(e=>{ if(!e.offsetParent) return; const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT); let n; while((n=w.nextNode())){ if(!n.textContent.trim()||!n.parentElement.offsetParent) continue; const g=document.createRange(); g.selectNodeContents(n); if(new Set([...g.getClientRects()].map(x=>Math.round(x.top))).size>1) R.push('折成两行 '+n.textContent.trim()); } });
+ q('#s4 .row .nm, #s4 .pt, #f21 .hl-lab, #t22 td.c0, #t22 thead tr.h2 th, #t23 td.c0, main .hints:not(.col), main figcaption').forEach(e=>{ if(!e.offsetParent) return; const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT); let n; while((n=w.nextNode())){ if(!n.textContent.trim()||!n.parentElement.offsetParent) continue; const g=document.createRange(); g.selectNodeContents(n); if(new Set([...g.getClientRects()].map(x=>Math.round(x.top))).size>1) R.push('折成两行 '+n.textContent.trim()); } });
  /* 目录、提示框里的语言 */
  const en=document.documentElement.getAttribute('data-lang')==='en';
  if((document.documentElement.lang==='en')!==en) R.push('<html lang> 与 data-lang 不一致');

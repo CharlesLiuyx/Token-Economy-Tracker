@@ -237,7 +237,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 - Bench 列：`benches[].key`。同一个 key＝同一个测试、同一版本、同一单位和子集；口径不同就新建一个 bench。每个 bench 都必须被某组点名。
 - 一个分数都没有的 bench 列自动不出（构建时打印「不出」），以后有了分数自动出现。
 - 组：基本｜独立榜单｜厂商自报 · 通用能力｜厂商自报 · 编码与知识（`ext`，大厂和开源常报的 DeepSWE、ProgramBench 等）｜网络安全｜生命科学。
-- 图 2-x 和表里一律用完整模型名（`name`），不自造缩写。**行名一律一行**（2026-12-12 起，用户要求）：图 2-1…2-3 的行包在 `.rk` 里、图 2-5 每个 `.panel` 自身做 grid，名字列 `max-content`＋各行 `subgrid`，列宽＝全图（面板）最长名字；图 2-5 面板最小 380px，放不下就一行一个面板；图 1-1 泳道名列 136px；表 1-2 测试名列 `layout.t22.test`、表 1-3 首列 18.5em 都按最长名字定。加了更长的名字要相应调宽。`qa/browser_check.py` 断言这些名字不截断、不折行。表 1-2 的模型列头也一行（「Model 4 内部代号」），每列按自己列头的估算宽（`build_tables.py → t22() 的 hw()`，`layout.t22.model` 只是下限），表宽约 1700px，宽表容器（`.tblwrap.wide`，撑满 `--availW`）放不下就横向滚动、首列吸左。
+- 图 2-x 和表里一律用完整模型名（`name`），不自造缩写。**行名一律一行**（2026-12-12 起，用户要求）：图 2-1…2-3 的行包在 `.rk` 里、图 2-5 每个 `.panel` 自身做 grid，名字列 `max-content`＋各行 `subgrid`，列宽＝全图（面板）最长名字；图 2-5 面板最小 380px，放不下就一行一个面板；图 1-1 泳道名列 136px；表 1-2 测试名列 `layout.t22.test`、表 1-3 首列 18.5em 都按最长名字定。加了更长的名字要相应调宽。提示行（`.hints`，第 3 章的 `.hints.col` 除外）和图注（`figcaption`）也一行：不折行，放不下横向滚动；英文提示标签要写短（表 1-1 的「OSWorld & Chartography」「Codenames」「Sparse right side」，完整说法在悬停提示里）。`qa/browser_check.py` 断言这些名字、提示行、图注不截断、不折行。表 1-2 的模型列头也一行（「Model 4 内部代号」），每列按自己列头的估算宽（`build_tables.py → t22() 的 hw()`，`layout.t22.model` 只是下限），表宽约 1700px，宽表容器（`.tblwrap.wide`，撑满 `--availW`）放不下就横向滚动、首列吸左。
 - 前三名、色条在全部模型里算。
 
 ### 13.3 「编码与知识」组各列的含义（`group: ext`）
