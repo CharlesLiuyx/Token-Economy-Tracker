@@ -287,7 +287,7 @@ def f23():
 # ------------------------------------------------------------------ table 2-3
 def t23():
     QS = M['quarters_ship']; ST = M['ship_quarterly']
-    cols = '<col style="width:13.5em">' + ''.join('<col style="width:6.2em">' for _ in QS)
+    cols = '<col style="width:18.5em">' + ''.join('<col style="width:6.2em">' for _ in QS)
     th = '<th class="c0"%s>%s</th>' % (att('data-tip', L('型号，按泳道分组。组标题那一行是这一组的合计。', 'Model, grouped by row. The group heading row is the group total.')), TX(L('型号', 'Model'))) + ''.join(
         '<th class="num%s"%s>%s</th>' % (' gs' if i == 0 else '', att('data-tip', L('%s（日历季）出货的封装颗数。%s', 'Packages shipped in %s (calendar quarter). %s') % (q, L('这一季全部来自 Epoch AI。', 'All from Epoch AI this quarter.') if q < '2026Q3' else L('悬停每格看来源。', 'Hover each cell for its source.'))), q) for i, q in enumerate(QS))
     body = []
@@ -309,7 +309,7 @@ def t23():
                 tds.append('<td class="%s"%s>%s</td>' % (cls, att('data-tip', tip.map(str.strip)), cnum(u) if u else '—'))
             body.append('<tr><td class="c0 noterm"%s><span class="sw c-%s"></span>%s</td>%s</tr>' % (
                 att('data-tip', L('%s：每颗折合 %s 颗 H100（8 位）／%s 颗（4 位）。', '%s: %s H100 per unit (8-bit) / %s (4-bit).') % (NAME(k), coefs(SK[k]['f8']), coefs(SK[k]['f4']))), k, TX(E(NAME(k))), ''.join(tds)))
-    width = 13.5 + 6.2 * len(QS)
+    width = 18.5 + 6.2 * len(QS)      # 首列 18.5em：最长型号名「MI450 / MI455X (incl. Meta custom)」一行放得下（2026-12-12）
     return ('<div class="tblwrap wide" id="t23"%s><table style="width:%.1fem"><colgroup>%s</colgroup><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>') % (
         att('data-toc', L('表 1-3 按季出货颗数', 'Table 1-3 Quarterly shipments (units)')), width, cols, th, ''.join(body))
 

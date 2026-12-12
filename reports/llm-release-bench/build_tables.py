@@ -60,13 +60,13 @@
   · mark＝bar：条长＝v / 轴最大值；mark＝dot：点位置＝（v − 轴最小值）/（轴最大 − 轴最小）。数值保留 2 位小数并去掉末尾 0。
     轴：figures.*.axis 的 min / max / step；数据超出时自动按 step 外扩并打印提示。刻度类 dN＝（max − min）/ step。
   · xcol＝price：第 4 列＝输出价；xcol＝cost：第 4 列＝note 里「每题成本 $X」的 $X（Vals 两列的 note 必须写这一句，中英一致）。
-  · 行名一律用完整的 name（不自造缩写）；名字长的在窄屏折成两行，不截断。
+  · 行名一律用完整的 name（不自造缩写），一律一行、不折行不截断：名字列宽＝全图最长名字（subgrid，2026-12-12 起）。
 图 2-4（散点，id f44）
   · 横轴＝输出价（对数，figures.f44.xaxis 的 min / max / ticks），纵轴＝AA（yaxis，超出自动外扩）。有 AA 但没有 price 的模型不画，列进图注。
   · 实心＝不开放权重，空心（.spt.ow）＝开放权重（license 不是「否」）。价格与 AA 都相同的点左右错开 12px（--dx）。
   · 点按 AA 从高到低排在 DOM 里，页面 JS fitScatter 依次给标签找位置（右、左、上、下、四角…），放不下就隐藏标签（悬停仍有提示）。
 图 2-5（id f45）
-  · 每个 panel 一个 bench，规则同 3-1，横轴 0–100；没有分数的模型不画，整个 panel 没有分数时不出。行名用完整 name，放不下折两行。
+  · 每个 panel 一个 bench，规则同 3-1，横轴 0–100；没有分数的模型不画，整个 panel 没有分数时不出。行名用完整 name，一行显示（名字列宽＝本面板最长名字）。
 图例（图 2-x）：只列这张图里出现的厂商，按 vendors.json 的 groups（主分组）分组（组名在前），组内按 vendors.json 顺序。
 计数：首屏「前沿 N 个 + 大厂与开源 M 个已发布模型」＝带 / 不带「前沿」标签的厂商里 status≠internal 的模型数；内部代号模型单独计。
 """
@@ -463,11 +463,11 @@ def cost_of(m, k, fig):
 def rank_fig(fid):
     """图 2-1 / 3-2 / 3-3：一个 bench 的全部模型排名。mark＝bar（条长＝v / 轴最大）或 dot（点位＝（v − 轴最小）/ 轴宽）；
     xcol＝price（第 4 列输出价）或 cost（第 4 列取 note 里的「每题成本 $X」）。"""
-    F = D['figures'][fid]; k = F['bench']; rows = ranked(k); fig = '图 %s-%s' % (fid[1], fid[2])
+    F = D['figures'][fid]; k = F['bench']; rows = ranked(k); fig = '图 2-%s' % fid[2]                     # id 沿用旧名 f41…f43，可见编号是图 2-1…2-3
     a = axis_of(F, [m['scores'][k]['v'] for m in rows], fig)
     hd = [TX(subst(x, {'min': t2(a['min']), 'max': t2(a['max'])})) for x in F['head']]
     h = [fig_head(fid, F, a), legend({m['vendor'] for m in rows}),
-         '<div class="row hd c4"><span>%s</span><span>%s</span><span class="v">%s</span><span class="x">%s</span></div>' % tuple(hd)]
+         '<div class="rk"><div class="row hd c4"><span>%s</span><span>%s</span><span class="v">%s</span><span class="x">%s</span></div>' % tuple(hd)]
     for m in rows:
         c = m['scores'][k]; pct = t2((c['v'] - a['min']) / (a['max'] - a['min']) * 100)
         tip = L('%s：%s %s%s。%s', '%s: %s %s%s. %s') % (m['name'], F['label'], dplain(c['d']), BK[k]['unit'], c['note'])
@@ -478,7 +478,7 @@ def rank_fig(fid):
         mark = '<span class="mark dot" style="left:%s%%"></span>' % pct if F['mark'] == 'dot' else '<span class="mark bar" style="width:%s%%"></span>' % pct
         h.append('<div class="row c4" data-key="%s"%s%s><span class="nm noterm"><i class="sw k-%s"></i><span>%s%s</span></span><span class="track d%d">%s</span><span class="v">%s</span><span class="x">%s</span></div>' % (
             m['vendor'], dtags(m['vendor']), att('data-tip', tip + ow_suffix(m)), m['vendor'], TX(fname(m)), ow_tag(m), a['n'], mark, TX(c['d']), x))
-    h.append('<div class="row ax c4">%s</div></figure>' % ticks(a, 2))
+    h.append('<div class="row ax c4">%s</div></div></figure>' % ticks(a, 2))
     return ''.join(h)
 def f45():
     F = D['figures']['f45']
@@ -636,8 +636,8 @@ def vendor_css():
 C34_CSS = """.tag.ow-o{border-color:var(--ink3);color:var(--ink2)}
 .tag.ow-c{border-color:transparent;background:var(--soft);color:var(--ink3)}
 tr.grp .gk{font-weight:400;color:var(--ink3);font-size:.9em;margin-left:8px;cursor:help}
-.hl-lab small.pre{font-weight:400;color:var(--ink3);white-space:normal;line-height:1.25;cursor:help}
-#f21 .hl-lab.li{display:block;white-space:normal;line-height:1.25}
+.hl-lab small.pre{font-weight:400;color:var(--ink3);white-space:nowrap;line-height:1.25;cursor:help}
+#f21 .hl-lab.li{display:block;white-space:nowrap;line-height:1.25}
 #f21 .hl-lab.li small{display:block}
 #t21 .xc{display:none}
 #t21 td.c0,#t21 th.c0{white-space:nowrap}
@@ -649,12 +649,17 @@ tr.grp .gk{font-weight:400;color:var(--ink3);font-size:.9em;margin-left:8px;curs
 .flt button:not(.on):hover,.flt button.on:hover{background:var(--hover);color:var(--ink)}
 #s4 .row{height:auto;min-height:26px;padding-top:2px;padding-bottom:2px}
 #s4 .row.hd{min-height:22px}#s4 .row.ax{min-height:18px;padding-top:0;padding-bottom:0}
-#s4 .row .nm{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.2;display:flex;align-items:baseline}
+#s4 .row .nm{white-space:nowrap;overflow:visible;text-overflow:clip;line-height:1.2;display:flex;align-items:baseline}
 #s4 .row .nm .tag{font-size:11px;line-height:13px;padding:0 3px;margin-left:5px;vertical-align:1px}
 #s4 .row .nm .sw{flex:none;width:9px;height:9px;margin-right:5px;vertical-align:0}
-#s4 .row.c4{grid-template-columns:190px minmax(120px,1fr) 46px 124px}
-#s4 .row.c3{grid-template-columns:minmax(0,170px) minmax(90px,1fr) 50px;min-height:25px}
-@media (max-width:860px){#s4 .row.c4{grid-template-columns:132px minmax(90px,1fr) 44px 108px}}
+/* 2026-12-12：模型名一律一行。名字列＝整张图（或 f45 的一个面板）里最长的名字（max-content），各行用 subgrid 共用列宽 */
+#s4 .rk{display:grid;grid-template-columns:max-content minmax(120px,1fr) 46px 124px}
+#s4 .panel{display:grid;grid-template-columns:max-content minmax(90px,1fr) 50px;align-content:start}
+#s4 .panel>.pt{grid-column:1 / -1;white-space:nowrap}
+#f45 .sm{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}   /* 面板放得下「最长名字 + 条 90px + 数值」才并排，否则一行一个 */
+#s4 .rk>.row,#s4 .panel>.row{grid-column:1 / -1;grid-template-columns:subgrid}
+#s4 .row.c3{min-height:25px}
+@media (max-width:860px){#s4 .rk{grid-template-columns:max-content minmax(90px,1fr) 44px 108px}}
 .legend .lgg{display:inline-flex;align-items:center;flex-wrap:wrap;gap:0 6px}
 .legend .lgn{color:var(--ink3);font-size:12px;cursor:help;padding-right:2px}
 .legend .ptl{display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--ink3)}
