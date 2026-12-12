@@ -206,7 +206,11 @@ def t22():
         if runs and runs[-1][0] == c['vendor']: runs[-1][1].append(c)
         else: runs.append((c['vendor'], [c]))
     first = set(r[1][0]['id'] for r in runs)
-    widths = [L_['test']] + [L_['model']] * len(cols)
+    one = lambda x: bi(x).map(lambda t: t.replace('<br>', ' '))      # 2026-12-12 起列头一律一行（「Model 4 内部代号」不再折行）
+    def hw(x):                                                    # 列头宽（em）：<small> 按 0.8 倍字号估
+        f = lambda t: est_em(re.sub(r'<small>.*?</small>', '', t), 0.93) + sum(est_em(m, 0.93 * 0.8) - 0.9 for m in re.findall(r'<small>(.*?)</small>', t))
+        return max(f(x.zh), f(x.en))
+    widths = [L_['test']] + [max(L_['model'], hw(one(c['label'])) + 0.3) for c in cols]   # 每列按自己的列头定宽；放不下由宽表容器横向滚动
     h = ['<div class="tblwrap wide" id="t22"%s><table style="width:%sem"><colgroup>' % (att('data-toc', T['toc']), f3(sum(widths)))]
     h += ['<col style="width:%sem">' % f3(w) for w in widths]
     h.append('</colgroup><thead><tr><th rowspan="2" class="c0"%s>%s</th>' % (att('data-tip', T['c0']['tip']), TX(T['c0']['label'])))
@@ -214,7 +218,7 @@ def t22():
         h.append('<th colspan="%d" class="gh gs"><span class="sw k-%s"></span>%s</th>' % (len(cs), vk, TX(VK[vk]['name'])))
     h.append('</tr><tr class="h2">')
     for c in cols:
-        h.append('<th class="num wrapok%s"%s>%s</th>' % (' gs' if c['id'] in first else '', att('data-tip', bi(c['tip']) + ow_suffix(c)), TX(c['label'])))
+        h.append('<th class="num wrapok%s"%s>%s</th>' % (' gs' if c['id'] in first else '', att('data-tip', bi(c['tip']) + ow_suffix(c)), TX(one(c['label']))))
     h.append('</tr></thead><tbody>')
     for s in T['sections']:
         h.append('<tr class="grp"><td colspan="%d"><span class="gl">%s</span></td></tr>' % (len(cols) + 1, TX(s['label'])))
