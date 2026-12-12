@@ -2,12 +2,26 @@
  "schema_version": 1,
  "source": "news",
  "snapshot_date": "2026-12-12",
- "fetched_at": "2026-12-12T03:46:18+00:00",
+ "fetched_at": "2026-12-12T11:52:51+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-12-12T04:59:56+00:00"
+   },
+   {
+    "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5",
+    "source_name": "WSJ",
+    "source_url": "https://www.wsj.com",
+    "published": "2026-12-12T04:39:00+00:00"
+   },
    {
     "title": "For Texas Data Centers, Saving Water Means Using More Power - Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdXdsbURUaTI5clZtMWNNOGM2Q0M5bzB4bkNxdFUtdFkwNEstQ0FQRmx4dkhYNXJKcklrMzFJR20xb3pTcEltaW51WmJIQWhmR1dRdjZUNDVwdHdWZ21nNG90bl8wNnhfZ1U5b3gtTFRMODNUbDVKdl9Xd2VYWlNjRVpVa05vXzhBRnJXY19MUGdaMk1vcHlSV2toTFZXVlMyVDJuZUEyR2dPSmR5UkE?oc=5",
@@ -72,6 +86,13 @@
     "published": "2026-12-11T16:46:47+00:00"
    },
    {
+    "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\" - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVGFaMlJlNU9Kd1ktSDIzQlJpZ0g0aHdaYldncnh6b1B6OGVkZzU3NXJTLXNpWkFtU1hCM3pTMWx4U1h5M2lyR2RwRWlOc3ZjYzV5T0lhdmlNblJzZ1NfajRBTFA4TFNubTNHWEo4RFZtUUNSSTRDejhTbXFLR2ZuWWNBZjdZNUhlb1BRZ09RS2JxNm51Q0U3c0xJWHhHanNrOHpHNnJPWS1ESXNnS25Ndl96UUNLcUxoYVpCTi1XYm0tb0RlVWtyU1NQZjdjNkhLdG1jcThGSjBnVWtOZzdpbVU2S1JpaWs?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-11T16:36:16+00:00"
+   },
+   {
     "title": "DCF Signal: Capital Meets Reality | December 7–11, 2026 - Data Center Frontier",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWNac0hTZTlNZkpsRFhYcWFhVnpJcl9HbDQ4Z0pEZDhPN0JSZlVVdE1RQmdqMkZjQmlfa0FpUm5mOWxGbUlSUlkyQ2ZfdzJjY1h2NlBoMWN1S2xIbEJVUVV6YlVOMVZDUFF1YlFsNHNwRWNkWVJrTUF4cnFHaE1fMGVhY0V2UHk5YlNPTWdqTUJiRmJsS2ppWll3RkJBcWdBYnBjc1RFUGM4ZlNjLXVyZzdTclk?oc=5",
     "source_name": "Data Center Frontier",
@@ -91,6 +112,13 @@
     "source_name": "WSJ",
     "source_url": "https://www.wsj.com",
     "published": "2026-12-11T13:00:00+00:00"
+   },
+   {
+    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTWNaSU1TYWZnOExsSWd6RjZBU1FhZzFwQ2Y0ZF82T1hVVlp0VnYzVUxWM0xhUkNlblVOaGxEbEdKWnRiZXpTOFgzbUNfQ280UDA2SXdLbzdYOGNVR1RKN0ZGNEdwaTNFR0RfTGljR1k5VXk1V3BTYzhuY9IBgAFBVV95cUxOVHlkX09IcHpZZ1Bhc0l5N3FSMnVpQTVSNjRIb3BHXzJCQU9DRFJHZDFXdmE2c1pNRU1QNnlGbGVPcUh0N1pub1NaLU5hbTNENlY2a3FWZVpyVld5cXE5N09yMVBMV2RKY1A2MmsyM0RsMXl1cG4xXzcxWkhucnZLTw?oc=5",
+    "source_name": "CNBC",
+    "source_url": "https://www.cnbc.com",
+    "published": "2026-12-11T11:56:01+00:00"
    },
    {
     "title": "Australia’s NSW to Make Data Centers Bring Renewable Power, Pay Grid Costs - Bloomberg.com",
@@ -147,6 +175,13 @@
     "source_name": "WSJ",
     "source_url": "https://www.wsj.com",
     "published": "2026-12-10T21:21:00+00:00"
+   },
+   {
+    "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2NXLUprSml4VU1hS2VjM19yLUVoSXN1SU9meUY4dlg0d0VYaU00RXRUUEhGcV80X1VxX1Nvd3NiUVVTMzdyLU02SmJ5VkVKdEozbEFhamRGRXpwd0pxeGRZSEkzblFrZFl5T05zSF94alBtTE9hSlUxZzlzM0N6X3E1RC1mTDVHeGJLNFBvcWJlTWoyN1lQd2wwajZQZWZpbVRXN01QODBINmhjbUFKZXNLcU5CUmJpeXR3X0dR?oc=5",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-10T20:42:30+00:00"
    },
    {
     "title": "Watch Nscale Pauses Anthropic Data Center Renewing Fears for AI Trade - Bloomberg.com",
@@ -2072,41 +2107,6 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-11-12T16:28:22+00:00"
-   },
-   {
-    "title": "Cooling orchestration software: A welcome addition to AI data center operations - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkIxSGxnbFFTS295T1ZwdGpOZXlhdjhNQVZkOWZqR3ZzOG10dFhRdFM5S3FDT0ZTUjh3SzdwcnNzMjhsVk84UWk5cWdfMVBoeFpwQThvLVNjNG9MMmVvelJ2ZHJma2tDM1FyWGtTMXQwRXhFdGw5bTVyRTRpQ1NxVDd6bGdCRlJKWTg3akxuLVNpQkcwemZ3QlF2V0lsWkl1aU81LWJlYVhLTktpeWZ1c0VOZTAxVEdlT3VIUkRmTjZUZ2p1?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-12T16:09:07+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang resigns after multiple affairs - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHRObHQyV3k5R1NBNF82aTNTWmFGXzhQQ0RsTmtQcmdjZGdLR0g3a1FSV0EyVHNRM0NKNXhHUVBCSzhKRnZGSFllYk13bk5KT0Uxc3JJaEdfYWMwQXp0c0ZzSEtGb1F2MFcxR1VQZXh1Qm5kRjZoRHNZdXNmSTZPUjI4QTUtRjFwMFhBSXk4WWFSLUtBUGt2YWx5MWtqZTg?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-12T15:03:48+00:00"
-   },
-   {
-    "title": "Data Centers Will Continue to Be Built, Despite Midterm Elections - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlVDTV9nNjhWT0FKRmxJaXJVMUpoZlQ4WWRISEZWUHA3MEN0NDlKVnZqSC1tZTJnZ0pLdVZRcENFS0ZKQnR4YkR4blJfRFNuelVseVhwUnFsbDNabEpSWlRURWZid3FYVVpQNTFYQUhKMXppdWItTGszTVNHSllfa1FkZDgtTHBWTmJr?oc=5",
-    "source_name": "The New York Times",
-    "source_url": "https://www.nytimes.com",
-    "published": "2026-11-12T14:42:23+00:00"
-   },
-   {
-    "title": "Jensen Huang Resigns as NVIDIA CEO, Sending Shockwaves Through AI Data Center Industry - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNanJiWksxWjZsRFcydlNGT3BZLTREUHlXVXUta0FVcHlJUGctU0Q2TUhIX3ZKXzdHaWt6V3BjX0ExVDA4bmlhRUxBYTMxWHVXdGYtT0tOUWczS0EzU3lhcXM1eFh2dXN6Z3pwRjU5ajloU0RmX3FjdWt4czdqR2tRWTAtNHRXQ2tKbHlINmgyVlJBNDZOTjFUUkQ3aFhQaG5paUZPVzdxMnBhM2pQMHFBLW1fazc0QVNTUUpjR1Vudi1mWWtZa05pOExQT1pBelhIZ2RSQ0ExZnZtNHg2QUxYQmg1N2NRZw?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-12T14:29:32+00:00"
-   },
-   {
-    "title": "Blackstone-Backed Data Center Firm Adds $1.5 Billion Financing - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2oxazhYbzZKejJYbVJkbTNCQTNPeW5kVVFPbHp3QUNXS01CQkh6X3JDOGI5NXBWOE5ybHRRV2oxc0txcW5zbFpCZUU4djFKNkFSSE1qQjc0eVNDT1ZTYk1xVlpEa3VWUlhoLVdqZW85aG5ZV2dXUjVqOFV5SzNEbHl1Mld5V2xZV3NOWTJWVFJLZUgydGU0dDc5a2hLY2ZlZktGNmxkTDRfVHhMcUgwdzdUMEtQS2pLNTZhaml3?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-12T13:30:00+00:00"
    }
   ],
   "queries": [
