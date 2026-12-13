@@ -4,6 +4,18 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-13
+    items:
+      - tag: DC
+        text:
+          zh: Nscale 12-10 宣布暂停西弗吉尼亚 Monarch 园区施工，原因是项目融资未落定，预计 2027 年 Q1 才能完成融资。Anthropic 此前表示将在该园区花最多 450 亿美元租用 Nvidia 芯片算力，Nscale 原定提供园区首期 1.38 GW 中约三分之一。
+          en: "On Dec 10 Nscale said it is pausing work at its Monarch campus in West Virginia while it secures project financing, which it now hopes to close in Q1 2027. Anthropic has said it would spend up to $45B to use Nvidia chips hosted at Monarch; Nscale was to supply about a third of the campus's initial 1.38 GW."
+        source_url: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+      - tag: Model
+        text:
+          zh: Meta Muse Ember 1.1 在 OpenRouter 的滚动 7 天用量 12-12 达 7.50 万亿 token，两天前（12-10）还是 1.68 万亿；已是上一代 Muse Ember（1.91 万亿）的 3.9 倍，在全平台排第 7。据报道它 12-15 前免费，之后每百万 token 输入 $0.07 / 输出 $0.35，比 1.0 的 $0.10 / $0.50 低 30%；免费期结束后的用量值得观察。
+          en: "Meta's Muse Ember 1.1 reached 7.50T tokens of rolling 7-day usage on OpenRouter on Dec 12, up from 1.68T two days earlier (Dec 10); that is 3.9x its predecessor Muse Ember (1.91T) and 7th on the platform. It is reportedly free through Dec 15, then $0.07 input / $0.35 output per million tokens, 30% below Ember 1.0's $0.10 / $0.50 - usage after the free window is worth watching."
+        source_url: https://letsdatascience.com/news/meta-releases-muse-ember-11-with-30-lower-token-prices-3861be25
   - date: 2026-12-12
     items:
       - tag: Model
