@@ -1,13 +1,34 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-12",
- "fetched_at": "2026-12-12T11:52:51+00:00",
+ "snapshot_date": "2026-12-13",
+ "fetched_at": "2026-12-13T09:41:18+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3BMSlZMMVVXbTMwMm5QSHF3SUw1TmY0ejlmYjZqYTlad2FGeVVDMG0wbjB5dWlVZ3hTNkRSZWhQZm5uVmhaVzh4VE1YSlZmcnU0Wm9tcmdjTjk3Vk95UDlZZ3ZUSk44b3hIaVVjQnpMRFhGMGJtSk5WeThjY1MySEcxWmhwb1U?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-13T09:01:00+00:00"
+   },
+   {
+    "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase — power requests risk driving homeowner's utility prices much higher - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdXNXYnR1NkFuZmI5Wlk5ZmZDT0xNekpnTEZ6bktBTHFNaVp2cWEydXZnQTA1YWJtRXlHMEh6Sk40Wk5LMFFMTE40YWhoTm1uRzc1cXpaQmNLLUpWSGlTX050aXQ5aFFIaVJ5c2M5SzVaXzY4WDdxWXVsLXZKR3RHMlpldHhBOWpzSFhBcnp4MHBodVpfeXVZS2hzdjVPcWJqVDdOaFpDYjY4blEycXVIbmlxNVJTQ09rbjlCNFFNVi1SMHU2b3JuekFqdzA1RkNMcUQ1a2EzczVTQ0NYRmpkallRbGhEVTQxczVGVXdEYTJ5MldCVmhmdkc2a0tLV1FsV1E5eTN2Y0tMUkV6RFN6SnZPZXRab1JUU2VxT2ZCeUlJMmNUMUJEU2Z6dzdUTzY1Q0VrSWJoWEFjUkFLSHFz?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-12T20:05:00+00:00"
+   },
+   {
+    "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates — thousands march to protest being 'held to ransom' as rates are 28% higher than European median, UN calls grid strain 'a cautionary example' - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNSVNVX1B0NjhTR1JMLVhVMkgydjVWcmZVMXkyZHJhUFpVNWhTRzNKVEVkMUZ4MFQ4d0pBQ213MndXZjJVTUptRjNrNkEwejBUcE9wa2pTRndKbDV5RU5hNHAteDU1cXlOV2VRSHpsVVRuRWFCZWR4ODlkUmdndU9YZWkwZkFHclFfb1d6V1pILWRtc0M5V01VTURfMFhkSDUySWNyQVBSU1RZbXF2YnM0RkhNdnQ2bVVDQXRUTzl4YW56MlNTZnpkSFJJQUdoQWxHSzNEUktqUVhXNWFMZko5UXp0MkZDMEJjaUUtVF93cUliSGFjeWhEakNjLTVLTDJFTUUtZHJzVlYtTE4xYVNkdEFCa05ZTXFidDRsV2hVUXdmcGFVVm93MVJyMEtiRGFSVHRoVUlXalZSNnBDUGxvMWtNNHQ1LWR0NEpOcVViVzVfXzM3NkNSNnRkdUpfTVlIaFZpNm1ZdDJIa2dhcmpKUkwxdi1BUDJCazM1eHN1OGhKZ3NhWl8wcG1QZE1FMU55SHc0dnhZVmg0VExHSzUzR1l0eXNEOFZ6dkhXdk5LRE5iQVVJ?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-12T14:35:00+00:00"
+   },
    {
     "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
@@ -2086,27 +2107,6 @@
     "source_name": "The New York Times",
     "source_url": "https://www.nytimes.com",
     "published": "2026-11-12T19:45:26+00:00"
-   },
-   {
-    "title": "SpaceX Plans $74 Billion Data Center Projects in Arizona, Texas - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkphbl9aSlh4QjR1eUwzLVIwREZYd1NZbU9qY05vQ3JiZEFjMFJsdXdGRmxkMzB0VW1SOXJYbGJrRGo5V04zNTdONy12eWt6OTdNNnluSlM2TnhyanB3NXBJNXgzZWxiUkFxbHR5NjBCSFZETzhnaFZzV2kwYXBzQzhjR0N2QnROUXFlTlRMQTBkTnVzVTY5ampycVI4SllMVFNLSjRxNm9ISlV2NklzZDNB?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-12T17:28:48+00:00"
-   },
-   {
-    "title": "Nebius signs $12bn in deals for Q3, all deals reportedly cover its capex - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNnVtcjdYbVlrMlNiWDFMMkZUUWxxTnN0dmVnd2o4N2lqUDF1RndGWUJLTE5zcHIxNFFnenpvaU9TTGZKVE0zWXp1cHdVTmR6eTVvQnd0NkR3SGVfekRteVZQWk5XeDdveHNSdWlrVTdkR2FqQXJ3VjdHcDAyX0w3NThObnRYS1ZLeFFRNnNzZ1pmT2lDV2pUT2w3aGhKZnRwU1J0VGRJVDBvTVk2V0k3UmVoaFg?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-12T16:59:07+00:00"
-   },
-   {
-    "title": "SpaceX developing custom Nvidia Vera Rubin rack dubbed Kessel for its orbital data centers – report - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd000Q2piUUFmNF92Nlp5Q2d2dzB4ZENDUFZVbDZPeFk1VnkxaXlUNXVIdTJBNFNvZy1aRzEwWXZFTVJUOEw2czFheFhHYi1KbGh6STVXeTVEUGx0OFRocFB3Zk93VFVXc0dLOWVldXBWRlNXRGFwdlpKNURoYndJRjBuNWVtcXUwaHg0a25YX3BBTC1XVlhickxSdGQ1amdwdVdkazgtMlFyNWsxLVdkQnRlRXFrelhxZGJXYVRVY3gzWjdjM2ZOcVV0UE9pTHJycnYwQkQzYXQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-12T16:28:22+00:00"
    }
   ],
   "queries": [
