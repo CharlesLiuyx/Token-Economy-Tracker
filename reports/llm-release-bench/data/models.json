@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-12",
+  "snapshot": "2026-12-13",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -7211,6 +7211,19 @@
    "open_weights": true
   },
   {
+   "lane": "thinkingmachines",
+   "date": "2026-12-11",
+   "label": {
+    "zh": "Mini Base",
+    "en": "Mini Base"
+   },
+   "tip": {
+    "zh": "Inkling 2 Mini Base：Inkling 2 Mini 后训练之前的基座模型，只会续写文本，不是对话助手。26.4B 总参数，每个 token 激活 3.4B。Apache 2.0，Hugging Face 和 Tinker 上可用，用于对齐和模型性格研究。没有公布分数，不列进表 1-1。",
+    "en": "Inkling 2 Mini Base: the pretrained checkpoint Inkling 2 Mini was post-trained from. It continues raw text and is not a chat assistant. 26.4B total parameters, 3.4B active per token. Apache 2.0, on Hugging Face and Tinker, released for alignment and model-character research. No scores published; not listed in Table 1-1."
+   },
+   "open_weights": true
+  },
+  {
    "lane": "minimax",
    "date": "2026-12-03",
    "label": {
@@ -9869,6 +9882,12 @@
       "title": "Artificial Analysis: Inkling 2 Mini",
       "url": "https://artificialanalysis.ai/models/inkling-2-mini",
       "date": "2026-11-24",
+      "accessed": true
+     },
+     {
+      "title": "Inkling 2 Mini Base (Thinking Machines, 2026-12-11)",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "date": "2026-12-11",
       "accessed": true
      },
      {

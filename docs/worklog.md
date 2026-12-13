@@ -114,3 +114,4 @@
 2026-12-12 | Claude Code（Opus 5.5，本机） | llm-release-bench 提示行与图注一律一行：英文提示标签写短（OSWorld & Chartography / Codenames / Sparse right side）、间距 16→12px，.hints 与 figcaption 不折行、放不下横向滚动；browser_check 断言覆盖 | 无
 2026-12-12 | routine（Opus 5.5，云端） | llm-release-bench：GPT-6.3 Astra 的 AA 格改用 AA 官网 12-11 上榜值（max 64、每题 $6.13，各档分数），可信度中→高；附录加 AA 模型页；12-10–12 其余厂商无新模型；博通 Q4 FY26 只给收入（AI $22.3B）没给颗数，算力模型未改 | 下一步：博通颗数或 Google 8i 减单若有一手确认再改 compute；html-review 仍缺凭证
 2026-12-13 | routine（Opus 5.5，本机） | 管道健康；两家无新 ARR 披露（Anthropic 10-31 810 亿、OpenAI 11-30 约 500 亿）；速读加 Nscale 暂停 Monarch 园区、Muse Ember 1.1 免费期用量 7.50 万亿 | 下一步：12-15 免费期后看 Muse Ember 1.1 用量，持续高位再考虑加入重点模型名单
+2026-12-13 | routine（Opus 5.5，云端） | llm-release-bench：图 1-1 加 Thinking Machines「Mini Base」节点（Inkling 2 Mini Base，12-11，Apache 2.0 基座，无分数不进表）与来源；快照改 12-13；其余厂商无新模型 / 分数 / 价格，无新算力数据 | 下一步：Grok 4.8、Opus/Sonnet 5.6、Gemini 4 Krypton、GLM-5.5 仍是传闻；html-review 仍缺凭证
