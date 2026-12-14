@@ -32,6 +32,7 @@
     每个 bench 都必须在某组的 cols 里。一个分数都没有的 bench 列不出（打印提示），组里没有列时整组不出。
     分组表头＝每组一格，组的第一列加 gs（分组线）。列宽：layout.t21（模型列、各基本列；bench 列默认同宽，可按 key 单独设）。
   · 前三名 r1/r2/r3：每列按 v 去重后从高到低排（「密集名次」：并列同名次，下一名紧接），只给前三个不同的值；全部模型一起排。
+    页面上的标记：色条位置整条填厂商色深色版（不铺满整格）+ 反色字 + 左端奖牌图标（金 / 银 / 铜；报告 CSS 的 td.cb.r1 等，底色由 rank_fill 算）；前三名格不再画色条。
     direction=lower 的列反过来排。名次写进格子 data-tip：「{测试名}：{显示值}{单位}。本列第 N 名。{note}」。
   · 分数色条 --w：bar=auto 时，本列有分数的模型 ≥5 个→ 8 + 92 ×（v − 最低）/（最高 − 最低）；<5 个→ v / 最高 × 100。
     bar=zero 总是从 0 画；bar=minmax 总是最低到最高。保留 1 位小数。
@@ -611,6 +612,33 @@ def bar_alpha_css():
             k, c22 = v['key'], v['t22_class']
             for tier, cls in (('n', ''), ('r1', '.r1'), ('r2', '.r2'), ('r3', '.r3')):
                 out.append('%str.v-%s>td.cb%s:not(.nb),%std.%s.cb%s{--al:%s%%}' % (pre, k, cls, pre, c22, cls, ('%g' % t[tier])))
+    out.append(rank_fill_css())
+    return '\n'.join(out)
+# 前三名格的底色＝厂商色的深色版（深色主题下是亮色版），字用页面底色 --bg 反色。
+# 每个名次有固定的深浅：底色与 --bg 的对比度固定为 r1 11、r2 7、r3 4.6（全表统一，跟厂商无关；第 1 名最深、第 3 名最浅，
+# OpenAI 的纯黑也分成三档灰）。做法：在「--bg ← 厂商色 → --ink」这条线上二分，找到对比度等于目标值的那一点，色相仍是厂商的。
+# 没有厂商色的格（.nb）用报告 CSS 里的中性色兜底。
+RANK_CONTRAST = {'r1': 11.0, 'r2': 7.0, 'r3': 4.6}
+def rank_fill(hexc, mode):
+    T = THEME[mode]; vc = _rgb(hexc)
+    def at(u): return _mix(T['bg'], vc, -u) if u < 0 else _mix(T['ink'], vc, u)       # u ∈ [-1, 1]：−1＝底色，0＝厂商色，1＝正文色
+    out = {}
+    for k, target in RANK_CONTRAST.items():
+        lo, hi = -1.0, 1.0
+        for _ in range(40):
+            mid = (lo + hi) / 2
+            if _contrast(T['bg'], at(mid)) >= target: hi = mid
+            else: lo = mid
+        out[k] = '#%02x%02x%02x' % tuple(round(x) for x in at(hi))
+    return out
+def rank_fill_css():
+    out = ['/* 前三名格底色：厂商色的深色版 + 反色字（build_tables.py 的 rank_fill） */']
+    for mode in ('light', 'dark'):
+        pre = '' if mode == 'light' else ':root[data-theme=dark] '
+        for v in VEN:
+            f = rank_fill(v[mode], mode)
+            for r in ('r1', 'r2', 'r3'):
+                out.append('%str.v-%s>td.cb.%s:not(.nb),%std.%s.cb.%s{--rk:%s}' % (pre, v['key'], r, pre, v['t22_class'], r, f[r]))
     return '\n'.join(out)
 
 def vendor_css():
