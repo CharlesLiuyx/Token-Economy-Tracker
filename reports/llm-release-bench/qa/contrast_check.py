@@ -21,7 +21,7 @@ JS = r'''(MIN)=>{
  function under(el){let e=el.parentElement;while(e){const b=getComputedStyle(e).backgroundColor;if(b&&b!=='transparent'&&!/rgba\(0, 0, 0, 0\)/.test(b))return b;e=e.parentElement}return getComputedStyle(document.body).backgroundColor}
  const firstColor=s=>{const m=s.match(/(color\([^)]*\)|rgba?\([^)]*\)|#[0-9a-fA-F]{3,8})/);return m?m[1]:null};
  const out=[];let n=0;
- const els=[...document.querySelectorAll('main *')].filter(e=>{const s=getComputedStyle(e);return /gradient/.test(s.backgroundImage)&&e.getClientRects().length&&e.innerText&&e.innerText.trim()});
+ const els=[...document.querySelectorAll('main *')].filter(e=>{const s=getComputedStyle(e);return /gradient/.test(s.backgroundImage)&&!e.classList.contains('tm')/* 发布列 td.cb.tm 的渐变是文字下方的时间刻度，不压字 */&&e.getClientRects().length&&e.innerText&&e.innerText.trim()});
  for(const el of els){
    const s=getComputedStyle(el),bar=firstColor(s.backgroundImage);if(!bar)continue;
    const w=parseFloat((s.backgroundSize||'').split(' ')[0]);if(!(w>0)&&!/repeating/.test(s.backgroundImage))continue;

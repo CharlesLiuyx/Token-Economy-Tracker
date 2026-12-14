@@ -637,6 +637,38 @@
   "cmp_cn_l": {
    "zh": "中国",
    "en": "China"
+  },
+  "tl_title": {
+   "zh": "前三名在榜时间",
+   "en": "Time in the top three"
+  },
+  "tl_basis": {
+   "zh": "按发布日推算 · 截至快照日",
+   "en": "by release date · as of snapshot"
+  },
+  "tl_rank": {
+   "zh": "第 {r} 名",
+   "en": "#{r}"
+  },
+  "tl_days": {
+   "zh": "{n} 天",
+   "en": "{n} d"
+  },
+  "tl_now": {
+   "zh": "至今",
+   "en": "now"
+  },
+  "tl_by": {
+   "zh": "被 {m} 超过",
+   "en": "passed by {m}"
+  },
+  "tl_hold": {
+   "zh": "仍在榜",
+   "en": "still holding"
+  },
+  "tl_sum": {
+   "zh": "合计",
+   "en": "total"
   }
  }
 }

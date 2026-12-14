@@ -33,10 +33,11 @@
     分组表头＝每组一格，组的第一列加 gs（分组线）。列宽：layout.t21（模型列、各基本列；bench 列默认同宽，可按 key 单独设）。
   · 前三名 r1/r2/r3：每列按 v 去重后从高到低排（「密集名次」：并列同名次，下一名紧接），只给前三个不同的值；全部模型一起排。
     页面上的标记：色条位置整条填厂商色深色版（不铺满整格）+ 反色字 + 左端图标（第 1 名皇冠，第 2、3 名银牌、铜牌；报告 CSS 的 td.cb.r1 等，底色由 rank_fill 算）；前三名格不再画色条。
+    前三名格另带 data-rk（rank_history）：按发布日回放名次得到的在榜区间，悬停框里画成时间轴。
     direction=lower 的列反过来排。名次写进格子 data-tip：「{测试名}：{显示值}{单位}。本列第 N 名。{note}」。
   · 分数色条 --w：bar=auto 时，本列有分数的模型 ≥5 个→ 8 + 92 ×（v − 最低）/（最高 − 最低）；<5 个→ v / 最高 × 100。
     bar=zero 总是从 0 画；bar=minmax 总是最低到最高。保留 1 位小数。
-  · 发布列色条：8 + 92 ×（发布日 − 最早发布日）/（最晚 − 最早），按天算，所有有发布日的模型一起比。
+  · 发布列不画色条（色条只表示分数 / 价格），画时间刻度 td.cb.tm：底部一条细线＝全表发布日范围，小竖标＝这一行的位置。位置 --w：8 + 92 ×（发布日 − 最早发布日）/（最晚 − 最早），按天算，所有有发布日的模型一起比。
   · 价格色条：价格 / 公开模型（status=public）里的最高价 × 100，最短 1.5%，1 位小数；受限模型价格超过这个最高价时不画长度，加 over（斜纹）。
     显示：整数 $3，非整数 $1.50；有 in_next / out_next 时写成 $2<small>→$4</small>。
   · 开放权重 / 参数：模型的 license / params（{d, tip}）；没写的闭源模型（前沿三家）显示「否」/「—」（ui.license_closed / params_na_tip）。
@@ -182,10 +183,13 @@ def ow_of(x):
     if 'open_weights' not in x:
         warn('「%s」缺 open_weights 字段，按闭源处理（新模型必须填）' % bi(x.get('name', x.get('label', '?'))).zh); return False
     return bool(x['open_weights'])
+# 开源 / 闭源一律用锁图标表示（开锁绿色＝开放权重，闭锁灰色＝闭源），和表 1-1 悬停对比框里的图标同一套；文字只留在悬停提示里。
+OW_ICO = {'o': '<svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="4.5" width="7" height="5" fill="currentColor"/><path d="M3.2 4.5V3a1.9 1.9 0 0 1 3.7-.6" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>',
+          'c': '<svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="4.5" width="7" height="5" fill="currentColor"/><path d="M3.2 4.5V3a1.8 1.8 0 0 1 3.6 0v1.5" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>'}
 def ow_tag(m):
     o = ow_of(m)
     if o is None: return ''
-    return '<span class="tag ow-%s"%s>%s</span>' % ('o' if o else 'c', att('data-tip', ui('ow_open_tip' if o else 'ow_closed_tip')), TX(ui('ow_open' if o else 'ow_closed')))
+    return '<span class="tag ow-%s"%s>%s</span>' % ('o' if o else 'c', att('data-tip', ui('ow_open_tip' if o else 'ow_closed_tip')), OW_ICO['o' if o else 'c'])
 def ow_suffix(x):
     """提示文字末尾补一句开源 / 闭源（时间轴节点、表 1-2 列头这类放不下标签的地方）。字段缺失时不补。"""
     if 'open_weights' not in x: return ''
@@ -365,7 +369,7 @@ def t21():
             nm = TX(m['name']) + ('<span class="tag"%s>%s</span>' % (att('data-tip', tag['tip']), TX(tag['text'])) if tag else '')     # 表 1-1 不挂开源 / 闭源标签：「开放权重」列已写明
             if max(est_em(bi(m['name']).get(l)) + (est_em(bi(tag['text']).get(l), 0.78) if tag else 0) for l in ('zh', 'en')) + 0.4 > L_['model']:
                 warn('表 1-1 模型名「%s」可能放不下模型列' % bi(m['name']).zh)
-            h.append('<tr class="v-%s"%s><td class="mn c0 noterm"%s><span class="sw k-%s"></span>%s</td>' % (vk, dtags(vk), att('data-tip', m['row_tip']) if m.get('row_tip') else '', vk, nm))
+            h.append('<tr class="v-%s"%s%s><td class="mn c0 noterm"%s><span class="sw k-%s"></span>%s</td>' % (vk, dtags(vk), ' data-ow="1"' if m.get('open_weights') else '', att('data-tip', m['row_tip']) if m.get('row_tip') else '', vk, nm))
             for k in order:
                 gs = ' gs' if k in first else ''
                 if k == 'release' and 'release' not in m:          # 内部代号模型：发布列写训练完成时间
@@ -374,7 +378,7 @@ def t21():
                 elif k == 'release':
                     d = day(m['release']); w = 8 + 92 * (d - rmin).days / ((rmax - rmin).days or 1)
                     tip = att('data-tip', m['release_tip']) if m.get('release_tip') else ''
-                    h.append('<td class="num cb nb%s"%s style="--w:%s%%">%s%s</td>' % (gs, tip, f1(w), m['release'][5:], '<sup>*</sup>' if m.get('release_star') else ''))
+                    h.append('<td class="num cb nb tm%s"%s style="--w:%s%%">%s%s</td>' % (gs, tip, f1(w), m['release'][5:], '<sup>*</sup>' if m.get('release_star') else ''))
                 elif k in ('price_in', 'price_out'):
                     side = k[6:]; mx = pin_max if side == 'in' else pout_max; p = m.get('price')
                     if not p:
@@ -411,12 +415,33 @@ def t21():
                         w = (lo / c['v'] * 100 if c['v'] else 100) if (mode == 'zero' or (mode == 'auto' and len(vals) < 5)) else (8 + 92 * (hi - c['v']) / (hi - lo) if hi > lo else 100)
                     r = ranks[k].get(c['v'])
                     tip = L('%s：%s%s。%s%s', '%s: %s%s. %s%s') % (b['name'], dplain(c['d']), b['unit'], ui('rank_col', n=r) if r else '', c['note'])
-                    h.append('<td class="num cb%s%s" style="--w:%s%%"%s>%s</td>' % ((' r%d' % r) if r else '', gs, f1(w), att('data-tip', tip), TX(c['d'])))
+                    rkh = rank_history(k, m) if r else None
+                    h.append('<td class="num cb%s%s" style="--w:%s%%"%s%s>%s</td>' % ((' r%d' % r) if r else '', gs, f1(w), att('data-tip', tip), (' data-rk="%s"' % esc(rkh)) if rkh else '', TX(c['d'])))
             h.append('</tr>')
     h.append('</tbody></table></div>')
     return ''.join(h)
+def rank_history(k, m):
+    """前三名格的「在榜时间」：按进榜日（发布日；内部代号模型用训练完成日 trained.end）回放本列名次，返回 data-rk 的值。
+    假设分数在模型进榜日当天就有。每段＝名次|起|止|把它挤下去的模型|是否持续到快照日，段之间用 ; 隔开；只留前三名的段。"""
+    ent = lambda x: x.get('release') or x.get('trained', {}).get('end')
+    e0 = ent(m)
+    if not e0 or e0 > SNAP: return None
+    lower = BK[k]['direction'] == 'lower'; v0 = m['scores'][k]['v']
+    pool = [(ent(x), x['scores'][k]['v'], x) for x in FLAT_ALL if k in x.get('scores', {}) and ent(x) and ent(x) <= SNAP]
+    better = lambda v: v < v0 if lower else v > v0
+    starts = [e0] + sorted({e for e, v, x in pool if e > e0 and better(v)})
+    segs = []
+    for t0 in starts:
+        r = 1 + len({v for e, v, x in pool if e <= t0 and better(v)})
+        by = [bi(x['name']).zh for e, v, x in pool if e == t0 and better(v) and x is not m]
+        if segs and segs[-1][0] == r: continue
+        if segs: segs[-1][2] = t0; segs[-1][3] = by[0] if by else ''
+        segs.append([r, t0, SNAP, '', 1])
+    for s in segs[:-1]: s[4] = 0
+    segs = [s for s in segs if s[0] <= 3]
+    return ';'.join('%d|%s|%s|%s|%d' % tuple(s) for s in segs) if segs else None
 def t21_hints():
-    names = [bi(g['short']) for g, ks in GROUPS if g['key'] != 'basic']
+    names = [bi(g['short']) for g, ks in GROUPS if any(k not in T21_BASIC for k in ks)]       # 只数有分数列的组（基本组、表尾的许可组不算）
     return hints(D['t21']['hints'], {'n_models': len(FLAT_ALL), 'n_bench': len(BENCH_ORDER), 'n_groups_zh': ndigit(len(names)), 'group_names': join(L('、', ', '), names),
                                      'price_in_max': price_plain(price_max('in')), 'price_out_max': price_plain(price_max('out'))})
 # ------------------------------------------------------------------ 第 2 章：图 2-1…2-5（全部模型）
@@ -665,8 +690,10 @@ def vendor_css():
     return '\n'.join(c)
 
 # ------------------------------------------------------------------ 第 2 章的样式与页面脚本（表 1-1、图 1-1、分组图例、图 2-4 散点）
-C34_CSS = """.tag.ow-o{border-color:var(--ink3);color:var(--ink2)}
-.tag.ow-c{border-color:transparent;background:var(--soft);color:var(--ink3)}
+C34_CSS = """.tag.ow-o,.tag.ow-c{border:0;padding:0;background:none;display:inline-block;vertical-align:-1px;line-height:0}
+.tag.ow-o svg,.tag.ow-c svg{width:11px;height:11px;display:block}
+.tag.ow-o{color:color-mix(in srgb,#1a9a4a 80%,var(--ink))}
+.tag.ow-c{color:var(--ink3)}
 tr.grp .gk{font-weight:400;color:var(--ink3);font-size:.9em;margin-left:8px;cursor:help}
 .hl-lab small.pre{font-weight:400;color:var(--ink3);white-space:nowrap;line-height:1.25;cursor:help}
 #f21 .hl-lab.li{display:block;white-space:nowrap;line-height:1.25}

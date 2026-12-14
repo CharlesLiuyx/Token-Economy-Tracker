@@ -76,7 +76,7 @@ res = {
     't21_rows': [rows(t21b), rows(t21a)], 't21_cols': [cols(t21b), cols(t21a)],
     't21_testv_group': '<tr class="grp" data-tags="open"><td colspan' in t21a and '<span class="sw k-testv"></span>TestLab<small class="gk"' in t21a,
     't21_test_model_tags': re.search(r'<tr class="v-xai" data-tags="bigtech"><td class="mn c0 noterm"[^>]*><span class="sw k-xai"></span>TEST Model', t21a) is not None,
-    't21_test_model_aa': cell(t21a, 'TEST Model', 6),
+    't21_test_model_aa': cell(t21a, 'TEST Model', 5),                # 模型、发布、输入、输出、参数之后的第一列（2026-12-14 开放权重列挪到表尾）
     'testb_header': re.search(r'<th class="num"[^>]*>TestB</th>', t21a) is not None,
     'testb_cells': re.findall(r'<td class="num cb ?(r\d)?[^"]*" style="--w:([0-9.]+)%" data-tip="TEST Bench 1\.0：([0-9.]+)', t21a),
     'f21_lanes': [re.findall(r'<div class="hl-track" data-lane="([a-z]+)"', fig(B, 'f21')), re.findall(r'<div class="hl-track" data-lane="([a-z]+)"', fig(A, 'f21'))],
