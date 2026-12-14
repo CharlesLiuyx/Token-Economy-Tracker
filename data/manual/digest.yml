@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-14
+    items:
+      - tag: DC
+        text:
+          zh: SpaceX 12-04 向 SEC 提交 8-K：12-01 与 Apollo 关联方管理的出租方签下 GPU 设备总租约，出租方最多购入约 513 亿美元 GPU pod 及相关设备，分批交付、每批租期约 5 年；每批先付 15% 首期租金（全部购入则约 77 亿），其余融资成本约 436 亿按季偿还，加权平均利率约 8.28%。
+          en: "SpaceX's 8-K filed Dec 4: on Dec 1 it signed a master equipment lease with a lessor managed by an Apollo affiliate, which will buy up to about $51.3B of GPU pods and related equipment, delivered in tranches with roughly five-year terms each. Each tranche needs an initial rent payment of 15% (about $7.7B if all is acquired); the remaining financed cost of about $43.6B is repaid quarterly at a weighted-average rate of about 8.28%."
+        source_url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm
+      - tag: Model
+        text:
+          zh: Meta Muse Ember 1.1 在 OpenRouter 的滚动 7 天用量 12-13 达 11.03 万亿 token（12-12 为 7.50 万亿），升到全平台第 5，离第 4 的 Claude Opus 5.5（11.85 万亿）只差 0.82 万亿；据报道免费期到 12-15 结束。
+          en: "Meta's Muse Ember 1.1 reached 11.03T tokens of rolling 7-day usage on OpenRouter on Dec 13 (7.50T on Dec 12), now 5th on the platform and just 0.82T behind 4th-placed Claude Opus 5.5 (11.85T); its free window reportedly ends Dec 15."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-13 为 243.8 万亿 token，比前一天多 4.0%，连续第四天回升，与 7 天前只差 1.1%。GPT-6.3 Astra 第二天升到 1140 亿（首日 163 亿），仍远低于上一代 GPT-6.2 Astra（6374 亿）。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 243.8T tokens on Dec 13, up 4.0% day over day and a fourth straight daily rise, now just 1.1% below a week earlier. GPT-6.3 Astra rose to 114.0B on its second day (16.3B on day one), still far below its predecessor GPT-6.2 Astra (637.4B)."
+        source_url: "#p-or_weekly_total"
   - date: 2026-12-13
     items:
       - tag: DC
