@@ -4,6 +4,33 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-15
+    items:
+      - tag: ARR
+        text:
+          zh: 据 TechCrunch 12-12 转述 WSJ，OpenAI 11 月多数收入目标未达成：企业产品销售额比目标低 42%，对企业客户的销售额环比只增 1%，消费者业务环比增 6%。报道没有给出金额和计算口径，WSJ 原文未能直接核对，本站不更新锚点（仍为 11 月底约 500 亿美元）。
+          en: "TechCrunch, relaying the WSJ on Dec 12, reports OpenAI missed most of its November revenue targets: enterprise product sales came in 42% below target, sales to corporate customers grew only 1% month over month and the consumer business grew 6%. No dollar amounts or basis were given and the WSJ original was not checked directly, so this site's anchor is unchanged (about $50B at end-November)."
+        source_url: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+      - tag: DC
+        text:
+          zh: Cloudflare 12-14 宣布与一家未具名的美国头部 AI 公司签下 7 年、超过 86 亿美元的协议：79 亿是 CPU 算力基础设施合同（12-10 签署），另有超过 7.5 亿的云服务额度。新增资本开支约 23 亿美元；约 45% 的算力在 2027 财年 Q2 末交付，年底前全部到位。
+          en: "On Dec 14 Cloudflare announced a seven-year agreement worth more than $8.6B with an unnamed leading US AI company: a $7.9B CPU compute infrastructure contract (signed Dec 10) plus more than $750M in pool-of-funds cloud services. Incremental capex is about $2.3B; about 45% of the capacity is due at the end of fiscal Q2 2027, with full deployment by year-end."
+        source_url: https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/
+      - tag: Model
+        text:
+          zh: DeepSeek 12-14 发布 V4.1-Flash-1214，新增并行工具调用，并加强长任务中的电脑操作能力；API 价格不变：非高峰每百万 token 输入 $0.15、缓存命中 $0.003、输出 $0.60，高峰时段翻倍。上一版 1017 是 OpenRouter 用量第一的模型，12-14 滚动 7 天用量 83.9 万亿 token，约占全平台 34%。
+          en: "DeepSeek released V4.1-Flash-1214 on Dec 14, adding parallel tool calls and stronger computer use on long tasks. API prices are unchanged: off-peak $0.15 input, $0.003 cached input and $0.60 output per million tokens, doubling at peak hours. The previous 1017 version is OpenRouter's most-used model, at 83.9T tokens over the rolling 7 days to Dec 14, about 34% of the platform."
+        source_url: https://api-docs.deepseek.com/quick_start/pricing
+      - tag: Token
+        text:
+          zh: Meta Muse Ember 1.1 在 OpenRouter 的滚动 7 天用量 12-14 达 14.48 万亿 token（前一天 11.03 万亿），超过 Claude Opus 5.5（11.56 万亿）升到第 3，离第 2 的 GLM-5.3 Flash（14.75 万亿）只差 0.26 万亿。这些用量发生在免费期内，据报道免费期今天（12-15）结束。
+          en: "Meta's Muse Ember 1.1 reached 14.48T tokens of rolling 7-day usage on OpenRouter on Dec 14 (11.03T a day earlier), passing Claude Opus 5.5 (11.56T) for 3rd place and sitting just 0.26T behind 2nd-placed GLM-5.3 Flash (14.75T). This usage came during its free window, which reportedly ends today (Dec 15)."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-14 为 250.0 万亿 token，比前一天多 2.5%，连续第五天回升，并重新高于 7 天前（+6.5%）。GPT-6.3 Astra 第三天升到 2290 亿，上一代 GPT-6.2 Astra 降到 5560 亿；Claude Fable 5.2 突破 2 万亿（7 天 +58%）。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 250.0T tokens on Dec 14, up 2.5% day over day, a fifth straight daily rise and back above its level of seven days earlier (+6.5%). GPT-6.3 Astra rose to 229B on its third day while its predecessor GPT-6.2 Astra fell to 556B; Claude Fable 5.2 passed 2T (+58% over seven days)."
+        source_url: "#p-or_weekly_total"
   - date: 2026-12-14
     items:
       - tag: DC
