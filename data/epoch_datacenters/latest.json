@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-14",
- "fetched_at": "2026-12-14T10:00:24+00:00",
+ "snapshot_date": "2026-12-15",
+ "fetched_at": "2026-12-15T16:03:44+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -42,6 +42,21 @@
     "country": "United States"
    },
    {
+    "name": "Meta Prometheus",
+    "h100_equivalents": 962034.6134411319,
+    "power_mw": 833.0,
+    "capital_cost_busd": 31.555706,
+    "owner": "Meta",
+    "users": [
+     "Meta"
+    ],
+    "chip_types": [
+     "B200",
+     "B300"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Anthropic-Amazon New Carlisle",
     "h100_equivalents": 818428.4992420415,
     "power_mw": 1037.0,
@@ -52,20 +67,6 @@
     ],
     "chip_types": [
      "Trainium2"
-    ],
-    "country": "United States"
-   },
-   {
-    "name": "Meta Prometheus",
-    "h100_equivalents": 770145.528044467,
-    "power_mw": 676.0,
-    "capital_cost_busd": 25.608232,
-    "owner": "Meta",
-    "users": [
-     "Meta"
-    ],
-    "chip_types": [
-     "B300"
     ],
     "country": "United States"
    },
@@ -1536,6 +1537,125 @@
     "h100_equivalents": 1018696.3112683173
    },
    {
+    "site": "Meta Prometheus",
+    "date": "2022-04-14",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-06-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-07-01",
+    "it_power_mw": 176.0,
+    "power_mw": 228.0,
+    "h100_equivalents": 212326.34663971703
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-09-20",
+    "it_power_mw": 230.0,
+    "power_mw": 299.0,
+    "h100_equivalents": 273874.86104092974
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2025-10-14",
+    "it_power_mw": 306.0,
+    "power_mw": 397.0,
+    "h100_equivalents": 360498.6963112683
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-01-18",
+    "it_power_mw": 544.0,
+    "power_mw": 707.0,
+    "h100_equivalents": 631768.0646791309
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-03-12",
+    "it_power_mw": 544.0,
+    "power_mw": 707.0,
+    "h100_equivalents": 631768.0646791309
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-05-18",
+    "it_power_mw": 544.0,
+    "power_mw": 707.0,
+    "h100_equivalents": 631768.0646791309
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-08-31",
+    "it_power_mw": 646.0,
+    "power_mw": 840.0,
+    "h100_equivalents": 748669.3279434057
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2026-11-30",
+    "it_power_mw": 833.0,
+    "power_mw": 1083.0,
+    "h100_equivalents": 962034.6134411319
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-01-15",
+    "it_power_mw": 897.0,
+    "power_mw": 1167.0,
+    "h100_equivalents": 1034981.0005053057
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-02-28",
+    "it_power_mw": 995.0,
+    "power_mw": 1294.0,
+    "h100_equivalents": 1146601.263264275
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-04-15",
+    "it_power_mw": 1059.0,
+    "power_mw": 1377.0,
+    "h100_equivalents": 1309072.7640222334
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-05-06",
+    "it_power_mw": 1213.0,
+    "power_mw": 1577.0,
+    "h100_equivalents": 1699629.2572006064
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-07-14",
+    "it_power_mw": 1277.0,
+    "power_mw": 1660.0,
+    "h100_equivalents": 1862100.757958565
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2027-09-30",
+    "it_power_mw": 1421.0,
+    "power_mw": 1848.0,
+    "h100_equivalents": 2227661.5967660435
+   },
+   {
+    "site": "Meta Prometheus",
+    "date": "2028-07-01",
+    "it_power_mw": 1421.0,
+    "power_mw": 1848.0,
+    "h100_equivalents": 2227661.5967660435
+   },
+   {
     "site": "Anthropic-Amazon New Carlisle",
     "date": "2024-02-09",
     "it_power_mw": 0.0,
@@ -1618,97 +1738,6 @@
     "it_power_mw": 1925.0,
     "power_mw": 2310.0,
     "h100_equivalents": 1746038.4032339565
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2022-04-14",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-06-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-09-20",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2025-10-14",
-    "it_power_mw": 76.0,
-    "power_mw": 99.0,
-    "h100_equivalents": 86623.83527033855
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-01-18",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-03-12",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-05-18",
-    "it_power_mw": 368.0,
-    "power_mw": 478.0,
-    "h100_equivalents": 419441.73319858516
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-08-31",
-    "it_power_mw": 471.0,
-    "power_mw": 612.0,
-    "h100_equivalents": 536343.0015159171
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2026-11-30",
-    "it_power_mw": 676.0,
-    "power_mw": 878.0,
-    "h100_equivalents": 770145.528044467
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-01-15",
-    "it_power_mw": 740.0,
-    "power_mw": 962.0,
-    "h100_equivalents": 843091.9151086408
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-04-15",
-    "it_power_mw": 804.0,
-    "power_mw": 1045.0,
-    "h100_equivalents": 916038.3021728146
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2027-07-14",
-    "it_power_mw": 868.0,
-    "power_mw": 1128.0,
-    "h100_equivalents": 988984.6892369884
-   },
-   {
-    "site": "Meta Prometheus",
-    "date": "2028-07-01",
-    "it_power_mw": 1022.0,
-    "power_mw": 1328.0,
-    "h100_equivalents": 1164336.5841334006
    },
    {
     "site": "Microsoft Fairwater Atlanta",
@@ -5731,9 +5760,9 @@
   ],
   "aggregates": {
    "site_count": 101,
-   "total_power_mw": 16285.0,
-   "total_h100_equivalents": 17298616,
-   "total_capital_cost_busd": 616.91
+   "total_power_mw": 16442.0,
+   "total_h100_equivalents": 17490505,
+   "total_capital_cost_busd": 622.86
   }
  }
 }
