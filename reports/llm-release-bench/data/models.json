@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-13",
+  "snapshot": "2026-12-15",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -4345,6 +4345,66 @@
    }
   },
   {
+   "id": "deepseek-v4-1-flash-1214",
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "short": "V4.1-Flash-1214",
+   "vendor": "deepseek",
+   "status": "public",
+   "open_weights": true,
+   "release": "2026-12-14",
+   "price": {
+    "in": 0.3,
+    "out": 1.2,
+    "tip": {
+     "zh": "DeepSeek 官方价（高峰）：输入 $0.30、输出 $1.20；空闲时段半价 $0.15 / $0.60；缓存命中 $0.006（空闲 $0.003）。和 1017 同价；DeepSeek 公告说调用方式不变，API 名 deepseek-flash 改指向 1214。〔高〕",
+     "en": "DeepSeek list price (peak): $0.30 input, $1.20 output; half price off-peak ($0.15 / $0.60); cached input $0.006 ($0.003 off-peak). Same as 1017; DeepSeek says API calls are unchanged, so the name deepseek-flash now points to 1214. [high]"
+    }
+   },
+   "license": {
+    "d": {
+     "zh": "MIT",
+     "en": "MIT"
+    },
+    "tip": {
+     "zh": "MIT 许可证：可以商用、可以修改，基本没有附加条件。权重和 API 同一天在 Hugging Face、ModelScope 放出。〔高〕",
+     "en": "MIT license: commercial use and modification allowed, with essentially no strings attached. Weights went up on Hugging Face and ModelScope the same day as the API. [high]"
+    }
+   },
+   "params": {
+    "d": "552B / 8–16B",
+    "tip": {
+     "zh": "和 1017 同一套结构：主干 552B（算上 196.6B 的 Engram 记忆和视觉编码器是 763B）；激活参数预填充 8B、解码 16B。出处是 Hugging Face 模型卡和 VentureBeat。〔高〕",
+     "en": "Same architecture as 1017: a 552B backbone (763B counting the 196.6B Engram memory and the vision encoder); 8B active in prefill, 16B in decode. Per the Hugging Face model card and VentureBeat. [high]"
+    }
+   },
+   "row_tip": {
+    "zh": "DeepSeek 12 月 14 日的更新版，取代 1017 成为现役模型。加了并行工具调用和电脑操作，长任务更强。AA 和 Vals 12 月 15 日还没测。没填进表的（DeepSeek 模型卡，Claude Code 工具）：Terminal-Bench 4.1 61.1%（1017 是 39.2%；本表 TB 4.0 厂商列是 4.0 版）、SWE-sweep 13.1%、清华 THU-ResearchMath 65.7%（65 道私有题）。DeepSWE v1.1 只在图里画了，没有给数字。",
+    "en": "DeepSeek's Dec 14 update, replacing 1017 as the current model. Adds parallel tool calls and computer use, and is stronger on long tasks. Not yet tested by AA or Vals as of Dec 15. Not in the table (DeepSeek's model card, Claude Code harness): Terminal-Bench 4.1 61.1% (1017: 39.2%; this table's vendor TB column is version 4.0), SWE-sweep 13.1% and Tsinghua's THU-ResearchMath 65.7% (65 private problems). DeepSWE v1.1 appears only in a chart, with no number."
+   },
+   "scores": {
+    "tbsci": {
+     "d": "46.5",
+     "v": 46.5,
+     "src": "model_card",
+     "cf": "中",
+     "note": {
+      "zh": "DeepSeek 模型卡（Hugging Face），v0.1，Claude Code 工具。同表 1017 是 11.3%、MiniMax M4 42.9%、Kimi K3.1 Pro 38.1%。〔中〕",
+      "en": "DeepSeek's model card (Hugging Face), v0.1, Claude Code harness. The same table gives 1017 11.3%, MiniMax M4 42.9% and Kimi K3.1 Pro 38.1%. [medium]"
+     }
+    },
+    "osw": {
+     "d": "83.3",
+     "v": 83.3,
+     "src": "model_card",
+     "cf": "中",
+     "note": {
+      "zh": "DeepSeek 模型卡（Hugging Face），OSWorld V2.1 官方离线子集（82 题，不联网，表里带星号）。同表 1017 是 74.9%、Claude Opus 5.5 87.2%。〔中〕",
+      "en": "DeepSeek's model card (Hugging Face), the official OSWorld V2.1 offline subset (82 tasks, no internet; starred in the table). The same table gives 1017 74.9% and Claude Opus 5.5 87.2%. [medium]"
+     }
+    }
+   }
+  },
+  {
    "id": "deepseek-v4-1-flash-1017",
    "name": "DeepSeek-V4.1-Flash-1017",
    "short": "V4.1-Flash-1017",
@@ -4356,8 +4416,8 @@
     "in": 0.3,
     "out": 1.2,
     "tip": {
-     "zh": "DeepSeek 官方价（高峰）：输入 $0.30、输出 $1.20；空闲时段半价 $0.15 / $0.60；缓存命中 $0.006。API 名 deepseek-flash 现在指向它。〔高〕",
-     "en": "DeepSeek list price (peak): $0.30 input, $1.20 output; half price off-peak ($0.15 / $0.60); cached input $0.006. The API name deepseek-flash now points to it. [high]"
+     "zh": "DeepSeek 官方价（高峰）：输入 $0.30、输出 $1.20；空闲时段半价 $0.15 / $0.60；缓存命中 $0.006。12 月 14 日起 API 名 deepseek-flash 改指向 1214。〔高〕",
+     "en": "DeepSeek list price (peak): $0.30 input, $1.20 output; half price off-peak ($0.15 / $0.60); cached input $0.006. From Dec 14 the API name deepseek-flash points to 1214 instead. [high]"
     }
    },
    "license": {
@@ -4378,8 +4438,8 @@
     }
    },
    "row_tip": {
-    "zh": "DeepSeek 现役模型，权重和 API 同一天放出。不少对照分数出自 Moonshot 的 Kimi K3.1 Pro 模型卡（多数是 Moonshot 用 Claude Code 跑的）。没填进表的：OSWorld V2.1 69.3%（Moonshot 的表，没写是不是离线子集）、HLE 不带工具 42.6%。另外 Chartography 83.0%（DeepSeek 模型卡，带工具 / Python 沙箱测的；表 1-1 那列不按带工具算，从严不填）。",
-    "en": "DeepSeek's current model; weights and API shipped the same day. Many comparison scores come from Moonshot's Kimi K3.1 Pro model card (mostly Moonshot's own runs in Claude Code). Not in the table: OSWorld V2.1 69.3% (Moonshot's table; offline subset not stated) and HLE without tools at 42.6%. Also left out: Chartography 83.0% (DeepSeek's model card, run with tools / a Python sandbox; the Table 1-1 column is not a with-tools measure, so it stays out)."
+    "zh": "DeepSeek 的上一版（12 月 14 日被 1214 取代），权重和 API 同一天放出。不少对照分数出自 Moonshot 的 Kimi K3.1 Pro 模型卡（多数是 Moonshot 用 Claude Code 跑的）。没填进表的：HLE 不带工具 42.6%。另外 Chartography 83.0%（DeepSeek 模型卡，带工具 / Python 沙箱测的；表 1-1 那列不按带工具算，从严不填）。",
+    "en": "DeepSeek's previous release (replaced by 1214 on Dec 14); weights and API shipped the same day. Many comparison scores come from Moonshot's Kimi K3.1 Pro model card (mostly Moonshot's own runs in Claude Code). Not in the table: HLE without tools at 42.6%. Also left out: Chartography 83.0% (DeepSeek's model card, run with tools / a Python sandbox; the Table 1-1 column is not a with-tools measure, so it stays out)."
    },
    "scores": {
     "aa": {
@@ -4443,13 +4503,13 @@
      }
     },
     "tbsci": {
-     "d": "9.3",
-     "v": 9.3,
-     "src": "release_table",
-     "cf": "低",
+     "d": "11.3",
+     "v": 11.3,
+     "src": "model_card",
+     "cf": "中",
      "note": {
-      "zh": "Moonshot 在 Kimi K3.1 Pro 模型卡脚注里写的自测分数。表里那一格写的 15.7% 其实是旧版 V4.1-Flash 的官方榜成绩。〔低〕",
-      "en": "Moonshot's own run, given in a footnote to its Kimi K3.1 Pro model card. The 15.7% printed in that table is actually the older V4.1-Flash's official leaderboard score. [low]"
+      "zh": "DeepSeek 在 1214 模型卡里给的对照分数，v0.1。Moonshot 在 Kimi K3.1 Pro 模型卡脚注里自测是 9.3%。〔中〕",
+      "en": "DeepSeek's comparison score in the 1214 model card, v0.1. Moonshot's own run, in a footnote to its Kimi K3.1 Pro model card, is 9.3%. [medium]"
      }
     },
     "fc2": {
@@ -4510,6 +4570,16 @@
      "note": {
       "zh": "Moonshot 在 Kimi K3.1 Pro 模型卡里给的对照分数，v2，引用 AA。AA 模型页现在是 1745.8。〔中〕",
       "en": "Comparison score in Moonshot's Kimi K3.1 Pro model card, v2, citing AA. The AA model page now shows 1745.8. [medium]"
+     }
+    },
+    "osw": {
+     "d": "74.9",
+     "v": 74.9,
+     "src": "model_card",
+     "cf": "中",
+     "note": {
+      "zh": "DeepSeek 在 1214 模型卡里给的对照分数，OSWorld V2.1 官方离线子集（82 题，带星号）。Moonshot 的表是 69.3%，没写是不是离线子集。〔中〕",
+      "en": "DeepSeek's comparison score in the 1214 model card, the official OSWorld V2.1 offline subset (82 tasks, starred). Moonshot's table has 69.3%, without saying whether it is the offline subset. [medium]"
      }
     }
    }
@@ -7040,8 +7110,21 @@
     "en": "V4.1-Flash-1017"
    },
    "tip": {
-    "zh": "DeepSeek-V4.1-Flash-1017，现役，API 名 deepseek-flash。$0.30 / $1.20。",
-    "en": "DeepSeek-V4.1-Flash-1017, current; API name deepseek-flash. $0.30 / $1.20."
+    "zh": "DeepSeek-V4.1-Flash-1017。$0.30 / $1.20。12 月 14 日被 1214 取代。",
+    "en": "DeepSeek-V4.1-Flash-1017. $0.30 / $1.20. Replaced by 1214 on Dec 14."
+   },
+   "open_weights": true
+  },
+  {
+   "lane": "deepseek",
+   "date": "2026-12-14",
+   "label": {
+    "zh": "V4.1-Flash-1214",
+    "en": "V4.1-Flash-1214"
+   },
+   "tip": {
+    "zh": "DeepSeek-V4.1-Flash-1214，现役，API 名 deepseek-flash，价格不变（$0.30 / $1.20）。加了并行工具调用和电脑操作。MIT 开放权重。",
+    "en": "DeepSeek-V4.1-Flash-1214, current; API name deepseek-flash, price unchanged ($0.30 / $1.20). Adds parallel tool calls and computer use. MIT open weights."
    },
    "open_weights": true
   },
@@ -9479,6 +9562,24 @@
      "en": "Big Tech and open-weight models: open-weight (DeepSeek, Moonshot, Zhipu, Thinking Machines, MiniMax)"
     },
     "items": [
+     {
+      "title": "DeepSeek-V4.1-Flash-1214 model card (Hugging Face)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "date": "2026-12-14",
+      "accessed": true
+     },
+     {
+      "title": "DeepSeek API News: DeepSeek-V4.1-Flash-1214 (2026/12/14)",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "date": "2026-12-14",
+      "accessed": true
+     },
+     {
+      "title": "VentureBeat: DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License",
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+      "date": "2026-12-14",
+      "accessed": true
+     },
      {
       "title": "DeepSeek-V4.1-Flash-1017 model card (Hugging Face README)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
