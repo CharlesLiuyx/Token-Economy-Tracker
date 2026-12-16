@@ -4,6 +4,33 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-16
+    items:
+      - tag: DC
+        text:
+          zh: Oracle 12-14 公布 2027 财年 Q2（截至 11-30）财报：云基础设施收入 100 亿美元，同比 +146%；剩余履约义务（RPO）6380 亿美元，同比增加 1150 亿；当季与 Google、Meta 等新签 420 亿美元云基础设施合同。自由现金流为 −244 亿，全年资本开支指引维持 900–950 亿；得州 Abilene 吉瓦级 AI 园区已提前完工。
+          en: "Oracle reported fiscal 2027 Q2 (ended Nov 30) on Dec 14: cloud infrastructure revenue was $10.0B, up 146% year over year; remaining performance obligations were $638B, up $115B; and it signed $42B of new cloud infrastructure contracts with Google, Meta and others. Free cash flow was -$24.4B and full-year capex guidance stays at $90-95B. Its gigawatt-scale AI campus in Abilene, Texas was completed ahead of schedule."
+        source_url: https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm
+      - tag: DC
+        text:
+          zh: 据 Bloomberg 12-14 匿名消息（本站经 The Outpost 转述核对，未能打开原文），Anthropic 同意为房东 TeraWulf 的 52.5 亿美元垃圾债补贴利息：收益率超过约 8.6% 的部分由 Anthropic 承担，市场预期收益率约 11%。两家公司均未证实；TeraWulf 公告只确认发债计划，用于建设 Anthropic 租期 20 年的肯塔基园区，未提补贴。
+          en: "Bloomberg reported on Dec 14, citing anonymous sources, that Anthropic agreed to subsidize interest on landlord TeraWulf's $5.25B junk bond, covering any yield above about 8.6% against an expected yield of about 11% (checked via The Outpost; the original could not be opened). Neither company has confirmed it. TeraWulf's own release confirms only the planned offering, which funds a Kentucky campus leased to Anthropic for 20 years, and does not mention a subsidy."
+        source_url: https://theoutpost.ai/news-story/anthropic-reportedly-agreed-to-pay-the-interest-on-its-landlord-s-junk-bonds-35171/
+      - tag: Model
+        text:
+          zh: Meta 收回两项低价：Muse Ember 1.1 的免费期到太平洋时间 12-15 23:59 为止，之后每百万 token 输入 $0.07、缓存 $0.002、输出 $0.35；Muse Spark 的 Contributor 低价模式（$0.10 / $0.20）定于太平洋时间 12-16 早 8 点从 API 下线，改用标准版要 $1.25 / $4.25，输入价是原来的 12.5 倍。
+          en: "Meta is ending two low-price offers. Muse Ember 1.1's free period ran until 11:59pm PT on Dec 15, after which it costs $0.07 input, $0.002 cached input and $0.35 output per million tokens. Muse Spark's discounted Contributor mode ($0.10 / $0.20) is due to leave the API at 8am PT on Dec 16; the standard version costs $1.25 / $4.25, or 12.5 times as much for input."
+        source_url: https://dev.meta.ai/docs/pricing-rate-limits
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-15 为 256.2 万亿 token，比 7 天前多 30.0 万亿（+13%），其中约六成来自 Muse Ember 1.1。它升到 18.23 万亿，超过 GLM-5.3 Flash（14.29 万亿）排第 2，但几乎全是免费版用量，收费后能留下多少要看接下来几天。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 256.2T tokens on Dec 15, up 30.0T (+13%) from seven days earlier, with about 60% of the gain from Muse Ember 1.1. That model reached 18.23T, passing GLM-5.3 Flash (14.29T) for 2nd place, but almost all of it is free-tier usage; the next few days will show how much stays once it is paid."
+        source_url: "#p-or_weekly_total"
+      - tag: DC
+        text:
+          zh: Epoch AI 12-15 上调 Meta Prometheus 园区的估算：功率从 676 MW 升到 833 MW（+157 MW），H100 等效从 77.0 万升到 96.2 万，超过 Anthropic–Amazon New Carlisle（81.8 万）；资本开支估算从 256 亿美元升到 316 亿美元。
+          en: "Epoch AI raised its estimates for Meta's Prometheus campus on Dec 15: power went from 676 MW to 833 MW (+157 MW) and H100 equivalents from 770K to 962K, passing Anthropic-Amazon New Carlisle (818K). Estimated capital cost rose from $25.6B to $31.6B."
+        source_url: "#p-dc_growth"
   - date: 2026-12-15
     items:
       - tag: ARR
