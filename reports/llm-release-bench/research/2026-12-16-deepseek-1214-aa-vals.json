@@ -1,0 +1,12 @@
+{
+  "checked": "2026-12-16",
+  "summary": "Independent scores for DeepSeek-V4.1-Flash-1214: AA Intelligence Index v5.0.2 = 41 (listed 2026-12-15; 1017 = 32), about $0.86 per task, 208K output tokens per task. Vals Index v2.3 = 61.46% (#14/35, $0.872), Vals Terminal-Bench 4.1 = 44.95% (#18/44, $0.68). AA TB 4.1 53%, AA TB-Science 30% (41% of attempts hit the 1M context in mini-swe-agent; DeepSeek's 46.5% used Claude Code), FrontierCode-AA 28% (flat).",
+  "sources": [
+    {"title": "Vals AI model page", "url": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214", "accessed": "2026-12-16"},
+    {"title": "Vals Terminal-Bench 4.1 leaderboard (2026-12-14)", "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1", "accessed": "2026-12-16"},
+    {"title": "AlphaSignal transcription of AA", "url": "https://alphasignal.ai/news/deepseek-v4-1-flash-jumps-9-points-but-burns-50-more-tokens", "accessed": "2026-12-16"},
+    {"title": "AA X post (search snippet only; page not fetchable)", "url": "https://x.com/ArtificialAnlys/status/2132946751778955542", "accessed": "2026-12-16"}
+  ],
+  "checked_no_change": ["No new model from tracked vendors 2026-12-15..16; Opus 5.6 / Gemini 4 Krypton / Grok 4.8 / GLM-5.5 still unconfirmed.", "Muse Ember 1.1 free period ended 2026-12-15 as already noted in its price tip.", "Muse Spark Contributor low-price tier retired 2026-12-16; not a row in the table."],
+  "caveats": ["AA model page failed to load; AA setting assumed max like 1017; cost per task $0.86 is from a transcription [medium]."]
+}

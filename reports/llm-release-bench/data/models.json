@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-15",
+  "snapshot": "2026-12-16",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -4378,8 +4378,8 @@
     }
    },
    "row_tip": {
-    "zh": "DeepSeek 12 月 14 日的更新版，取代 1017 成为现役模型。加了并行工具调用和电脑操作，长任务更强。AA 和 Vals 12 月 15 日还没测。没填进表的（DeepSeek 模型卡，Claude Code 工具）：Terminal-Bench 4.1 61.1%（1017 是 39.2%；本表 TB 4.0 厂商列是 4.0 版）、SWE-sweep 13.1%、清华 THU-ResearchMath 65.7%（65 道私有题）。DeepSWE v1.1 只在图里画了，没有给数字。",
-    "en": "DeepSeek's Dec 14 update, replacing 1017 as the current model. Adds parallel tool calls and computer use, and is stronger on long tasks. Not yet tested by AA or Vals as of Dec 15. Not in the table (DeepSeek's model card, Claude Code harness): Terminal-Bench 4.1 61.1% (1017: 39.2%; this table's vendor TB column is version 4.0), SWE-sweep 13.1% and Tsinghua's THU-ResearchMath 65.7% (65 private problems). DeepSWE v1.1 appears only in a chart, with no number."
+    "zh": "DeepSeek 12 月 14 日的更新版，取代 1017 成为现役模型。加了并行工具调用和电脑操作，长任务更强。没填进表的（DeepSeek 模型卡，Claude Code 工具）：Terminal-Bench 4.1 61.1%（1017 是 39.2%；AA 测 53%；本表 TB 4.0 厂商列是 4.0 版）、SWE-sweep 13.1%、清华 THU-ResearchMath 65.7%（65 道私有题）。DeepSWE v1.1 只在图里画了，没有给数字。",
+    "en": "DeepSeek's Dec 14 update, replacing 1017 as the current model. Adds parallel tool calls and computer use, and is stronger on long tasks. Not in the table (DeepSeek's model card, Claude Code harness): Terminal-Bench 4.1 61.1% (1017: 39.2%; AA measures 53%; this table's vendor TB column is version 4.0), SWE-sweep 13.1% and Tsinghua's THU-ResearchMath 65.7% (65 private problems). DeepSWE v1.1 appears only in a chart, with no number."
    },
    "scores": {
     "tbsci": {
@@ -4388,8 +4388,8 @@
      "src": "model_card",
      "cf": "中",
      "note": {
-      "zh": "DeepSeek 模型卡（Hugging Face），v0.1，Claude Code 工具。同表 1017 是 11.3%、MiniMax M4 42.9%、Kimi K3.1 Pro 38.1%。〔中〕",
-      "en": "DeepSeek's model card (Hugging Face), v0.1, Claude Code harness. The same table gives 1017 11.3%, MiniMax M4 42.9% and Kimi K3.1 Pro 38.1%. [medium]"
+      "zh": "DeepSeek 模型卡（Hugging Face），v0.1，Claude Code 工具。同表 1017 是 11.3%、MiniMax M4 42.9%、Kimi K3.1 Pro 38.1%。AA 用 mini-SWE-agent 测只有 30%：约 41% 的尝试用光了 1M 上下文（这个工具不压缩对话）。〔中〕",
+      "en": "DeepSeek's model card (Hugging Face), v0.1, Claude Code harness. The same table gives 1017 11.3%, MiniMax M4 42.9% and Kimi K3.1 Pro 38.1%. AA measures only 30% with mini-SWE-agent: about 41% of attempts ran out of the 1M context (that harness does not compact the conversation). [medium]"
      }
     },
     "osw": {
@@ -4400,6 +4400,36 @@
      "note": {
       "zh": "DeepSeek 模型卡（Hugging Face），OSWorld V2.1 官方离线子集（82 题，不联网，表里带星号）。同表 1017 是 74.9%、Claude Opus 5.5 87.2%。〔中〕",
       "en": "DeepSeek's model card (Hugging Face), the official OSWorld V2.1 offline subset (82 tasks, no internet; starred in the table). The same table gives 1017 74.9% and Claude Opus 5.5 87.2%. [medium]"
+     }
+    },
+    "aa": {
+     "d": "41",
+     "v": 41,
+     "src": "artificial_analysis",
+     "cf": "中",
+     "note": {
+      "zh": "Artificial Analysis v5.0.2（12 月 15 日上榜），比 1017 的 32 高 9，和 Muse Ember 1.1 同分，开放权重里第二（Kimi K3.1 Pro 47）。跑完整个指数每题约 $0.86（1017 约 $0.60），每题输出 20.8 万 token，比 1017 多 50%。AA 模型页打不开，分数经 AA 的 X 帖和 AlphaSignal 转录核对。〔中〕",
+      "en": "Artificial Analysis v5.0.2 (listed Dec 15), 9 points above 1017's 32, level with Muse Ember 1.1 and second among open-weight models (Kimi K3.1 Pro: 47). About $0.86 per task over the full index (1017: about $0.60), with 208K output tokens per task, 50% more than 1017. The AA model page would not load; the score was checked against AA's X post and AlphaSignal's transcription. [medium]"
+     }
+    },
+    "vals": {
+     "d": "61.46",
+     "v": 61.46,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals Index v2.3（12 月 14 日上榜），Vals 全榜 35 行里排第 14，±1.30。max 档。每题成本 $0.87（$0.872）。比 1017 高 1.8 分，开放权重第二，只比 MiniMax M4 低不到 0.5 分。〔高〕",
+      "en": "Vals Index v2.3 (listed Dec 14), #14 of 35 rows on the full Vals leaderboard, ±1.30. Max setting. Cost per task $0.87 ($0.872). 1.8 points above 1017; second among open-weight models, less than half a point behind MiniMax M4. [high]"
+     }
+    },
+    "tb4_vals": {
+     "d": "44.95",
+     "v": 44.95,
+     "src": "vals_ai",
+     "cf": "高",
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测（Terminal-Bench 4.1，2026-12-14 更新），全榜 44 行里排第 18，±5.17。max 档。每题成本 $0.68。1017 是 30.30%。DeepSeek 用 Claude Code 自报 61.1%，AA 测 53%。〔高〕",
+      "en": "Run by Vals with mini-SWE-agent (Terminal-Bench 4.1, updated 2026-12-14), #18 of 44 rows, ±5.17. Max setting. Cost per task $0.68. 1017: 30.30%. DeepSeek reports 61.1% with Claude Code; AA measures 53%. [high]"
      }
     }
    }
@@ -9878,6 +9908,12 @@
       "accessed": false
      },
      {
+      "title": "AlphaSignal: DeepSeek V4.1 Flash 1214 jumps 9 points on the AA Index (transcription of Artificial Analysis, 2026-12-15)",
+      "url": "https://alphasignal.ai/news/deepseek-v4-1-flash-jumps-9-points-but-burns-50-more-tokens",
+      "date": "2026-12-15",
+      "accessed": true
+     },
+     {
       "title": "Artificial Analysis model page: deepseek-v4-pro",
       "url": "https://artificialanalysis.ai/models/deepseek-v4-pro",
       "date": "2026-11-22",
@@ -9936,6 +9972,12 @@
       "url": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1017",
       "date": "2026-11-19",
       "accessed": false
+     },
+     {
+      "title": "Vals AI model page: deepseek_deepseek-v4.1-flash-1214",
+      "url": "https://www.vals.ai/models/deepseek_deepseek-v4.1-flash-1214",
+      "date": "2026-12-14",
+      "accessed": true
      },
      {
       "title": "Vals AI model page: kimi_kimi-k3",
