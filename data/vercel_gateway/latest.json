@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-15",
- "fetched_at": "2026-12-15T16:04:16+00:00",
+ "snapshot_date": "2026-12-16",
+ "fetched_at": "2026-12-16T09:52:29+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -5479,7 +5479,7 @@
     "shares": [
      [
       "Kimi K3",
-      3.0521
+      3.052
      ]
     ],
     "others_share": 0
@@ -5939,7 +5939,7 @@
     "shares": [
      [
       "Kimi K3",
-      3.3019
+      3.302
      ]
     ],
     "others_share": 0
@@ -5962,7 +5962,7 @@
     "shares": [
      [
       "Kimi K3",
-      2.893
+      2.8933
      ]
     ],
     "others_share": 0
@@ -6054,7 +6054,7 @@
     "shares": [
      [
       "Kimi K3",
-      1.1422
+      1.1421
      ]
     ],
     "others_share": 0
@@ -6100,7 +6100,7 @@
     "shares": [
      [
       "Kimi K3",
-      1.9553
+      1.9552
      ]
     ],
     "others_share": 0
@@ -6190,7 +6190,7 @@
     "shares": [
      [
       "GLM 5.3 Flash",
-      2.3188
+      2.3187
      ]
     ],
     "others_share": 0
@@ -6201,7 +6201,7 @@
     "shares": [
      [
       "GLM 5.3 Flash",
-      5.7138
+      5.7137
      ]
     ],
     "others_share": 0
@@ -6212,7 +6212,7 @@
     "shares": [
      [
       "Kimi K3",
-      1.7748
+      1.7747
      ]
     ],
     "others_share": 0
@@ -6234,7 +6234,7 @@
     "shares": [
      [
       "GLM 5.3 Flash",
-      4.8067
+      4.8065
      ]
     ],
     "others_share": 0
@@ -6410,7 +6410,7 @@
     "shares": [
      [
       "Kimi K3",
-      17.1366
+      17.1367
      ]
     ],
     "others_share": 0
@@ -6602,10 +6602,6 @@
      [
       "GLM 5.3 Flash",
       6.7549
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      0.0016
      ]
     ],
     "others_share": 0
@@ -6674,10 +6670,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      35.4952
-     ],
-     [
       "GLM 5.3 Flash",
       5.7369
      ]
@@ -6714,10 +6706,6 @@
     "day": "2026-09-11",
     "metric": "tokens",
     "shares": [
-     [
-      "DeepSeek V4.1 Flash",
-      52.3661
-     ],
      [
       "GLM 5.3 Flash",
       3.842
@@ -6756,10 +6744,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      61.1707
-     ],
-     [
       "GLM 5.3 Flash",
       3.4114
      ]
@@ -6796,10 +6780,6 @@
     "day": "2026-09-13",
     "metric": "tokens",
     "shares": [
-     [
-      "DeepSeek V4.1 Flash",
-      65.0458
-     ],
      [
       "GLM 5.3 Flash",
       3.3627
@@ -6838,10 +6818,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      55.091
-     ],
-     [
       "GLM 5.3 Flash",
       4.437
      ]
@@ -6854,7 +6830,7 @@
     "shares": [
      [
       "Kimi K3",
-      12.6662
+      12.666
      ]
     ],
     "others_share": 0
@@ -6865,7 +6841,7 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      19.1767
+      19.1766
      ],
      [
       "GLM 5.3 Flash",
@@ -6878,10 +6854,6 @@
     "day": "2026-09-15",
     "metric": "tokens",
     "shares": [
-     [
-      "DeepSeek V4.1 Flash",
-      56.4912
-     ],
      [
       "GLM 5.3 Flash",
       4.0718
@@ -6924,16 +6896,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      60.3812
-     ],
-     [
       "GLM 5.3 Flash",
       4.0765
-     ],
-     [
-      "Jev",
-      0.0
      ]
     ],
     "others_share": 0
@@ -6973,16 +6937,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      59.7065
-     ],
-     [
       "GLM 5.3 Flash",
       5.9529
-     ],
-     [
-      "Jev",
-      0.3426
      ]
     ],
     "others_share": 0
@@ -7022,16 +6978,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      59.6571
-     ],
-     [
       "GLM 5.3 Flash",
       7.58
-     ],
-     [
-      "Jev",
-      0.772
      ]
     ],
     "others_share": 0
@@ -7071,16 +7019,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      65.1285
-     ],
-     [
       "GLM 5.3 Flash",
       4.079
-     ],
-     [
-      "Jev",
-      1.7967
      ]
     ],
     "others_share": 0
@@ -7092,6 +7032,10 @@
      [
       "Kimi K3",
       13.6532
+     ],
+     [
+      "Grok 4.7",
+      0.0184
      ]
     ],
     "others_share": 0
@@ -7120,16 +7064,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      66.1867
-     ],
-     [
       "GLM 5.3 Flash",
       4.1638
-     ],
-     [
-      "Jev",
-      2.0133
      ]
     ],
     "others_share": 0
@@ -7141,6 +7077,10 @@
      [
       "Kimi K3",
       14.84
+     ],
+     [
+      "Grok 4.7",
+      0.0693
      ]
     ],
     "others_share": 0
@@ -7169,16 +7109,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      59.4955
-     ],
-     [
       "GLM 5.3 Flash",
       4.4903
-     ],
-     [
-      "Jev",
-      2.048
      ]
     ],
     "others_share": 0
@@ -7194,6 +7126,10 @@
      [
       "Claude Opus 5.5",
       0.8543
+     ],
+     [
+      "Grok 4.7",
+      0.2352
      ]
     ],
     "others_share": 0
@@ -7230,16 +7166,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      58.2863
-     ],
-     [
       "GLM 5.3 Flash",
       4.5066
-     ],
-     [
-      "Jev",
-      1.758
      ],
      [
       "Claude Opus 5.5",
@@ -7258,11 +7186,15 @@
     "shares": [
      [
       "Kimi K3",
-      14.8965
+      14.8964
      ],
      [
       "Claude Opus 5.5",
-      6.0924
+      6.0925
+     ],
+     [
+      "Grok 4.7",
+      0.4127
      ]
     ],
     "others_share": 0
@@ -7277,7 +7209,7 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      14.0636
+      14.0635
      ],
      [
       "GLM 5.3 Flash",
@@ -7285,7 +7217,7 @@
      ],
      [
       "GPT-6 Luna",
-      3.1736
+      3.1737
      ],
      [
       "Claude Opus 5.5",
@@ -7299,16 +7231,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      56.9664
-     ],
-     [
       "GLM 5.3 Flash",
       4.4215
-     ],
-     [
-      "Jev",
-      1.8191
      ],
      [
       "GPT-6 Luna",
@@ -7332,6 +7256,10 @@
      [
       "Claude Opus 5.5",
       9.8374
+     ],
+     [
+      "Grok 4.7",
+      0.3246
      ]
     ],
     "others_share": 0
@@ -7368,10 +7296,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      55.0129
-     ],
-     [
       "GLM 5.3 Flash",
       3.9389
      ],
@@ -7382,10 +7306,6 @@
      [
       "Claude Opus 5.5",
       2.2034
-     ],
-     [
-      "Jev",
-      2.0296
      ]
     ],
     "others_share": 0
@@ -7401,6 +7321,10 @@
      [
       "Kimi K3",
       10.5137
+     ],
+     [
+      "Grok 4.7",
+      0.3832
      ]
     ],
     "others_share": 0
@@ -7437,10 +7361,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      51.8434
-     ],
-     [
       "GLM 5.3 Flash",
       5.4913
      ],
@@ -7451,10 +7371,6 @@
      [
       "Claude Opus 5.5",
       2.7876
-     ],
-     [
-      "Jev",
-      2.5132
      ]
     ],
     "others_share": 0
@@ -7470,6 +7386,10 @@
      [
       "Claude Opus 5.5",
       11.639
+     ],
+     [
+      "Grok 4.7",
+      0.2933
      ]
     ],
     "others_share": 0
@@ -7506,20 +7426,12 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      62.3088
-     ],
-     [
       "GLM 5.3 Flash",
       5.1704
      ],
      [
       "GPT-6 Luna",
       2.6148
-     ],
-     [
-      "Jev",
-      1.8315
      ],
      [
       "Claude Opus 5.5",
@@ -7539,6 +7451,10 @@
      [
       "Claude Opus 5.5",
       13.4561
+     ],
+     [
+      "Grok 4.7",
+      0.3695
      ]
     ],
     "others_share": 0
@@ -7575,10 +7491,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      59.7581
-     ],
-     [
       "GLM 5.3 Flash",
       4.6571
      ],
@@ -7589,10 +7501,6 @@
      [
       "Claude Opus 5.5",
       2.1626
-     ],
-     [
-      "Jev",
-      1.3955
      ]
     ],
     "others_share": 0
@@ -7603,11 +7511,15 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.5433
+      17.5435
      ],
      [
       "Kimi K3",
-      10.0884
+      10.086
+     ],
+     [
+      "Grok 4.7",
+      0.5717
      ],
      [
       "Claude Sonnet 5.5",
@@ -7622,23 +7534,23 @@
     "shares": [
      [
       "Jev",
-      22.914
+      22.9149
      ],
      [
       "DeepSeek V4.1 Flash",
-      7.918
+      7.9181
      ],
      [
       "GPT-6 Luna",
-      5.9484
+      5.9481
      ],
      [
       "GLM 5.3 Flash",
-      5.0563
+      5.0562
      ],
      [
       "Claude Opus 5.5",
-      1.4767
+      1.4766
      ],
      [
       "Claude Sonnet 5.5",
@@ -7652,24 +7564,16 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      31.2784
-     ],
-     [
       "GLM 5.3 Flash",
-      7.6945
+      7.695
      ],
      [
       "Claude Opus 5.5",
-      5.2703
+      5.2706
      ],
      [
       "GPT-6 Luna",
-      4.8075
-     ],
-     [
-      "Jev",
-      2.4221
+      4.8074
      ],
      [
       "Claude Sonnet 5.5",
@@ -7693,6 +7597,10 @@
      [
       "Claude Sonnet 5.5",
       1.5421
+     ],
+     [
+      "Grok 4.7",
+      1.0678
      ],
      [
       "GPT-6.1 Sol",
@@ -7737,10 +7645,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      33.9113
-     ],
-     [
       "GLM 5.3 Flash",
       6.7569
      ],
@@ -7751,10 +7655,6 @@
      [
       "GPT-6 Luna",
       4.8979
-     ],
-     [
-      "Jev",
-      2.5528
      ],
      [
       "Claude Sonnet 5.5",
@@ -7782,6 +7682,10 @@
      [
       "GPT-6.1 Sol",
       1.5352
+     ],
+     [
+      "Grok 4.7",
+      0.5074
      ]
     ],
     "others_share": 0
@@ -7822,10 +7726,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      35.2605
-     ],
-     [
       "GLM 5.3 Flash",
       6.7431
      ],
@@ -7836,10 +7736,6 @@
      [
       "GPT-6 Luna",
       4.7851
-     ],
-     [
-      "Jev",
-      2.2827
      ],
      [
       "Claude Sonnet 5.5",
@@ -7867,6 +7763,10 @@
      [
       "Claude Sonnet 5.5",
       2.037
+     ],
+     [
+      "Grok 4.7",
+      1.6514
      ]
     ],
     "others_share": 0
@@ -7907,10 +7807,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      31.3226
-     ],
-     [
       "GLM 5.3 Flash",
       7.4444
      ],
@@ -7923,12 +7819,8 @@
       5.5675
      ],
      [
-      "Jev",
-      2.5873
-     ],
-     [
       "Claude Sonnet 5.5",
-      0.9053
+      0.9054
      ]
     ],
     "others_share": 0
@@ -7937,6 +7829,10 @@
     "day": "2026-10-02",
     "metric": "cost",
     "shares": [
+     [
+      "Grok 4.7",
+      15.4093
+     ],
      [
       "Claude Opus 5.5",
       12.9309
@@ -7992,10 +7888,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      22.0009
-     ],
-     [
       "GLM 5.3 Flash",
       6.5174
      ],
@@ -8006,10 +7898,6 @@
      [
       "Claude Opus 5.5",
       5.1053
-     ],
-     [
-      "Jev",
-      2.737
      ],
      [
       "Claude Sonnet 5.5",
@@ -8036,7 +7924,11 @@
      ],
      [
       "Claude Sonnet 5.5",
-      2.4771
+      2.477
+     ],
+     [
+      "Grok 4.7",
+      0.3498
      ]
     ],
     "others_share": 0
@@ -8047,7 +7939,7 @@
     "shares": [
      [
       "Jev",
-      27.0503
+      27.0502
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -8077,10 +7969,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      32.2881
-     ],
-     [
       "GLM 5.3 Flash",
       6.8941
      ],
@@ -8091,10 +7979,6 @@
      [
       "Claude Opus 5.5",
       3.9732
-     ],
-     [
-      "Jev",
-      2.8531
      ],
      [
       "Claude Sonnet 5.5",
@@ -8109,7 +7993,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      13.9417
+      13.9418
      ],
      [
       "Kimi K3",
@@ -8122,6 +8006,10 @@
      [
       "Claude Sonnet 5.5",
       2.7026
+     ],
+     [
+      "Grok 4.7",
+      0.3148
      ]
     ],
     "others_share": 0
@@ -8162,12 +8050,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      33.7325
-     ],
-     [
       "GLM 5.3 Flash",
-      9.1948
+      9.1947
      ],
      [
       "GPT-6 Luna",
@@ -8176,10 +8060,6 @@
      [
       "Claude Opus 5.5",
       4.1105
-     ],
-     [
-      "Jev",
-      2.8025
      ],
      [
       "Claude Sonnet 5.5",
@@ -8207,6 +8087,10 @@
      [
       "Claude Sonnet 5.5",
       3.7357
+     ],
+     [
+      "Grok 4.7",
+      0.7951
      ]
     ],
     "others_share": 0
@@ -8247,10 +8131,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      20.9527
-     ],
-     [
       "GLM 5.3 Flash",
       9.7719
      ],
@@ -8261,10 +8141,6 @@
      [
       "Claude Opus 5.5",
       6.1428
-     ],
-     [
-      "Jev",
-      2.875
      ],
      [
       "Claude Sonnet 5.5",
@@ -8279,11 +8155,11 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      16.6174
+      16.6172
      ],
      [
       "Kimi K3",
-      11.0771
+      11.0772
      ],
      [
       "GPT-6.1 Sol",
@@ -8291,7 +8167,11 @@
      ],
      [
       "Claude Sonnet 5.5",
-      3.8261
+      3.8262
+     ],
+     [
+      "Grok 4.7",
+      1.0152
      ]
     ],
     "others_share": 0
@@ -8302,15 +8182,15 @@
     "shares": [
      [
       "Jev",
-      21.7738
+      21.7739
      ],
      [
       "GPT-6 Luna",
-      7.7869
+      7.7868
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.5716
+      5.5717
      ],
      [
       "GLM 5.3 Flash",
@@ -8322,7 +8202,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      1.1402
+      1.1403
      ]
     ],
     "others_share": 0
@@ -8332,12 +8212,8 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      20.6488
-     ],
-     [
       "GPT-6 Luna",
-      7.788
+      7.7878
      ],
      [
       "GLM 5.3 Flash",
@@ -8345,11 +8221,7 @@
      ],
      [
       "Claude Opus 5.5",
-      6.3289
-     ],
-     [
-      "Jev",
-      3.0707
+      6.3288
      ],
      [
       "Claude Sonnet 5.5",
@@ -8368,15 +8240,19 @@
      ],
      [
       "Kimi K3",
-      8.2288
+      8.2289
      ],
      [
       "GPT-6.1 Sol",
-      4.9005
+      4.9006
      ],
      [
       "Claude Sonnet 5.5",
       4.2414
+     ],
+     [
+      "Grok 4.7",
+      0.804
      ]
     ],
     "others_share": 0
@@ -8421,10 +8297,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      22.2663
-     ],
-     [
       "GLM 5.3 Flash",
       8.5915
      ],
@@ -8435,10 +8307,6 @@
      [
       "Claude Opus 5.5",
       6.1631
-     ],
-     [
-      "Jev",
-      4.222
      ],
      [
       "Claude Sonnet 5.5",
@@ -8466,6 +8334,10 @@
      [
       "GPT-6.1 Sol",
       3.7761
+     ],
+     [
+      "Grok 4.7",
+      1.8446
      ]
     ],
     "others_share": 0
@@ -8510,10 +8382,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      25.5337
-     ],
-     [
       "GLM 5.3 Flash",
       8.1595
      ],
@@ -8524,10 +8392,6 @@
      [
       "Claude Opus 5.5",
       6.4996
-     ],
-     [
-      "Jev",
-      4.098
      ],
      [
       "Claude Sonnet 5.5",
@@ -8542,7 +8406,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      16.5907
+      16.5906
      ],
      [
       "Kimi K3",
@@ -8555,6 +8419,10 @@
      [
       "Claude Sonnet 5.5",
       4.0464
+     ],
+     [
+      "Grok 4.7",
+      1.3508
      ]
     ],
     "others_share": 0
@@ -8599,10 +8467,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      26.6391
-     ],
-     [
       "GLM 5.3 Flash",
       11.156
      ],
@@ -8613,10 +8477,6 @@
      [
       "Claude Opus 5.5",
       6.4832
-     ],
-     [
-      "Jev",
-      3.4846
      ],
      [
       "Claude Sonnet 5.5",
@@ -8644,6 +8504,10 @@
      [
       "GPT-6.1 Sol",
       3.8589
+     ],
+     [
+      "Grok 4.7",
+      1.6764
      ]
     ],
     "others_share": 0
@@ -8688,10 +8552,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      32.8148
-     ],
-     [
       "GLM 5.3 Flash",
       11.3895
      ],
@@ -8702,10 +8562,6 @@
      [
       "GPT-6 Luna",
       5.6521
-     ],
-     [
-      "Jev",
-      3.88
      ],
      [
       "Claude Sonnet 5.5",
@@ -8721,6 +8577,10 @@
      [
       "Claude Opus 5.5",
       11.7072
+     ],
+     [
+      "Grok 4.7",
+      9.8969
      ],
      [
       "Kimi K3",
@@ -8751,7 +8611,7 @@
      ],
      [
       "GPT-6 Luna",
-      5.7374
+      5.7375
      ],
      [
       "GLM 5.3 Flash",
@@ -8777,10 +8637,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      30.3496
-     ],
-     [
       "GLM 5.3 Flash",
       10.8602
      ],
@@ -8791,10 +8647,6 @@
      [
       "Claude Opus 5.5",
       4.2879
-     ],
-     [
-      "Jev",
-      2.9577
      ],
      [
       "Claude Sonnet 5.5",
@@ -8822,6 +8674,10 @@
      [
       "Claude Sonnet 5.5",
       4.5781
+     ],
+     [
+      "Grok 4.7",
+      2.5544
      ]
     ],
     "others_share": 0
@@ -8866,10 +8722,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      27.6099
-     ],
-     [
       "GLM 5.3 Flash",
       9.9632
      ],
@@ -8880,10 +8732,6 @@
      [
       "GPT-6 Luna",
       6.779
-     ],
-     [
-      "Jev",
-      2.9863
      ],
      [
       "Claude Sonnet 5.5",
@@ -8911,6 +8759,10 @@
      [
       "GPT-6.1 Sol",
       3.4475
+     ],
+     [
+      "Grok 4.7",
+      2.2258
      ]
     ],
     "others_share": 0
@@ -8955,10 +8807,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      25.142
-     ],
-     [
       "GPT-6 Luna",
       7.7499
      ],
@@ -8969,10 +8817,6 @@
      [
       "Claude Opus 5.5",
       7.0389
-     ],
-     [
-      "Jev",
-      3.3808
      ],
      [
       "Claude Sonnet 5.5",
@@ -9004,6 +8848,10 @@
      [
       "GPT-6.1 Sol",
       3.9546
+     ],
+     [
+      "Grok 4.7",
+      2.3529
      ]
     ],
     "others_share": 0
@@ -9048,10 +8896,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      21.3704
-     ],
-     [
       "Claude Opus 5.5",
       8.5613
      ],
@@ -9062,10 +8906,6 @@
      [
       "GLM 5.3 Flash",
       7.8113
-     ],
-     [
-      "Jev",
-      3.4728
      ],
      [
       "Claude Sonnet 5.5",
@@ -9084,11 +8924,15 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      15.2864
+      15.2862
+     ],
+     [
+      "Grok 4.7",
+      5.9068
      ],
      [
       "Kimi K3",
-      4.8868
+      4.8867
      ],
      [
       "Claude Sonnet 5.5",
@@ -9107,7 +8951,7 @@
     "shares": [
      [
       "Jev",
-      27.647
+      27.6469
      ],
      [
       "GPT-6 Luna",
@@ -9115,11 +8959,11 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.4751
+      6.4753
      ],
      [
       "GLM 5.3 Flash",
-      4.0826
+      4.0825
      ],
      [
       "Claude Sonnet 5.5",
@@ -9145,28 +8989,20 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      18.1937
-     ],
-     [
       "GLM 5.3 Flash",
-      9.5817
+      9.5815
      ],
      [
       "Claude Opus 5.5",
-      8.1174
+      8.1173
      ],
      [
       "GPT-6 Luna",
-      7.6536
-     ],
-     [
-      "Jev",
-      3.8928
+      7.6537
      ],
      [
       "Claude Sonnet 5.5",
-      3.089
+      3.0888
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9182,6 +9018,10 @@
      [
       "Claude Opus 5.5",
       15.7678
+     ],
+     [
+      "Grok 4.7",
+      5.7249
      ],
      [
       "Claude Sonnet 5.5",
@@ -9242,10 +9082,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      25.5284
-     ],
-     [
       "GLM 5.3 Flash",
       8.4799
      ],
@@ -9260,10 +9096,6 @@
      [
       "Claude Sonnet 5.5",
       2.9299
-     ],
-     [
-      "Jev",
-      2.6164
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9293,8 +9125,8 @@
       3.1518
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      0.1127
+      "Grok 4.7",
+      1.9395
      ]
     ],
     "others_share": 0
@@ -9347,10 +9179,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      31.4199
-     ],
-     [
       "GLM 5.3 Flash",
       9.7398
      ],
@@ -9361,10 +9189,6 @@
      [
       "GPT-6 Luna",
       4.8259
-     ],
-     [
-      "Jev",
-      2.6461
      ],
      [
       "Claude Sonnet 5.5",
@@ -9398,12 +9222,12 @@
       4.3091
      ],
      [
-      "GPT-6.1 Sol",
-      3.1236
+      "Grok 4.7",
+      3.2454
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      0.5245
+      "GPT-6.1 Sol",
+      3.1236
      ]
     ],
     "others_share": 0
@@ -9456,10 +9280,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      25.9429
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       11.0136
      ],
@@ -9474,10 +9294,6 @@
      [
       "GPT-6 Luna",
       4.3644
-     ],
-     [
-      "Jev",
-      2.7053
      ],
      [
       "Claude Sonnet 5.5",
@@ -9496,11 +9312,11 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.3047
+      17.3046
      ],
      [
       "Kimi K3",
-      13.7092
+      13.7093
      ],
      [
       "Claude Sonnet 5.5",
@@ -9511,8 +9327,8 @@
       3.6434
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.2303
+      "Grok 4.7",
+      2.055
      ]
     ],
     "others_share": 0
@@ -9565,10 +9381,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      21.0282
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       15.2064
      ],
@@ -9583,10 +9395,6 @@
      [
       "GPT-6 Luna",
       5.4757
-     ],
-     [
-      "Jev",
-      2.7004
      ],
      [
       "Claude Sonnet 5.5",
@@ -9608,6 +9416,10 @@
       15.4957
      ],
      [
+      "Grok 4.7",
+      13.4067
+     ],
+     [
       "Kimi K3",
       8.0129
      ],
@@ -9618,10 +9430,6 @@
      [
       "GPT-6.1 Sol",
       3.0692
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.8916
      ]
     ],
     "others_share": 0
@@ -9652,7 +9460,7 @@
      ],
      [
       "Jev 1.14.0",
-      3.6942
+      3.6941
      ],
      [
       "GLM 5.3 Flash",
@@ -9678,10 +9486,6 @@
       17.6654
      ],
      [
-      "DeepSeek V4.1 Flash",
-      12.6728
-     ],
-     [
       "Claude Opus 5.5",
       5.0054
      ],
@@ -9698,10 +9502,6 @@
       2.1875
      ],
      [
-      "Jev",
-      2.0863
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       0.5689
      ]
@@ -9714,11 +9514,15 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.4266
+      17.4267
+     ],
+     [
+      "Grok 4.7",
+      12.9485
      ],
      [
       "Kimi K3",
-      6.3652
+      6.3653
      ],
      [
       "Claude Sonnet 5.5",
@@ -9727,10 +9531,6 @@
      [
       "GPT-6.1 Sol",
       3.9952
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.6102
      ]
     ],
     "others_share": 0
@@ -9741,7 +9541,7 @@
     "shares": [
      [
       "Jev",
-      19.9714
+      19.9715
      ],
      [
       "GPT-6 Luna",
@@ -9761,7 +9561,7 @@
      ],
      [
       "GLM 5.3 Flash",
-      2.4983
+      2.4982
      ],
      [
       "Claude Haiku 5.5",
@@ -9784,11 +9584,7 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      17.6299
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      12.4471
+      17.6298
      ],
      [
       "GPT-6 Luna",
@@ -9803,16 +9599,12 @@
       3.7783
      ],
      [
-      "Jev",
-      2.3772
-     ],
-     [
       "Claude Sonnet 5.5",
       2.2144
      ],
      [
       "Nemotron 3.5 Lightning Free",
-      1.2227
+      1.2228
      ]
     ],
     "others_share": 0
@@ -9826,6 +9618,10 @@
       18.2477
      ],
      [
+      "Grok 4.7",
+      8.1521
+     ],
+     [
       "Kimi K3",
       6.3878
      ],
@@ -9836,10 +9632,6 @@
      [
       "GPT-6.1 Sol",
       4.3359
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.4574
      ]
     ],
     "others_share": 0
@@ -9896,10 +9688,6 @@
       15.7697
      ],
      [
-      "DeepSeek V4.1 Flash",
-      9.7625
-     ],
-     [
       "GLM 5.3 Flash",
       8.1757
      ],
@@ -9910,10 +9698,6 @@
      [
       "GPT-6 Luna",
       5.6531
-     ],
-     [
-      "Jev",
-      2.6073
      ],
      [
       "Claude Sonnet 5.5",
@@ -9932,23 +9716,23 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      20.3619
+      20.3615
      ],
      [
       "Kimi K3",
-      7.1739
+      7.1737
      ],
      [
       "Claude Sonnet 5.5",
-      5.688
+      5.6879
      ],
      [
       "GPT-6.1 Sol",
-      5.0887
+      5.0889
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.4799
+      "Grok 4.7",
+      1.8089
      ]
     ],
     "others_share": 0
@@ -9959,15 +9743,15 @@
     "shares": [
      [
       "Jev",
-      18.9475
+      18.9479
      ],
      [
       "GLM 5.3 Flash",
-      8.7653
+      8.7655
      ],
      [
       "GPT-6 Luna",
-      7.5688
+      7.5689
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9975,11 +9759,11 @@
      ],
      [
       "Jev 1.14.0",
-      5.7153
+      5.7148
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.4669
+      4.4667
      ],
      [
       "Claude Haiku 5.5",
@@ -9987,7 +9771,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      1.5506
+      1.5504
      ],
      [
       "Claude Opus 5.5",
@@ -10002,31 +9786,23 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      15.7791
+      15.7784
      ],
      [
       "GLM 5.3 Flash",
-      12.9874
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      11.5039
+      12.9877
      ],
      [
       "Claude Opus 5.5",
-      6.5768
+      6.5769
      ],
      [
       "GPT-6 Luna",
-      5.6317
-     ],
-     [
-      "Jev",
-      2.8023
+      5.6318
      ],
      [
       "Claude Sonnet 5.5",
-      2.538
+      2.5379
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10056,8 +9832,8 @@
       3.6494
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.405
+      "Grok 4.7",
+      1.8733
      ]
     ],
     "others_share": 0
@@ -10118,20 +9894,12 @@
       14.2383
      ],
      [
-      "DeepSeek V4.1 Flash",
-      13.1971
-     ],
-     [
       "Claude Opus 5.5",
       4.2192
      ],
      [
       "GPT-6 Luna",
       3.7459
-     ],
-     [
-      "Jev",
-      2.6753
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10153,6 +9921,10 @@
       15.4896
      ],
      [
+      "Grok 4.7",
+      7.6074
+     ],
+     [
       "Kimi K3",
       6.1319
      ],
@@ -10163,10 +9935,6 @@
      [
       "GPT-6.1 Sol",
       3.7469
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.1505
      ]
     ],
     "others_share": 0
@@ -10223,10 +9991,6 @@
       19.5819
      ],
      [
-      "DeepSeek V4.1 Flash",
-      14.8723
-     ],
-     [
       "Claude Opus 5.5",
       4.3539
      ],
@@ -10237,10 +10001,6 @@
      [
       "GLM 5.3 Flash",
       2.84
-     ],
-     [
-      "Jev",
-      2.5033
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10267,15 +10027,15 @@
      ],
      [
       "GPT-6.1 Sol",
-      5.0467
+      5.0466
      ],
      [
       "Kimi K3",
       4.812
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2399
+      "Grok 4.7",
+      2.1553
      ]
     ],
     "others_share": 0
@@ -10332,10 +10092,6 @@
       19.7257
      ],
      [
-      "DeepSeek V4.1 Flash",
-      13.8855
-     ],
-     [
       "Claude Opus 5.5",
       6.3443
      ],
@@ -10346,10 +10102,6 @@
      [
       "GLM 5.3 Flash",
       4.5572
-     ],
-     [
-      "Jev",
-      3.2451
      ],
      [
       "Claude Sonnet 5.5",
@@ -10371,6 +10123,10 @@
       20.8504
      ],
      [
+      "Grok 4.7",
+      9.2543
+     ],
+     [
       "Claude Sonnet 5.5",
       6.0135
      ],
@@ -10381,10 +10137,6 @@
      [
       "Kimi K3",
       4.3975
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.5424
      ]
     ],
     "others_share": 0
@@ -10445,20 +10197,12 @@
       10.9624
      ],
      [
-      "DeepSeek V4.1 Flash",
-      9.43
-     ],
-     [
       "Claude Opus 5.5",
       5.8898
      ],
      [
       "GPT-6 Luna",
       5.2134
-     ],
-     [
-      "Jev",
-      2.9498
      ],
      [
       "Claude Sonnet 5.5",
@@ -10480,6 +10224,10 @@
       16.8346
      ],
      [
+      "Grok 4.7",
+      15.6545
+     ],
+     [
       "Kimi K3",
       8.7408
      ],
@@ -10490,10 +10238,6 @@
      [
       "GPT-6.1 Sol",
       3.5793
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.3335
      ]
     ],
     "others_share": 0
@@ -10550,10 +10294,6 @@
       13.2062
      ],
      [
-      "DeepSeek V4.1 Flash",
-      11.1424
-     ],
-     [
       "GLM 5.3 Flash",
       10.152
      ],
@@ -10564,10 +10304,6 @@
      [
       "GPT-6 Luna",
       4.357
-     ],
-     [
-      "Jev",
-      2.5548
      ],
      [
       "Claude Sonnet 5.5",
@@ -10586,23 +10322,23 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      20.1105
+      20.1107
      ],
      [
       "Kimi K3",
-      11.2606
+      11.2602
+     ],
+     [
+      "Grok 4.7",
+      11.145
      ],
      [
       "Claude Sonnet 5.5",
-      5.5365
+      5.5367
      ],
      [
       "GPT-6.1 Sol",
-      4.2375
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.433
+      4.2377
      ]
     ],
     "others_share": 0
@@ -10613,15 +10349,15 @@
     "shares": [
      [
       "Jev",
-      20.0253
+      20.0267
      ],
      [
       "GPT-6 Luna",
-      8.4145
+      8.4153
      ],
      [
       "GLM 5.3 Flash",
-      5.2096
+      5.2093
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -10629,19 +10365,19 @@
      ],
      [
       "Jev 1.14.0",
-      4.4866
+      4.4865
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      3.8462
+      3.8464
      ],
      [
       "Claude Haiku 5.5",
-      2.1257
+      2.126
      ],
      [
       "Claude Opus 5.5",
-      1.7579
+      1.7581
      ],
      [
       "Claude Sonnet 5.5",
@@ -10656,35 +10392,27 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      13.9983
+      13.9982
      ],
      [
       "GLM 5.3 Flash",
-      9.0476
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      8.3489
+      9.0467
      ],
      [
       "Claude Opus 5.5",
-      6.3404
+      6.3408
      ],
      [
       "GPT-6 Luna",
-      5.0344
-     ],
-     [
-      "Jev",
-      3.4898
+      5.0347
      ],
      [
       "Claude Sonnet 5.5",
-      2.2646
+      2.2648
      ],
      [
       "Nemotron 3.5 Lightning Free",
-      1.7909
+      1.791
      ]
     ],
     "others_share": 0
@@ -10698,6 +10426,10 @@
       19.2735
      ],
      [
+      "Grok 4.7",
+      17.7774
+     ],
+     [
       "Claude Sonnet 5.5",
       5.1973
      ],
@@ -10708,10 +10440,6 @@
      [
       "Kimi K3",
       4.0307
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.8681
      ]
     ],
     "others_share": 0
@@ -10772,20 +10500,12 @@
       9.4992
      ],
      [
-      "DeepSeek V4.1 Flash",
-      8.4521
-     ],
-     [
       "Claude Opus 5.5",
       5.4349
      ],
      [
       "GPT-6 Luna",
       3.971
-     ],
-     [
-      "Jev",
-      2.985
      ],
      [
       "Claude Sonnet 5.5",
@@ -10807,6 +10527,10 @@
       19.3623
      ],
      [
+      "Grok 4.7",
+      12.4864
+     ],
+     [
       "Kimi K3",
       8.2117
      ],
@@ -10817,10 +10541,6 @@
      [
       "GPT-6.1 Sol",
       3.8903
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.5251
      ]
     ],
     "others_share": 0
@@ -10877,10 +10597,6 @@
       16.7442
      ],
      [
-      "DeepSeek V4.1 Flash",
-      12.8601
-     ],
-     [
       "GLM 5.3 Flash",
       6.346
      ],
@@ -10891,10 +10607,6 @@
      [
       "GPT-6 Luna",
       3.2275
-     ],
-     [
-      "Jev",
-      3.1909
      ],
      [
       "Claude Sonnet 5.5",
@@ -10912,6 +10624,10 @@
     "metric": "cost",
     "shares": [
      [
+      "Grok 4.7",
+      17.8178
+     ],
+     [
       "Claude Opus 5.5",
       17.2235
      ],
@@ -10926,10 +10642,6 @@
      [
       "GPT-6.1 Sol",
       3.5665
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.2057
      ]
     ],
     "others_share": 0
@@ -10986,12 +10698,8 @@
       15.67
      ],
      [
-      "DeepSeek V4.1 Flash",
-      12.8343
-     ],
-     [
       "GLM 5.3 Flash",
-      8.6599
+      8.66
      ],
      [
       "GPT-6 Luna",
@@ -11000,10 +10708,6 @@
      [
       "Claude Opus 5.5",
       3.8459
-     ],
-     [
-      "Jev",
-      2.7426
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11021,6 +10725,10 @@
     "metric": "cost",
     "shares": [
      [
+      "Grok 4.7",
+      23.5496
+     ],
+     [
       "Claude Opus 5.5",
       21.0905
      ],
@@ -11035,10 +10743,6 @@
      [
       "Kimi K3",
       4.3338
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.782
      ]
     ],
     "others_share": 0
@@ -11091,10 +10795,6 @@
     "metric": "tokens",
     "shares": [
      [
-      "DeepSeek V4.1 Flash",
-      15.0895
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       14.4308
      ],
@@ -11109,10 +10809,6 @@
      [
       "Claude Opus 5.5",
       5.4999
-     ],
-     [
-      "Jev",
-      2.8503
      ],
      [
       "Claude Sonnet 5.5",
@@ -11131,23 +10827,23 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      23.3325
+      23.3328
+     ],
+     [
+      "Grok 4.7",
+      16.3213
      ],
      [
       "Kimi K3",
-      6.7962
+      6.7961
      ],
      [
       "Claude Sonnet 5.5",
-      6.3436
+      6.3438
      ],
      [
       "GPT-6.1 Sol",
-      4.428
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.5858
+      4.4281
      ]
     ],
     "others_share": 0
@@ -11162,7 +10858,7 @@
      ],
      [
       "GPT-6 Luna",
-      9.7488
+      9.7489
      ],
      [
       "Jev 1.14.0",
@@ -11174,7 +10870,7 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      4.3277
+      4.3278
      ],
      [
       "GLM 5.3 Flash",
@@ -11201,31 +10897,23 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      14.2154
+      14.2152
      ],
      [
       "GLM 5.3 Flash",
       8.7433
      ],
      [
-      "DeepSeek V4.1 Flash",
-      7.952
-     ],
-     [
       "GPT-6 Luna",
-      6.9614
+      6.9615
      ],
      [
       "Claude Opus 5.5",
-      6.917
-     ],
-     [
-      "Jev",
-      3.5217
+      6.9172
      ],
      [
       "Claude Sonnet 5.5",
-      2.6693
+      2.6694
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11255,8 +10943,8 @@
       6.2895
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.9971
+      "Grok 4.7",
+      1.6043
      ]
     ],
     "others_share": 0
@@ -11313,10 +11001,6 @@
       15.4518
      ],
      [
-      "DeepSeek V4.1 Flash",
-      8.0835
-     ],
-     [
       "GPT-6 Luna",
       7.9608
      ],
@@ -11327,10 +11011,6 @@
      [
       "GLM 5.3 Flash",
       4.1511
-     ],
-     [
-      "Jev",
-      3.7114
      ],
      [
       "Claude Sonnet 5.5",
@@ -11364,8 +11044,8 @@
       6.1901
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6509
+      "Grok 4.7",
+      2.5807
      ]
     ],
     "others_share": 0
@@ -11430,16 +11110,8 @@
       6.8212
      ],
      [
-      "DeepSeek V4.1 Flash",
-      4.6485
-     ],
-     [
       "GLM 5.3 Flash",
       4.2003
-     ],
-     [
-      "Jev",
-      3.609
      ],
      [
       "Claude Sonnet 5.5",
@@ -11473,8 +11145,8 @@
       5.4111
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4083
+      "Grok 4.7",
+      2.9288
      ]
     ],
     "others_share": 0
@@ -11485,7 +11157,7 @@
     "shares": [
      [
       "Jev",
-      26.6068
+      26.6069
      ],
      [
       "GPT-6 Luna",
@@ -11535,20 +11207,12 @@
       7.4331
      ],
      [
-      "DeepSeek V4.1 Flash",
-      6.5047
-     ],
-     [
       "GLM 5.3 Flash",
       6.1757
      ],
      [
       "GPT-6 Luna",
       6.0242
-     ],
-     [
-      "Jev",
-      3.901
      ],
      [
       "Claude Sonnet 5.5",
@@ -11582,8 +11246,8 @@
       5.1675
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      3.995
+      "Grok 4.7",
+      4.0569
      ]
     ],
     "others_share": 0
@@ -11640,10 +11304,6 @@
       20.4426
      ],
      [
-      "DeepSeek V4.1 Flash",
-      6.4363
-     ],
-     [
       "Claude Opus 5.5",
       4.8366
      ],
@@ -11654,10 +11314,6 @@
      [
       "GLM 5.3 Flash",
       3.8743
-     ],
-     [
-      "Jev",
-      3.5354
      ],
      [
       "Claude Sonnet 5.5",
@@ -11691,8 +11347,8 @@
       3.4948
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.9897
+      "Grok 4.7",
+      1.6778
      ]
     ],
     "others_share": 0
@@ -11757,16 +11413,8 @@
       5.4158
      ],
      [
-      "Jev",
-      3.9164
-     ],
-     [
       "GLM 5.3 Flash",
       3.5957
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.7901
      ],
      [
       "Claude Sonnet 5.5",
@@ -11800,8 +11448,8 @@
       4.8453
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.566
+      "Grok 4.7",
+      1.8026
      ],
      [
       "Claude Fable 5.2",
@@ -11870,16 +11518,8 @@
       6.8949
      ],
      [
-      "DeepSeek V4.1 Flash",
-      4.3375
-     ],
-     [
       "Claude Sonnet 5.5",
       3.0136
-     ],
-     [
-      "Jev",
-      2.846
      ],
      [
       "GLM 5.3 Flash",
@@ -11917,8 +11557,8 @@
       4.5578
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.965
+      "Grok 4.7",
+      2.0885
      ]
     ],
     "others_share": 0
@@ -11979,20 +11619,12 @@
       6.5328
      ],
      [
-      "DeepSeek V4.1 Flash",
-      5.6221
-     ],
-     [
       "GPT-6 Luna",
       5.3179
      ],
      [
       "GLM 5.3 Flash",
       3.4162
-     ],
-     [
-      "Jev",
-      2.6197
      ],
      [
       "Claude Sonnet 5.5",
@@ -12022,16 +11654,16 @@
       5.5207
      ],
      [
+      "Grok 4.7",
+      5.0654
+     ],
+     [
       "GPT-6.1 Sol",
       5.0423
      ],
      [
       "Claude Fable 5.2",
       4.4482
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.8278
      ]
     ],
     "others_share": 0
@@ -12100,14 +11732,6 @@
       5.2287
      ],
      [
-      "DeepSeek V4.1 Flash",
-      4.6469
-     ],
-     [
-      "Jev",
-      2.5736
-     ],
-     [
       "Claude Sonnet 5.5",
       2.5187
      ],
@@ -12124,7 +11748,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      23.5803
+      23.5802
      ],
      [
       "Kimi K3",
@@ -12139,12 +11763,12 @@
       4.4197
      ],
      [
-      "GPT-6.1 Sol",
-      3.9759
+      "Grok 4.7",
+      4.2642
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.635
+      "GPT-6.1 Sol",
+      3.9759
      ]
     ],
     "others_share": 0
@@ -12155,7 +11779,7 @@
     "shares": [
      [
       "Jev",
-      19.9382
+      19.9383
      ],
      [
       "GPT-6 Luna",
@@ -12202,7 +11826,7 @@
      ],
      [
       "GLM 5.3 Flash",
-      6.9152
+      6.9153
      ],
      [
       "Claude Opus 5.5",
@@ -12211,14 +11835,6 @@
      [
       "GPT-6 Luna",
       4.724
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      4.1139
-     ],
-     [
-      "Jev",
-      2.4443
      ],
      [
       "Claude Sonnet 5.5",
@@ -12237,7 +11853,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      26.1123
+      26.1122
      ],
      [
       "Kimi K3",
@@ -12256,8 +11872,8 @@
       4.8993
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.2557
+      "Grok 4.7",
+      3.3915
      ]
     ],
     "others_share": 0
@@ -12272,7 +11888,7 @@
      ],
      [
       "GPT-6 Luna",
-      7.1969
+      7.1968
      ],
      [
       "GLM 5.3 Flash",
@@ -12326,14 +11942,6 @@
       4.1374
      ],
      [
-      "Jev",
-      3.8871
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.483
-     ],
-     [
       "Claude Sonnet 5.5",
       2.4428
      ],
@@ -12365,12 +11973,12 @@
       5.0843
      ],
      [
-      "Claude Fable 5.2",
-      4.5941
+      "Grok 4.7",
+      4.7797
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.314
+      "Claude Fable 5.2",
+      4.5941
      ]
     ],
     "others_share": 0
@@ -12435,16 +12043,8 @@
       5.3806
      ],
      [
-      "Jev",
-      3.9241
-     ],
-     [
       "GPT-6 Luna",
       3.2725
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.4622
      ],
      [
       "Claude Sonnet 5.5",
@@ -12478,12 +12078,12 @@
       5.5755
      ],
      [
-      "Kimi K3",
-      3.2918
+      "Grok 4.7",
+      3.4966
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4543
+      "Kimi K3",
+      3.2918
      ]
     ],
     "others_share": 0
@@ -12548,16 +12148,8 @@
       5.3926
      ],
      [
-      "Jev",
-      4.5363
-     ],
-     [
       "Claude Opus 5.5",
       4.4125
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      3.6889
      ],
      [
       "Claude Sonnet 5.5",
@@ -12576,7 +12168,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      26.1145
+      26.1146
      ],
      [
       "Kimi K3",
@@ -12584,7 +12176,7 @@
      ],
      [
       "GPT-6.1 Sol",
-      8.2504
+      8.2502
      ],
      [
       "Claude Sonnet 5.5",
@@ -12592,11 +12184,11 @@
      ],
      [
       "Claude Fable 5.2",
-      4.5582
+      4.5585
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.3897
+      "Grok 4.7",
+      1.6508
      ]
     ],
     "others_share": 0
@@ -12607,7 +12199,7 @@
     "shares": [
      [
       "Jev",
-      22.67
+      22.6699
      ],
      [
       "GPT-6 Luna",
@@ -12615,7 +12207,7 @@
      ],
      [
       "Jev 1.14.0",
-      6.2928
+      6.2929
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -12631,7 +12223,7 @@
      ],
      [
       "Claude Opus 5.5",
-      2.7638
+      2.7637
      ],
      [
       "Claude Haiku 5.5",
@@ -12662,19 +12254,11 @@
      ],
      [
       "GPT-6 Luna",
-      5.3559
-     ],
-     [
-      "Jev",
-      3.7769
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.8489
+      5.356
      ],
      [
       "Claude Sonnet 5.5",
-      2.7632
+      2.7633
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12689,7 +12273,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      22.5674
+      22.5673
      ],
      [
       "Kimi K3",
@@ -12697,19 +12281,19 @@
      ],
      [
       "GPT-6.1 Sol",
-      7.7944
+      7.7943
      ],
      [
       "Claude Sonnet 5.5",
-      7.5904
+      7.5905
      ],
      [
       "Claude Fable 5.2",
-      4.8042
+      4.8043
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6605
+      "Grok 4.7",
+      1.9468
      ],
      [
       "GPT-6.2 Sol",
@@ -12740,11 +12324,11 @@
      ],
      [
       "GLM 5.3 Flash",
-      5.6239
+      5.624
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.7436
+      2.7437
      ],
      [
       "Claude Haiku 5.5",
@@ -12767,31 +12351,23 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      21.6095
+      21.6096
      ],
      [
       "GLM 5.3 Flash",
-      8.3286
+      8.3287
      ],
      [
       "Claude Opus 5.5",
-      5.762
+      5.7619
      ],
      [
       "GPT-6 Luna",
-      5.2825
+      5.2824
      ],
      [
       "Claude Sonnet 5.5",
       2.8299
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.3412
-     ],
-     [
-      "Jev",
-      2.2802
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12825,8 +12401,8 @@
       4.381
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.0343
+      "Grok 4.7",
+      2.061
      ],
      [
       "GPT-6.2 Sol",
@@ -12907,14 +12483,6 @@
       2.5739
      ],
      [
-      "Jev",
-      2.0261
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      1.9919
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.3657
      ]
@@ -12934,6 +12502,10 @@
       10.3134
      ],
      [
+      "Grok 4.7",
+      9.0478
+     ],
+     [
       "Kimi K3",
       8.5835
      ],
@@ -12948,10 +12520,6 @@
      [
       "GPT-6.2 Sol",
       1.2183
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.1337
      ],
      [
       "Gemini 4 Neon",
@@ -13028,14 +12596,6 @@
       3.0591
      ],
      [
-      "DeepSeek V4.1 Flash",
-      1.9964
-     ],
-     [
-      "Jev",
-      1.9606
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.3315
      ]
@@ -13055,6 +12615,10 @@
       12.3243
      ],
      [
+      "Grok 4.7",
+      11.9519
+     ],
+     [
       "Claude Sonnet 5.5",
       8.7191
      ],
@@ -13065,10 +12629,6 @@
      [
       "Claude Fable 5.2",
       3.8346
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.9763
      ],
      [
       "GPT-6.2 Sol",
@@ -13149,14 +12709,6 @@
       2.9637
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.1553
-     ],
-     [
-      "Jev",
-      1.8553
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.3341
      ]
@@ -13180,16 +12732,16 @@
       9.8354
      ],
      [
+      "Grok 4.7",
+      6.2429
+     ],
+     [
       "Claude Fable 5.2",
       5.4148
      ],
      [
       "GPT-6.1 Sol",
       3.4426
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.2071
      ],
      [
       "Gemini 4 Neon",
@@ -13270,14 +12822,6 @@
       2.5627
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.0732
-     ],
-     [
-      "Jev",
-      1.8614
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.8365
      ]
@@ -13301,16 +12845,16 @@
       11.9634
      ],
      [
+      "Grok 4.7",
+      5.3377
+     ],
+     [
       "Claude Fable 5.2",
       5.3242
      ],
      [
       "GPT-6.1 Sol",
       4.5108
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      4.0573
      ],
      [
       "GPT-6.2 Sol",
@@ -13391,14 +12935,6 @@
       2.8478
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.1066
-     ],
-     [
-      "Jev",
-      2.1003
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       1.9281
      ]
@@ -13430,8 +12966,8 @@
       4.5201
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      3.4197
+      "Grok 4.7",
+      1.9873
      ],
      [
       "Gemini 4 Neon",
@@ -13512,14 +13048,6 @@
       4.0322
      ],
      [
-      "DeepSeek V4.1 Flash",
-      3.327
-     ],
-     [
-      "Jev",
-      2.5089
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       2.4889
      ]
@@ -13551,12 +13079,12 @@
       4.1633
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.8928
-     ],
-     [
       "Gemini 4 Neon",
       1.6313
+     ],
+     [
+      "Grok 4.7",
+      1.6187
      ],
      [
       "GPT-6.2 Sol",
@@ -13633,14 +13161,6 @@
       3.2724
      ],
      [
-      "Jev",
-      3.2541
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      3.0433
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       2.6654
      ]
@@ -13680,8 +13200,8 @@
       3.2033
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5835
+      "Grok 4.7",
+      2.0388
      ]
     ],
     "others_share": 0
@@ -13750,20 +13270,12 @@
       5.6031
      ],
      [
-      "Jev",
-      4.4745
-     ],
-     [
       "Claude Sonnet 5.5",
       3.0941
      ],
      [
       "Nemotron 3.5 Lightning Free",
       2.8838
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.1344
      ]
     ],
     "others_share": 0
@@ -13801,8 +13313,8 @@
       3.2156
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.3765
+      "Grok 4.7",
+      1.1426
      ]
     ],
     "others_share": 0
@@ -13877,14 +13389,6 @@
      [
       "Claude Sonnet 5.5",
       3.0023
-     ],
-     [
-      "Jev",
-      2.3701
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.2402
      ]
     ],
     "others_share": 0
@@ -13918,8 +13422,8 @@
       2.9529
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.5336
+      "Grok 4.7",
+      2.1215
      ],
      [
       "Gemini 4 Neon",
@@ -13998,14 +13502,6 @@
      [
       "Claude Sonnet 5.5",
       2.8849
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.1491
-     ],
-     [
-      "Jev",
-      1.9178
      ]
     ],
     "others_share": 0
@@ -14039,12 +13535,12 @@
       2.9161
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.282
-     ],
-     [
       "GPT-6.2 Sol",
       1.9555
+     ],
+     [
+      "Grok 4.7",
+      1.1341
      ]
     ],
     "others_share": 0
@@ -14117,16 +13613,8 @@
       4.2731
      ],
      [
-      "Jev",
-      2.9342
-     ],
-     [
       "Claude Sonnet 5.5",
       2.6913
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.6764
      ]
     ],
     "others_share": 0
@@ -14164,8 +13652,8 @@
       2.1384
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.0462
+      "Grok 4.7",
+      0.8437
      ]
     ],
     "others_share": 0
@@ -14238,16 +13726,8 @@
       5.7421
      ],
      [
-      "DeepSeek V4.1 Flash",
-      3.9862
-     ],
-     [
       "Claude Sonnet 5.5",
       3.0838
-     ],
-     [
-      "Jev",
-      2.2897
      ]
     ],
     "others_share": 0
@@ -14281,8 +13761,8 @@
       2.5655
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.4045
+      "Grok 4.7",
+      0.3221
      ],
      [
       "Kimi K3",
@@ -14361,14 +13841,6 @@
      [
       "GLM 5.3 Flash",
       3.688
-     ],
-     [
-      "Jev",
-      3.2852
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.5371
      ]
     ],
     "others_share": 0
@@ -14398,12 +13870,12 @@
       3.1343
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.595
-     ],
-     [
       "GPT-6.2 Sol",
       2.5927
+     ],
+     [
+      "Grok 4.7",
+      0.3099
      ],
      [
       "Kimi K3",
@@ -14484,14 +13956,6 @@
       3.1195
      ],
      [
-      "Jev",
-      2.5738
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.3383
-     ],
-     [
       "Beam 1.0 Contributor",
       0.0218
      ]
@@ -14523,12 +13987,12 @@
       3.612
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.8332
-     ],
-     [
       "GPT-6.2 Sol",
       2.3259
+     ],
+     [
+      "Grok 4.7",
+      0.5503
      ],
      [
       "Kimi K3",
@@ -14613,16 +14077,12 @@
       4.1318
      ],
      [
-      "Jev",
-      2.4801
-     ],
-     [
       "GLM 5.3 Flash",
       2.4384
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.0048
+      "GLM 5.4",
+      0.0279
      ]
     ],
     "others_share": 0
@@ -14652,16 +14112,16 @@
       4.0725
      ],
      [
+      "Grok 4.7",
+      3.7949
+     ],
+     [
       "Gemini 4 Neon",
       3.5846
      ],
      [
       "GPT-6.2 Sol",
       2.382
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      1.7234
      ],
      [
       "GLM 5.4",
@@ -14746,12 +14206,8 @@
       4.5413
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.385
-     ],
-     [
-      "Jev",
-      2.3719
+      "GLM 5.4",
+      0.1748
      ]
     ],
     "others_share": 0
@@ -14782,15 +14238,15 @@
      ],
      [
       "Gemini 4 Neon",
-      3.964
+      3.9639
      ],
      [
       "GPT-6.2 Sol",
       2.8867
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.4103
+      "Grok 4.7",
+      2.679
      ],
      [
       "GLM 5.4",
@@ -14875,12 +14331,8 @@
       4.2433
      ],
      [
-      "Jev",
-      4.2192
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.5383
+      "GLM 5.4",
+      0.4266
      ]
     ],
     "others_share": 0
@@ -14891,7 +14343,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      22.8918
+      22.8917
      ],
      [
       "Claude Sonnet 5.5",
@@ -14907,15 +14359,15 @@
      ],
      [
       "Gemini 4 Neon",
-      4.0089
+      4.009
+     ],
+     [
+      "Grok 4.7",
+      3.2747
      ],
      [
       "GPT-6.1 Sol",
       3.2601
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      3.1691
      ],
      [
       "GPT-6.2 Sol",
@@ -14934,7 +14386,7 @@
     "shares": [
      [
       "Jev",
-      46.7369
+      46.7368
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14984,10 +14436,6 @@
       15.4272
      ],
      [
-      "Jev",
-      13.8377
-     ],
-     [
       "GLM 5.3 Flash",
       11.0989
      ],
@@ -15008,8 +14456,8 @@
       2.4513
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.4186
+      "GLM 5.4",
+      0.1752
      ]
     ],
     "others_share": 0
@@ -15024,7 +14472,7 @@
      ],
      [
       "Kimi K3",
-      14.5865
+      14.5864
      ],
      [
       "Claude Sonnet 5.5",
@@ -15032,19 +14480,19 @@
      ],
      [
       "Claude Fable 5.2",
-      6.5914
+      6.5915
      ],
      [
       "Gemini 4 Neon",
       3.9481
      ],
      [
-      "GPT-6.1 Sol",
-      3.1392
+      "Grok 4.7",
+      3.2232
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.6964
+      "GPT-6.1 Sol",
+      3.1392
      ],
      [
       "GPT-6.2 Sol",
@@ -15071,7 +14519,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      6.5255
+      6.5254
      ],
      [
       "GLM 5.3 Flash",
@@ -15117,10 +14565,6 @@
       10.3825
      ],
      [
-      "Jev",
-      8.6189
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       6.8642
      ],
@@ -15137,8 +14581,8 @@
       3.0241
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.583
+      "GLM 5.4",
+      0.1852
      ]
     ],
     "others_share": 0
@@ -15172,12 +14616,12 @@
       3.4668
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      1.8585
-     ],
-     [
       "GPT-6.2 Sol",
       1.8461
+     ],
+     [
+      "Grok 4.7",
+      1.7057
      ],
      [
       "GLM 5.4",
@@ -15262,12 +14706,8 @@
       4.098
      ],
      [
-      "DeepSeek V4.1 Flash",
-      3.6445
-     ],
-     [
-      "Jev",
-      2.163
+      "GLM 5.4",
+      0.4473
      ]
     ],
     "others_share": 0
@@ -15301,8 +14741,8 @@
       3.8297
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.7066
+      "Grok 4.7",
+      3.3702
      ],
      [
       "GPT-6.2 Sol",
@@ -15395,12 +14835,8 @@
       4.1279
      ],
      [
-      "Jev",
-      3.6445
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      2.9967
+      "GLM 5.4",
+      0.5927
      ],
      [
       "Muse Ember 1.1",
@@ -15434,6 +14870,10 @@
       5.9165
      ],
      [
+      "Grok 4.7",
+      3.8846
+     ],
+     [
       "GPT-6.1 Sol",
       3.6873
      ],
@@ -15444,10 +14884,6 @@
      [
       "GPT-6.2 Sol",
       2.3452
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.0482
      ]
     ],
     "others_share": 0
@@ -15532,12 +14968,8 @@
       4.4208
      ],
      [
-      "DeepSeek V4.1 Flash",
-      3.1401
-     ],
-     [
-      "Jev",
-      2.1184
+      "GLM 5.4",
+      2.0393
      ],
      [
       "Muse Ember 1.1",
@@ -15556,7 +14988,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      10.1294
+      10.1295
      ],
      [
       "Gemini 4 Neon",
@@ -15568,15 +15000,15 @@
      ],
      [
       "Kimi K3",
-      4.5128
+      4.5127
+     ],
+     [
+      "Grok 4.7",
+      4.0861
      ],
      [
       "GPT-6.1 Sol",
       4.07
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.8826
      ],
      [
       "GPT-6.2 Sol",
@@ -15619,7 +15051,7 @@
      ],
      [
       "Claude Haiku 5.5",
-      3.0266
+      3.0265
      ],
      [
       "Claude Sonnet 5.5",
@@ -15642,7 +15074,7 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash 1017",
-      19.9235
+      19.9234
      ],
      [
       "Beam 1.0 Contributor",
@@ -15650,11 +15082,11 @@
      ],
      [
       "GLM 5.3 Flash",
-      10.6801
+      10.6802
      ],
      [
       "Claude Opus 5.5",
-      7.2708
+      7.2709
      ],
      [
       "GPT-6 Luna",
@@ -15662,7 +15094,7 @@
      ],
      [
       "Nemotron 3.5 Lightning Free",
-      5.365
+      5.3649
      ],
      [
       "Claude Sonnet 5.5",
@@ -15673,12 +15105,8 @@
       3.0292
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.6673
-     ],
-     [
-      "Jev",
-      2.2396
+      "GLM 5.4",
+      2.3167
      ]
     ],
     "others_share": 0
@@ -15693,7 +15121,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      10.4356
+      10.4357
      ],
      [
       "Claude Fable 5.2",
@@ -15708,16 +15136,16 @@
       4.9884
      ],
      [
+      "Grok 4.7",
+      4.7291
+     ],
+     [
       "GLM 5.4",
-      3.8916
+      3.8915
      ],
      [
       "GPT-6.1 Sol",
       3.6282
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      3.4543
      ],
      [
       "GPT-6.2 Sol",
@@ -15725,7 +15153,7 @@
      ],
      [
       "GPT-6.3 Astra",
-      0.8893
+      0.8892
      ]
     ],
     "others_share": 0
@@ -15768,7 +15196,7 @@
      ],
      [
       "Claude Haiku 5.5",
-      2.5663
+      2.5664
      ],
      [
       "Claude Opus 5.5",
@@ -15814,12 +15242,8 @@
       3.9648
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.7837
-     ],
-     [
-      "Jev",
-      2.566
+      "GLM 5.4",
+      3.8424
      ]
     ],
     "others_share": 0
@@ -15830,19 +15254,23 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      24.8542
+      24.8541
      ],
      [
       "Claude Sonnet 5.5",
-      8.9519
+      8.952
      ],
      [
       "GPT-6.3 Astra",
-      7.8379
+      7.8378
      ],
      [
       "Kimi K3",
       5.8999
+     ],
+     [
+      "Grok 4.7",
+      5.322
      ],
      [
       "Claude Fable 5.2",
@@ -15859,10 +15287,6 @@
      [
       "GPT-6.1 Sol",
       2.6119
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      2.2664
      ],
      [
       "GPT-6.2 Sol",
@@ -15955,12 +15379,8 @@
       3.2665
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.0739
-     ],
-     [
-      "Jev",
-      1.8979
+      "GLM 5.4",
+      3.0171
      ]
     ],
     "others_share": 0
@@ -15983,15 +15403,11 @@
      ],
      [
       "GPT-6.3 Astra",
-      7.5481
+      7.548
      ],
      [
       "Claude Fable 5.2",
       3.919
-     ],
-     [
-      "DeepSeek V4.1 Flash 1017",
-      3.7356
      ],
      [
       "Gemini 4 Neon",
@@ -16004,6 +15420,10 @@
      [
       "GPT-6.1 Sol",
       2.153
+     ],
+     [
+      "Grok 4.7",
+      1.9962
      ],
      [
       "GPT-6.2 Sol",
@@ -16069,7 +15489,7 @@
      ],
      [
       "Beam 1.0 Contributor",
-      15.7382
+      15.7383
      ],
      [
       "Muse Ember 1.1",
@@ -16096,12 +15516,8 @@
       3.0104
      ],
      [
-      "Jev",
-      2.67
-     ],
-     [
-      "DeepSeek V4.1 Flash",
-      1.9159
+      "GLM 5.4",
+      1.7598
      ]
     ],
     "others_share": 0
@@ -16143,12 +15559,12 @@
       2.2993
      ],
      [
-      "DeepSeek V4.1 Flash 1017",
-      2.1047
-     ],
-     [
       "GLM 5.4",
       1.9204
+     ],
+     [
+      "Grok 4.7",
+      1.4243
      ]
     ],
     "others_share": 0
@@ -16237,12 +15653,153 @@
       4.0985
      ],
      [
+      "GLM 5.4",
+      1.7451
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      1.1194
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-15",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      29.8272
+     ],
+     [
+      "Claude Sonnet 5.5",
+      10.1305
+     ],
+     [
+      "GPT-6.3 Astra",
+      9.3136
+     ],
+     [
+      "Grok 4.7",
+      4.2568
+     ],
+     [
+      "Claude Fable 5.2",
+      4.1547
+     ],
+     [
+      "Gemini 4 Neon",
+      3.6522
+     ],
+     [
+      "GPT-6.1 Sol",
+      3.3337
+     ],
+     [
+      "GLM 5.4",
+      3.2455
+     ],
+     [
+      "Kimi K3",
+      2.2104
+     ],
+     [
+      "GPT-6.2 Sol",
+      2.1673
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-15",
+    "metric": "requests",
+    "shares": [
+     [
       "Jev",
-      3.1691
+      16.7564
+     ],
+     [
+      "GPT-6 Luna",
+      10.0631
+     ],
+     [
+      "Jev 1.14.0",
+      7.2207
+     ],
+     [
+      "GLM 5.3 Flash",
+      6.862
+     ],
+     [
+      "Muse Ember 1.1",
+      5.2336
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      4.2477
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.4325
+      3.2552
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.9943
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.6405
+     ],
+     [
+      "Claude Opus 5.5",
+      2.5835
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-15",
+    "metric": "tokens",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      12.3498
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      9.3351
+     ],
+     [
+      "Beam 1.0 Contributor",
+      8.6141
+     ],
+     [
+      "GLM 5.3 Flash",
+      6.9352
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      6.651
+     ],
+     [
+      "GPT-6 Luna",
+      6.3517
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.1986
+     ],
+     [
+      "Muse Ember 1.1",
+      4.9684
+     ],
+     [
+      "Claude Sonnet 5.5",
+      4.6797
+     ],
+     [
+      "GLM 5.4",
+      3.5384
      ]
     ],
     "others_share": 0
