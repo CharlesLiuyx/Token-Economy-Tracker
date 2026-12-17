@@ -4,6 +4,33 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-17
+    items:
+      - tag: DC
+        text:
+          zh: Anthropic 租下悉尼 Macquarie Park 的 IC3 SuperWest 整栋数据中心：Macquarie Technology 12-15 向澳交所公告，首期租约 15 年、可续租，分三期交付，首期 7 MW 预计 2027 年 6 月开始计费，最后一期 36 MW 目标 2028 财年底前计费。三期全部计费后的头 12 个月基本租金约 1.9 亿澳元，水电等运营成本另由 Anthropic 承担；建设成本约 11 亿澳元。
+          en: "Anthropic is leasing all of IC3 SuperWest, a data center in Macquarie Park, Sydney. Macquarie Technology told the ASX on Dec 15 that the initial term is 15 years with renewal options, delivered in three phases: the first 7 MW is expected to start billing in June 2027 and the final 36 MW is targeted by the end of FY28. Base rent is about A$190M in the first 12 months with all phases billing, with power, water and other operating costs passed through to Anthropic. The build costs about A$1.1B."
+        source_url: https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf
+      - tag: DC
+        text:
+          zh: 路易斯安那州公用事业委员会 12-16 批准 Entergy 为 Meta 的 Richland Parish 数据中心新建 7 台发电机组和 3 组电池，新增发电容量约 5300 MW。Entergy 称 Meta 承担自身全部用电成本，并有 20 年最低账单义务。
+          en: "On Dec 16 the Louisiana Public Service Commission approved Entergy's plan for seven more generation units and three batteries to support Meta's Richland Parish data center, adding about 5,300 MW of generating capacity. Entergy says Meta pays 100% of its power costs and has minimum bill obligations for 20 years."
+        source_url: https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills
+      - tag: Token
+        text:
+          zh: 据《华盛顿邮报》12-15 援引现任和前任官员（本站经 The Outpost 转述核对，未打开原文），特朗普政府请求国会为国防部追加约 500 亿美元 AI 经费，用于购买先进模型的 token、支付亚马逊和微软云算力，以及建设涉密数据中心。这笔钱尚未获批。
+          en: "The Washington Post reported on Dec 15, citing current and former officials, that the Trump administration has asked Congress for roughly $50B in additional AI funding for the Defense Department, to buy tokens for advanced models, pay for Amazon and Microsoft cloud compute, and build classified data centers (checked via The Outpost; the original was not opened). The money has not been approved."
+        source_url: https://theoutpost.ai/news-story/the-pentagon-wants-50-billion-for-ai-money-may-not-be-the-hard-part-35234/
+      - tag: Token
+        text:
+          zh: Muse Ember 1.1 收费后用量骤降：OpenRouter 12-17 快照里，付费版累计只有 0.41 万亿 token，免费版已不再新增；免费期最后几天，它的滚动 7 天用量每天增加 3.5–4.4 万亿。它目前以 22.8 万亿排第 3，但其中 98% 是免费期留下的，会在一周内陆续移出统计窗口。
+          en: "Muse Ember 1.1 usage dropped sharply once it became paid. In OpenRouter's Dec 17 snapshot the paid version totals just 0.41T tokens and the free version has stopped growing; in the last days of the free period its rolling 7-day usage was rising by 3.5-4.4T a day. It still ranks 3rd at 22.8T, but 98% of that is left over from the free period and will roll out of the window within a week."
+        source_url: "#p-or_weekly_total"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-17 为 280.2 万亿 token，比 7 天前多 53.3 万亿（+23%），约八成增量来自 DeepSeek V4.1 Flash 的 1214 与 1017 两版。12-14 发布的 1214 版已到 34.9 万亿，升至第 2；1017 版仍以 79.6 万亿居首，但已从 12-15 的 86.2 万亿连降两天。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 280.2T tokens on Dec 17, up 53.3T (+23%) from seven days earlier, with about 80% of the gain from the 1214 and 1017 versions of DeepSeek V4.1 Flash. The 1214 version, released Dec 14, is already 2nd at 34.9T; 1017 still leads at 79.6T but has fallen two days running from 86.2T on Dec 15."
+        source_url: "#p-or_weekly_total"
   - date: 2026-12-16
     items:
       - tag: DC
