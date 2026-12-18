@@ -642,6 +642,47 @@ def load_digest(limit_days: int = 7) -> list[dict]:
     return out
 
 
+SPARK_DAYS = 90
+
+
+def spark_svg(series: dict[str, float], fmt) -> str:
+    """变化雷达悬停的趋势图：近 SPARK_DAYS 天每日快照折线，标最高 / 最低值与起止日期。
+    横轴按真实日期定位；空值与 0（当日没抓到 / 未上榜）跳过。只含数字与日期，不需要翻译。"""
+    if not series:
+        return ""
+    end = dt.date.fromisoformat(max(series))
+    start = (end - dt.timedelta(days=SPARK_DAYS)).isoformat()
+    pts = sorted((d, v) for d, v in series.items() if v and d >= start)
+    if not pts:
+        return ""
+    w, h, top, base = 320, 132, 20, 96          # 画布与折线区上下沿
+    d0 = dt.date.fromisoformat(pts[0][0])
+    span = (dt.date.fromisoformat(pts[-1][0]) - d0).days
+    lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+
+    def xy(day: str, v: float) -> tuple[float, float]:
+        x = 4 + (dt.date.fromisoformat(day) - d0).days / span * (w - 8) if span else w / 2
+        y = base - (v - lo) / (hi - lo) * (base - top) if hi > lo else (base + top) / 2
+        return round(x, 1), round(y, 1)
+
+    def label(day: str, v: float, dy: int) -> str:
+        x, y = xy(day, v)
+        anchor = "start" if x < w * .2 else "end" if x > w * .8 else "middle"
+        return f'<text x="{x}" y="{y + dy}" text-anchor="{anchor}">{fmt(v)}</text>'
+
+    line = " ".join(f"{x},{y}" for x, y in (xy(d, v) for d, v in pts))
+    lx, ly = xy(*pts[-1])
+    out = [f'<svg class="spark-tip" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+           f'<polyline points="{line}"/><circle cx="{lx}" cy="{ly}" r="3"/>',
+           label(*max(pts, key=lambda p: p[1]), -6)]
+    if hi > lo:
+        out.append(label(*min(pts, key=lambda p: p[1]), 15))
+    if span:
+        out.append(f'<text x="4" y="{h - 4}">{pts[0][0]}</text>')
+    out.append(f'<text x="{w - 4}" y="{h - 4}" text-anchor="end">{pts[-1][0]}</text></svg>')
+    return "".join(out)
+
+
 def radar_rows(or_cfg: dict, gpu_cfg: dict, vercel_p: dict) -> list[dict]:
     """变化雷达：各源关键指标的最新值 + 较 1/7/30 天前变化，全部由每日快照现算。
     kind 决定模板里的指标名（i18n），subject 是不翻译的数据名（模型 / 卡型 / 包名）。"""
@@ -652,7 +693,8 @@ def radar_rows(or_cfg: dict, gpu_cfg: dict, vercel_p: dict) -> list[dict]:
             return
         last = max(series)
         rows.append({"kind": kind, "subject": subject, "value": fmt.format(series[last] * scale),
-                     "asof": last, "href": href, **deltas(series)})
+                     "spark": spark_svg(series, lambda v: fmt.format(v * scale)), "href": href,
+                     **deltas(series)})
 
     orh = or_history()
     add("or_total", "", orh["__total"], "{:.1f} T", "#p-or_weekly_total", 1e-12)

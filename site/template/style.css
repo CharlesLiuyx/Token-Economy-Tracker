@@ -316,10 +316,12 @@ main > * { max-width: var(--page-w); margin-left: auto; margin-right: auto; }
 .legend i.hollow { background: transparent !important; border: 2px solid; }
 
 /* ---- 今日要点 ---- */
-.digest { margin: 0; padding: 0; list-style: none; }
-.digest > li { padding: 5px 10px; border-bottom: 1px solid var(--border); line-height: 1.7; }
-.digest > li:last-child { border-bottom: 0; }
-.digest-day { background: var(--surface-2); font: 700 12px var(--mono); color: var(--text-2); padding: 2px 10px !important; }
+.digest ul { margin: 0; padding: 0; list-style: none; }
+.digest li { padding: 5px 10px; border-bottom: 1px solid var(--border); line-height: 1.7; }
+.digest details:last-child li:last-child { border-bottom: 0; }
+.digest-day { background: var(--surface-2); font: 700 12px/1.7 var(--mono); color: var(--text-2); padding: 2px 10px; border-bottom: 1px solid var(--border); cursor: pointer; }
+.digest-day:hover { color: var(--accent); }
+.digest-n { font-weight: 400; color: var(--text-3); }
 .digest a.src { font: 500 12px var(--mono); margin-left: 6px; white-space: nowrap; }
 
 /* ---- 新闻 / 观点 ---- */
@@ -359,6 +361,10 @@ main > * { max-width: var(--page-w); margin-left: auto; margin-right: auto; }
 #tip.peek { max-width: none; white-space: nowrap; padding: 3px 8px 3px 4px; line-height: 1.5; background: var(--surface-2); border-color: var(--border-strong); }
 #tip b { font-weight: 700; }
 #tip .k { color: var(--text-3); }
+#tip .spark-tip { display: block; }
+.spark-tip polyline { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.spark-tip circle { fill: var(--accent); }
+.spark-tip text { font: 400 12px var(--mono); fill: var(--text-2); }
 
 /* ---- 中等宽度：正文列不足以并排两栏 / 放下 GPU 表全部列时，先收栏、再藏次要列（绝不横向溢出）。
    断点 = 目录 232 + 最宽表 min-content（约 1000）+ 内边距 ---- */

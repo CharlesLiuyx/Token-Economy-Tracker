@@ -331,6 +331,9 @@ sec.sources.snapshot:
 panel.digest.title:
   zh: 每日速读 — 人工核对过的新增信息（近 7 天）
   en: Daily digest — verified new information (last 7 days)
+panel.digest.count:
+  zh: "{n} 条"
+  en: "({n})"
 panel.digest.empty:
   zh: 暂无条目。由每日更新任务写入 <code>data/manual/digest.yml</code>，每条都带一手来源链接。
   en: "No entries yet. Written by the daily update task into <code>data/manual/digest.yml</code>; every entry carries a primary-source link."
@@ -338,8 +341,8 @@ panel.radar.title:
   zh: 变化雷达 — 关键指标较 1 / 7 / 30 天前
   en: Change radar — key metrics vs 1 / 7 / 30 days ago
 panel.radar.note:
-  zh: OpenRouter 为滚动 7 天 Token，GPU 为当日中位价（$/GPU-hr），全部由本站每日快照现算；「—」表示该时点没有可比快照。点指标名跳到对应面板，点表头排序。
-  en: "OpenRouter rows are rolling-7d tokens, GPU rows are today's median ($/GPU-hr); all computed from this site's own daily snapshots; '—' means no comparable snapshot at that horizon. Click a metric to jump to its panel, click a header to sort."
+  zh: OpenRouter 为滚动 7 天 Token，GPU 为当日中位价（$/GPU-hr），全部由本站每日快照现算；「—」表示该时点没有可比快照。悬停看近 90 天趋势，点指标名跳到对应面板，点表头排序。
+  en: "OpenRouter rows are rolling-7d tokens, GPU rows are today's median ($/GPU-hr); all computed from this site's own daily snapshots; '—' means no comparable snapshot at that horizon. Hover a row for its 90-day trend, click a metric to jump to its panel, click a header to sort."
 panel.radar.kind.or_total:
   zh: OpenRouter 全平台
   en: OpenRouter site-wide

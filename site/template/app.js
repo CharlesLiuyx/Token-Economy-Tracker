@@ -299,6 +299,8 @@
     syncCollapsedToc();
     queueRelayout();
   }
+  // 每日速读的往日条目是原生 <details>：收放改变布局，要重建位置缓存（toggle 不冒泡，用捕获）
+  main.addEventListener("toggle", queueRelayout, true);
   function batchToggle() {
     var allOpen = sections.every(function (s) { return !s.classList.contains("collapsed"); });
     setCollapsed(sections, allOpen);

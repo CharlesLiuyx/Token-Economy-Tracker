@@ -1,14 +1,19 @@
 {% from '_macros.j2' import panel with context %}
 {% call panel('digest', 'panel.digest.title', 'manual', flush=True) %}
     {% if digest %}
-    <ul class="digest">
+    {# 只展开最新一天，往日收起（原生 details，不需要脚本）；展开状态不记忆 #}
+    <div class="digest">
       {% for day in digest %}
-      <li class="digest-day">{{ day.date }}{% if day.date == today %} <span class="tag tag-new">NEW</span>{% endif %}</li>
+      <details{% if loop.first %} open{% endif %}>
+      <summary class="digest-day">{{ day.date }}{% if day.date == today %} <span class="tag tag-new">NEW</span>{% endif %} <span class="digest-n" data-i18n="panel.digest.count" data-i18n-args='{{ {"n": day['items'] | length} | tojson }}'>{{ t('panel.digest.count', n=day['items'] | length) }}</span></summary>
+      <ul>
       {% for it in day['items'] %}
       <li><span class="tag">{{ it.tag | e }}</span><span data-zh="{{ it.zh | e }}" data-en="{{ it.en | e }}">{{ it.zh | e }}</span>{% if it.url %}<a class="src" href="{{ it.url | e }}" target="_blank" rel="noopener noreferrer" data-i18n="panel.digest.source">{{ t('panel.digest.source') | e }}</a>{% endif %}</li>
       {% endfor %}
+      </ul>
+      </details>
       {% endfor %}
-    </ul>
+    </div>
     {% else %}
     <p class="empty-note" style="padding:9px 10px" data-i18n-html="panel.digest.empty">{{ t('panel.digest.empty') }}</p>
     {% endif %}

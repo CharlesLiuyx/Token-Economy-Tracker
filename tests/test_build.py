@@ -73,3 +73,13 @@ def test_copy_companion_reports(tmp_path):
     assert out == [site / "r1" / "index.html"]
     assert (site / "r1" / "index.html").read_text(encoding="utf-8") == "<html>ok</html>"
     assert not (site / "r2").exists()
+
+
+def test_spark_svg_window_gaps_and_labels():
+    series = {"2026-01-01": 999.0, "2026-06-01": 10.0, "2026-06-02": 0, "2026-06-03": 30.0, "2026-06-05": 20.0}
+    svg = build.spark_svg(series, lambda v: f"${v:.0f}")
+    assert svg.count(",") == 3                       # 90 天窗口外与 0 值不画
+    assert "$30" in svg and "$10" in svg and "$999" not in svg
+    assert "2026-06-01" in svg and "2026-06-05" in svg
+    assert build.spark_svg({}, str) == ""
+    assert "<circle" in build.spark_svg({"2026-06-01": 5.0}, str)   # 单点不除零
