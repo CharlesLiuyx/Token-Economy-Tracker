@@ -191,8 +191,8 @@ anchors:
   metric: third_party_est
   in_fit: true
   source_url: https://www.yipitdata.com/
-  note: 11 月底约 825 亿｜YipitData 外推：面板 ARR 11.74 亿 ÷ 捕获率 1.42%（沿用 10 月）；已按公司披露的 650 / 710 / 810 亿校准，以较低权重入拟合。月增仅 15 亿（10 月为 100 亿）。私有订阅数据、无公开链接；截图未含表头，月份由 10 月底 810 亿推定
-  note_en: 'end-Nov 2026 ~82.5B | YipitData extrapolation: panel ARR of 1,174M / 1.42% capture rate (held at the October level); calibrated to the disclosed 65B / 71B / 81B, so fitted at a lower weight. Only +1.5B in the month (October: +10B). Private subscription data, no public link; the screenshot had no column headers, month inferred from the 81B at end-October'
+  note: 11 月底约 825 亿｜YipitData 外推：面板 ARR 11.74 亿 ÷ 捕获率 1.42%（沿用 10 月）；已按公司披露的 650 / 710 / 810 亿校准，以较低权重入拟合。月增仅 15 亿（10 月为 100 亿）。私有订阅数据、无公开链接
+  note_en: 'end-Nov 2026 ~82.5B | YipitData extrapolation: panel ARR of 1,174M / 1.42% capture rate (held at the October level); calibrated to the disclosed 65B / 71B / 81B, so fitted at a lower weight. Only +1.5B in the month (October: +10B). Private subscription data, no public link'
   confidence: likely
 - company: openai
   date: '2022-12-31'
