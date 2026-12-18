@@ -4,6 +4,38 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-18
+    items:
+      - tag: ARR
+        text:
+          zh: 阿里巴巴 12-17 称 AI 模型服务（MaaS）年化收入突破 300 亿元人民币，比 2027 年 3 月底的财年目标提前约三个月；5 月首次披露时为 80 亿以上，8 月为 160 亿。公司没说明按一天、一周还是一个月的销售折算，数字经媒体转述，本站未见阿里原始公告。
+          en: "Alibaba said on Dec 17 that annualized revenue from its AI model services (MaaS) passed RMB 30B, about three months ahead of its target for the fiscal year ending March 2027; it was above RMB 8B when first disclosed in May and RMB 16B in August. Alibaba did not say whether the figure annualizes a day, a week or a month of sales. It comes via media reports; this site has not seen Alibaba's original statement."
+        source_url: https://chinaaidispatch.substack.com/p/alibaba-says-its-model-sales-run
+      - tag: GPU
+        text:
+          zh: 据 Semafor 12-17 报道（Bloomberg 首报），Anthropic 正洽谈借款 170 亿美元购买 Nvidia 芯片，由 Blackstone、Apollo 和高盛牵头。一位知情人士称，Nvidia 会承诺支撑这批芯片的未来价值，相当于为交易的 25% 兜底。目前仍在谈判，没有签约消息。
+          en: "Anthropic is in talks to borrow $17B to buy Nvidia chips, in a deal led by Blackstone, Apollo and Goldman Sachs, Semafor reported on Dec 17 (Bloomberg was first). One person familiar said Nvidia would in effect backstop 25% of the deal by promising to support the chips' future value. These are still talks; no signing has been reported."
+        source_url: https://semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape
+      - tag: DC
+        text:
+          zh: TeraWulf 12-16 公告证实 Anthropic 分担其债券利息：52.5 亿美元、2031 年到期的优先担保票据定价为票息 10.25%、发行价 97.5%，其中 TeraWulf 承担 8.5625%，Anthropic 承担 1.6875%（按本金折算每年约 8900 万美元）。资金用于肯塔基州 Justified 园区的三栋数据中心，Anthropic 已签 20 年租约；预计 12-28 交割。
+          en: "TeraWulf confirmed on Dec 16 that Anthropic will share the interest on its bonds: $5.25B of senior secured notes due 2031 priced at a 10.25% coupon and 97.5% of par, with TeraWulf bearing 8.5625% and Anthropic 1.6875% (about $89M a year on the principal). The money funds three data center buildings at the Justified campus in Kentucky, which Anthropic has leased for 20 years. Closing is expected on Dec 28."
+        source_url: https://www.stocktitan.net/news/WULF/tera-wulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-9gurghewrl5c.html
+      - tag: GPU
+        text:
+          zh: 美光 12-17 公布 2027 财年 Q1（截至 12-03）财报：收入 636.1 亿美元，环比 +17%，是一年前（136.4 亿）的 4.7 倍；非 GAAP 毛利率 87.0%。云存储业务收入 209.1 亿，环比 +28%。Q2 收入指引 680 亿 ±15 亿美元。
+          en: "Micron reported fiscal 2027 Q1 results (quarter ended Dec 3) on Dec 17: revenue of $63.61B, up 17% quarter over quarter and 4.7x the $13.64B of a year ago, with a non-GAAP gross margin of 87.0%. Cloud memory revenue was $20.91B, up 28% quarter over quarter. Q2 revenue guidance is $68.0B plus or minus $1.5B."
+        source_url: http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx
+      - tag: Quote
+        text:
+          zh: 美光 CEO Sanjay Mehrotra 在 12-17 财报电话会上说，2027 年全年的 HBM（高带宽内存）已经售罄，价格和数量都已敲定；公司预计 2027 年 HBM 行业市场规模将增至三倍，接近 2000 亿美元。
+          en: "On the Dec 17 earnings call, Micron CEO Sanjay Mehrotra said its HBM (high-bandwidth memory) is sold out for calendar 2027, with pricing and volumes finalized. Micron expects the industry's HBM market to triple in 2027 to nearly $200B."
+        source_url: https://www.tradingkey.com/news/transcripts/262353513-
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-18 为 297.5 万亿 token，比 7 天前多 69.5 万亿（+30%），增量几乎都来自 DeepSeek V4.1 Flash。其中 1214 版一天内从 34.9 万亿升到 63.6 万亿，离居首的 1017 版（75.1 万亿，连降三天）只差 11.5 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day usage reached 297.5T tokens on Dec 18, up 69.5T (+30%) from seven days earlier, with nearly all of the increase from DeepSeek V4.1 Flash. Its 1214 version rose from 34.9T to 63.6T in one day and is now 11.5T behind the leading 1017 version (75.1T, down three days in a row)."
+        source_url: "#p-or_tracked"
   - date: 2026-12-17
     items:
       - tag: DC
