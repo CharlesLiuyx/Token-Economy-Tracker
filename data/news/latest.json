@@ -1,13 +1,69 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-17",
- "fetched_at": "2026-12-17T02:30:53+00:00",
+ "snapshot_date": "2026-12-18",
+ "fetched_at": "2026-12-18T01:31:48+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-17T19:07:53+00:00"
+   },
+   {
+    "title": "Eaton launches NeoCore medium-voltage solid state transformer system - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUxzWkZxNU1sWUZYWWdRWHViLVRQc0loelRvR25WblRpYllHa1ZrSFNsTVF2djBfaHkyMWtOMFJCS3VWUGk4bHNCSmxUVTdXVmw4VjZLbW1xSGFRZWxoYnY4eDBCam4td0RBNHo0T01UaHQzRHB2Z2VCTmVKSzlpZUc5MzRZR012akp6bUtaZU15ejE0ajM1QlVldGlZTWwzb2poNkR5UzBGOE94RHg2UW93?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-17T16:32:35+00:00"
+   },
+   {
+    "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjZ1QjQxOUs2NkowaXY3b3VGR3IxZ2FYRGlzTVhzeHR4ZGRhQ09PV0tyTndDTEV4N190NFlxM2Nuc1V2ek1DZVVxVFJweXF1SkNBOTFXZ21EUzJXMEpKV3dmRzdwQ25EVVZ2MmVMbHVIMlE5RmV6RFN2RTB6TWJVLTFJTUtrU2RyYVFzUG5KRXluZ01JWnNmUUhBZ2RSTHFPQjlSUkw3ZDRpWUJBX0dSUTN3M2M?oc=5",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-17T16:31:40+00:00"
+   },
+   {
+    "title": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout - TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa25hbXUzZFY1bEhBVjlOSDhVVmVqS09YU3pCT2ZTSV80RkVPQ09XaFVjNWlmUF9uYWJOSEw4Yzg3OGhkN2lFdFI3bXktcHBudXZlbmszRENwelAzazhKNmQ4NmxKcDd2X2ZZRU5Jc1h1WXBmY1pCQU9MVHQySXlYdWdrUVpfd0FlWTMtNi1wTjZvM2ZPOTE0alY3OFoxT2FZeWV6bnR3?oc=5",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com",
+    "published": "2026-12-17T15:00:00+00:00"
+   },
+   {
+    "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdEhqaXc0MXFHSGlsaHZVei1WZlh5Q3l6WmU5SjZlS3RMNWUxSjduMHpUSGo3WUJxSDZoZXYzNmNHWThmSG4wS2p1RjVJOG5fR0pueUpFZ2RHdFk3cDg0QVFNak00NjMxOUQzZmUyLWhIaWd0VHQzZTV2U0N4dFZrblJ0QkdNRXJhUDFYdjFUU1pPa0N5WHEwYTU3OFZISzRmZS14SC10aXRwVXZxLWc3ZEpJWF9Lc2hrUVdQZEMxYW1QVXJlYmJyMFRjeFg3ZmVacTduWTQ1T3UzRm9kS2hGRU5DaGFsVE5tcVVBY0ZkbHRsXzdrOHFyUHlYSmJYLXFEekI0?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-17T14:48:58+00:00"
+   },
+   {
+    "title": "Microsoft data centers in New Jersey and France face lawsuits - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFhMjk0YnUyN1dCMHk2VnBRdzdYS1hIU0lUTkRFQVFKVGYxQ29ZQUYyZnpZRGg1aks3OVVLVW56NXItTkdrMzBnNzhJNTFFNmNUVUVmTml3SG5QQzJONTVEdXpwT1cyVDlsSjgwNzNUdTVzLTVKeVQ5QnlOazl3ZzRnXy1rb0RQeXNhcmU4NkpsRU1hSW1GWThLSWwwQzZWWm12X19iWFM?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-17T12:43:55+00:00"
+   },
+   {
+    "title": "Bridge DC signs MoU with Itochu to develop data centers in Japan - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEVBYWhsMDBEc1JEc1Bya1ZraGg1N0VJMTNlelVlMy05ampPUlpLMDM5Y0N0VjZkX1BzeTVLa2tXeHAwalpUbGl3WWkzQjZGT0wybFlfc2hjYVNBLUI0eUlpcm1PNzhlanhra0NhTU5qRWxWR2kyWmgzM2JBNmNMelJ3cVh6TXZHSmRJVEZsQk05YU5xOEltb0Q4enlqby1fNTFlVmRTV3dremkx?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-17T12:38:53+00:00"
+   },
+   {
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YX3EtdlpOSGlJRFNkekdIWEFtN3NQUlRpYTJxR1h0a2E4QTZaZ1ZFWWpTbzVZMm9xU0VBMUhLY1JzallSZC1RbGx4RkpKWmtBM2lxYUQwWjh1eXpGcVEtU3Y4ZjhYRVkyX2xaQ0Rfd1E2YlRKd2J3aDVWcWvSAYIBQVVfeXFMT3BMQ0hBQ0RvUTktc19YZGF4TlJUNUV1cjFrd0dOalYyYllQTS1ENWJSeGdpT0lwQktTRFZTeFRsdXllcGx5cndESjd1UDIwdXRHN0R4UExrRUI1SWwwX2ktT21mSEhoZkgySWl0YS1zY0xxM2czM3dZTlNwWFZtLXg1UQ?oc=5",
+    "source_name": "CNBC",
+    "source_url": "https://www.cnbc.com",
+    "published": "2026-12-17T06:00:01+00:00"
+   },
    {
     "title": "Here's how much SpaceX expects to pay workers at its Starbase data center - Business Insider",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZm02QUNkYXRCMFRsTHp6anQzZ21naWhxYVVBck8tTmZ6ZWpQU19keGpwTzRRaktpZ2FDSTFaQnZRRm4xMzAzMUNyQ3ZMWGpYbzFQTF9kRURBOHdqSmZya1JqRUdnOUM3TDFQamFuMkdlT3Jkd3BLTFVMR2ZPT3ZRdW9VdW1zc081bHMtWUJJU0ZXZ2FNdlEyMXc3eXNkRXpHcFdqZQ?oc=5",
@@ -441,6 +497,13 @@
     "source_name": "CNBC",
     "source_url": "https://www.cnbc.com",
     "published": "2026-12-10T15:31:09+00:00"
+   },
+   {
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - TechCrunch",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
+    "source_name": "TechCrunch",
+    "source_url": "https://techcrunch.com",
+    "published": "2026-12-10T14:58:02+00:00"
    },
    {
     "title": "Watch Stocks Fall as NScale Pauses Anthropic Data Center; Fed Put Questioned Ahead of CPI - Bloomberg",
@@ -2044,69 +2107,6 @@
     "source_name": "Reuters",
     "source_url": "https://www.reuters.com",
     "published": "2026-11-16T21:13:00+00:00"
-   },
-   {
-    "title": "Trump Administration Moves to Close A.I. Chip Loophole Ahead of China Trip - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM0lsM1hzeXVWNWZKSmUtTlFNWnU5MlV4c2FfeEJPYkR2YjBFaGt6alJJd0JNZGh6ZHZDRDBsSnhXdnhhdWFkYkVPSjdHOXlEcXo3aXQxWmJRY1RQZVhJTWs0c3dGeWk2TzdBUE1PdVRmcTlzZGE0X1BHMnFnN1BCQWRtNW5YWkE?oc=5",
-    "source_name": "The New York Times",
-    "source_url": "https://www.nytimes.com",
-    "published": "2026-11-16T21:07:23+00:00"
-   },
-   {
-    "title": "US hyperscale data centers emit as much as Denmark, report says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjBMQklCbnU1M3ltaVlHMHRzWmlRSktBX0hPU2hyYkwtSzBsTVhJVllRZDQ4ZFI2QVlGMVp3b3NMLW93aTVjQkplWEtYeHl6R08tOXJEQlZiWURJTTNadTlIVnV6Tlc4UDVhbi1vRVJIV2JXLTRPWmlBb0QzbnRFZzNBVGpEMUR0TWJ6VGdYQjBNOWFycnRvN1JEZjFvSVhETEZWWDkxb0tRSlV4UEE?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-16T20:50:07+00:00"
-   },
-   {
-    "title": "Big Nuclear isn’t worried about the Democrats stopping data centers - The Verge",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG4zZ1JTUWZJUFdnQWtaLUpLaXNERWw4NmtCSVduNldNUGc5cjNCaGNhZ1N0WTRFeVJmNDFsaVJmRFZUUkUxSFgzVGs2UFlLV2xBU19MLW5BeVhYaFFCaHZ4SEMtelRaeVNmQnlDMndOaFdvMF84Mk9PSXJEb09uZHc5LW9lblRVWjR2aVE0LWN4ZGZubW82QTRBbWI3eDFXcjdB?oc=5",
-    "source_name": "The Verge",
-    "source_url": "https://www.theverge.com",
-    "published": "2026-11-16T20:29:37+00:00"
-   },
-   {
-    "title": "Telus abandons its Vancouver AI data center development plans - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDBWSmNMQlppNlRSYXJSWHE2eXFrZDI0UU82eTN2VHhjVGI2elJVY29CeHAzUm9FT0hOS0ZIRkxTT0hQVHplOWV3TFp4OHZ1UDhMYzByVG11RXhEdVo5MkFDVENxZkhZUVMyc2oyT3FaRktjMVF5VFRrYTBWVnl6ZDFyWnlvRjNyU1NaWHlwSk1pR0hCZ2RVXy1ZU0hneVozbjRLc1hyZkE?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-16T19:48:25+00:00"
-   },
-   {
-    "title": "Macquarie Warns of Data Center Exuberance Amid Capex Super Cycle - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGhab05JYjNUcVFtSHpYdEduRGVZSmhPT0E1b3VEQVVBQTZwWW1ILXhhZ09YRE15Q1ptWU5ZbGZ5QmpPRTN4SG9VdTBBRTJrOHVRN0pxVVlDREVINkxyQ01TalR5dVFjejR0MENyMFRoUENjclhSbUlCV1F5aGNHRmVjSVBPYUM4MTIzTWVBb29zMFpSal93bjg3czIyX2hIeC1weHJzZmhsQ3ljcnQ0d25xOUZ5dw?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-16T19:00:00+00:00"
-   },
-   {
-    "title": "Huang’s Ouster Fuels Doubts About Nvidia’s Support for Neoclouds - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOEdLX0NXbnFsWDh4TXNMaUFuMVRxX2FtcEVBR3hQa3R2a08yOEhBWXlMYm5xWnl5LWljT1RFVk85OFk5T3hMWWgwemVXNEZPYVBTLVpRZndkam9PSFdxSjM3OTlTUWVPdl95MVpyVUoyem55R2JYVGRuajZsU0JxeWRSclRJTS0xck9pc0xyUFl6Sk1tRVFhU19Ycm1MNU50bGEwSFpGUUZMQ3VrRFpCNm1pVVFPdw?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-16T17:40:37+00:00"
-   },
-   {
-    "title": "Nvidia unveils Rubin HPC GPU for agentic AI-powered science and engineering workloads - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYnZvWlA1R19ZbDByRE9wcjE5Y1ZtOGVJbmo1VlJkazFKb29YVF8tdTdxV01qb1hEb0ZGcjRrNVdEYUU0TEpKMjh4OEdEdjhQVjdsZXRia3EyZmFhemk0OEwteFBIb0RHOEhleTVTcjZjdkhyLU1XSm5pRGVPNkc0THdKa045Mll6aFM5Z25NWXk0UHltS1EwSXlHY3huOTJLdE96TVhVT2RsbGVYNDdrOVRZS0JkTGZncWg2VGdjcnBzSUNWUFJOcQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-16T17:29:08+00:00"
-   },
-   {
-    "title": "Nvidia's AI financing machine may survive Huang, but with less risk appetite - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2JkdDdXVFVDWWplOU5DRUtSZ0tQS25DanRfRl92ZUU5WVNDQnBwUUhhM3RRdDRSdEdISTNwa002U05EdkRlSlFXNE1PZ1RSVElZUjU5ZnRvT2RqQjZjaVRidXJRQ2dtb3FuRG9GQ0hrMm1ialRwSkN3U0VLTkZoNUhpUTYwakJUUUlOR0FMWWVMdUI0MUlkdVdYdUZOYzc5YVNtYk5wMjlHYlRKaG1RUWNOMGtnM1dCZEJpUEw4cThSc1Js?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-16T17:23:00+00:00"
-   },
-   {
-    "title": "MIT sues Microsoft for patent infringement over data center technology - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDlaeXZ2cmhNSC1IbzBMQnNUQWhNb3k4cEQ0Zk5zNktHRG9CZnhpOFowNTBKTHNLY2J2S3pKZmRxZVBvbjE1UE41b0wwYy1XSkI5OU1YbHotRFZwcDdSZHp4cXZfWEYzaWVHMU0tN1dIZXItNEFtOTd5MHJGY2tsT2xNbXBYNThfcjUyN2VkRmo1ZEZyVTBUM1c2R1h5ZDFCTzQ1Rms1X1BVNGJRbVVLM194dERiOG1RWUtV?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-16T17:08:45+00:00"
    }
   ],
   "queries": [
