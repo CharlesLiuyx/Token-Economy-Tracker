@@ -28,7 +28,8 @@ workflow。只有上游关停、强制付费或需要人类凭据时才停手，
    `OpenAI annualized revenue`，加上 Bloomberg / The Information / Reuters / FT / CNBC / WSJ
    与 SEC 文件（Anthropic 已上市，10-Q / 8-K / 财报新闻稿是一手来源）。
 2. 找到新数字就追加到 `data/manual/arr_anchors.yml`。口径四选一，**不能混**：
-   `run_rate_arr`（年化运行率，唯一进入拟合的口径）/ `third_party_est` / `projected_rev` /
+   `run_rate_arr`（年化运行率，拟合的主口径）/ `third_party_est`（缺省不入拟合；`in_fit: true` 的条件见 arr-methodology.md，
+   有了同期公司披露就去掉它）/ `projected_rev` /
    `reported_rev`。`date` 写数字对应的时点而不是报道日期；`note` 写清口径细节与推导，含中文时同时给 `note_en`；
    `confidence`：公司一手 `confident`，媒体引述知情人士 `likely`。
 3. 打不开原文、只有二手转述、或口径说不清的，不收为锚点（可以写进速读并注明）。

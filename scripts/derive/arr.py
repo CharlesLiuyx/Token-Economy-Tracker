@@ -14,8 +14,9 @@
 近期目标权重高；误差在最优 3% 以内的配置全部入选、等权集成（误差曲面很平，单挑一个会让
 估算随新锚点在配置间来回跳）。
 
-third_party_est / projected_rev / reported_rev 仅作展示散点，不入估计——第三方面板估算
-（YipitData 之类）与公司披露的运行率不是同一个口径，混进来会出鬼图。
+third_party_est / projected_rev / reported_rev 缺省仅作展示散点，不入估计——第三方面板估算
+（YipitData 之类）与公司披露的运行率往往不是同一个口径，混进来会出鬼图。例外：已按公司披露
+校准过的第三方估算可显式写 in_fit: true 入估计，观测噪声放大到 2.5 倍（ADR-009）。
 """
 
 from __future__ import annotations
@@ -55,6 +56,7 @@ LAMBDA_GRID = (0.0, 0.5, 1.0, 2.0, 3.0, 4.0, 6.0)
 Q_GRID = (0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0)
 S_GRID = (0.02, 0.04, 0.06, 0.1)
 OBS_SCALE = {"confident": 1.0, "likely": 1.6}   # 观测噪声倍数（缺省按 likely）
+THIRD_PARTY_OBS_SCALE = 2.5                     # in_fit 的第三方估算：比媒体引述更不可信（ADR-009）
 BACKTEST_HORIZON_DAYS = EXTRAPOLATE_DAYS  # 多步长回测：每个起点预测之后这么多天内的锚点
 HALF_LIFE_DAYS = 120.0       # 回测目标的近期权重半衰期
 PARSIMONY_TOL = 0.03         # 回测误差在最优 3% 以内即视为打平，全部入选等权集成
@@ -79,8 +81,20 @@ def load_anchors(path: Path = ANCHORS_PATH) -> list[dict]:
             raise SchemaError(f"非法口径 metric={a['metric']!r}（允许 {sorted(VALID_METRICS)}）")
         if a["value_usd"] <= 0:
             raise SchemaError(f"value_usd 必须为正: {a}")
+        if "in_fit" in a and (a["metric"] != "third_party_est" or not isinstance(a["in_fit"], bool)):
+            raise SchemaError(f"in_fit 只能用于 third_party_est，且必须是布尔值: {a}")
         dt.date.fromisoformat(str(a["date"]))  # 日期格式即刻校验
     return anchors
+
+
+def _enters_fit(a: dict) -> bool:
+    return a["metric"] == "run_rate_arr" or (a["metric"] == "third_party_est" and a.get("in_fit") is True)
+
+
+def _obs_scale(a: dict) -> float:
+    if a["metric"] == "third_party_est":
+        return THIRD_PARTY_OBS_SCALE
+    return OBS_SCALE.get(a.get("confidence"), OBS_SCALE["likely"])
 
 
 def _weights(t: np.ndarray) -> np.ndarray:
@@ -284,18 +298,17 @@ def _trim_unsupported(half: np.ndarray, grid: np.ndarray, t_last: float) -> int:
 
 
 def fit_company(anchors: list[dict], today: dt.date) -> dict:
-    """对单公司 run_rate_arr 锚点选超参数集成、滤波平滑、外推。"""
-    fit_pts = sorted(
-        (a for a in anchors if a["metric"] == "run_rate_arr"), key=lambda a: str(a["date"])
-    )
-    if len(fit_pts) < MIN_FIT_ANCHORS:
-        raise SchemaError(f"run_rate_arr 锚点不足 {MIN_FIT_ANCHORS} 个（{len(fit_pts)}）")
+    """对单公司入拟合的锚点（run_rate_arr + in_fit 的第三方估算）选超参数集成、滤波平滑、外推。"""
+    fit_pts = sorted((a for a in anchors if _enters_fit(a)), key=lambda a: str(a["date"]))
+    disclosed = [a for a in fit_pts if a["metric"] == "run_rate_arr"]
+    if len(disclosed) < MIN_FIT_ANCHORS:
+        raise SchemaError(f"run_rate_arr 锚点不足 {MIN_FIT_ANCHORS} 个（{len(disclosed)}）")
 
     epoch = dt.date.fromisoformat(str(fit_pts[0]["date"]))
     last_anchor_date = dt.date.fromisoformat(str(fit_pts[-1]["date"]))
     t = np.array([_days(str(a["date"]), epoch) for a in fit_pts], dtype=float)
     ly = np.log([float(a["value_usd"]) for a in fit_pts])
-    r = np.array([OBS_SCALE.get(a.get("confidence"), OBS_SCALE["likely"]) for a in fit_pts])
+    r = np.array([_obs_scale(a) for a in fit_pts])
 
     models, info, candidates = select_models(t, ly, r)
     calib = info["calibration"]
@@ -361,6 +374,9 @@ def fit_company(anchors: list[dict], today: dt.date) -> dict:
             "last_anchor_date": last_anchor_date.isoformat(),
             "last_anchor_value": fit_pts[-1]["value_usd"],
             "fitted_at_last_anchor": round(math.exp(lvl_last)),
+            # 最近一次公司披露：页面「距最近披露 N 天」只认它，第三方估算不算披露
+            "last_disclosed_date": str(disclosed[-1]["date"]),
+            "last_disclosed_value": disclosed[-1]["value_usd"],
             "candidates": candidates,
         },
         "realtime": {
@@ -408,7 +424,7 @@ def main() -> int:
             f"(+${rt['usd_per_hour']:,}/hr, MoM {rt['mom_implied']:+.1%}；最后锚点处 {fit['mom_at_last_anchor']:+.1%}) "
             f"| 集成 {len(ens)} 组（λ {sorted({e['lambda'] for e in ens})}）| 回测 {fit['backtest_rmse_log']}"
             f"（旧法 {fit['baseline_backtest_rmse_log']}）| 最后锚点 拟合 "
-            f"{fit['fitted_at_last_anchor']/1e9:.1f}B vs 披露 {fit['last_anchor_value']/1e9:.1f}B"
+            f"{fit['fitted_at_last_anchor']/1e9:.1f}B vs 锚点值 {fit['last_anchor_value']/1e9:.1f}B"
         )
     return 0
 

@@ -209,3 +209,27 @@ def test_real_anchors_file_loads():
     assert {"anthropic", "openai"} <= companies
 
 
+# ---- 已校准的第三方估算（ADR-009）----
+
+def test_in_fit_third_party_moves_estimate_but_is_not_a_disclosure():
+    base = synth_exponential(k_per_day=0.006, n=10)
+    day = (dt.date.fromisoformat(base[-1]["date"]) + dt.timedelta(days=30)).isoformat()
+    est = _mk(day, base[-1]["value_usd"], metric="third_party_est")
+    today = dt.date.fromisoformat(day) + dt.timedelta(days=15)
+    plain = arr.fit_company(base + [est], today=today)
+    fitted = arr.fit_company(base + [dict(est, in_fit=True)], today=today)
+    assert fitted["realtime"]["arr_at_build"] < plain["realtime"]["arr_at_build"]
+    assert fitted["fit"]["last_anchor_date"] == day
+    assert fitted["fit"]["last_disclosed_date"] == base[-1]["date"]
+    assert fitted["fit"]["last_disclosed_value"] == base[-1]["value_usd"]
+
+
+def test_in_fit_only_allowed_on_third_party(tmp_path):
+    bad = tmp_path / "a.yml"
+    bad.write_text(
+        "anchors:\n- company: x\n  date: '2025-01-01'\n  value_usd: 1\n"
+        "  metric: projected_rev\n  in_fit: true\n  source_url: https://e.com\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(SchemaError, match="in_fit"):
+        arr.load_anchors(bad)

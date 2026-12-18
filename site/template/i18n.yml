@@ -60,11 +60,11 @@ panel.arr.model_title:
   zh: "状态空间阻尼趋势模型：增速本身随时间演化、由最近的锚点主导，外推时按回测选出的速度逐步回落；超参数用多步长滚动起点回测（从每个起点预测之后 120 天内的锚点）选出"
   en: "State-space damped trend: the growth rate itself evolves over time and is driven by the most recent anchors, and it decays at a backtested pace when extrapolated; hyperparameters are chosen by a multi-horizon walk-forward backtest (predicting every anchor within 120 days of each origin)"
 panel.arr_chart.title:
-  zh: ARR 轨迹：披露锚点（实心圆）· 拟合（实线）· 外推（虚线）· 置信带 · 实际年收入（空心菱形）· 第三方估算（空心三角，不入拟合）
-  en: "ARR trajectory: disclosed anchors (solid dots) · fit (solid) · extrapolation (dashed) · confidence band · reported annual revenue (hollow diamonds) · third-party estimates (hollow triangles, not fitted)"
+  zh: ARR 轨迹：披露锚点（实心圆）· 拟合（实线）· 外推（虚线）· 置信带 · 实际年收入（空心菱形）· 第三方估算（空心三角）
+  en: "ARR trajectory: disclosed anchors (solid dots) · fit (solid) · extrapolation (dashed) · confidence band · reported annual revenue (hollow diamonds) · third-party estimates (hollow triangles)"
 panel.arr_chart.note:
-  zh: 缺省对数轴（标题栏可切换线性）。只用公司披露的 run-rate 口径锚点，第三方面板估算只画不入估计。实线为状态空间阻尼趋势模型的平滑估计（Kalman 滤波 + RTS 平滑，一手锚点比媒体引述权重高），增速随时间演化、由最近的锚点主导。虚线为外推区，从最后锚点处的状态出发，增速按回测选出的速度逐步回落；置信带由状态不确定性给出并按回测误差校准，随外推距离张开，仅供参考。
-  en: "Log scale by default (switch to linear in the header). Only company-disclosed run-rate anchors are used; third-party panel estimates are plotted but never fitted. The solid line is a state-space damped-trend estimate (Kalman filter + RTS smoother; primary-source anchors weigh more than press reports), whose growth rate evolves over time and is driven by the latest anchors. The dashed segment extrapolates from the state at the last anchor with the growth rate decaying at a backtested pace; the band comes from state uncertainty, is calibrated on backtest errors and widens with horizon — indicative only."
+  zh: 缺省对数轴（标题栏可切换线性）。以公司披露的 run-rate 锚点为主；第三方面板估算只有按公司披露校准过的才以较低权重入拟合，其余只画不拟合。实线为状态空间阻尼趋势模型的平滑估计（Kalman 滤波 + RTS 平滑，一手锚点比媒体引述权重高），增速随时间演化、由最近的锚点主导。虚线为外推区，从最后锚点处的状态出发，增速按回测选出的速度逐步回落；置信带由状态不确定性给出并按回测误差校准，随外推距离张开，仅供参考。
+  en: "Log scale by default (switch to linear in the header). Driven by company-disclosed run-rate anchors; a third-party panel estimate is fitted, at a lower weight, only if it is calibrated to company disclosures, otherwise it is only plotted. The solid line is a state-space damped-trend estimate (Kalman filter + RTS smoother; primary-source anchors weigh more than press reports), whose growth rate evolves over time and is driven by the latest anchors. The dashed segment extrapolates from the state at the last anchor with the growth rate decaying at a backtested pace; the band comes from state uncertainty, is calibrated on backtest errors and widens with horizon — indicative only."
 
 # ---- ② Token 需求与采用度 ----
 panel.or_tracked.title:
@@ -155,8 +155,8 @@ meth.title:
   zh: Methodology — 每个面板测的是什么、不是什么
   en: Methodology — what each panel measures, and what it doesn't
 meth.arr:
-  zh: <b>01 ARR</b>：披露锚点（run-rate 口径）上的<b>状态空间阻尼趋势模型</b>：log ARR 的水平与增速都是随时间演化的状态，用 Kalman 滤波 + RTS 平滑估计，增速由最近的锚点主导，外推时按回测选出的速度逐步回落（「增速随规模放缓」）。增速变化快慢、回落速度、锚点噪声三个超参数用多步长滚动起点回测选出（从每个起点预测之后 120 天内的全部锚点），误差打平时取最平滑的；卡片上标出今日隐含月增速。大数字是<b>估算的演出效果</b>（每秒按估计的小时增量累加），非实时财务数据；置信带（按回测误差校准、随外推距离张开）与锚点散点展示估算地基。锚点混入全年预测/实际收入/第三方面板估算的，只画散点不入估计（口径字段强制）。
-  en: "<b>01 ARR</b>: a <b>state-space damped-trend model</b> over disclosed run-rate anchors: both the level and the growth rate of log ARR are time-varying states, estimated by a Kalman filter + RTS smoother, so growth is driven by the most recent anchors and, when extrapolated, decays at a backtested pace (growth slows with scale). The three hyperparameters (how fast growth can change, how fast it decays, anchor noise) are chosen by a multi-horizon walk-forward backtest (predicting every anchor within 120 days of each origin), preferring the smoothest setting among near-ties; the card shows today's implied monthly rate. The big number is a <b>dramatized estimate</b> (incremented every second at the estimated hourly rate), not live financials; the band (calibrated on backtest errors, widening with horizon) and anchor dots show the estimate's foundation. Anchors carrying full-year forecasts, reported revenue or third-party panel estimates are plotted but never fitted (metric field enforced)."
+  zh: <b>01 ARR</b>：披露锚点（run-rate 口径）上的<b>状态空间阻尼趋势模型</b>：log ARR 的水平与增速都是随时间演化的状态，用 Kalman 滤波 + RTS 平滑估计，增速由最近的锚点主导，外推时按回测选出的速度逐步回落（「增速随规模放缓」）。增速变化快慢、回落速度、锚点噪声三个超参数用多步长滚动起点回测选出（从每个起点预测之后 120 天内的全部锚点），误差打平时取最平滑的；卡片上标出今日隐含月增速。大数字是<b>估算的演出效果</b>（每秒按估计的小时增量累加），非实时财务数据；置信带（按回测误差校准、随外推距离张开）与锚点散点展示估算地基。全年预测与实际收入只画散点不入估计（口径字段强制）；第三方面板估算只有按公司披露校准过的才以较低权重入估计。
+  en: "<b>01 ARR</b>: a <b>state-space damped-trend model</b> over disclosed run-rate anchors: both the level and the growth rate of log ARR are time-varying states, estimated by a Kalman filter + RTS smoother, so growth is driven by the most recent anchors and, when extrapolated, decays at a backtested pace (growth slows with scale). The three hyperparameters (how fast growth can change, how fast it decays, anchor noise) are chosen by a multi-horizon walk-forward backtest (predicting every anchor within 120 days of each origin), preferring the smoothest setting among near-ties; the card shows today's implied monthly rate. The big number is a <b>dramatized estimate</b> (incremented every second at the estimated hourly rate), not live financials; the band (calibrated on backtest errors, widening with horizon) and anchor dots show the estimate's foundation. Full-year forecasts and reported revenue are plotted but never fitted (metric field enforced); third-party panel estimates are fitted, at a lower weight, only when calibrated to company disclosures."
 meth.openrouter:
   zh: <b>02 OpenRouter</b>：聚合路由平台切片，<b>不含</b> Anthropic/OpenAI 直连 API 主力流量。
     「滚动 7 天」为端点原生口径；日频序列由本站每日快照累积。
@@ -199,8 +199,8 @@ chart.arr.reported:
   zh: 实际年收入
   en: reported annual revenue
 chart.arr.third_party:
-  zh: 第三方估算（不入拟合）
-  en: third-party estimate (not fitted)
+  zh: 第三方估算
+  en: third-party estimate
 chart.arr.y:
   zh: ARR（$B）
   en: ARR ($B)
@@ -424,8 +424,8 @@ panel.anchors.title:
   zh: 最近披露一览 — 估算的地基（新→旧）
   en: Latest disclosures — the estimate's foundation (newest first)
 panel.anchors.note:
-  zh: 只有「年化运行率」口径进入拟合；第三方估算、年度预测、期间实际收入只展示不拟合。可信度：〔高〕公司一手文件或公告，〔中〕可靠媒体引述知情人士，〔低〕第三方面板估算。
-  en: "Only run-rate anchors enter the fit; third-party estimates, full-year forecasts and reported period revenue are shown but never fitted. Confidence: [high] company filing or announcement, [mid] reputable press citing people familiar, [low] third-party panel estimate."
+  zh: 拟合以「年化运行率」口径为主；第三方估算只有按公司披露校准过的才以较低权重入拟合（备注里写明），年度预测与期间实际收入只展示不拟合。可信度：〔高〕公司一手文件或公告，〔中〕可靠媒体引述知情人士，〔低〕第三方面板估算。
+  en: "The fit is driven by run-rate anchors; a third-party estimate enters at a lower weight only if calibrated to company disclosures (stated in its note); full-year forecasts and reported period revenue are shown but never fitted. Confidence: [high] company filing or announcement, [mid] reputable press citing people familiar, [low] third-party panel estimate."
 panel.metric.run_rate_arr:
   zh: 年化运行率
   en: run-rate

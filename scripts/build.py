@@ -220,7 +220,7 @@ def spec_arr(arr: dict) -> dict:
                    for a in d["anchors"] if a["metric"] == "run_rate_arr"]
         reported = [{"x": day_num(str(a["date"])), "y": a["value_usd"] / 1e9}
                     for a in d["anchors"] if a["metric"] == "reported_rev"]
-        # 第三方面板估算：只画散点、不入拟合（口径与公司披露不同，见 arr-methodology.md）
+        # 第三方面板估算：空心三角；缺省不入拟合，in_fit 的例外见 arr-methodology.md
         third_party = [{"x": day_num(str(a["date"])), "y": a["value_usd"] / 1e9}
                        for a in d["anchors"] if a["metric"] == "third_party_est"]
         company_sets = [
@@ -254,12 +254,12 @@ def spec_arr(arr: dict) -> dict:
         today = store.utc_today()
         near = min(d["series"], key=lambda p: abs(day_num(p["date"]) - day_num(today)))
         ratio = rt["arr_at_build"] / near["fitted"] if near["fitted"] else 1
-        age = (dt.date.fromisoformat(today) - dt.date.fromisoformat(fit["last_anchor_date"])).days
+        age = (dt.date.fromisoformat(today) - dt.date.fromisoformat(fit["last_disclosed_date"])).days
         cards.append({
             "lo": near["lo"] * ratio, "hi": near["hi"] * ratio,
             "anchor_age_days": age,
             "age_class": "ok" if age <= ANCHOR_FRESH_DAYS else "warn" if age <= ANCHOR_STALE_DAYS else "stale",
-            "multiple": rt["arr_at_build"] / fit["last_anchor_value"],
+            "multiple": rt["arr_at_build"] / fit["last_disclosed_value"],
             "n_anchors": fit.get("n_anchors"),
             "company": company,
             "display": {"anthropic": "Anthropic", "openai": "OpenAI"}.get(company, company.title()),
@@ -267,8 +267,8 @@ def spec_arr(arr: dict) -> dict:
             "usd_per_hour": rt["usd_per_hour"],
             "mom": rt["mom_implied"],
             "model": fit.get("model", "exponential"),
-            "last_anchor_date": fit["last_anchor_date"],
-            "last_anchor_value": fit["last_anchor_value"],
+            "last_anchor_date": fit["last_disclosed_date"],
+            "last_anchor_value": fit["last_disclosed_value"],
             "color_idx": i,
         })
 
