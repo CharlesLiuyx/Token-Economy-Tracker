@@ -4,6 +4,38 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-19
+    items:
+      - tag: GPU
+        text:
+          zh: 据 Bloomberg 12-17 援引知情人士，Nvidia 开始向云厂商提出美国以外 Vera Rubin 200 的新合作条款：服务器仍归 Nvidia 所有，租金按每 GPU 小时分成，约前 5 美元归 Nvidia，5 到约 8 美元归云厂商，再往上双方分。Nvidia 还要求多年承诺。条款未定稿，Nvidia 不予置评。
+          en: "Nvidia has begun proposing new terms to cloud providers for Vera Rubin 200 chips outside the US, Bloomberg reported on Dec 17, citing people familiar. Nvidia would keep ownership of the servers and share rental revenue per GPU-hour: roughly the first $5 goes to Nvidia, the next tier up to about $8 to the cloud provider, and anything above is split. It also wants multi-year commitments. Terms are not final; Nvidia declined to comment."
+        source_url: https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html
+      - tag: DC
+        text:
+          zh: 据 Bloomberg 报道，为 Oracle–OpenAI 新墨西哥州数据中心（Project Jupiter）供气的 Green Chile 管道再推迟三个多月：Energy Transfer 在周五（12-18）的文件中把目标投运日从 2027-02-01 改为 05-17，最初计划是 2026-08-15。该管道前一天刚获联邦监管机构批准。
+          en: "The Green Chile gas pipeline that will feed the Oracle-OpenAI data center in New Mexico (Project Jupiter) has slipped by more than three months, Bloomberg reports: a Friday (Dec 18) filing from Energy Transfer moves the target in-service date from Feb 1 to May 17, 2027. The original date was Aug 15, 2026. Federal regulators had approved the line a day earlier."
+        source_url: https://finance.yahoo.com/energy/articles/oracle-openai-data-center-gas-230553463.html
+      - tag: Model
+        text:
+          zh: Google 12-18 发布 Gemini Helium，接替 Gemini 4 Hydrogen，价格不变：每百万 token 输入 1.50 美元、输出 7.50 美元（含思考 token）、缓存 0.075 美元，Batch 半价，API 有免费额度。
+          en: "Google launched Gemini Helium on Dec 18 to replace Gemini 4 Hydrogen at the same price: $1.50 input, $7.50 output (thinking tokens included) and $0.075 cached input per million tokens. Batch is half price, and the API has a free tier."
+        source_url: https://aistudio.google.com/docs/pricing
+      - tag: Model
+        text:
+          zh: Mistral 12-17 发布开放权重模型 Mistral 5 Flash 与 Nano 的预览版。Flash 总参数 4220 亿（激活 240 亿），每百万 token 输入 0.21 美元、输出 0.60 美元；Nano 总参数 950 亿（激活 70 亿），价格减半。
+          en: "Mistral released previews of two open-weight models, Mistral 5 Flash and Nano, on Dec 17. Flash has 422B parameters (24B active) and costs $0.21 input and $0.60 output per million tokens; Nano has 95B (7B active) at half those prices."
+        source_url: https://mistral.ai/news/mistral-5
+      - tag: Token
+        text:
+          zh: DeepSeek V4.1 Flash 新版 1214 在 OpenRouter 上反超旧版 1017，升至第 1：12-19 滚动 7 天用量 85.2 万亿 token（前一天 63.6 万亿），1017 版降到 66.7 万亿，连降四天。本站重点模型名单据此换代。
+          en: "The new 1214 version of DeepSeek V4.1 Flash overtook the older 1017 version to rank first on OpenRouter: 85.2T tokens over the rolling 7 days to Dec 19 (63.6T a day earlier), while 1017 fell for a fourth day to 66.7T. This site's tracked-model list switches to 1214."
+        source_url: "#p-or_tracked"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-19 为 306.0 万亿 token，比 7 天前多 71.6 万亿（+31%）。Meta Muse Ember 1.1 收费后继续回落，从 12-17 的 22.8 万亿降到 18.6 万亿，仍排第 3。
+          en: "OpenRouter's platform-wide rolling 7-day usage was 306.0T tokens on Dec 19, up 71.6T (+31%) from seven days earlier. Meta's Muse Ember 1.1 kept falling after its free period ended, from 22.8T on Dec 17 to 18.6T, and still ranks third."
+        source_url: "#p-or_weekly_total"
   - date: 2026-12-18
     items:
       - tag: ARR
