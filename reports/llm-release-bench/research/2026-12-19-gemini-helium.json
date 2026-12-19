@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-19",
+ "model": "Gemini Helium",
+ "release": "2026-12-18",
+ "price": {"in": 1.5, "out": 7.5, "cached_in": 0.075, "sources": ["https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "https://aistudio.google.com/docs/pricing", "https://thenewstack.io/google-gemini-helium-model/"], "cf": "高"},
+ "independent": {
+  "aa_v5_1": {"xhigh": 55, "high_default": 50, "cost_per_task_xhigh": 3.80, "hydrogen_xhigh": 50, "src": "https://artificialanalysis.ai/articles/gemini-helium", "note": "v5.1 not comparable with the table's v5.0.2 column; left blank"},
+  "aa_tb41": {"helium_xhigh": 62, "hydrogen_xhigh": 55},
+  "aa_tbsci": {"helium_xhigh": 59, "hydrogen_xhigh": 50},
+  "vals": "not listed on 2026-12-15 update"
+ },
+ "vendor_table": {
+  "ALE (Claw?)": {"helium": 74.3, "hydrogen": 67.3, "caveat": "Hydrogen differs from ALE v1.1 71.6 in the table: different variant; not filled"},
+  "TB-Sci": {"helium": 61.0, "hydrogen": 52.9, "caveat": "via roo.beehiiv transcription; Hydrogen differs from 51.4 in the table; not filled"},
+  "AutomationBench v1.5 Pass^5": {"helium": 52.0, "hydrogen": 44.0, "caveat": "newer version than the column; not filled"},
+  "HLE-Diamond": {"helium": 64.7, "hydrogen": 58.8, "caveat": "subset; not filled"},
+  "GraphWalks 256k-1M": {"helium": 86.8, "hydrogen": 58.5},
+  "Arena WebDev": {"helium": 1755, "hydrogen": 1699},
+  "SWE-sweep mini-SWE xhigh": {"helium": 9.1, "hydrogen": 5.3}
+ },
+ "model_card": "https://deepmind.google/models/model-cards/gemini-helium/ (could not be fetched)",
+ "aa_v5_1_announcement": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+}
