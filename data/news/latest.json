@@ -1,13 +1,132 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-18",
- "fetched_at": "2026-12-18T01:31:48+00:00",
+ "snapshot_date": "2026-12-19",
+ "fetched_at": "2026-12-19T01:25:07+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-18T23:05:53+00:00"
+   },
+   {
+    "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks - The Information",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaElUTFJVOHlIUnpsaTI2TG9VUFhjZXQ2RVVRNlVVQVVYSEV3STZvV1phZUpBX252Q0NISURlQlFKRE12NU1YQUUxSEVMX1JOcjhLcDNobThoYWEzUW9fU2pBSDZHczZwaXBxMlcyakJjQ1ZDbTBKUUtnS1VrUUY1NDR5T003R1VMUXNvMjBkbHpSM2xaU3FGV2g3WDVwS1FZTmtWekE3N2ZhREJzeHc?oc=5",
+    "source_name": "The Information",
+    "source_url": "https://www.theinformation.com",
+    "published": "2026-12-18T18:34:00+00:00"
+   },
+   {
+    "title": "Core Scientific Starts Work on Texas AI Data Center Campus for AMD - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYU1mYWhtTGFHWFVYZ1lLQWxvQzBVNEk4c092U0NrYVZLWEU5RllWVXRPSkQtV2NsLS1MdFUtVGxlZ1NTOEtSd0FhZFdOMnBua0RqaGVpRVJZY1lTaUxFcWR3aWJabFBTaHZfM1M4ZEVvRnhZS0w4cWcyTVZfWUZxSEN1NXZQSHJKSzNmbnZvNDVJX3pUOTdCR3RXUkJlTFduTlBVcFI0cS1wOHlpSkNOOFpmZ3pHVENidW9aampQaWdGRzMycUtOd216T2VRdFU2?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-18T17:43:46+00:00"
+   },
+   {
+    "title": "Gov't data centers launch in India and South Korea - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T16:43:13+00:00"
+   },
+   {
+    "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model — off-site usage still offsets much of the benefit of the cooling system - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZ1VWdENLNkdWbUZjNGZHMm1IRkJtVUVlTlAxeUZwUnNCN3VXMXhEYjhsMlVwN2xsaV90aFpOVklYT1pvbUYxbFZyLTR2ZGJJY1VwV1hqVUFTY2pJTmVDQVd0WnhiRnRUNFotalNhOHRYeFVkN3lhYzlPZnNQTjF6REFfVkVJRUhBWW5PWk5mcW85T2FhWGc0ZHhRa3NRYWZlX2lBaFJzTnRmZ3hocGxsM1o2bkNUMzVwSXZGVGNVWlItUy0wTTJISFhNUHdsbnctQVMxampPSlJpSS02ODE2eHBjdXIyMnphb3UtbUFaTF9xRWR6NG1qcFhFeGlVUkRZd3B5VUJQM3puZkN2WlZ6YUg0UW14c1Azam5meURCUE5KNXpkeGFyY3lIdWVUNjByblZaNlBibWI0QnFJZmxpV3VIU2dwLUFOYS1UVjB1LXlGdm1GVzV3STZjR09BOXlhSFhPc2dn?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-18T16:00:00+00:00"
+   },
+   {
+    "title": "DCF Signal: The Price of Scale | December 14–18, 2026 - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWRaYkxIWGRCeVl3WnctUWx4ZjdqZzRPMEVpRy1MbW5lNTl6aW5ScTNndkJFV1FvLXVHRzlvVk1zMzk4SkRReHkzRmZ4UEFuUF82ZG5JX3lFTEI1bHc4bEl6aUQ4VW9XV2t0UXRKQnR4REJia2lPSE9ZNmlKdTBFdlBFMkFyUHN4dG1GS2JXcGxldzdCZF9ZMkQ4ZTlXYXhwc1E0Q1VmRGtDMTdUM3VNME53?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-18T15:41:07+00:00"
+   },
+   {
+    "title": "Flatpack data centers can be built quickly, but running them well is harder - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObWVyQ25nVHA0XzJZRndCc0VHaVBwb1JDaUU2WEZmVHJ4dW5zUzNvVDJaamVqUE9nd3lyMmlYVjNFWmZHUFBJYk04aWZ4MzR0clVDM0ZEOFpQbzRVMzZ3dGY2czRjaGRkNGN0c3kzQXBBc0tuMmc1c1dNRG5ub0w0NnJmNnpvMU1BSlFVTzdqMDdQMW9kX0lkVUpKeTVrTzNxYmx1NVVVQTVEY0hNWU9UT19uOFFfRnN6cnloTUlqZw?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T15:04:45+00:00"
+   },
+   {
+    "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWVGR2pPeUxiUE44T3p5M2Rwczdkek1FU2l6eDZjU2hZN2VQNTdQVDZWN1M3cHV1cXlBUlVZUk9sSUhvT0RQTElOaXN2dUY5UlU5RDFGNmVBSUNRX3ZiVWFqdklDNkRLQmJfQ2ZmYm5ob2lqNHBwcFF0ZF91eEJkdkxQc1dOejBzNk1nbGExeGhlam5Gd0xmeWtFY05BY0xFQlQwdmkxOXFrR1hya29zVWJCd3lidw?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T14:59:45+00:00"
+   },
+   {
+    "title": "IT distributor Serial Achieva signs MoU for data center in Japan - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTJremlrQWo2UkkzSjVYME53TC1acEFzWGhnUDdzWTQxQkItMUpVRFNYSmVuMU5SSFBsQnFYS0hJUU5vS0kxYUJfOFNncHRkbWR1NDRZX3VuZXNTUzBEb0ZTbC1XNTdGeVFQRHQxRUUzZGRSRkRFSW8wTzhSVkhpYXBFcEtkdk85ZTh4dC1wRTVITFZFSnJ2amQzOVpma0tYYU9NOWtaYXQ4akJn?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T14:09:42+00:00"
+   },
+   {
+    "title": "North Carolina Bitcoin mine set to be converted into AI site - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNjAyRTJtYVRkVTlEMnprY0xsaE1BbnhfSkxVZjZDa1F6dGowamVfSVVVbVBUanNzcXZnNW5uTDdSQVNPMlFxU1hCaW54VFd4bTdTVi1tTUd5b1pkc3lDT0JpdnVxQnZOUGhEYWVOMHJWSDFTZHBxejF5M2NzX0JBWmpCNkhfdFhVdmxkVVpDaTBWUlUzTlcxbXhMY2xPcjFMOEU0QW9RMA?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T13:59:42+00:00"
+   },
+   {
+    "title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQUVfaklTS2lBNFR3UFg5WlRWWUkyd05xMDlxTXVLMXZVLVJHZ1ZfUDRNV1FiTndBeTFFM1lXWW1sT2pIQk14d1RtT2hYYWprYmdmRzc5V0haZER5LU8yR0drSjJBaWlOUXFSRlFRaXVIMWtRSG50UXJEam1rcW5QX1NQeUZ2cUxSQlZyRlY4eXRfRHowV0N2R0ozY3JGdUpXcHJ6OU5QaGdaRHB3eWVNTXJKVzRmSXhmck9QalRGM0drcjdObWFQZEZVaEMtUVZ5UFE?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T13:09:31+00:00"
+   },
+   {
+    "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWZMZTdfYnRTV3NHSjh3S1FmeWstS2xzT2Ztd2wzNWFNMnRfWnMxMmZfNFlnM3IzWmpPWktFUHNteG5kQUxIbHdDVFE0UjRSWjRxemtrMGpsUjMyS2wzZ2dEaS1tSEtRc01nc3d6bHFVaDZmRWxXNG9lYXRUZ2E3cURJMXFZSlB3RDFJN19la21DNVIySGprYkJlRU1jeHFnR2I1ZXRGeUtlcFRhSk0tOHpCVkUtOGQ0T2JMclBhcUtUbDJBdGZXa0ZWWC1IV2Y3MmVzOEpn?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T12:34:37+00:00"
+   },
+   {
+    "title": "The AI Data Center Boom Isn’t Facing a Bottleneck. It’s Facing a Convergence - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWkzQ1RmV2N5TFh2VExCanNIYjBiZml0c25QbVVCOTRIOXR2MjR0ejhSUl81WF83aU1lMUIwQlNJX3RDQkZuWHVzYUw3ZFZMRTUzdHhPZGFLcHFrWmVfWWtSVjU1UGhIczJKa2RmTlFXUUtWa1NjYTVFbW1xNWFzYlgxT3VUMVNGbExOSTJHR20wQnZPdExTRlA2TllvaVlnWTZoQThGd1RnRHp6RFVldmxRQ1Zjd0UzVFJTa2s0RkV6UV93RllyeUlFbG4zYmwx?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-18T11:40:00+00:00"
+   },
+   {
+    "title": "Nvidia stock is back in rally mode. What would it take to start selling AI chips to China again? - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3hWRnlDbUwycVNCOGw2TU1Sb2hmSXgwMi1PMUdLb3dadU14ejlvVC1DczZpSzVBWG04V2tsMDdUSnBjLThDdTZ6akdSOWpxTl9jZV96SzROS0JhMG14NU9ZSkFmRU96eFctV0hHTHBEclQyNEdmbFZMRHEwN1Z6Mkg1TURiR3JzT0F3eWMzQmpwRE1CdUZEVWpZU19NSmF4NVNF?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-18T11:25:00+00:00"
+   },
+   {
+    "title": "After Dropping Megaspeed, Bain-Owned Data Center Cuts Another Tenant - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUURwZ2p3bXNBZjZkZGRBWmJ3WFJQLWYzT3NoLVdUMEluZTVMcllDeWJNX3pDZzZ0NDc4VmZGVXhtU1lydGw4dGRoZ2FXNEZHM2ZkLXltMzBySWo0ZF9pQmRmcTlpZ1Fob1RVTk5zNGgtZkhFT00tVlhjQXFiUm12SUhYSlRPb19RSGJRUXNnWDZZWFBNRzVoaE5ua1N4ZC1SNXJwTmRSQnVPN2FhME1YVEptVVdoMkl1dVE?oc=5",
+    "source_name": "Bloomberg",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-18T10:42:26+00:00"
+   },
+   {
+    "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT29jZXl4Slg0VzNzb29PazBvUmMtYzN4QnVqVGEyT1p1YS1oZUVaU0FLWl9vbjd3WTg4RnlqdnFadlNqQ1huUUJZNVI5d3NENnNxLWNTdko4OHhQdTBUb3BleXMtOXIwUEt2eVc3UXBDMk45SHdJWVZEemtmaWRUVE4xbGlDOTNYT3IxTDFkalZZZFRFaUYzWmc4WlphTWJyWEVqVm9EMDJ2YkNmLUFtNWNIeC1NNUk?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-18T10:37:38+00:00"
+   },
+   {
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test - The Verge",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE90R2lsLVhyYTlUTkNDZE1mVUdHcjFrY0ppdWNEbGVTdW1zMzBjV0ZGUkVkaW00eXlqc1J2OXN1dGtWUHF1Qkl4NGVYRTZCWS04S3JvTHduSDVUSy00cWNRWUF2alpvMDRnUWs4aHE2a3gySl82RUVBREhQQ2FNZGFhWDdhR2F2VWszQmQ2bzJuMmxIcFZySFJKS1hqMmxkV1E?oc=5",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com",
+    "published": "2026-12-18T02:01:00+00:00"
+   },
    {
     "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers - Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
@@ -28,6 +147,13 @@
     "source_name": "Bloomberg",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-12-17T16:31:40+00:00"
+   },
+   {
+    "title": "ZincFive Expands European Manufacturing and Support Operations - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVmpXMi1IZGw0SkRJdDVKWnBBcXJJaXRDeEotdDFfeG1lV0lTTHpnclU3YnNLTi0yaHBlSElpNHFGREllMW1YX2RrLWtwTnJuUC1vblBLQlQ5d0wwZ2o5WTRCVEdHTk9lTldiYmhLakdnLVdxaWg2UXdESU01dFY5aDhYWVVteUpIcjNNM3l5MUIwUlhUdFZ6RlA5WlRZTjduWjFoazlGUUlJTFdxUF9obW1fVVNwSkpzc2RrTnhSY1QzbWZxd1N2Q1dpRkxMSGtr?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-17T15:31:58+00:00"
    },
    {
     "title": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout - TechCrunch",
@@ -1981,132 +2107,6 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-11-17T23:32:59+00:00"
-   },
-   {
-    "title": "Nvidia doubles quarterly earnings, raises forecast, “does not intend to reinstate Jensen as CEO” - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkdTVzBmbmVyQTBUNFk4V0xGTGdhMjhZUkhxWTVhZ0J1Tm90RFBhUlo4NlMxbDUtZ2k1UEZzanRlMXJXWjg5eEk5aGZ6WXYzMXc5UnFRaGZqU1gxbzhmWlVqeDdpdWJTOFprRGNNTFpPZkZpSjlJeVRzMzYzS0s4TklOQk1CUmVDZU9qaFZOVFdCWUNXNkp3RmVvdkFCczFEbllrRG5kWHJmRWhjV1FONzZTd2ZOYXVJYkNfQmtIUkNqczA5aWp2YmVmSVNZakp5TUE?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-17T23:27:39+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Trump's China data center curb advances despite Amazon, Google, Meta lobbying - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamZVTFBIMlk1aHp5ZUZ3ME56bnZlV3NPODhQY3JKcnI2dUtIT0FqSHFveTRSem1Rby14eXY4dnhCci1WWmNJdEZnTnNnOUJldUROSXFWc1I5SmExVXZ2dWlhMWhQSkpqTFJIN1R2aTJsX2tJQ1l6cnhRY2JWdTNpVjNKZFhuelREd1A1S29BYUhDRHlTNWxncUJ3aHFobUU1NFZNTVlkbkxLUWExUFVjWHpOSHo3aE0?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-17T20:24:05+00:00"
-   },
-   {
-    "title": "Big US Grid Proposes Overhaul to Speed Data Center Hook Ups - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnN1YmNhUFRFdU5IUEdvNU1NT2xfSU9ISkoyOEQtSV9tMWJLeDJEZkROLUVURU9CNzFfcUdUXzl6alFVRnVKbG5ROWtSeW9zM0N3ZC1KNGNqaGcwWkhmVXdsWEd0SDRZdkFQcXE1eFFicGpIWDF3Y3pmZ28xMXh5djZpeF9iYUJFZTZqZnI1cHNfb2xuY0U3OUNjajhCTjFVcGktUG9OYWFzS3BWQXNKNGxtVQ?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-17T19:11:56+00:00"
-   },
-   {
-    "title": "Beyond Announced Megawatts: Metlen's Lillian Kasa on Delivering AI Infrastructure - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmtCLU1hcUF5Q1VjN1NFMVZ6THd6c0lQR3RjWG13eHNoR05OVzVQOEZUWlIzU3RDOGpZaUlqMGVHREc0MUpuRXFWUUhqM3pLUjY1TjFGMHVGa0k0Mzh5bnkwR3lLcllGR3VMMG93U1dMZUMxMkJCRndpRGtBR0xrWUVqTm5HYi1hc0tpNHNzTTJHczV0d1U5YjRrYlZKMU9EeXJuTDVZYjgtUFlLSXZHc2Z4YlRVWHdrWG1BM1NyYk9zdWpCQU5jT21aeXBwX1MtdTBrOQ?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-17T18:55:57+00:00"
-   },
-   {
-    "title": "Amazon CEO Andy Jassy weighs in on data center buildout, Nvidia: Here's what you need to know - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQVZIbWd1ci1xTThiamZDRW8xVTNUaDFKM3NCbnAySzk0Y1BTLUFWWWdpdXdiOGpRTlNha3doSmNPRTNQdjAzZzVXRkthckx6QkJIZTl0b3lLVjUwLVRzSVEyV2N6b0lwSFV1dExsS0UzdTBDalN1T3laQ2hoeFk5U20yMGpQMzRVTlZ6RWx6RThnSWx2THFNamdoZWhvN054dlNBekk2XzA2d2pjU2NvaTRUX2c2c3hEOExYTzVPZk5tcVRhVWZHTlU5MGZJdw?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-17T18:54:16+00:00"
-   },
-   {
-    "title": "Giga Energy Inks 10-Year, $1B Lease on Project Clay, a 60MW AI Data Center in Hunt County, TX - markets.businessinsider.com",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQREhDeDBuSjNyWEJhZnRkNDRJTC05VlBRN3JiYkFiOXRpNEZRbGs0MUNJcUZTWWRvOTlRNHQ0WnVKRUQ1WGYyVmFYdXA0Qm1wVFktX0EzcTFyZ2JlX2hVLWNWUEM3ZUd6Wldlb1JhZ19TNjVLRF9Kc2YySExBRDc4S2lucGpjdVBFRFpRcHNEU05SdDh0cTdkWlItWTVTbGR3dWhVSjRKcXA4ZkpfalVFM19XdTBJMUNGRlF2UF81Y3hzRFNJWGdWWmVlWWlsV2paRUhiLW8wVVp0Um9ubEJjUGNB?oc=5",
-    "source_name": "markets.businessinsider.com",
-    "source_url": "https://markets.businessinsider.com",
-    "published": "2026-11-17T18:09:35+00:00"
-   },
-   {
-    "title": "US data centers slash electric bills with brief demand cuts, raising questions over who pays - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWNQR2NtWXhrdGVscW14OVhXNTdfd243QWJXV3VEZVp1N3laZEdwS0VPS3o4MTU3XzM0WmsxMDhQLTNkVGNNcm5NUDhXdnZva1R0Sm1NblJCQUZZcGJ6SjJCUnhHU2FLTS1wdE02T0tNU0htbkxBX3ZtU1o5M19OTVFERTdnaktMSlQtazJsbUg1dzVwU2ZUbU1VUGVPeUFsNko0TnRxVVFtQkdaamFpcE5XbldXc1p5NGJ4a3kxS0owOWlCX2FnVE53?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-17T17:21:47+00:00"
-   },
-   {
-    "title": "Giga Energy signs $1 billion lease for Texas AI data center with cloud provider - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXJVZ2hsSFRHcWk0UzI0VUJkVGx2QjRna3I1R0kwU2pnbDVkWlA1SzhxLXZKTElCdWczQjc5VUhzd214OG51Zm9kaFFRbmU3VTItUTJkZ0d2bkVsOWtwaUFraXRLOERhNUNLVHE1MG0xMkFVTTVWNDFsNWhZQkJ5aDhlLWZNc01TamVhVnNlbDZmbmlLV05pRFV3X0g5OHdkZGs2blNEQ2REMDVoS29hbHpFZlRYaHRUdnZxMTN5RTBxSHdD?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-17T14:08:09+00:00"
-   },
-   {
-    "title": "Mexico Risks Missing Out on AI Data Center Boom as Energy Crunch Bites - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb3prRExYanpoNHRhQWJJSndvSGpodmlsdTRyYWl1aWlfSFlXNGZKWkZuZkxuMkd5RUVzZHNhNkpMbmJHMFc1Uzh6b2NjNnVHc0p0S0IxOXVlNnJ1eWdsSjJVbWp2UnhoUmpJNTNvZ2wyLWRLdlZyajNiTFc3RTNtRGEyV3FDdVJEZ2lWN0haNW1oWUVwQlQ4ekRVQXg2YWJxNTd0TU9xaFg5MWpCMzZvTnhSbkRZNEpsWGc?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-17T13:00:06+00:00"
-   },
-   {
-    "title": "Vodafone joint venture to develop two major data center projects in Egypt - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFI4UGRLTEdvWmNaWXV2Y0s3UnlmY2d3TTJTWlZjVENDTlh5YWFwd1RsWUtXb0JrUXpVR290cE4zdTJWUTU3Rlk1ek12RFV1QUJLT0dDLTRCb0EzVEJnbVRxWWU3dWhsNVMzNjVnUldEd3dNQy01Zy0xTnhYdUJJMkZOQkFHRGFxVmxTdG44WU5kQnNkVVlOZ2ItUzFjY1dRSUlHZVRiYzljbTFUTmdmSjZ0ckxCTHR2?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-17T11:29:08+00:00"
-   },
-   {
-    "title": "Pimco Says AI Bond Spreads May Tighten as Data Center Boom Slows - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWFtM196eHg4TkRoTE9kMk9aQXQ0aGpJN1MydkZoQmpTS1BCeHhDLUN0ZmZscjh5aWhTWEVYX0tIN19uaEQ0MUV0NVF2TGVmUHdwQVRQQllCQzdCY0ZtR0FuVHRGbkFBdWhoU0NBeDlNSUxyUFFMNWFXSDJDWXZLTlpHSFFlTzF3aXpESDBTblM3Z3pDcU5EaHFUVE42QkR5LTA3RkdYdkV3VGY4emhFLVl2WDFHQQ?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-17T09:33:48+00:00"
-   },
-   {
-    "title": "Tech showcase: How to balance AI data center power volatility - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMlowUURnV2hqOHBYX2VHbXdGMk9ENGVfOG9Fb3VqdEs2NFR3bWVQeW9wamRhYnpJMTNWazJ4ZUMzSDhIZUtqRE0waWlnUlpfd0s1cHJlNS1MVUxaTTRUcjU0dHZlSDFHVnNRMG9FX3Zmd0pSM2lPY1FZcWxIREM3VDhRQ29NRFFxSGNzdUU3QUUxQS1BTmVfSU03Nk5zSEFmSlJUSnN1RWt0dlItQ2tMVWswZy1RbUxHUWRocnVRSXExZVQ5cktSX0gwcVZYLWNyX2YtMF9CTDZfU1lL?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "title": "U.S. agencies say they initiated investigation into Nvidia partner Megaspeed in 2024 - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmh4RlhBOTRJcDZWeDU3Tnh5cDdEUUZRYmNjTXNSdDc1M0dXUU1UOEI0ZDlpSlZ1MWptTy1IZ3REamdmeGFGazNRSFNTSU1Hc2ppbWVrU0wzNEczbVBQYlhzQkp4XzRGWnRSTGY0LWlHaVUzMExjYVRlX0NLUGhmN0FZMTRaejTSAYwBQVVfeXFMTVVZZF8ySGlfNDkwSS1TV3J1Ylo0aHk2b3A2c2RfRDZOdFJGQ2JNdWhndGphYWl0dGVvaUFyN1daVzVzUmlpVV85XzZGOVZVenZOQjZBUzY4VHpHX1I0ZkdXcE4zVVdxaGU1Wnlsc2NFSGp4RlVWV3lNakdudGlfSXBudFBLSnZHYllkNEw?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-17T06:36:03+00:00"
-   },
-   {
-    "title": "Trump administration orders Commerce to close chip loophole at heart of Nvidia scandal - The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeFlDQ0VJUFBIZS1nQTJUN281Z2JRbmJ4N3JFSEo2cDJYdlpXOWhIWkw4Mm95ZXZXWkQ1MjJGRnZCVkVKUWlVakVub2ZwU0dhVUJKeGtJclFVa2pMZFVMZjRmYUhTbFBZV1BGdENBdGkzMV9nZGRaUkhFcVJMYUtITkN3M0pwRFlsQmkxUXNIaEpPanZIRll1TVNXRFJpVzlDOTNLUTVaNDY1Ql9TVXdV?oc=5",
-    "source_name": "The Washington Post",
-    "source_url": "https://www.washingtonpost.com",
-    "published": "2026-11-17T02:32:13+00:00"
-   },
-   {
-    "title": "Alice Huang’s Husband Built a Data-Center Empire Backed by the Chinese State - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHhHZXp0eFpvVEQwNWQwUXgwSDZETWdWeF9UMTdLaTFLUFN6Q3lvMGI1OU1iYXc3dGszaVJqUWpZTzk3cVlsajJqMWhmYWVfZ2dlNFpxaFh3QVV6d2FTRlBmbC1EZ0dZNDhrWVRadjVaWnQ5c3NiR2d2UEZRdlRIdGEybHRCejhTa2k4cV9LWFlhbkRjRk9CSTVJVmRpUWlRLUI1QWpLeGFjOTZVVjdfaW9nWXRBSjQ?oc=5",
-    "source_name": "WSJ",
-    "source_url": "https://www.wsj.com",
-    "published": "2026-11-17T02:22:00+00:00"
-   },
-   {
-    "title": "Asia’s Data Center Hotbed Hit by US Chip Curbs as Trump Visits - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPak5MQ0ZBa1V4d0xxZHhROWFld3dqQWxkWE1HM0tQZWo1RWo4eEpwVTJnSzNlemgzdEx0TGxaZ2Q1SHhCcHdMeWMwcy0zR3lUZk9ETXM2Mm9kbXRtQzlibjlBZEFrRDZtcm5Ld0JXZW9VYmdjRFVLYUxtYjdYS0M3WHBkV1E1WjdNRS1sd3JwNjV1YnEwVHRPbnVnRTJGZFhOXzlBaDVfbDN0cmFELUk4eks2QQ?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-17T01:09:00+00:00"
-   },
-   {
-    "title": "US Moves to Curb Remote Access to Nvidia’s Advanced AI Chips - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU3diZGZDaW14MTdtajJNSTFnMXF3MWtpODZRZDN3UVVRZXBwQllnQXFRRUFYbTAzQmJkLW1qTDAzZDhyYW54UjdBVjFrZVRzV3JiTVRTdmlybkVtRnZVSWlMTnFvYVp3dkFGeWhUVFdrUE1Na3E0WTVuekRuSm5jN1A2aDBnb1NjYXRhYmJfdjlBQWY1X093Q1hHTDM4ZzNhdlYwNVRn?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-16T23:27:28+00:00"
-   },
-   {
-    "title": "Investors cooled on data-center stocks in third quarter, filings show - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaFpuNnJJVTJrLVZPRnR1Xzg0R2RVSU1EYzdGNU16VHdDbW9XUlhqX0dLbDNtVDZocVlXMU5xdHNhYUtLOGU4QTM5WHo1bFpuSmRzU2hqYmRnZTFXMW1LUlZYWDBOUVpGZ3lhY2dCS1RyendacjdzdjNPZVd4MHVObExnVTlneFFmSC1VdEd1b202VVphY3RadmhFT1V0Z1l2VmdWdnJBSWRwUlpLQWxtY2FpdHRoWGRLU1E?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-16T21:13:00+00:00"
    }
   ],
   "queries": [
