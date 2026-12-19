@@ -31,7 +31,10 @@
    "bench": 5.27135,
    "aeci": 6.1,
    "progb": 7.3,
-   "swem": 7.3
+   "swem": 7.3,
+   "vmme2": 7.3,
+   "graphw": 6.3,
+   "swesw": 5.8
   },
   "t22": {
    "test": 18.6,
@@ -112,10 +115,15 @@
     "cols": [
      "fc2",
      "ale",
+     "aleclaw",
      "tbsci",
      "osw",
      "chart",
+     "mka",
+     "vmme2",
+     "graphw",
      "auto",
+     "auto15",
      "tb4_vendor",
      "aeci"
     ]
@@ -135,10 +143,12 @@
      "en": "Tests that Big Tech and open-weight labs often report but frontier launch tables rarely do. Conditions differ, so read them as rough positions."
     },
     "cols": [
+     "swesw",
      "deepswe",
      "progb",
      "swem",
      "hle",
+     "hled",
      "gdpval",
      "cygym"
     ]
@@ -448,6 +458,28 @@
    }
   },
   {
+   "key": "aleclaw",
+   "label": {
+    "zh": "ALE Claw",
+    "en": "ALE Claw"
+   },
+   "name": {
+    "zh": "Agents' Last Exam v1.1 · ALE Claw",
+    "en": "Agents' Last Exam v1.1 · ALE Claw"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Agents' Last Exam v1.1，用 ALE Claw 测法跑，单位 %。和左边 ALE 列是同一套题，但测法不同，同一个模型两列差得多（如 Claude Sonnet 5.5：60.4% 对 68.8%），所以分开放。分数来自厂商发布表。〔中〕",
+    "en": "Agents' Last Exam v1.1 run with the ALE Claw harness, in %. Same tasks as the ALE column to the left but a different harness, and the same model can score very differently (Claude Sonnet 5.5: 60.4% vs 68.8%), so it gets its own column. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
    "key": "tbsci",
    "label": {
     "zh": "TB-Sci",
@@ -514,6 +546,72 @@
    }
   },
   {
+   "key": "mka",
+   "label": {
+    "zh": "MKA",
+    "en": "MKA"
+   },
+   "name": {
+    "zh": "MKA (Climb WSR)",
+    "en": "MKA (Climb WSR)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "MKA，多模态理解测试，按 Climb WSR 指标计，单位 %。Google 在 Helium 发布表里把它放在「多模态理解」下，没有公开更多说明。分数来自厂商发布表。〔低〕",
+    "en": "MKA, a multimodal understanding test scored by the Climb WSR metric, in %. Google lists it under \"Multimodal understanding\" in the Helium launch table and has published no further detail. Scores come from vendors' launch tables. [low]"
+   }
+  },
+  {
+   "key": "vmme2",
+   "label": {
+    "zh": "Video-MME v2",
+    "en": "Video-MME v2"
+   },
+   "name": {
+    "zh": "Video-MME-v2 (group score)",
+    "en": "Video-MME-v2 (group score)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Video-MME-v2，视频理解测试，按 group score 计，单位 %。分数来自厂商发布表。〔中〕",
+    "en": "Video-MME-v2, a video understanding test scored by group score, in %. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
+   "key": "graphw",
+   "label": {
+    "zh": "GraphWalks",
+    "en": "GraphWalks"
+   },
+   "name": {
+    "zh": "GraphWalks (256K–1M, BFS)",
+    "en": "GraphWalks (256K–1M, BFS)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "GraphWalks，长上下文推理：在 25.6 万到 100 万 token 长的图结构文本里做广度优先搜索（BFS），按 F1 计分，单位 %。只收 256K–1M 这一档。分数来自厂商发布表。〔中〕",
+    "en": "GraphWalks, long-context reasoning: breadth-first search (BFS) over graph-structured text 256K to 1M tokens long, scored by F1, in %. Only the 256K–1M bucket is used. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
    "key": "auto",
    "label": {
     "zh": "Auto",
@@ -533,6 +631,28 @@
    "desc": {
     "zh": "AutomationBench（Zapier 出品），单位 %。跨多个办公软件完成业务流程。分数来自各厂商自己的发布表。〔中〕",
     "en": "AutomationBench (by Zapier), in %. Business workflows spanning several office apps. Scores come from each vendor's launch table. [medium]"
+   }
+  },
+  {
+   "key": "auto15",
+   "label": {
+    "zh": "Auto 1.5",
+    "en": "Auto 1.5"
+   },
+   "name": {
+    "zh": "AutomationBench v1.5 (Pass^5)",
+    "en": "AutomationBench v1.5 (Pass^5)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AutomationBench v1.5（Zapier 出品），单位 %，按 Pass^5 计（同一题跑 5 次都做对才算对）。版本比左边的 Auto 列（多为 v1.0.6）新，两列不能混。分数来自厂商发布表。〔中〕",
+    "en": "AutomationBench v1.5 (by Zapier), in %, scored as Pass^5 (a task counts only if all 5 runs succeed). A newer version than the Auto column to the left (mostly v1.0.6); do not mix the two. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -910,6 +1030,28 @@
    }
   },
   {
+   "key": "swesw",
+   "label": {
+    "zh": "SWE-sweep",
+    "en": "SWE-sweep"
+   },
+   "name": {
+    "zh": "SWE-sweep (mini-SWE harness)",
+    "en": "SWE-sweep (mini-SWE harness)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "ext",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "SWE-sweep，很难的编码测试，单位 %，现在最高约 9%。只收用 mini-SWE 测法跑的分数；Google 自己的 Antigravity CLI 测法、或没写测法的分数不填。分数来自厂商发布表。〔中〕",
+    "en": "SWE-sweep, a very hard coding test, in %; the best score is about 9% today. Only runs with the mini-SWE harness are used; scores from Google's own Antigravity CLI harness, or with no harness stated, are left out. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
    "key": "deepswe",
    "label": {
     "zh": "DeepSWE",
@@ -998,6 +1140,28 @@
    }
   },
   {
+   "key": "hled",
+   "label": {
+    "zh": "HLE-D",
+    "en": "HLE-D"
+   },
+   "name": {
+    "zh": "HLE-Diamond",
+    "en": "HLE-Diamond"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "ext",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "HLE-Diamond，Humanity's Last Exam 的一个子集，单位 %。和左边 HLE 全集列不能混。各家大多没写是否带工具。带 AA 角标的是 Artificial Analysis 自己测的，其余来自厂商发布表。〔中〕",
+    "en": "HLE-Diamond, a subset of Humanity's Last Exam, in %. Do not mix it with the full-set HLE column to the left. Most vendors do not say whether tools were used. Values marked AA were measured by Artificial Analysis; the rest come from vendors' launch tables. [medium]"
+   }
+  },
+  {
    "key": "gdpval",
    "label": {
     "zh": "GDPval",
@@ -1060,10 +1224,91 @@
     }
    },
    "row_tip": {
-    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 AA 自测 62%（xhigh，Hydrogen 55%）；Terminal-Bench-Science AA 自测 59%，Google 表 61.0%（Hydrogen 52.9%，和本表 Hydrogen 的 51.4% 口径不同）；Agents' Last Exam 74.3%（Google 博客，Hydrogen 67.3%，和本表 ALE v1.1 口径不同）；AutomationBench v1.5 52.0%（版本比本列新）；HLE-Diamond 64.7%（子集，不是全集）；GraphWalks 256k–1M 86.8%；Arena WebDev 1755。Vals 两列：12 月 15 日更新的榜上还没有它。",
-    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 62% in AA's own run (xhigh; Hydrogen 55%); Terminal-Bench-Science 59% in AA's run and 61.0% in Google's table (Hydrogen 52.9%, measured differently from this table's 51.4% for Hydrogen); Agents' Last Exam 74.3% (Google blog; Hydrogen 67.3%, measured differently from this table's ALE v1.1); AutomationBench v1.5 52.0% (a newer version than this column); HLE-Diamond 64.7% (a subset, not the full set); GraphWalks 256k–1M 86.8%; Arena WebDev 1755. Vals columns: not yet on the leaderboards updated Dec 15."
+    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 在 Google 表里是 60.0%（按作弊调整，同表 Hydrogen 59.7%、GPT-6.1 Terra 53.3%、Claude Sonnet 5.5 63.9%），AA 自测 62%（xhigh，Hydrogen 55%），这两种测法都和表里 Vals 那列不同；Arena WebDev 1755（Hydrogen 1699）。Vals 两列：12 月 15 日更新的榜上还没有它。",
+    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 at 60.0% in Google's table (cheating-adjusted; the same table gives Hydrogen 59.7%, GPT-6.1 Terra 53.3%, Claude Sonnet 5.5 63.9%) and 62% in AA's own run (xhigh; Hydrogen 55%), both measured differently from the table's Vals column; Arena WebDev 1755 (Hydrogen 1699). Vals columns: not yet on the leaderboards updated Dec 15."
    },
-   "scores": {},
+   "scores": {
+    "aleclaw": {
+     "d": "74.3",
+     "v": 74.3,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "tbsci": {
+     "d": "61.0",
+     "v": 61.0,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。AA 自测是 59%（xhigh）。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium. AA's own run gives 59% (xhigh)."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mka": {
+     "d": "53.8",
+     "v": 53.8,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vmme2": {
+     "d": "64.6",
+     "v": 64.6,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "graphw": {
+     "d": "86.8",
+     "v": 86.8,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "auto15": {
+     "d": "52.0",
+     "v": 52.0,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "swesw": {
+     "d": "9.1",
+     "v": 9.1,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。Google 自己的 Antigravity CLI 测法（并行子代理）是 18.9%，不填。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium. 18.9% with Google's own Antigravity CLI harness (parallel subagents), not used here."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "64.7",
+     "v": 64.7,
+     "note": {
+      "zh": "Google 的 Helium 发布表（12-18），Helium 用最高思考档；方法见 deepmind.google/models/evals-methodology/gemini-helium。",
+      "en": "Google's Helium launch table (Dec 18), Helium at its top thinking level; methodology at deepmind.google/models/evals-methodology/gemini-helium."
+     },
+     "src": "release_table",
+     "cf": "中"
+    }
+   },
    "blank": {
     "aa": {
      "d": {
@@ -1257,8 +1502,8 @@
      "d": "51.4",
      "v": 51.4,
      "note": {
-      "zh": "Google 发布表。",
-      "en": "Google's launch table."
+      "zh": "Google 发布表。Google 在 Helium 发布表（12-18）里给 Hydrogen 52.9%。",
+      "en": "Google's launch table. Google's Helium launch table (Dec 18) gives Hydrogen 52.9%."
      },
      "src": "release_table",
      "cf": "中"
@@ -1279,6 +1524,76 @@
      "note": {
       "zh": "Google 发布表。",
       "en": "Google's launch table."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "aleclaw": {
+     "d": "67.3",
+     "v": 67.3,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mka": {
+     "d": "53.4",
+     "v": 53.4,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vmme2": {
+     "d": "64.1",
+     "v": 64.1,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "graphw": {
+     "d": "58.5",
+     "v": 58.5,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "auto15": {
+     "d": "44.0",
+     "v": 44.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "swesw": {
+     "d": "5.3",
+     "v": 5.3,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。Google 自己的 Antigravity CLI 测法是 13.5%，不填。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen. 13.5% with Google's own Antigravity CLI harness, not used here."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "58.8",
+     "v": 58.8,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Gemini 4 Hydrogen 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
      },
      "src": "release_table",
      "cf": "中"
@@ -2153,6 +2468,76 @@
       "en": "Sonnet 5.5 System Card."
      },
      "src": "system_card",
+     "cf": "中"
+    },
+    "aleclaw": {
+     "d": "68.8",
+     "v": 68.8,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mka": {
+     "d": "52.0",
+     "v": 52.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vmme2": {
+     "d": "49.0",
+     "v": 49.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "graphw": {
+     "d": "77.9",
+     "v": 77.9,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "auto15": {
+     "d": "35.0",
+     "v": 35.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "swesw": {
+     "d": "6.1",
+     "v": 6.1,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "53.3",
+     "v": 53.3,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 Claude Sonnet 5.5 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives Claude Sonnet 5.5."
+     },
+     "src": "release_table",
      "cf": "中"
     }
    }
@@ -3306,6 +3691,76 @@
       "en": "OpenAI's own Multi-select Virology Troubleshooting run on the same VCT questions (322), counted correct only if every choice is right. Scoring may differ from Anthropic's. GPT-6.2 System Card: 46.52%."
      },
      "src": "system_card",
+     "cf": "中"
+    },
+    "aleclaw": {
+     "d": "65.0",
+     "v": 65.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mka": {
+     "d": "43.8",
+     "v": 43.8,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vmme2": {
+     "d": "56.7",
+     "v": 56.7,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "graphw": {
+     "d": "76.0",
+     "v": 76.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "auto15": {
+     "d": "24.0",
+     "v": 24.0,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "swesw": {
+     "d": "6.2",
+     "v": 6.2,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "47.3",
+     "v": 47.3,
+     "note": {
+      "zh": "Google 在 Helium 发布表（12-18）里给 GPT-6.1 Terra 的分数。",
+      "en": "Score Google's Helium launch table (Dec 18) gives GPT-6.1 Terra."
+     },
+     "src": "release_table",
      "cf": "中"
     }
    }
@@ -5416,8 +5871,8 @@
     }
    },
    "row_tip": {
-    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 12 月 11 日已上榜（Vals Index v2.3 56.09%，Terminal-Bench 4.1 39.90%）。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（AA 的测法和表里 Vals 那列不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、HLE-Diamond 36.9%（不是 HLE 全集）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
-    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals listed it by Dec 11 (Vals Index v2.3 56.09%, Terminal-Bench 4.1 39.90%). Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different harness from the table's Vals column), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant), HLE-Diamond at 36.9% (not the full HLE) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
+    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 12 月 11 日已上榜（Vals Index v2.3 56.09%，Terminal-Bench 4.1 39.90%）。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（AA 的测法和表里 Vals 那列不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
+    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals listed it by Dec 11 (Vals Index v2.3 56.09%, Terminal-Bench 4.1 39.90%). Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different harness from the table's Vals column), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
    },
    "scores": {
     "aa": {
@@ -5459,6 +5914,16 @@
      },
      "src": "vals_ai",
      "cf": "高"
+    },
+    "hled": {
+     "d": "36.9<sup>AA</sup>",
+     "v": 36.9,
+     "note": {
+      "zh": "Artificial Analysis 模型页分项，max 档。〔中〕",
+      "en": "Artificial Analysis model-page component, max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    }
   },
@@ -5947,8 +6412,8 @@
     }
    },
    "row_tip": {
-    "zh": "Thinking Machines Lab 的第二代 Inkling 中型号，支持图像输入和可调推理强度。没填进表的：HLE 只报了 HLE-Diamond 28.7%（不是全集带工具）；Chartography 带 Python 是 82.1%（表里只填不带工具的 36.7%）；SWE-bench Pro v2 Hard 86.3%、ARC-AGI v2 81.7%、BrowseComp 90.2% 本表没有这几列。",
-    "en": "The second-generation mid-size Inkling from Thinking Machines Lab, with image input and adjustable reasoning effort. Not in the table: on HLE it reports only HLE-Diamond, 28.7% (not the full set with tools); Chartography with Python is 82.1% (the table takes the no-tools 36.7%); SWE-bench Pro v2 Hard 86.3%, ARC-AGI v2 81.7% and BrowseComp 90.2% have no column here."
+    "zh": "Thinking Machines Lab 的第二代 Inkling 中型号，支持图像输入和可调推理强度。没填进表的：Chartography 带 Python 是 82.1%（表里只填不带工具的 36.7%）；SWE-bench Pro v2 Hard 86.3%、ARC-AGI v2 81.7%、BrowseComp 90.2% 本表没有这几列。",
+    "en": "The second-generation mid-size Inkling from Thinking Machines Lab, with image input and adjustable reasoning effort. Not in the table: Chartography with Python is 82.1% (the table takes the no-tools 36.7%); SWE-bench Pro v2 Hard 86.3%, ARC-AGI v2 81.7% and BrowseComp 90.2% have no column here."
    },
    "scores": {
     "deepswe": {
@@ -6050,6 +6515,16 @@
       "zh": "Thinking Machines 发布博客。AA 模型页 1630.2，AA 现在把这项标作 v2.1（本列其他模型的分数也来自同一个 AA 榜，例如 DeepSeek-V4.1-Flash-1017 两边都是 1746）。〔中〕",
       "en": "Thinking Machines launch post. The AA model page shows 1630.2; AA now labels this v2.1 (the other scores in this column come from the same AA leaderboard, e.g. DeepSeek-V4.1-Flash-1017 is 1746 in both). [medium]"
      }
+    },
+    "hled": {
+     "d": "28.7",
+     "v": 28.7,
+     "note": {
+      "zh": "Thinking Machines 发布博客，没写是否带工具。〔中〕",
+      "en": "Thinking Machines' launch blog; tool use not stated. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -6084,8 +6559,8 @@
     }
    },
    "row_tip": {
-    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：HLE 只报了 HLE-Diamond 15.2%；Chartography 带 Python 是 72.5%（表里只填不带工具的 22.1%）；Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
-    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: on HLE it reports only HLE-Diamond, 15.2%; Chartography with Python is 72.5% (the table takes the no-tools 22.1%); Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
+    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：Chartography 带 Python 是 72.5%（表里只填不带工具的 22.1%）；Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
+    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: Chartography with Python is 72.5% (the table takes the no-tools 22.1%); Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
    },
    "scores": {
     "deepswe": {
@@ -6177,6 +6652,16 @@
       "zh": "Thinking Machines 发布博客。AA 模型页 1318.5，AA 现在把这项标作 v2.1（和本列其他模型同一个 AA 榜）。〔中〕",
       "en": "Thinking Machines launch post. The AA model page shows 1318.5; AA now labels this v2.1 (the same AA leaderboard as the rest of this column). [medium]"
      }
+    },
+    "hled": {
+     "d": "15.2",
+     "v": 15.2,
+     "note": {
+      "zh": "Thinking Machines 发布博客，没写是否带工具。〔中〕",
+      "en": "Thinking Machines' launch blog; tool use not stated. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -6542,8 +7027,8 @@
     }
    },
    "row_tip": {
-    "zh": "Alibaba 的闭源旗舰，主打长程智能体和专业工作，比上一代 Qwen3.8-Max（9 月 2 日，$2 / $6，AA 34）便宜约 25%。没填进表的（Qwen 发布表，经 LLM Stats 转录，xhigh 档）：ProgramBench 31.5（没写口径；同表 Kimi K3.1 Pro 25.0，本列是 31.5，口径不同）；HLE 51.7%（没写是否带工具）；Chartography 54.2%（用了更高的图片分辨率设置）；APEX-Agents v1.1 72.1%、JobBench 68.5%、HLAB-Vals 21.3%、Video-Index 68.1。AA 测 TB-Science 23.3%、TB 4.1 47.5%、HLE-Diamond 44.9%、AutomationBench-AA 72.6%（AA 部分分口径）。",
-    "en": "Alibaba's closed flagship, aimed at long-horizon agentic and professional work, about 25% cheaper than the previous Qwen3.8-Max (Sep 2, $2 / $6, AA 34). Not in the table (Qwen's launch table via LLM Stats, xhigh setting): ProgramBench 31.5 (metric not stated; the same table gives Kimi K3.1 Pro 25.0 against 31.5 in this column, so the metrics differ); HLE 51.7% (tool use not stated); Chartography 54.2% (run at a higher image-resolution setting); APEX-Agents v1.1 72.1%, JobBench 68.5%, HLAB-Vals 21.3%, Video-Index 68.1. AA measured TB-Science 23.3%, TB 4.1 47.5%, HLE-Diamond 44.9% and AutomationBench-AA 72.6% (AA's partial-credit variant)."
+    "zh": "Alibaba 的闭源旗舰，主打长程智能体和专业工作，比上一代 Qwen3.8-Max（9 月 2 日，$2 / $6，AA 34）便宜约 25%。没填进表的（Qwen 发布表，经 LLM Stats 转录，xhigh 档）：ProgramBench 31.5（没写口径；同表 Kimi K3.1 Pro 25.0，本列是 31.5，口径不同）；HLE 51.7%（没写是否带工具）；Chartography 54.2%（用了更高的图片分辨率设置）；APEX-Agents v1.1 72.1%、JobBench 68.5%、HLAB-Vals 21.3%、Video-Index 68.1。AA 测 TB-Science 23.3%、TB 4.1 47.5%、AutomationBench-AA 72.6%（AA 部分分口径）。",
+    "en": "Alibaba's closed flagship, aimed at long-horizon agentic and professional work, about 25% cheaper than the previous Qwen3.8-Max (Sep 2, $2 / $6, AA 34). Not in the table (Qwen's launch table via LLM Stats, xhigh setting): ProgramBench 31.5 (metric not stated; the same table gives Kimi K3.1 Pro 25.0 against 31.5 in this column, so the metrics differ); HLE 51.7% (tool use not stated); Chartography 54.2% (run at a higher image-resolution setting); APEX-Agents v1.1 72.1%, JobBench 68.5%, HLAB-Vals 21.3%, Video-Index 68.1. AA measured TB-Science 23.3%, TB 4.1 47.5% and AutomationBench-AA 72.6% (AA's partial-credit variant)."
    },
    "scores": {
     "aa": {
@@ -6615,6 +7100,16 @@
       "zh": "Artificial Analysis 模型页，AA 现在把这项标作 v2.1（和本列其他模型同一个 AA 榜）。xhigh 档。〔中〕",
       "en": "Artificial Analysis model page, which now labels this v2.1 (the same AA leaderboard as the rest of this column). Xhigh setting. [medium]"
      }
+    },
+    "hled": {
+     "d": "44.9<sup>AA</sup>",
+     "v": 44.9,
+     "note": {
+      "zh": "Artificial Analysis 自己测。〔中〕",
+      "en": "Measured by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    },
    "blank": {

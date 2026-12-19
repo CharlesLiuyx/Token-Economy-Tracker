@@ -2,22 +2,148 @@
  "date": "2026-12-19",
  "model": "Gemini Helium",
  "release": "2026-12-18",
- "price": {"in": 1.5, "out": 7.5, "cached_in": 0.075, "sources": ["https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "https://aistudio.google.com/docs/pricing", "https://thenewstack.io/google-gemini-helium-model/"], "cf": "高"},
+ "price": {
+  "in": 1.5,
+  "out": 7.5,
+  "cached_in": 0.075,
+  "sources": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "https://aistudio.google.com/docs/pricing",
+   "https://thenewstack.io/google-gemini-helium-model/"
+  ],
+  "cf": "高"
+ },
  "independent": {
-  "aa_v5_1": {"xhigh": 55, "high_default": 50, "cost_per_task_xhigh": 3.80, "hydrogen_xhigh": 50, "src": "https://artificialanalysis.ai/articles/gemini-helium", "note": "v5.1 not comparable with the table's v5.0.2 column; left blank"},
-  "aa_tb41": {"helium_xhigh": 62, "hydrogen_xhigh": 55},
-  "aa_tbsci": {"helium_xhigh": 59, "hydrogen_xhigh": 50},
+  "aa_v5_1": {
+   "xhigh": 55,
+   "high_default": 50,
+   "cost_per_task_xhigh": 3.8,
+   "hydrogen_xhigh": 50,
+   "src": "https://artificialanalysis.ai/articles/gemini-helium",
+   "note": "v5.1 not comparable with the table's v5.0.2 column; left blank"
+  },
+  "aa_tb41": {
+   "helium_xhigh": 62,
+   "hydrogen_xhigh": 55
+  },
+  "aa_tbsci": {
+   "helium_xhigh": 59,
+   "hydrogen_xhigh": 50
+  },
   "vals": "not listed on 2026-12-15 update"
  },
  "vendor_table": {
-  "ALE (Claw?)": {"helium": 74.3, "hydrogen": 67.3, "caveat": "Hydrogen differs from ALE v1.1 71.6 in the table: different variant; not filled"},
-  "TB-Sci": {"helium": 61.0, "hydrogen": 52.9, "caveat": "via roo.beehiiv transcription; Hydrogen differs from 51.4 in the table; not filled"},
-  "AutomationBench v1.5 Pass^5": {"helium": 52.0, "hydrogen": 44.0, "caveat": "newer version than the column; not filled"},
-  "HLE-Diamond": {"helium": 64.7, "hydrogen": 58.8, "caveat": "subset; not filled"},
-  "GraphWalks 256k-1M": {"helium": 86.8, "hydrogen": 58.5},
-  "Arena WebDev": {"helium": 1755, "hydrogen": 1699},
-  "SWE-sweep mini-SWE xhigh": {"helium": 9.1, "hydrogen": 5.3}
+  "ALE (Claw?)": {
+   "helium": 74.3,
+   "hydrogen": 67.3,
+   "caveat": "Hydrogen differs from ALE v1.1 71.6 in the table: different variant; not filled"
+  },
+  "TB-Sci": {
+   "helium": 61.0,
+   "hydrogen": 52.9,
+   "caveat": "via roo.beehiiv transcription; Hydrogen differs from 51.4 in the table; not filled"
+  },
+  "AutomationBench v1.5 Pass^5": {
+   "helium": 52.0,
+   "hydrogen": 44.0,
+   "caveat": "newer version than the column; not filled"
+  },
+  "HLE-Diamond": {
+   "helium": 64.7,
+   "hydrogen": 58.8,
+   "caveat": "subset; not filled"
+  },
+  "GraphWalks 256k-1M": {
+   "helium": 86.8,
+   "hydrogen": 58.5
+  },
+  "Arena WebDev": {
+   "helium": 1755,
+   "hydrogen": 1699
+  },
+  "SWE-sweep mini-SWE xhigh": {
+   "helium": 9.1,
+   "hydrogen": 5.3
+  }
  },
  "model_card": "https://deepmind.google/models/model-cards/gemini-helium/ (could not be fetched)",
- "aa_v5_1_announcement": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+ "aa_v5_1_announcement": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+ "vendor_table_full": {
+  "source": "Google Helium launch table image (provided by Charles 2026-12-19); methodology deepmind.google/models/evals-methodology/gemini-helium",
+  "columns": [
+   "Gemini Helium",
+   "Gemini Hydrogen",
+   "GPT-6.1 Terra",
+   "Claude Sonnet 5.5"
+  ],
+  "rows": {
+   "AA Index v5.1": [
+    55,
+    50,
+    47,
+    52
+   ],
+   "SWE-sweep mini-SWE": [
+    9.1,
+    5.3,
+    6.2,
+    6.1
+   ],
+   "SWE-sweep Antigravity CLI": [
+    18.9,
+    13.5,
+    null,
+    null
+   ],
+   "Terminal-Bench 4.1 cheating adjusted": [
+    60.0,
+    59.7,
+    53.3,
+    63.9
+   ],
+   "ALE v1.1 ALE Claw": [
+    74.3,
+    67.3,
+    65.0,
+    68.8
+   ],
+   "AutomationBench v1.5 Pass^5": [
+    52.0,
+    44.0,
+    24.0,
+    35.0
+   ],
+   "MKA Climb WSR": [
+    53.8,
+    53.4,
+    43.8,
+    52.0
+   ],
+   "Video-MME-v2 group score": [
+    64.6,
+    64.1,
+    56.7,
+    49.0
+   ],
+   "GraphWalks 256k-1M BFS F1": [
+    86.8,
+    58.5,
+    76.0,
+    77.9
+   ],
+   "Terminal-Bench Science native harness": [
+    61.0,
+    52.9,
+    58.3,
+    59.9
+   ],
+   "HLE-Diamond": [
+    64.7,
+    58.8,
+    47.3,
+    53.3
+   ]
+  },
+  "placement": "new columns aleclaw, mka, vmme2, graphw, auto15, swesw, hled; tbsci filled for Helium; AA v5.1 and TB 4.1 kept in tips (column versions differ)"
+ }
 }

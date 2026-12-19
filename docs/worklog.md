@@ -128,3 +128,4 @@
 2026-12-18 | Claude Code（本机，Opus 5.5） | 用户确认 YipitData 表最后一列（82.5B）是 11 月底，锚点备注去掉「月份推定」 | 下一步：Anthropic 有同期公司披露后去掉该点的 in_fit
 2026-12-19 | routine（Opus 5.5，本机） | 管道健康；两家无新 ARR 披露（Anthropic 10-31 810 亿、OpenAI 11-30 约 500 亿）；重点模型名单 DeepSeek V4.1 Flash 1017 换为 1214；速读加 Nvidia 分成条款、Green Chile 管道延期、Gemini Helium 与 Mistral 5 定价、OpenRouter 周用量 | 下一步：Anthropic 锚点已 49 天，继续盯新披露；盯 170 亿芯片借款是否签约、Nvidia 分成条款是否定稿；Muse Ember 1.1 免费期用量约 12-22 移出窗口后再看留存
 2026-12-19 | routine（Opus 5.5，云端） | llm-release-bench：加 Gemini Helium（12-18，$1.50/$7.50）；AA 已升 v5.1，本表 AA 列仍是 v5.0.2，Helium 的 v5.1 55 只写在提示里；Hydrogen 加被接替说明；快照 12-19 | 下一步：AA 列整体迁到 v5.1（需全部模型的 v5.1 分）；等 Vals 测 Helium；Helium 模型卡没能打开
+2026-12-19 | Charles 要求（Opus 5.5，云端） | llm-release-bench：按 Google Helium 发布表截图补分：新增 7 列（ALE Claw、MKA、Video-MME v2、GraphWalks、Auto 1.5、SWE-sweep、HLE-Diamond），Helium 补 TB-Sci；GLM-5.4 / Qwen4-Max / Inkling 2 的 HLE-Diamond 从提示移进表 | 下一步：AA 列迁 v5.1；定时任务要求已加「看截图里的分数表」
