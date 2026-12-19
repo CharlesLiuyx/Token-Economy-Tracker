@@ -2,7 +2,7 @@
 
 > TL;DR：非官方 frontend API，三个 rankings 端点；「日频」靠我们每日快照滚动 7 天数据累积。
 > 何时读我：改 scripts/fetch/openrouter.py、面板 2a–2d 口径、或端点疑似改版时。
-> 最后核对日期：2026-12-01（端点结构未变；重点模型名单加入 gemini-4-neon，见「重点模型名单」）
+> 最后核对日期：2026-12-19（端点结构未变；重点模型名单 DeepSeek 换代为 1214 版，见「重点模型名单」）
 
 ## Endpoint（无公开承诺，UA 需带浏览器标识）
 
@@ -40,7 +40,8 @@ performance / programming-language / task-spend`（未入库，需要时再加�
   gemini-4-carbon / gpt-6.1-sol / deepseek-v4.1-flash-1017 / grok-4.7 / kimi-k3.1-pro /
   glm-5.3-flash），旧名单见 git 历史；2026-12-01 加入 gemini-4-neon（11-28 起反超持续下滑的 gemini-4-carbon，12-01 为其 3.6 倍），
   carbon 暂留以观察 12-01 涨价后的走势，确认不再回升后移除。2026-12-07：gpt-6.1-sol 换为 gpt-6.2-sol
-  （12-05 反超，12-07 为 2.49T vs 1.91T，旧款连续两天下滑）；移除 gemini-4-carbon（12-01 起 0.97T→0.71T 未回升）。
+  （12-05 反超，12-07 为 2.49T vs 1.91T，旧款连续两天下滑）；移除 gemini-4-carbon（12-01 起 0.97T→0.71T 未回升）。2026-12-19：deepseek-v4.1-flash-1017
+  换为 1214（12-19 反超，85.2T vs 66.7T，旧款连降四天）。
 
 ## 坑
 
