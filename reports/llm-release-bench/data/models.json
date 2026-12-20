@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-19",
+  "snapshot": "2026-12-20",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -1224,8 +1224,8 @@
     }
    },
    "row_tip": {
-    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 在 Google 表里是 60.0%（按作弊调整，同表 Hydrogen 59.7%、GPT-6.1 Terra 53.3%、Claude Sonnet 5.5 63.9%），AA 自测 62%（xhigh，Hydrogen 55%），这两种测法都和表里 Vals 那列不同；Arena WebDev 1755（Hydrogen 1699）。Vals 两列：12 月 15 日更新的榜上还没有它。",
-    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 at 60.0% in Google's table (cheating-adjusted; the same table gives Hydrogen 59.7%, GPT-6.1 Terra 53.3%, Claude Sonnet 5.5 63.9%) and 62% in AA's own run (xhigh; Hydrogen 55%), both measured differently from the table's Vals column; Arena WebDev 1755 (Hydrogen 1699). Vals columns: not yet on the leaderboards updated Dec 15."
+    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 在 Google 表里是 60.0%（按作弊调整，同表 Hydrogen 59.7%、GPT-6.1 Terra 53.3%、Claude Sonnet 5.5 63.9%），AA 自测 62%（xhigh，Hydrogen 55%），这两种测法都和表里 Vals 那列（46.97%）不同；Arena WebDev 1755（Hydrogen 1699）。",
+    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 at 60.0% in Google's table (cheating-adjusted; the same table gives Hydrogen 59.7%, GPT-6.1 Terra 53.3%, Claude Sonnet 5.5 63.9%) and 62% in AA's own run (xhigh; Hydrogen 55%), both measured differently from the table's Vals column (46.97%); Arena WebDev 1755 (Hydrogen 1699)."
    },
    "scores": {
     "aleclaw": {
@@ -1307,6 +1307,26 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "vals": {
+     "d": "63.55",
+     "v": 63.55,
+     "note": {
+      "zh": "Vals Index v2.3（12-17 更新，12-18 上榜），全榜 36 行里排第 10。每题成本 $1.66，平均每题 9 分 10 秒。比 Hydrogen（67.30%）低。〔高〕",
+      "en": "Vals Index v2.3 (updated Dec 17, listed Dec 18), #10 of 36 rows. Cost per task $1.66; 9m10s per task on average. Below Hydrogen (67.30%). [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
+    },
+    "tb4_vals": {
+     "d": "46.97",
+     "v": 46.97,
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测（12-17 更新），全榜 45 行里排第 17。每题成本 $1.27。比 Hydrogen（53.53%）低；Google 自报 60.0%、AA 自测 62% 用的是别的测法。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run (updated Dec 17), #17 of 45 rows. Cost per task $1.27. Below Hydrogen (53.53%); Google's own 60.0% and AA's 62% use other harnesses. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
     }
    },
    "blank": {
@@ -1318,26 +1338,6 @@
      "tip": {
       "zh": "AA 12 月 18 日上榜时已换成指数 v5.1：xhigh 55（每题 $3.80），默认 high 50；同版 Hydrogen xhigh 50。v5.1 用 FrontierPhysics 换掉 CritPt，平均比 v5.0.2 低约 3 分，AA 说两版不能直接比；本列仍是 v5.0.2，所以不填。〔高〕",
       "en": "AA listed it on Dec 18 under Index v5.1: 55 at xhigh ($3.80 per task), 50 at the default high; Hydrogen is 50 at xhigh on the same version. v5.1 swaps CritPt for FrontierPhysics and runs about 3 points below v5.0.2, and AA says the two are not directly comparable; this column is still v5.0.2, so it is left blank. [high]"
-     }
-    },
-    "vals": {
-     "d": {
-      "zh": "—",
-      "en": "—"
-     },
-     "tip": {
-      "zh": "Vals Index v2.3（12-15 更新）还没有列它。",
-      "en": "Not yet listed on the Vals Index v2.3 (updated Dec 15)."
-     }
-    },
-    "tb4_vals": {
-     "d": {
-      "zh": "—",
-      "en": "—"
-     },
-     "tip": {
-      "zh": "Vals 的 Terminal-Bench 4.1 榜还没有列它。AA 自测是 62%（xhigh），见模型名提示。",
-      "en": "Not yet on Vals' Terminal-Bench 4.1 leaderboard. AA's own run gives 62% (xhigh); see the model-name tip."
      }
     }
    }
