@@ -4,6 +4,33 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-20
+    items:
+      - tag: ARR
+        text:
+          zh: SemiAnalysis 估计，年末假期会把 Anthropic 12-31 的用量运行率压低约 14%，而 Q4 用量收入只受约 5% 影响。原因在口径：运行率按最近 28 天用量费 ×13 加月订阅费 ×12 计算，假期集中落在这 28 天里。这是第三方估计；公司最近披露仍是 10-31 的约 810 亿美元。
+          en: "SemiAnalysis estimates the year-end holidays will cut Anthropic's Dec 31 usage run-rate by about 14%, but Q4 usage revenue by only about 5%. The gap comes from the definition: run-rate is the last 28 days of usage fees times 13 plus monthly subscriptions times 12, and the holidays cluster in that 28-day window. This is a third-party estimate; the latest company figure is still about $81B as of Oct 31."
+        source_url: https://finance.yahoo.com/technology/ai/articles/anthropic-end-run-rate-takes-050041706.html
+      - tag: ARR
+        text:
+          zh: 据 Fortune 12-16 报道，OpenAI 最多 200 亿美元的新一轮融资仍未募满：一位投资人称 11 月初已完成 110 亿，其余尚未到位。目标估值 1.25 万亿美元，低于最初的至少 1.4 万亿。OpenAI 未回应置评请求。
+          en: "OpenAI's new round of up to $20B is still unfilled, Fortune reported on Dec 16: one investor said $11B closed in early November, with the rest outstanding. The target valuation is $1.25T, down from at least $1.4T originally. OpenAI did not respond to requests for comment."
+        source_url: https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/
+      - tag: DC
+        text:
+          zh: Core Scientific 12-17 称得州 Hunt County 园区已开工，AMD 租下其中 110 MW 的 IT 容量，首批机房预计 2028 年上半年交付。园区可出租容量估计约 285 MW。信息来自媒体转述，本站未见公司原始公告。
+          en: "Core Scientific said on Dec 17 that construction is underway at its Hunt County, Texas campus, where AMD has leased 110 MW of IT capacity; the first space is due in 1H 2028. Estimated leasable capacity at the campus is about 285 MW. This is from press coverage; we have not seen the company's original announcement."
+        source_url: https://wearethefrontier.org/world/us/tx/2026/12/18/core-scientific-hunt-county-texas-data-center
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-20 为 306.7 万亿 token，比前一天只多 0.2%，前一天的增幅是 2.9%。DeepSeek V4.1 Flash 的 1214 版升到 98.3 万亿，占全平台 32%；旧版 1017 降到 58.2 万亿。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 306.7T tokens on Dec 20, up just 0.2% from a day earlier, after a 2.9% rise the day before. The 1214 version of DeepSeek V4.1 Flash reached 98.3T, 32% of the platform, while the older 1017 version fell to 58.2T."
+        source_url: "#p-or_weekly_total"
+      - tag: GPU
+        text:
+          zh: Vast.ai 上 B200 租价中位数 12-20 为 $7.50/小时，7 天跌 8%、30 天跌 14%；H200 为 $4.61，30 天跌 12%。H100 中位数为 $3.40，30 天前是 $1.99，但当天只有 15 条报价，中位数容易随报价构成跳动，不宜当作普遍涨价。
+          en: "On Vast.ai, the median B200 rental price was $7.50/hr on Dec 20, down 8% in 7 days and 14% in 30 days; H200 was $4.61, down 12% in 30 days. The H100 median was $3.40 versus $1.99 30 days earlier, but with only 15 offers it swings with the mix of listings and should not be read as a broad price rise."
+        source_url: "#p-gpu_table"
   - date: 2026-12-19
     items:
       - tag: GPU
