@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-21",
+ "model": "Muse Glimmer 1.5",
+ "release": "2026-12-18",
+ "sources": ["https://research.meta.ai/blog/muse-glimmer-1-5", "https://dev.meta.ai/models/muse-glimmer", "https://www.vals.ai/models/meta_muse-glimmer-1.5-30b", "https://explainx.ai/blog/meta-muse-glimmer-1-5-30b-open-weights-muse-inference-local-agents-apache-2-december-2026"],
+ "license": "Apache-2.0", "params": "30B dense", "price": "none published",
+ "meta_table_columns": ["Glimmer 1.5 (xhigh)", "Glimmer 1.0 (high)", "Inkling 2 Mini (xhigh)", "Qwen 3.8-27B (xhigh)", "Qwen4-35B-A3B (xhigh)"],
+ "meta_table": {
+  "AA-Briefcase v1.1 Elo": [1547, 480, 1263, 1391, 1485],
+  "GDP.pdf-AA": [26.8, 10.0, 16.8, 16.4, 15.6],
+  "AutomationBench-AA": [65.0, 6.8, 41.8, 48.2, 57.9],
+  "Terminal-Bench-Science 0.1-AA": [18.1, 0.0, 1.4, 0.5, 5.2],
+  "ALE v1.1": [39.7, 13.2, 20.7, 24.8, 28.9],
+  "DeepSWE v1.1": [74.1, 4.4, 48.2, 49.1, 63.0],
+  "FrontierCode-AA 2.0": [26.2, 1.3, 15.1, 14.9, 16.1],
+  "Terminal-Bench 4.1-AA": [34.9, 0.5, 5.6, 5.6, 21.2],
+  "OSWorld v2.1": [32.1, 1.9, 10.0, 22.4, 17.2],
+  "ScreenSpot Pro original": [72.6, 60.4, 76.5, 60.2, 70.0],
+  "ScreenSpot Pro with Python": [83.9, 53.7, 87.7, 43.3, 71.4],
+  "Chartography original": [29.8, 13.0, 22.1, 14.5, 20.5],
+  "Chartography with Python": [78.0, 13.5, 72.5, 51.2, 67.7],
+  "VideoMME v2": [66.0, 52.3, 56.6, 61.1, 62.8],
+  "Omnilingual GAIA en": [84.0, 73.2, 72.2, 72.2, 78.3],
+  "Omnilingual GAIA non-en": [73.0, 62.4, 59.0, 61.3, 63.9],
+  "Multiloko avg EM": [74.9, 58.9, 73.1, 60.7, 46.3],
+  "Multiloko gap EM (lower better)": [46.4, 72.4, 49.2, 68.8, 66.0],
+  "HLE Diamond-AA": [24.7, 9.1, 15.2, 15.3, 11.1],
+  "AA-Omniscience v1.1": [-5.9, -32.0, -9.0, -6.0, 2.0],
+  "MLCR-AA": [23.3, null, null, 22.8, 5.6]
+ },
+ "independent": {"vals_index": 56.78, "vals_rank": "22/37", "tb41_vals": 37.37, "tb41_rank": "27/46", "vals_cost": "not given", "aa_v5_1": 31, "aa_v5_0_2_meta_cited": 34},
+ "caveats": "Table read via WebFetch (dev.meta.ai blocked for curl by network policy); Glimmer 1.0 and Qwen 3.8-27B not in the report. OSWorld subset and VideoMME scoring not stated. AA-run columns (tb41aa, tbsciaa, autoaa, aabrief, gdppdf, aaomni, mlcr) added to the independent group."
+}

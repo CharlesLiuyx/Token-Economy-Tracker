@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-20",
+  "snapshot": "2026-12-21",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -34,7 +34,18 @@
    "swem": 7.3,
    "vmme2": 7.3,
    "graphw": 6.3,
-   "swesw": 5.8
+   "swesw": 5.8,
+   "tb41aa": 6.6,
+   "tbsciaa": 6.9,
+   "aabrief": 7.6,
+   "gdppdf": 7.0,
+   "aaomni": 7.4,
+   "sspro": 8.3,
+   "omgaia": 6.6,
+   "mloko": 5.8,
+   "chartpy": 5.6,
+   "autoaa": 5.4,
+   "mlcr": 5.4
   },
   "t22": {
    "test": 18.6,
@@ -95,7 +106,14 @@
     "cols": [
      "aa",
      "vals",
-     "tb4_vals"
+     "tb4_vals",
+     "tb41aa",
+     "tbsciaa",
+     "autoaa",
+     "aabrief",
+     "gdppdf",
+     "aaomni",
+     "mlcr"
     ]
    },
    {
@@ -119,11 +137,15 @@
      "tbsci",
      "osw",
      "chart",
+     "chartpy",
+     "sspro",
      "mka",
      "vmme2",
      "graphw",
      "auto",
      "auto15",
+     "omgaia",
+     "mloko",
      "tb4_vendor",
      "aeci"
     ]
@@ -414,6 +436,160 @@
    }
   },
   {
+   "key": "tb41aa",
+   "label": {
+    "zh": "TB 4.1-AA",
+    "en": "TB 4.1-AA"
+   },
+   "name": {
+    "zh": "Terminal-Bench 4.1（AA 测）",
+    "en": "Terminal-Bench 4.1 (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Terminal-Bench 4.1，Artificial Analysis 自己用同一套测法测，单位 %。和左边 Vals 测的 TB 4.1 列测法不同，不能混。来源：AA 模型页、AA 评测文章，或厂商发布表里引用的 AA 数。〔中〕",
+    "en": "Terminal-Bench 4.1 as run by Artificial Analysis with one harness, in %. A different harness from the Vals TB 4.1 column to the left; do not mix them. Sources: AA model pages, AA evaluation articles, or AA figures cited in vendor launch tables. [medium]"
+   }
+  },
+  {
+   "key": "tbsciaa",
+   "label": {
+    "zh": "TB-Sci-AA",
+    "en": "TB-Sci-AA"
+   },
+   "name": {
+    "zh": "Terminal-Bench-Science 0.1（AA 测）",
+    "en": "Terminal-Bench-Science 0.1 (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Terminal-Bench-Science 0.1，Artificial Analysis 自己测，单位 %。和「厂商自报」组的 TB-Sci 列测法不同，不能混。〔中〕",
+    "en": "Terminal-Bench-Science 0.1 as run by Artificial Analysis, in %. A different harness from the vendor-reported TB-Sci column; do not mix them. [medium]"
+   }
+  },
+  {
+   "key": "autoaa",
+   "label": {
+    "zh": "Auto-AA",
+    "en": "Auto-AA"
+   },
+   "name": {
+    "zh": "AutomationBench-AA（v1.0.6，AA 测）",
+    "en": "AutomationBench-AA (v1.0.6, AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AutomationBench-AA v1.0.6，Artificial Analysis 用 Zapier 的 AutomationBench 自己测，按部分分计，单位 %。和「厂商自报」组的 Auto 列计分不同，不能混。AA 指数 v5.1 已升到 1.5 版，本列只收 v1.0.6。〔中〕",
+    "en": "AutomationBench-AA v1.0.6: Artificial Analysis runs Zapier's AutomationBench itself with partial credit, in %. Scored differently from the vendor-reported Auto column; do not mix them. AA Index v5.1 has moved to version 1.5; this column takes v1.0.6 only. [medium]"
+   }
+  },
+  {
+   "key": "aabrief",
+   "label": {
+    "zh": "AA-Briefcase",
+    "en": "AA-Briefcase"
+   },
+   "name": {
+    "zh": "AA-Briefcase v1.1",
+    "en": "AA-Briefcase v1.1"
+   },
+   "unit": {
+    "zh": " Elo",
+    "en": " Elo"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA-Briefcase v1.1，单位 Elo。Artificial Analysis 让模型两两比较完成职业文档任务，越高越好。Elo 会随参赛模型变化漂移，取数时间不同的数只能粗比。〔中〕",
+    "en": "AA-Briefcase v1.1, in Elo. Artificial Analysis compares models head to head on professional document tasks; higher is better. Elo drifts as the field changes, so figures taken at different times compare only roughly. [medium]"
+   }
+  },
+  {
+   "key": "gdppdf",
+   "label": {
+    "zh": "GDP.pdf-AA",
+    "en": "GDP.pdf-AA"
+   },
+   "name": {
+    "zh": "GDP.pdf-AA（v1.1 之前）",
+    "en": "GDP.pdf-AA (before v1.1)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "GDP.pdf-AA，单位 %。Artificial Analysis 测模型读懂专业 PDF 并回答问题。AA 指数 v5.1 已升到智能体版 v1.1，本列只收之前一版的分数。〔中〕",
+    "en": "GDP.pdf-AA, in %. Artificial Analysis tests whether a model can read professional PDFs and answer questions about them. AA Index v5.1 has moved to the agentic v1.1; this column takes only the earlier version. [medium]"
+   }
+  },
+  {
+   "key": "aaomni",
+   "label": {
+    "zh": "Omniscience",
+    "en": "Omniscience"
+   },
+   "name": {
+    "zh": "AA-Omniscience v1.1",
+    "en": "AA-Omniscience v1.1"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "minmax",
+   "desc": {
+    "zh": "AA-Omniscience v1.1 指数，-100 到 100。Artificial Analysis 测知识准确度并扣掉幻觉：答对加分、答错扣分、不答不扣，所以可以是负数。〔中〕",
+    "en": "AA-Omniscience v1.1 index, from -100 to 100. Artificial Analysis measures knowledge accuracy net of hallucination: right answers add, wrong answers subtract and abstaining costs nothing, so scores can be negative. [medium]"
+   }
+  },
+  {
+   "key": "mlcr",
+   "label": {
+    "zh": "MLCR-AA",
+    "en": "MLCR-AA"
+   },
+   "name": {
+    "zh": "MLCR-AA",
+    "en": "MLCR-AA"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "MLCR-AA，单位 %。Artificial Analysis 的一项推理测试，Meta 的 Glimmer 1.5 发布表把它列在「推理」下，没给更多说明。〔低〕",
+    "en": "MLCR-AA, in %. A reasoning test from Artificial Analysis; Meta's Glimmer 1.5 launch table lists it under \"Reasoning\" with no further detail. [low]"
+   }
+  },
+  {
    "key": "fc2",
    "label": {
     "zh": "FC 2.0",
@@ -546,6 +722,50 @@
    }
   },
   {
+   "key": "chartpy",
+   "label": {
+    "zh": "Chart+Py",
+    "en": "Chart+Py"
+   },
+   "name": {
+    "zh": "Chartography（带 Python）",
+    "en": "Chartography (with Python)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Chartography 带 Python 工具，单位 %。和左边不带工具的 Chartography 列分开。分数来自厂商发布表。〔中〕",
+    "en": "Chartography with a Python tool, in %. Kept apart from the no-tools Chartography column to the left. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
+   "key": "sspro",
+   "label": {
+    "zh": "ScreenSpot Pro",
+    "en": "ScreenSpot Pro"
+   },
+   "name": {
+    "zh": "ScreenSpot Pro（原始设置）",
+    "en": "ScreenSpot Pro (original)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "ScreenSpot Pro，单位 %。在专业软件的高分辨率截图里找到指定的界面元素。只收不带工具的原始设置，带 Python 的分数写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "ScreenSpot Pro, in %. Finding a named interface element in high-resolution screenshots of professional software. Only the original no-tools setting is used; with-Python scores are in the cell tips. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
    "key": "mka",
    "label": {
     "zh": "MKA",
@@ -653,6 +873,50 @@
    "desc": {
     "zh": "AutomationBench v1.5（Zapier 出品），单位 %，按 Pass^5 计（同一题跑 5 次都做对才算对）。版本比左边的 Auto 列（多为 v1.0.6）新，两列不能混。分数来自厂商发布表。〔中〕",
     "en": "AutomationBench v1.5 (by Zapier), in %, scored as Pass^5 (a task counts only if all 5 runs succeed). A newer version than the Auto column to the left (mostly v1.0.6); do not mix the two. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
+   "key": "omgaia",
+   "label": {
+    "zh": "Omni GAIA",
+    "en": "Omni GAIA"
+   },
+   "name": {
+    "zh": "Omnilingual GAIA（英文）",
+    "en": "Omnilingual GAIA (English)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Omnilingual GAIA，单位 %。多语言版的 GAIA 通用助手任务。列里是英文题的分数，非英文题的分数写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "Omnilingual GAIA, in %. A multilingual version of the GAIA general-assistant tasks. The column shows the English score; the non-English score is in the cell tip. Scores come from vendors' launch tables. [medium]"
+   }
+  },
+  {
+   "key": "mloko",
+   "label": {
+    "zh": "Multiloko",
+    "en": "Multiloko"
+   },
+   "name": {
+    "zh": "Multiloko（带搜索，平均 EM）",
+    "en": "Multiloko (with search, average EM)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Multiloko，单位 %。多语言知识问答，带搜索，按平均精确匹配（EM）计。各语言之间的差距（gap EM，越低越好）写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "Multiloko, in %. Multilingual knowledge questions with search, scored by average exact match (EM). The gap between languages (gap EM, lower is better) is in the cell tip. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1224,8 +1488,8 @@
     }
    },
    "row_tip": {
-    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 在 Google 表里是 60.0%（按作弊调整，同表 Hydrogen 59.7%、GPT-6.1 Terra 53.3%、Claude Sonnet 5.5 63.9%），AA 自测 62%（xhigh，Hydrogen 55%），这两种测法都和表里 Vals 那列（46.97%）不同；Arena WebDev 1755（Hydrogen 1699）。",
-    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 at 60.0% in Google's table (cheating-adjusted; the same table gives Hydrogen 59.7%, GPT-6.1 Terra 53.3%, Claude Sonnet 5.5 63.9%) and 62% in AA's own run (xhigh; Hydrogen 55%), both measured differently from the table's Vals column (46.97%); Arena WebDev 1755 (Hydrogen 1699)."
+    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：AA 指数 v5.1 55（xhigh，见 AA 格子）；Terminal-Bench 4.1 在 Google 表里是 60.0%（按作弊调整，同表 Hydrogen 59.7%、GPT-6.1 Terra 53.3%、Claude Sonnet 5.5 63.9%），和表里 Vals 那列（46.97%）测法不同；Arena WebDev 1755（Hydrogen 1699）。",
+    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: AA Index v5.1 55 (xhigh; see the AA cell); Terminal-Bench 4.1 at 60.0% in Google's table (cheating-adjusted; the same table gives Hydrogen 59.7%, GPT-6.1 Terra 53.3%, Claude Sonnet 5.5 63.9%), measured differently from the table's Vals column (46.97%); Arena WebDev 1755 (Hydrogen 1699)."
    },
    "scores": {
     "aleclaw": {
@@ -1327,6 +1591,36 @@
      },
      "src": "vals_ai",
      "cf": "高"
+    },
+    "tb41aa": {
+     "d": "62",
+     "v": 62,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "59",
+     "v": 59,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1753",
+     "v": 1753,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    },
    "blank": {
@@ -1596,6 +1890,36 @@
       "en": "Score Google's Helium launch table (Dec 18) gives Gemini 4 Hydrogen."
      },
      "src": "release_table",
+     "cf": "中"
+    },
+    "tb41aa": {
+     "d": "55",
+     "v": 55,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "50",
+     "v": 50,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1563",
+     "v": 1563,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18），xhigh 档。〔中〕",
+      "en": "Artificial Analysis' Gemini Helium article (Dec 18), xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
      "cf": "中"
     }
    },
@@ -2804,6 +3128,26 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "tb41aa": {
+     "d": "59",
+     "v": 59,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18）里给 Opus 5.5 的对照分数，max 档。〔中〕",
+      "en": "Comparison score for Opus 5.5 in Artificial Analysis' Gemini Helium article (Dec 18), max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "59",
+     "v": 59,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18）里给 Opus 5.5 的对照分数，max 档。〔中〕",
+      "en": "Comparison score for Opus 5.5 in Artificial Analysis' Gemini Helium article (Dec 18), max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    }
   },
@@ -3210,6 +3554,16 @@
       "en": "OpenAI's own Multi-select Virology Troubleshooting on the same VCT questions, counted correct only if every choice is right. Scoring may differ from Anthropic's. GPT-6.3 Astra System Card: 62.39% (65.57% refusal-adjusted)."
      },
      "src": "system_card",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1751",
+     "v": 1751,
+     "note": {
+      "zh": "Artificial Analysis 的 Gemini Helium 评测文章（12-18）里给 GPT-6.3 Astra 的对照分数，max 档。〔中〕",
+      "en": "Comparison score for GPT-6.3 Astra in Artificial Analysis' Gemini Helium article (Dec 18), max setting. [medium]"
+     },
+     "src": "artificial_analysis",
      "cf": "中"
     }
    }
@@ -4350,6 +4704,267 @@
    }
   },
   {
+   "id": "muse-glimmer-1-5",
+   "name": "Muse Glimmer 1.5",
+   "short": "Glimmer 1.5",
+   "vendor": "meta",
+   "status": "public",
+   "open_weights": true,
+   "release": "2026-12-18",
+   "license": {
+    "d": "Apache 2.0",
+    "tip": {
+     "zh": "Apache-2.0（Meta 研究博客、dev.meta.ai 模型页），可以商用。权重在 Hugging Face 和 dev.meta.ai。〔高〕",
+     "en": "Apache-2.0 (Meta's research blog and dev.meta.ai model page), commercial use allowed. Weights are on Hugging Face and dev.meta.ai. [high]"
+    }
+   },
+   "params": {
+    "d": "30B / 30B",
+    "tip": {
+     "zh": "Meta 研究博客：稠密模型，30B 参数，全部激活；和 Glimmer 1.0 同一架构。输入文字、图片和视频；4-bit KV 缓存量化后 32 GB 内存可跑 100 万 token 上下文。〔高〕",
+     "en": "Meta's research blog: a dense 30B model, all parameters active, on the same architecture as Glimmer 1.0. Takes text, image and video; with 4-bit KV-cache quantization, 32 GB of memory runs a 1M-token context. [high]"
+    }
+   },
+   "row_tip": {
+    "zh": "Meta 12 月 18 日开源的 30B 稠密小模型，单张游戏显卡能跑，推理强度 low 到 xhigh 可调。Meta 没公布 API 价。表里 Inkling 2 Mini、Qwen4-35B-A3B 的同项分数也来自 Meta 这张表。没填进表的：ScreenSpot Pro 带 Python 83.9%；Multiloko 语言差距 46.4（越低越好）；Omnilingual GAIA 非英文 73.0%；AA 指数 v5.1 是 31（AA 自测）。Vals 另测 Finance Index 57.15%、Legal Index 76.12%。",
+    "en": "Meta's Dec 18 open-weight 30B dense model, small enough for one gaming GPU, with reasoning effort from low to xhigh. Meta has published no API price. The Inkling 2 Mini and Qwen4-35B-A3B scores in the same columns also come from Meta's table. Not in the table: ScreenSpot Pro with Python 83.9%; Multiloko language gap 46.4 (lower is better); Omnilingual GAIA non-English 73.0%; AA Index v5.1 31 (AA's own run). Vals also measured Finance Index 57.15% and Legal Index 76.12%."
+   },
+   "blank": {
+    "price_in": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Meta 没公布 API 价：权重开放，可以本地跑。〔中〕",
+      "en": "No API price published by Meta: the weights are open and run locally. [medium]"
+     }
+    },
+    "price_out": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "Meta 没公布 API 价：权重开放，可以本地跑。〔中〕",
+      "en": "No API price published by Meta: the weights are open and run locally. [medium]"
+     }
+    }
+   },
+   "scores": {
+    "aa": {
+     "d": "34",
+     "v": 34,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis v5.0.2 分数（xhigh），经 explainx 转录；AA 自己现在按 v5.1 列为 31，两版不能直接比。〔低〕",
+      "en": "Artificial Analysis v5.0.2 score (xhigh) cited in Meta's launch table, via explainx's transcription; AA itself now lists it at 31 on v5.1, and the two versions are not directly comparable. [low]"
+     },
+     "src": "vendor_self_report",
+     "cf": "低"
+    },
+    "vals": {
+     "d": "56.78",
+     "v": 56.78,
+     "note": {
+      "zh": "Vals Index v2.3（12-18 上榜），全榜 37 行里排第 22，开放权重模型里第 6。Vals 页没给每题成本。〔高〕",
+      "en": "Vals Index v2.3 (listed Dec 18), #22 of 37 rows and #6 among open-weight models. The Vals page gives no cost per task. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
+    },
+    "tb4_vals": {
+     "d": "37.37",
+     "v": 37.37,
+     "note": {
+      "zh": "Vals 用 mini-SWE-agent 统一测，全榜 46 行里排第 27。Vals 页没给每题成本。〔高〕",
+      "en": "Vals' uniform mini-SWE-agent run, #27 of 46 rows. The Vals page gives no cost per task. [high]"
+     },
+     "src": "vals_ai",
+     "cf": "高"
+    },
+    "tb41aa": {
+     "d": "34.9",
+     "v": 34.9,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "18.1",
+     "v": 18.1,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "autoaa": {
+     "d": "65.0",
+     "v": 65.0,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1547",
+     "v": 1547,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "gdppdf": {
+     "d": "26.8",
+     "v": 26.8,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aaomni": {
+     "d": "-5.9",
+     "v": -5.9,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "mlcr": {
+     "d": "23.3",
+     "v": 23.3,
+     "note": {
+      "zh": "Meta 发布表引用的 Artificial Analysis 分数，xhigh 档。〔中〕",
+      "en": "Artificial Analysis figure cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "fc2": {
+     "d": "26.2<sup>AA</sup>",
+     "v": 26.2,
+     "note": {
+      "zh": "FrontierCode-AA 2.0（Artificial Analysis 测），Meta 发布表引用，xhigh 档。〔中〕",
+      "en": "FrontierCode-AA 2.0 (run by Artificial Analysis), cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "24.7<sup>AA</sup>",
+     "v": 24.7,
+     "note": {
+      "zh": "HLE Diamond-AA（Artificial Analysis 测），Meta 发布表引用，xhigh 档。〔中〕",
+      "en": "HLE Diamond-AA (run by Artificial Analysis), cited in Meta's launch table, xhigh setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "ale": {
+     "d": "39.7",
+     "v": 39.7,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "deepswe": {
+     "d": "74.1",
+     "v": 74.1,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "chart": {
+     "d": "29.8",
+     "v": 29.8,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。不带工具的原始设置。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Original no-tools setting."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "chartpy": {
+     "d": "78.0",
+     "v": 78.0,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "sspro": {
+     "d": "72.6",
+     "v": 72.6,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。带 Python 是 83.9%。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. 83.9% with Python."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "osw": {
+     "d": "32.1",
+     "v": 32.1,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。Meta 写的是 OSWorld v2.1，没说是不是离线子集。〔低〕",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Meta says OSWorld v2.1 without saying whether it is the offline subset. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "vmme2": {
+     "d": "66.0",
+     "v": 66.0,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。Meta 没写计分方式。〔低〕",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Meta does not state the scoring method. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "omgaia": {
+     "d": "84.0",
+     "v": 84.0,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。非英文题 73.0%。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. 73.0% on non-English tasks."
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mloko": {
+     "d": "74.9",
+     "v": 74.9,
+     "note": {
+      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。语言差距（gap EM，越低越好）46.4。",
+      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Language gap (gap EM, lower is better) 46.4."
+     },
+     "src": "release_table",
+     "cf": "中"
+    }
+   }
+  },
+  {
    "id": "muse-wonder-full",
    "name": "Muse Wonder Full",
    "short": "Wonder Full",
@@ -4944,6 +5559,16 @@
       "zh": "Vals 用 mini-SWE-agent 统一测（Terminal-Bench 4.1，2026-12-14 更新），全榜 44 行里排第 18，±5.17。max 档。每题成本 $0.68。1017 是 30.30%。DeepSeek 用 Claude Code 自报 61.1%，AA 测 53%。〔高〕",
       "en": "Run by Vals with mini-SWE-agent (Terminal-Bench 4.1, updated 2026-12-14), #18 of 44 rows, ±5.17. Max setting. Cost per task $0.68. 1017: 30.30%. DeepSeek reports 61.1% with Claude Code; AA measures 53%. [high]"
      }
+    },
+    "tbsciaa": {
+     "d": "30",
+     "v": 30,
+     "note": {
+      "zh": "Artificial Analysis 用 mini-SWE-agent 测；约 41% 的尝试用光了 100 万上下文。〔中〕",
+      "en": "Run by Artificial Analysis with mini-SWE-agent; about 41% of attempts ran out of the 1M context. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    }
   },
@@ -5871,8 +6496,8 @@
     }
    },
    "row_tip": {
-    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 12 月 11 日已上榜（Vals Index v2.3 56.09%，Terminal-Bench 4.1 39.90%）。没填进表的：AA 模型页分项（max 档）Terminal-Bench 4.1 46.5%（AA 的测法和表里 Vals 那列不同）、Terminal-Bench-Science 0.1 24.8%（本列只收厂商发布表）、AutomationBench-AA 69.4%（AA 部分分口径）、AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
-    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals listed it by Dec 11 (Vals Index v2.3 56.09%, Terminal-Bench 4.1 39.90%). Not in the table: AA model-page components (max setting) Terminal-Bench 4.1 at 46.5% (a different harness from the table's Vals column), Terminal-Bench-Science 0.1 at 24.8% (this column takes vendor launch tables only), AutomationBench-AA at 69.4% (AA's partial-credit variant) and an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
+    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；AA 12 月 4 日上榜，指数 42。Vals 12 月 11 日已上榜（Vals Index v2.3 56.09%，Terminal-Bench 4.1 39.90%）。没填进表的：AA 模型页的 AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
+    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; AA listed it on Dec 4 at Index 42. Vals listed it by Dec 11 (Vals Index v2.3 56.09%, Terminal-Bench 4.1 39.90%). Not in the table: an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
    },
    "scores": {
     "aa": {
@@ -5918,6 +6543,36 @@
     "hled": {
      "d": "36.9<sup>AA</sup>",
      "v": 36.9,
+     "note": {
+      "zh": "Artificial Analysis 模型页分项，max 档。〔中〕",
+      "en": "Artificial Analysis model-page component, max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tb41aa": {
+     "d": "46.5",
+     "v": 46.5,
+     "note": {
+      "zh": "Artificial Analysis 模型页分项，max 档。〔中〕",
+      "en": "Artificial Analysis model-page component, max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "24.8",
+     "v": 24.8,
+     "note": {
+      "zh": "Artificial Analysis 模型页分项，max 档。〔中〕",
+      "en": "Artificial Analysis model-page component, max setting. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "autoaa": {
+     "d": "69.4",
+     "v": 69.4,
      "note": {
       "zh": "Artificial Analysis 模型页分项，max 档。〔中〕",
       "en": "Artificial Analysis model-page component, max setting. [medium]"
@@ -6412,8 +7067,8 @@
     }
    },
    "row_tip": {
-    "zh": "Thinking Machines Lab 的第二代 Inkling 中型号，支持图像输入和可调推理强度。没填进表的：Chartography 带 Python 是 82.1%（表里只填不带工具的 36.7%）；SWE-bench Pro v2 Hard 86.3%、ARC-AGI v2 81.7%、BrowseComp 90.2% 本表没有这几列。",
-    "en": "The second-generation mid-size Inkling from Thinking Machines Lab, with image input and adjustable reasoning effort. Not in the table: Chartography with Python is 82.1% (the table takes the no-tools 36.7%); SWE-bench Pro v2 Hard 86.3%, ARC-AGI v2 81.7% and BrowseComp 90.2% have no column here."
+    "zh": "Thinking Machines Lab 的第二代 Inkling 中型号，支持图像输入和可调推理强度。没填进表的：SWE-bench Pro v2 Hard 86.3%、ARC-AGI v2 81.7%、BrowseComp 90.2% 本表没有这几列。",
+    "en": "The second-generation mid-size Inkling from Thinking Machines Lab, with image input and adjustable reasoning effort. Not in the table: SWE-bench Pro v2 Hard 86.3%, ARC-AGI v2 81.7% and BrowseComp 90.2% have no column here."
    },
    "scores": {
     "deepswe": {
@@ -6559,8 +7214,8 @@
     }
    },
    "row_tip": {
-    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：Chartography 带 Python 是 72.5%（表里只填不带工具的 22.1%）；Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
-    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: Chartography with Python is 72.5% (the table takes the no-tools 22.1%); Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
+    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
+    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
    },
    "scores": {
     "deepswe": {
@@ -6581,16 +7236,6 @@
      "note": {
       "zh": "Thinking Machines 发布博客，mini-swe-agent v2.4.6。同表 Qwen3.8-27B 也是 5.6%、Gemma 4 31B 0.0%。〔中〕",
       "en": "Thinking Machines' launch post, mini-swe-agent v2.4.6. The same table gives Qwen3.8-27B 5.6% too and Gemma 4 31B 0.0%. [medium]"
-     }
-    },
-    "auto": {
-     "d": "41.8",
-     "v": 41.8,
-     "src": "release_table",
-     "cf": "中",
-     "note": {
-      "zh": "Thinking Machines 发布博客，AutomationBench-AA v1.0.6（Artificial Analysis 测）。〔中〕",
-      "en": "Thinking Machines' launch post, AutomationBench-AA v1.0.6 (run by Artificial Analysis). [medium]"
      }
     },
     "chart": {
@@ -6662,6 +7307,136 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "ale": {
+     "d": "20.7",
+     "v": 20.7,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "osw": {
+     "d": "10.0",
+     "v": 10.0,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Meta 没说是不是离线子集。〔低〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Meta does not say whether this is the offline subset. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "vmme2": {
+     "d": "56.6",
+     "v": 56.6,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Meta 没写计分方式。〔低〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Meta does not state the scoring method. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "chartpy": {
+     "d": "72.5",
+     "v": 72.5,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Thinking Machines 发布博客也是 72.5%。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Thinking Machines' launch blog also gives 72.5%. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "sspro": {
+     "d": "76.5",
+     "v": 76.5,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。带 Python 是 87.7%。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. 87.7% with Python. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "omgaia": {
+     "d": "72.2",
+     "v": 72.2,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。非英文题 59.0%。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. 59.0% on non-English tasks. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mloko": {
+     "d": "73.1",
+     "v": 73.1,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。语言差距 49.2。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Language gap 49.2. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "tb41aa": {
+     "d": "5.6",
+     "v": 5.6,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "1.4",
+     "v": 1.4,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1263",
+     "v": 1263,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "gdppdf": {
+     "d": "16.8",
+     "v": 16.8,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aaomni": {
+     "d": "-9.0",
+     "v": -9.0,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "autoaa": {
+     "d": "41.8",
+     "v": 41.8,
+     "src": "release_table",
+     "cf": "中",
+     "note": {
+      "zh": "Thinking Machines 发布博客，AutomationBench-AA v1.0.6（Artificial Analysis 测）。〔中〕",
+      "en": "Thinking Machines' launch post, AutomationBench-AA v1.0.6 (run by Artificial Analysis). [medium]"
+     }
     }
    }
   },
@@ -7027,8 +7802,8 @@
     }
    },
    "row_tip": {
-    "zh": "Alibaba 的闭源旗舰，主打长程智能体和专业工作，比上一代 Qwen3.8-Max（9 月 2 日，$2 / $6，AA 34）便宜约 25%。没填进表的（Qwen 发布表，经 LLM Stats 转录，xhigh 档）：ProgramBench 31.5（没写口径；同表 Kimi K3.1 Pro 25.0，本列是 31.5，口径不同）；HLE 51.7%（没写是否带工具）；Chartography 54.2%（用了更高的图片分辨率设置）；APEX-Agents v1.1 72.1%、JobBench 68.5%、HLAB-Vals 21.3%、Video-Index 68.1。AA 测 TB-Science 23.3%、TB 4.1 47.5%、AutomationBench-AA 72.6%（AA 部分分口径）。",
-    "en": "Alibaba's closed flagship, aimed at long-horizon agentic and professional work, about 25% cheaper than the previous Qwen3.8-Max (Sep 2, $2 / $6, AA 34). Not in the table (Qwen's launch table via LLM Stats, xhigh setting): ProgramBench 31.5 (metric not stated; the same table gives Kimi K3.1 Pro 25.0 against 31.5 in this column, so the metrics differ); HLE 51.7% (tool use not stated); Chartography 54.2% (run at a higher image-resolution setting); APEX-Agents v1.1 72.1%, JobBench 68.5%, HLAB-Vals 21.3%, Video-Index 68.1. AA measured TB-Science 23.3%, TB 4.1 47.5% and AutomationBench-AA 72.6% (AA's partial-credit variant)."
+    "zh": "Alibaba 的闭源旗舰，主打长程智能体和专业工作，比上一代 Qwen3.8-Max（9 月 2 日，$2 / $6，AA 34）便宜约 25%。没填进表的（Qwen 发布表，经 LLM Stats 转录，xhigh 档）：ProgramBench 31.5（没写口径；同表 Kimi K3.1 Pro 25.0，本列是 31.5，口径不同）；HLE 51.7%（没写是否带工具）；Chartography 54.2%（用了更高的图片分辨率设置）；APEX-Agents v1.1 72.1%、JobBench 68.5%、HLAB-Vals 21.3%、Video-Index 68.1。",
+    "en": "Alibaba's closed flagship, aimed at long-horizon agentic and professional work, about 25% cheaper than the previous Qwen3.8-Max (Sep 2, $2 / $6, AA 34). Not in the table (Qwen's launch table via LLM Stats, xhigh setting): ProgramBench 31.5 (metric not stated; the same table gives Kimi K3.1 Pro 25.0 against 31.5 in this column, so the metrics differ); HLE 51.7% (tool use not stated); Chartography 54.2% (run at a higher image-resolution setting); APEX-Agents v1.1 72.1%, JobBench 68.5%, HLAB-Vals 21.3%, Video-Index 68.1."
    },
    "scores": {
     "aa": {
@@ -7110,6 +7885,36 @@
      },
      "src": "artificial_analysis",
      "cf": "中"
+    },
+    "tb41aa": {
+     "d": "47.5",
+     "v": 47.5,
+     "note": {
+      "zh": "Artificial Analysis 自己测。〔中〕",
+      "en": "Measured by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "23.3",
+     "v": 23.3,
+     "note": {
+      "zh": "Artificial Analysis 自己测。〔中〕",
+      "en": "Measured by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "autoaa": {
+     "d": "72.6",
+     "v": 72.6,
+     "note": {
+      "zh": "Artificial Analysis 自己测。〔中〕",
+      "en": "Measured by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    },
    "blank": {
@@ -7160,8 +7965,8 @@
     }
    },
    "row_tip": {
-    "zh": "Qwen4 系列第一个开放权重的小模型，原生多模态，Apache 2.0。Vals 还没测。没填进表的（Hugging Face 模型卡）：DeepSWE 61.8%（没写版本，本列只收 v1.1）；Chartography 27.8%（用了更高的图片分辨率设置）；GPQA Diamond 86.9%、APEX-Agents v1.1 59.0%。AA 测 TB 4.1 21.2%、TB-Science 5.2%、AutomationBench-AA 57.9%（AA 部分分口径）。",
-    "en": "The first open-weight Qwen4 model, a small natively multimodal model under Apache 2.0. Vals has not tested it yet. Not in the table (Hugging Face card): DeepSWE 61.8% (version not stated; this column takes v1.1 only); Chartography 27.8% (run at a higher image-resolution setting); GPQA Diamond 86.9% and APEX-Agents v1.1 59.0%. AA measured TB 4.1 at 21.2%, TB-Science at 5.2% and AutomationBench-AA at 57.9% (AA's partial-credit variant)."
+    "zh": "Qwen4 系列第一个开放权重的小模型，原生多模态，Apache 2.0。Vals 还没测。没填进表的（Hugging Face 模型卡）：DeepSWE 61.8%（没写版本，本列只收 v1.1）；Chartography 27.8%（用了更高的图片分辨率设置）；GPQA Diamond 86.9%、APEX-Agents v1.1 59.0%。",
+    "en": "The first open-weight Qwen4 model, a small natively multimodal model under Apache 2.0. Vals has not tested it yet. Not in the table (Hugging Face card): DeepSWE 61.8% (version not stated; this column takes v1.1 only); Chartography 27.8% (run at a higher image-resolution setting); GPQA Diamond 86.9% and APEX-Agents v1.1 59.0%."
    },
    "scores": {
     "aa": {
@@ -7183,6 +7988,176 @@
       "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），xhigh 档；Qwen 模型卡同样引用 AA 的这一项。〔中〕",
       "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), xhigh setting; Qwen's model card cites the same AA figure. [medium]"
      }
+    },
+    "ale": {
+     "d": "28.9",
+     "v": 28.9,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "deepswe": {
+     "d": "63.0",
+     "v": 63.0,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Meta 表标 v1.1；Qwen 自己的卡是 61.8%（没写版本）。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Meta's table labels it v1.1; Qwen's own card gives 61.8% (version not stated). [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "osw": {
+     "d": "17.2",
+     "v": 17.2,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Meta 没说是不是离线子集。〔低〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Meta does not say whether this is the offline subset. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "chart": {
+     "d": "20.5",
+     "v": 20.5,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。不带工具的原始设置；Qwen 卡里 27.8% 用了更高的图片分辨率。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Original no-tools setting; the 27.8% on Qwen's card used a higher image resolution. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "chartpy": {
+     "d": "67.7",
+     "v": 67.7,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "sspro": {
+     "d": "70.0",
+     "v": 70.0,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。带 Python 是 71.4%。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. 71.4% with Python. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "vmme2": {
+     "d": "62.8",
+     "v": 62.8,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Meta 没写计分方式。〔低〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Meta does not state the scoring method. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "omgaia": {
+     "d": "78.3",
+     "v": 78.3,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。非英文题 63.9%。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. 63.9% on non-English tasks. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "mloko": {
+     "d": "46.3",
+     "v": 46.3,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。语言差距 66.0。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Language gap 66.0. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "tb41aa": {
+     "d": "21.2",
+     "v": 21.2,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。和 AA 模型页一致。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Matches AA's model page. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "tbsciaa": {
+     "d": "5.2",
+     "v": 5.2,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。和 AA 模型页一致。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Matches AA's model page. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "autoaa": {
+     "d": "57.9",
+     "v": 57.9,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。和 AA 模型页一致。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Matches AA's model page. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aabrief": {
+     "d": "1485",
+     "v": 1485,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "gdppdf": {
+     "d": "15.6",
+     "v": 15.6,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "aaomni": {
+     "d": "2.0",
+     "v": 2.0,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "mlcr": {
+     "d": "5.6",
+     "v": 5.6,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
+    },
+    "hled": {
+     "d": "11.1<sup>AA</sup>",
+     "v": 11.1,
+     "note": {
+      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Artificial Analysis 测。〔中〕",
+      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Run by Artificial Analysis. [medium]"
+     },
+     "src": "artificial_analysis",
+     "cf": "中"
     }
    }
   }
@@ -7658,6 +8633,19 @@
     "en": "Muse Ember 1.1. $0.07 / $0.35, 30% cheaper than 1.0; AA 41."
    },
    "open_weights": false
+  },
+  {
+   "lane": "meta",
+   "date": "2026-12-18",
+   "label": {
+    "zh": "Glimmer 1.5",
+    "en": "Glimmer 1.5"
+   },
+   "tip": {
+    "zh": "Muse Glimmer 1.5，30B 开源稠密模型，Apache 2.0。Vals Index 56.78%。",
+    "en": "Muse Glimmer 1.5, an open-weight 30B dense model under Apache 2.0. Vals Index 56.78%."
+   },
+   "open_weights": true
   },
   {
    "lane": "deepseek",
@@ -9897,6 +10885,42 @@
      "en": "Big Tech and open-weight models: Big Tech (xAI, Meta, Amazon, Nvidia, Alibaba)"
     },
     "items": [
+     {
+      "title": {
+       "zh": "Meta 研究博客：Muse Glimmer 1.5",
+       "en": "Meta research blog: Muse Glimmer 1.5"
+      },
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "date": "2026-12-18",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "Meta 开发者站：Muse Glimmer 模型页（发布表）",
+       "en": "Meta developer site: Muse Glimmer model page (launch table)"
+      },
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "date": "2026-12-18",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "Vals AI：Muse Glimmer 1.5 模型页",
+       "en": "Vals AI: Muse Glimmer 1.5 model page"
+      },
+      "url": "https://www.vals.ai/models/meta_muse-glimmer-1.5-30b",
+      "date": "2026-12-18",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "explainx：Muse Glimmer 1.5（AA v5.0.2 分数转录）",
+       "en": "explainx: Muse Glimmer 1.5 (transcribes the AA v5.0.2 score)"
+      },
+      "url": "https://explainx.ai/blog/meta-muse-glimmer-1-5-30b-open-weights-muse-inference-local-agents-apache-2-december-2026",
+      "date": "2026-12-18",
+      "accessed": true
+     },
      {
       "title": "xAI API Release Notes",
       "url": "https://docs.x.ai/release-notes",
