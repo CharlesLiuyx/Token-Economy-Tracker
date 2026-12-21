@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-21
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-21 为 307.8 万亿 token，一周涨 23%（12-14 为 250.0 万亿），增量几乎全来自 DeepSeek：其模型合计从 101.7 万亿升到 177.9 万亿，占比由 40.7% 升到 57.8%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 307.8T tokens on Dec 21, up 23% in a week (250.0T on Dec 14). Nearly all of the gain came from DeepSeek, whose models rose from 101.7T to 177.9T combined, taking their share from 40.7% to 57.8%."
+        source_url: "#p-or_weekly_total"
+      - tag: Token
+        text:
+          zh: 同期 Anthropic 模型在 OpenRouter 的 7 天合计从 21.8 万亿降到 17.9 万亿（−18%），被 OpenAI（20.1 万亿）反超；claude-opus-5.5 一周降 23%。参照去年：claude-4.5-sonnet 周用量 2025-12-22 当周比前一周降 13%，2026-01-05 当周回升到假期前的 1.27 倍，眼下的下滑可能部分是假期效应。
+          en: "Over the same week, Anthropic models' combined 7-day volume on OpenRouter fell from 21.8T to 17.9T (-18%), dropping behind OpenAI (20.1T); claude-opus-5.5 fell 23%. For reference, claude-4.5-sonnet's weekly volume dropped 13% in the week of Dec 22, 2025, then rebounded to 1.27x its pre-holiday level in the week of Jan 5, 2026, so part of the current dip may be seasonal."
+        source_url: "#p-or_tracked"
+      - tag: DC
+        text:
+          zh: 现代汽车集团 12-18 在韩国全罗北道签署 Saemangeum AI 数据中心投资协议，总投资由 5.8 万亿韩元提高到 10 万亿韩元（约 75 亿美元），计划 2027 年 3 月开工、2029 年商用；另投 3442 亿韩元建 200 MW 光伏。报道未给出数据中心的 IT 容量。
+          en: "Hyundai Motor Group signed investment agreements on Dec 18 for its Saemangeum AI data center in North Jeolla, South Korea, raising the total from 5.8T won to 10T won (about $7.5B). Groundbreaking is planned for March 2027 and commercial operation for 2029, plus a separate 344.2B won, 200 MW solar plant. The report gives no IT capacity for the data center."
+        source_url: https://www.koreatimes.co.kr/business/companies/20261218/hyundai-signs-agreements-for-75-bil-ai-data-center-project-in-saemangeum
   - date: 2026-12-20
     items:
       - tag: ARR
