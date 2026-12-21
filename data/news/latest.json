@@ -1,13 +1,20 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-20",
- "fetched_at": "2026-12-20T01:05:39+00:00",
+ "snapshot_date": "2026-12-21",
+ "fetched_at": "2026-12-21T01:19:54+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbjRxQ1gxTG52bUkwWXBPQkpGQnltU2RtOVJDM0VXSXNMM0ltTnNtVjJJWEZpY0hCWWFxeF9GekxneXRVTUVXbVdXUkI4TTNpSXoxbHpHcFEzSHRmbjA5WllDOFFvWVMtQnlYNVVuaGZqMzFERzdLcmdPbnhrNk1QRTB3YkVlMFE3LVkxeGpqNno3dGp5YlV6V3ZtTFJvbU5lT0ZXY250SzIxT09VVGNFT1drRXJ5ZnNmekxMLW1lWmcza1lKRTdnZXdWaU1WdW8wbUNpa1Z0bWhoaE56SWcxUW05VHFUTEluQXBxUWJFVkMzVVZwNHd1Z2RiUmpWX011RmRITm85VVE0SVBza292SlZtZHdicEtpMjI3Mm8wdlZMeTZGbGZzaFZ0YzZTN1UzUWVTUXcydkc3MzNEQkJLOVJVUGVtMUdpdG1lYlRBRnFFak52bjVLdl9B?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-20T11:50:00+00:00"
+   },
    {
     "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmFMcmVweWR6aEtuRjdCZ1B2ZU1oUnoweTZoeG0yR2g0bFhOYXQwLWsxcFZ0RndiVHl6b3ZTa3hmNWQwYTkteG9XTm9BNkc0NndiMDZqQklQbkw1Q0R5WU0yamZHUjRCb3AyYUxyUVlta3VOSDZCUFpqMHQxX3lnbVU0Nk41VkRRX1lyWVE2TGM0dUcyRHFaT1F1Q1pWZzlDa3o5a3JRU08ySzJETjVQNUVLRU8?oc=5",
@@ -1381,6 +1388,13 @@
     "published": "2026-11-28T08:20:46+00:00"
    },
    {
+    "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSQ?oc=5",
+    "source_name": "CNBC",
+    "source_url": "https://www.cnbc.com",
+    "published": "2026-11-28T08:00:00+00:00"
+   },
+   {
     "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
     "source_name": "Bloomberg.com",
@@ -2093,20 +2107,6 @@
     "source_name": "CNBC",
     "source_url": "https://www.cnbc.com",
     "published": "2026-11-18T08:09:43+00:00"
-   },
-   {
-    "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE1DbkROaFNtN1I2UjJPOW9Ca0pJNXBFYWVBTldRbjEtTEJKeFBCM3BLeWwtVE9OazNIbFNyTzYtcUxJTVhKQ0JEUUZ0MHVCRDFkWTVxX1Q2OFJGd243RldhZFVnY0pZS2RqRFBXVmxDTG1OS1V2aHNPT2NiTFRnUEJCVjFYSm1qU3g3SQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-18T08:09:43+00:00"
-   },
-   {
-    "title": "Interim Nvidia CEO Says It’s No Longer Sending AI Chips to China - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk5ZV2dpR3EyVEtJcVdSZTBCVGl6UE1qZ1gzNWdiaHJ3WGR1S3NUd2VRcWVzUWhjanFicXVzNi1zRWZNel9EdlVOaC1uMUFCckRXMkRGWkRZeHdZUnE4VTdtUkZ2N0dITkRYa040X29HanoxODdGVXV3NzEyOGhnR1VOb2VwcFNIcHFJQlFrNXM3T1hqQlN5WnB0MHJTU0R2cTZOUnBNbV9Ubm81clFKM0x5cHRxdw?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T00:09:00+00:00"
    }
   ],
   "queries": [
