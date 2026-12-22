@@ -1,13 +1,55 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-21",
- "fetched_at": "2026-12-21T01:19:54+00:00",
+ "snapshot_date": "2026-12-22",
+ "fetched_at": "2026-12-22T03:22:16+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Americans voted to stop data centers. See what’s happening instead. - The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFhM3BJN2ZHbTlVeHpHY0ZqSWQycGhTeXdmaVE3aE9ONmgwRTU4aUNwdVRkUWpzWmxUbzNzNWRZa290QnFBV2tXa1F5V2ptem9YOC1fTktzYktPR095ZlFlY0ZhQUJKRzU4cTdZekhhRXU3WndfYmtvTWdvMXUyNlFndy1kZnozSEp1dXFlTTBCZ1JsaGlTSDBod29DNk16REpMemptSllCckFSZ1c5SW94cWFiZkg2dHFwcWVEV1ZjQQ?oc=5",
+    "source_name": "The Washington Post",
+    "source_url": "https://www.washingtonpost.com",
+    "published": "2026-12-21T19:00:01+00:00"
+   },
+   {
+    "title": "Inside Lambda’s $33 Billion Plan for a Gigawatt-Scale Alabama Data Center Campus - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYUJqNHRTQlBRYVZxTTJudGpzaldtdTZHZncyVGRJWGN5M2dXYnM2V1VUeFpRNC1BTk1qVmFZMTFGV01IblowU1dfZmx3OGxJaWFWTGo1Zl9GR1NSYXQ1R1ZkZzExbERmeU4zcWNTaXB2ZnJTYm9KV0ZNWks2bzJaMjNjQzRjYUc4QktBMkdScFN1TnBtS3V1V1JjcWVsY1F5ZVA3VERZVHV3eVNta0JHZFBxcGpKQ2Q2aTlIT1Q1THYtSDdSTTZrdlYwNXVlTEdKbGxyaVIzT3o?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-21T18:33:49+00:00"
+   },
+   {
+    "title": "Nscale's paused Monarch Compute Campus suffered partial structural collapse - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFJTQVFHanVQSzY2NW9WZ0hxTS1LeVVJcTd6bC00eXVMS1ZDcnRqNmFtTXk0VkR2ak5HTnNTMTVfV2pQdXo2ckY1N0haS1h1UVg4eHN0YnJFeHk4RWg4dC1mQjZqYU5xYmQ2LUx3NllaeHRWRno3eVR5anBMTERhV0RlaGRtcW9McWtxR1hTbXpLREd0WGQwSzJ6d2VfVkhTUURLN0FpSFdVaWd2N2ctcVNGX0xfVTJaMG1ya2UtVEQ?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-21T16:54:03+00:00"
+   },
+   {
+    "title": "Nvidia withdraws from SBTi carbon emission initiative - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2lNeUpuX1FZYVJESjllaWtRREZQRmlKUXJaeHlMTEpMZ1ludFdEQnZBTGtMT1hzZjNfTk92QmtIekRzbW85T29NdVp1NzVuWXUzcHU2dHB3ZTkxbkwza0pfeUVNM2dmNU9SUHhJWUhMeWV5UTdXX0FLSmhndFVwY1ZYY1VXNjJabDVxdWV2NjJrekFwTkVYTVpOS0hsZw?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-21T15:52:27+00:00"
+   },
+   {
+    "title": "AI Boom Threatens US Cuts in Greenhouse Gas Emissions, BNEF Says - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDg0U3h2ckJtalY5NktKanhRSnk3SDYzNlJJQVo2WjhEY2xnRGp0bnZsanhEbnFITGp1QmpwV1lTcDZPUi15RUN4Vm9uWl9NM0VfMjcxaXF1QWYzVF96c1NqSUc2cU5Pa1pFU1hXWkJOVF9NcnhQWFR6dmhDdnpVZ2hMdUZEOVE5Smp5X2lUcjhsSDBPT3B3U0NhZzVERHlnTVF0VWtIbmVzVUV1SnY1bVljWTQ?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-21T13:00:00+00:00"
+   },
+   {
+    "title": "Nscale’s Data Center for Anthropic Damaged Before Pause, Report Says - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFFUZlNoQVJGWTlxejFWM1BFbl9FNS1CdGNKSnFpYmlUMkRzUkZ4eHgxN1RwVV95S19aOWNFN3ZDYXF1cjNsOGwwWkREcHhpZDZlZG9WQm1GNGIybmlPWDUyX0ZiY0RWa2tKMldNNnFTOGhnX09GbHp4Z3lOdkViY3gtamJVS1NMU2IxN2FfOVNkNGJKbTJ2ZkVhemZDblhxSjliekd6OXlhel9DQkJjZjd6Nmo?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-21T07:07:00+00:00"
+   },
    {
     "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors - Tom's Hardware",
     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbjRxQ1gxTG52bUkwWXBPQkpGQnltU2RtOVJDM0VXSXNMM0ltTnNtVjJJWEZpY0hCWWFxeF9GekxneXRVTUVXbVdXUkI4TTNpSXoxbHpHcFEzSHRmbjA5WllDOFFvWVMtQnlYNVVuaGZqMzFERzdLcmdPbnhrNk1QRTB3YkVlMFE3LVkxeGpqNno3dGp5YlV6V3ZtTFJvbU5lT0ZXY250SzIxT09VVGNFT1drRXJ5ZnNmekxMLW1lWmcza1lKRTdnZXdWaU1WdW8wbUNpa1Z0bWhoaE56SWcxUW05VHFUTEluQXBxUWJFVkMzVVZwNHd1Z2RiUmpWX011RmRITm85VVE0SVBza292SlZtZHdicEtpMjI3Mm8wdlZMeTZGbGZzaFZ0YzZTN1UzUWVTUXcydkc3MzNEQkJLOVJVUGVtMUdpdG1lYlRBRnFFak52bjVLdl9B?oc=5",
@@ -2065,48 +2107,6 @@
     "source_name": "Tom's Hardware",
     "source_url": "https://www.tomshardware.com",
     "published": "2026-11-18T15:30:00+00:00"
-   },
-   {
-    "title": "Cameron County commissioners reject SpaceX tax break request for $24bn Texas data center - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcFo2bHlMdTRNQzJpSnNNc1c2SXJYSXUzejJVM2tFNlNic3U2VHdkdV9yMXRjaHd3R0Z1SnJISVB0a0lnRF9yZHB6QW5kWFFOODVzWXpYN1pSVlZUTXhoeHlGWlE2bUxNQThkM200U2NOaXlGX2pxM09FcTNXZ0lIRkJxQTcza25aNXIwUjdSU29JOEMxNWotUER2NVVGeTFlUUduQ09DU2U2cWpzaExGQmxjRS1wdmk3Mjh1ekgxY0g5MlRiQ21rS1YtWQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-18T15:29:43+00:00"
-   },
-   {
-    "title": "Elon Musk’s SpaceXAI suffers chemical spill at Mississippi AI data center — up to 6,000 gallons of propylene glycol heat transfer fluid lost, environment agency says no threat to residents - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZ1VEeEVXR1Q4WFZKaUpUSUZ4enFaTV9PVzRxNVhVemMxNWZNUDl4NTBQRW5lQ3R1RnNkeXVXdEhaZEkwLVE5YklDSl9qZnlZakJ2dUNZdVRMYTA3NDc0RTNEeUdTU1ZkRGVUWDYwaTZ0X01PbGU3ekxLZTUxLXNERnhqUkMzNVhNY2JBWnlTc2kwNGpGNnlXb1F2SWhSYkVndjZWU2JXUC16NWQ0VzlLMWRwMTdKb0RTOGVaRHJvV2c3Q3dxT0xtZkRvLXpEZDlRaE92LXJsUFZLOUJlYjU1czFQYThEZWdXa1diRVZ3aUJWQy0wcHlIeHVJWC1wNXd1WEVKaHJ3UHRGNHhWanNBZlVwVzdVeU5EZEcyaWxvMk9GWW1hblRSMXJGanRwN01VRk1MdjZTV2hmbDRZT0c5bmEyamJjeU9zaHY1VlEwOTMwVHFhcGxhNFVEcjI?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-18T14:30:00+00:00"
-   },
-   {
-    "title": "FingerMotion unveils modular data center concept designed to operate in extreme climates - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUg3NzNUUHlZWFZUT2NkU2dvR0hwV3VRbnlqRjNudllOb2dPb3RHZUJHWUNmRUo1SWlYZXd4eHVpTFR1OUJQSVdUeEJuUlp1dTZ4bzhPbEgwNHRHZGNaRl9rN25TUndJVDZ6dnFYY3p1T2czOEJEbFZXR1pLdERDSG5jT01RVlJkZUdRRkRYUUh1VjdaSktSLWVaVUJvNU9kZnlhSVpDUExsZmJPYjZ2Z2lveGRpaFNscmV4RHB6bG14ZjE0d01tYWVUakc?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-18T13:39:39+00:00"
-   },
-   {
-    "title": "Nvidia clarifies when it will — and won’t — keep financing neoclouds - TechCrunch",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUd2cTU5UWdfX3BzdGk1R1kyTVFXOC16YXYydUhObnktRXY0Q094LS03NUJwcjRzNEttOWFpdnIxX2Q4LVlhbEdIc1hIUHZSMzFVVlVJdUo4TG9aLTV0bktrR2VaN1lLRUk0VjFnRTE5eHB4YmpyTjcyNlg4a2RkdlVhM2FxRDBUcTgtSmhLZ3FLMTlCOTMyZ3ItbFdzQzg?oc=5",
-    "source_name": "TechCrunch",
-    "source_url": "https://techcrunch.com",
-    "published": "2026-11-18T13:00:00+00:00"
-   },
-   {
-    "title": "Giga Energy secures $1bn lease for 60MW data center in Hunt County, Texas - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2txNHg5Z3FOVXhUejhjdm5fNGVDMmlmbzBGc1JHaWh5anNCYkdIczA2X1JCNUNTQk1nTm9wQWhIWGEtUEtnQjlJRkhEckZUeGdJVi1mVmVxNWpvU2JVX2NMRVJBVnAyVm9KdWdSa0pTbXY4UGpMdHZOdkRSR3FmSGVWQm93SVlhWEpLZWFNek9DYUx0cVZtdTBFMG1OUjg3blIwRV91VG9UakdVeFNCZE1scE9tZw?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-18T12:49:39+00:00"
-   },
-   {
-    "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOE1DbkROaFNtN1I2UjJPOW9Ca0pJNXBFYWVBTldRbjEtTEJKeFBCM3BLeWwtVE9OazNIbFNyTzYtcUxJTVhKQ0JEUUZ0MHVCRDFkWTVxX1Q2OFJGd243RldhZFVnY0pZS2RqRFBXVmxDTG1OS1V2aHNPT2NiTFRnUEJCVjFYSm1qU3g3SdIBkgFBVV95cUxNS1htQWRXZGtHQ2d1Si01c1FZZjNmYjhyOExvZzNGbUhWWEtrRlVHSWx5Y3UyVG5PSnRPWmk5VUY1Z1V6S1JPTFhVTkFnMEprN1A3aXNqZGd2YngxWGpCYmlGQ0FYN3Vmc2hXcWRqS0FmVDNNbnR1emZXNmxHUUYza1hkOG1pS0RpbXRIdzVyemFsUQ?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-18T08:09:43+00:00"
    }
   ],
   "queries": [
