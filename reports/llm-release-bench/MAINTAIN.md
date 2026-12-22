@@ -131,10 +131,11 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 
 ## 5. 加一个新模型
 
+0. **先逐家查有没有新模型**（2026-12-22 漏查 Opus / Sonnet 5.6 后加）：对 `vendors.json` 里每一家，各打开一次官方新闻页或模型页，再按「厂商名＋new model＋当天日期」各搜一次；受限模型（网络安全、邀请制）也算。汇总站只作补充，页面抓取时间早于当天的不能拿来证明「没有新模型」。
 1. **先找出处，按优先级**：
    - 发布日、价格：官方发布博客 + 官方 API 定价页，至少两个来源一致才写；受限模型可以单来源，但 `price.tip` 末尾标〔低〕/ [low]。
    - 厂商自报分数：官方发布博客里的分数表、System Card、模型卡。写清是哪一家的表。
-   - 独立分数：Artificial Analysis 模型页（取最高推理强度，写版本号 v5.0.1）、Vals AI 榜单（写每题成本）、LMArena（如果以后加列）。
+   - 独立分数：Artificial Analysis 模型页（取最高推理强度；v5.1 填 `aa51`（显示为「AA」，图 2-1、2-4 用它），`aa`（显示为「AA 5.0」）是旧版 v5.0.2，不再加新分）、Vals AI 榜单（写每题成本）、LMArena（如果以后加列）。
    - 转录站（BenchLM、explainx、LLM Stats）只能做核对或在一手来源打不开时用，note 里写「经 X 转录」/ "via X's transcription"。
 2. **每个分数都要写 note**，中英两份：出处＋测试条件。格子提示＝「{name}：{d}{unit}。本列第 N 名。{note}」，名次由脚本加。Vals 两列的 note 必须中文含「每题成本 $X」、英文含「Cost per task $X」（图 3-2 从这里取，两边的 $X 必须一样）。
 3. 在 `models.json → models` 里加一条。`status` 选对；受限模型加 `tag`：`{"text": {"zh": "受限", "en": "Gated"}, "tip": {"zh": "只对通过审核的机构开放，普通开发者不能直接调用。", "en": "Available only to vetted organizations; general developers cannot call it directly."}}`。
@@ -259,7 +260,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 FrontierCode 2.0 列里带 `<sup>AA</sup>` 角标的是 Artificial Analysis 自己测的 FrontierCode-AA 2.0（132 题私有集），不是厂商自报。
 
 ### 13.4 散点图（图 3-4）规则
-- 横轴输出价（对数），纵轴 AA v5.0.2（2026-11-25 起；AA 新榜上没有的 Fable 5.1、GPT-6.1 Sol、Grok 4.6 仍是 v5.0.1，格子提示写明）。只画同时有 AA 和 API 价的模型；有 AA 没价格的进图注（现在是 Muse Wonder Full）。
+- 横轴输出价（对数），纵轴 AA v5.1（bench key `aa51`，2026-12-22 起；没有 v5.1 分数的旧模型不画）。只画同时有 AA 和 API 价的模型；有 AA 没价格的进图注（现在是 Muse Wonder Full）。
 - 点色＝厂商色；实心＝不开放权重，空心＝开放权重（2026-12-05 起按 `open_weights`，与第 2 章图里模型名后的开源 / 闭源小标签一致；许可证格写「未放出」的 GLM-5.4、MiniMax M4 算闭源、画实心）。完全重合的点左右错开 12px。
 - 标签：页面 JS `fitScatter` 按 AA 从高到低依次在 12 个候选位置里找不压点、不压别的标签、不出绘图区的位置；找不到就隐藏标签（悬停仍有完整提示）。`qa/browser_check.py` 断言可见标签互不重叠、不压点，并打印被隐藏的标签。
 - 横轴刻度在 `figures.f44.xaxis.ticks`；有模型的输出价超出 `min` / `max` 时构建打印提示，去改范围。

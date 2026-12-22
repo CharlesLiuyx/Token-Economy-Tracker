@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "models": [
+  "Claude Opus 5.6",
+  "Claude Sonnet 5.6",
+  "GPT-Ada",
+  "GPT-6.2 Cyber",
+  "Kimi K3.2 Flash",
+  "Gemini Titanium"
+ ],
+ "sources": [
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+  "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch",
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "https://www.benchleader.com/benchmarks/aa_intelligence_index_v5",
+  "https://openai.com/index/voyager/",
+  "https://deploymentsafety.openai.com/gpt-ada",
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+  "https://www.kimi.com/blog/kimi-k3-2-flash",
+  "https://officechai.com/ai/kimi-k3-2-flash-benchmarks/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "https://www.datacamp.com/blog/gemini-titanium"
+ ],
+ "caveats": [
+  "Opus/Sonnet 5.6 System Card chapter 8 could not be read directly (only the first 120k characters were readable); its scores come from LLM Stats' transcription. AECI (8.2) and life sciences (8.18) not obtained.",
+  "GDPval-AA v2.1 also via https://roo.beehiiv.com/p/claude-opus-5-6; STEM Professor Bench via OfficeChai.",
+  "GPT-6.2 Cyber price from DataStudios' transcription of OpenAI's model page.",
+  "Kimi launch table is an image; only the transcribed rows (about 17 of 33) are filled. Its OSWorld row (Opus 5.5 81.8) does not match our column (87.2) and is left out.",
+  "CyScenarioBench: OpenAI's GPT-Ada table gives GPT-6.2 Astra 74 vs 63.0 in our table; Anthropic's new card gives Mythos 5.2 69.7 vs 76.3 in the older card.",
+  "NanoGPT differs between OpenAI's GPT-Ada card (GPT-6.3 Astra 89.43) and GPT-6.2 Cyber card (87.36); only the former is used."
+ ]
+}
