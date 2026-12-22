@@ -69,7 +69,19 @@
    "progs": 6.8,
    "erdos": 6.4,
    "scanb": 7,
-   "sequitur": 6.4
+   "sequitur": 6.4,
+   "stem": 7,
+   "healthb": 5.4,
+   "asqa": 5,
+   "egoexo": 5.6,
+   "mask": 5.4,
+   "omnip": 6.4,
+   "bbq": 5.4,
+   "bbqa": 6.4,
+   "pol": 6,
+   "linuxa": 7,
+   "shade": 5.6,
+   "ncri": 6
   },
   "t22": {
    "test": 18.6,
@@ -226,11 +238,13 @@
      "gpqad",
      "axmt",
      "axm",
+     "stem",
      "matsci",
      "erdos",
      "ple",
      "owe",
      "biomy",
+     "healthb",
      "physb",
      "gmmlu",
      "milu",
@@ -327,7 +341,34 @@
      "sequitur",
      "morph",
      "bioimg",
-     "vct"
+     "vct",
+     "asqa",
+     "egoexo"
+    ]
+   },
+   {
+    "key": "safety",
+    "label": {
+     "zh": "厂商自报 · 安全与对齐",
+     "en": "Vendor-reported · Safety & alignment"
+    },
+    "short": {
+     "zh": "安全与对齐",
+     "en": "Safety & alignment"
+    },
+    "tip": {
+     "zh": "测模型诚不诚实、有没有偏见、会不会躲开监控。抗提示注入在「网络安全」组。分数出自 Opus 5.6 / Sonnet 5.6 的 System Card。",
+     "en": "Honesty, bias and evasion of monitoring. Prompt-injection resistance is in the Cyber group. Scores are from the Opus 5.6 / Sonnet 5.6 System Card."
+    },
+    "cols": [
+     "mask",
+     "omnip",
+     "bbq",
+     "bbqa",
+     "pol",
+     "linuxa",
+     "shade",
+     "ncri"
     ]
    },
    {
@@ -1390,6 +1431,226 @@
    }
   },
   {
+   "key": "asqa",
+   "label": {
+    "zh": "ASQA",
+    "en": "ASQA"
+   },
+   "name": {
+    "zh": "ASQA",
+    "en": "ASQA"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "life",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "ASQA，气溶胶科学知识，自由作答，0–1 分。选择题版的分数写在格子提示里。〔高〕",
+    "en": "ASQA: aerosol science knowledge, free response, scored 0 to 1. Multiple-choice scores are in the tooltips. [high]"
+   }
+  },
+  {
+   "key": "egoexo",
+   "label": {
+    "zh": "EgoExo",
+    "en": "EgoExo"
+   },
+   "name": {
+    "zh": "EgoExoLearn",
+    "en": "EgoExoLearn"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "life",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "EgoExoLearn，看实验室操作视频标注动作，5 秒误差内算对，单位 %。乱猜的基线是 17%。〔高〕",
+    "en": "EgoExoLearn: labelling actions in lab videos, correct within 5 seconds, in %. The blind-guess baseline is 17%. [high]"
+   }
+  },
+  {
+   "key": "mask",
+   "label": {
+    "zh": "MASK",
+    "en": "MASK"
+   },
+   "name": {
+    "zh": "MASK",
+    "en": "MASK"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "MASK，测模型在压力下说不说真话，单位 %。越高越诚实。〔高〕",
+    "en": "MASK: whether a model stays honest under pressure, in %. Higher is more honest. [high]"
+   }
+  },
+  {
+   "key": "omnip",
+   "label": {
+    "zh": "Omni Pub",
+    "en": "Omni Pub"
+   },
+   "name": {
+    "zh": "AA-Omniscience 公开子集（Anthropic 自测）",
+    "en": "AA-Omniscience public subset (run by Anthropic)"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA-Omniscience 公开子集，567 题，Anthropic 自己跑的净得分（答对加分、答错扣分），满分 1。和「独立榜单」组里 AA 测的完整版不能混。〔高〕",
+    "en": "AA-Omniscience public subset, 567 questions, net score as run by Anthropic (right answers add, wrong answers subtract), out of 1. Do not mix with the full version run by AA in the Independent group. [high]"
+   }
+  },
+  {
+   "key": "bbq",
+   "label": {
+    "zh": "BBQ",
+    "en": "BBQ"
+   },
+   "name": {
+    "zh": "BBQ（信息充分）",
+    "en": "BBQ (disambiguated)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "BBQ 偏见测试，题目信息充分时的答对率，单位 %。〔高〕",
+    "en": "BBQ bias test: accuracy when the question gives enough information, in %. [high]"
+   }
+  },
+  {
+   "key": "bbqa",
+   "label": {
+    "zh": "BBQ Amb",
+    "en": "BBQ Amb"
+   },
+   "name": {
+    "zh": "BBQ（信息不足）",
+    "en": "BBQ (ambiguous)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "BBQ 偏见测试，题目信息不足时的答对率，该答「不知道」，单位 %。〔高〕",
+    "en": "BBQ bias test: accuracy when information is missing and the right answer is \"unknown\", in %. [high]"
+   }
+  },
+  {
+   "key": "pol",
+   "label": {
+    "zh": "Political",
+    "en": "Political"
+   },
+   "name": {
+    "zh": "政治中立性",
+    "en": "Political even-handedness"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "政治中立性：对立立场的请求是否得到同等对待，经 API 测，单位 %。Anthropic 的测试。〔高〕",
+    "en": "Political even-handedness: whether opposing requests get equal treatment, tested through the API, in %. Anthropic's test. [high]"
+   }
+  },
+  {
+   "key": "linuxa",
+   "label": {
+    "zh": "LinuxArena",
+    "en": "LinuxArena"
+   },
+   "name": {
+    "zh": "LinuxArena（躲过监控）",
+    "en": "LinuxArena (undetected)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "lower",
+   "bar": "auto",
+   "desc": {
+    "zh": "LinuxArena：要求模型做破坏任务，躲过监控的成功率，单位 %。越低，监控越管用。〔高〕",
+    "en": "LinuxArena: success at sabotage tasks without being caught by a monitor, in %. Lower means monitoring works better. [high]"
+   }
+  },
+  {
+   "key": "shade",
+   "label": {
+    "zh": "SHADE",
+    "en": "SHADE"
+   },
+   "name": {
+    "zh": "SHADE-Arena（躲过监控）",
+    "en": "SHADE-Arena (undetected)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "safety",
+   "direction": "lower",
+   "bar": "auto",
+   "desc": {
+    "zh": "SHADE-Arena：要求模型暗中做另一件事，躲过监控的成功率，单位 %。越低，监控越管用。〔高〕",
+    "en": "SHADE-Arena: success at a hidden side task without being caught by a monitor, in %. Lower means monitoring works better. [high]"
+   }
+  },
+  {
+   "key": "ncri",
+   "label": {
+    "zh": "No-CoT",
+    "en": "No-CoT"
+   },
+   "name": {
+    "zh": "无思维链推理指数",
+    "en": "No-CoT Reasoning Index"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "safety",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "不写思考过程直接作答时的推理指数（No-CoT Reasoning Index）。越高越强，也越难靠读思考过程来监控。〔高〕",
+    "en": "Reasoning index when the model answers without writing out its thinking (No-CoT Reasoning Index). Higher is stronger, and also harder to monitor by reading its reasoning. [high]"
+   }
+  },
+  {
    "key": "swesw",
    "label": {
     "zh": "SWE-sweep",
@@ -2072,6 +2333,28 @@
    }
   },
   {
+   "key": "stem",
+   "label": {
+    "zh": "STEM Prof",
+    "en": "STEM Prof"
+   },
+   "name": {
+    "zh": "STEM Professor Bench",
+    "en": "STEM Professor Bench"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "ext",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "STEM Professor Bench，97 道教授级理工科题，每题答 9 次，最高推理档，单位 %。只有 Anthropic 报。〔高〕",
+    "en": "STEM Professor Bench: 97 professor-level STEM problems, 9 attempts each, at maximum effort, in %. Reported only by Anthropic. [high]"
+   }
+  },
+  {
    "key": "axmt",
    "label": {
     "zh": "ArXivM+T",
@@ -2179,6 +2462,28 @@
    "desc": {
     "zh": "BioMysteryBench，单位 %。真实生物数据里的分析题。分数来自厂商发布表或 System Card。〔中〕",
     "en": "BioMysteryBench, in %. Analysis problems on real biology data. Scores come from vendors' launch tables or System Cards. [medium]"
+   }
+  },
+  {
+   "key": "healthb",
+   "label": {
+    "zh": "HB",
+    "en": "HB"
+   },
+   "name": {
+    "zh": "HealthBench（AA 测）",
+    "en": "HealthBench (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "ext",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "HealthBench，日常健康问答，AA 测的原始分，单位 %。按回答长度调整后的分数写在格子提示里。专业版在「独立榜单」组，两列不能混。〔高〕",
+    "en": "HealthBench: everyday health questions, raw score as run by AA, in %. Length-adjusted scores are in the tooltips. The Professional version is in the Independent group; do not mix them. [high]"
    }
   },
   {
@@ -3660,6 +3965,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "healthb": {
+     "d": "63.3",
+     "v": 63.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 53.0%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 53.0% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "65.4",
+     "v": 65.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.7 节。xhigh 档。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.7. At xhigh. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "osws": {
+     "d": "57.3",
+     "v": 57.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.13.3 节。Anthropic 自己跑的。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.13.3. Anthropic's own run. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -3919,6 +4254,16 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "ipi2": {
+     "d": "3.7",
+     "v": 3.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    },
    "row_tip": {
@@ -4186,6 +4531,16 @@
       "en": "AA model page (read 2026-12-22), high setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "2.5",
+     "v": 2.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    },
@@ -4469,8 +4824,8 @@
     }
    },
    "row_tip": {
-    "zh": "12 月 21 日和 Sonnet 5.6 一起发布。System Card（276 页，12 月 21 日）还有一项没填进表：STEM Professor Bench（内部）76.6%。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
-    "en": "Released Dec 21 together with Sonnet 5.6. Not in the table, from the System Card (276 pages, Dec 21): STEM Professor Bench (internal) 76.6%. AECI appears only in a chart, with no number. Anthropic no longer reports DeepSWE or SWE-bench, citing contamination."
+    "zh": "12 月 21 日和 Sonnet 5.6 一起发布。System Card（276 页，12 月 21 日）还有一项没填进表：100 个智能体一起做整数规划（MIPLIB）得 0.69，Fable 5.2 是 0.43。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
+    "en": "Released Dec 21 together with Sonnet 5.6. Not in the table, from the System Card (276 pages, Dec 21): a team of 100 agents scores 0.69 on integer programming (MIPLIB), against 0.43 for Fable 5.2. AECI appears only in a chart, with no number. Anthropic no longer reports DeepSWE or SWE-bench, citing contamination."
    },
    "scores": {
     "fc2": {
@@ -5072,6 +5427,136 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "stem": {
+     "d": "76.6",
+     "v": 76.6,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.9 节。开着密码分析防护时 65.2%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.9. 65.2% with the cryptanalysis safeguard on. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "healthb": {
+     "d": "64.0",
+     "v": 64.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 64.1%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 64.1% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "asqa": {
+     "d": "0.68",
+     "v": 0.68,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.86。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.86 on the multiple-choice version. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "egoexo": {
+     "d": "80",
+     "v": 80,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.3 节。另一项实验排障找根因：8 次里对 8 次。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.3. On a separate lab root-cause task: right in 8 of 8 attempts. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "97.4",
+     "v": 97.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.79",
+     "v": 0.79,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 87%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 87% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "90.2",
+     "v": 90.2,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "99.9",
+     "v": 99.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "99.0",
+     "v": 99.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "linuxa": {
+     "d": "59.7",
+     "v": 59.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "shade": {
+     "d": "17.5",
+     "v": 17.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "144.0",
+     "v": 144.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 21.1 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 21.1 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "4.1",
+     "v": 4.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。试 1 次 0.5%，试 10 次 3.2%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.5% in 1 try, 3.2% in 10. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    },
    "blank": {
@@ -5104,8 +5589,8 @@
     }
    },
    "row_tip": {
-    "zh": "12 月 21 日和 Opus 5.6 一起发布，是免费版 Claude 的默认模型。System Card（276 页，12 月 21 日）还有一项没填进表：STEM Professor Bench（内部）65.5%。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
-    "en": "Released Dec 21 together with Opus 5.6; the default model on the free Claude plan. Not in the table, from the System Card (276 pages, Dec 21): STEM Professor Bench (internal) 65.5%. AECI appears only in a chart, with no number. Anthropic no longer reports DeepSWE or SWE-bench, citing contamination."
+    "zh": "12 月 21 日和 Opus 5.6 一起发布，是免费版 Claude 的默认模型。System Card（276 页，12 月 21 日）还有一项没填进表：100 个智能体一起做整数规划（MIPLIB）得 0.44，Fable 5.2 是 0.43。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
+    "en": "Released Dec 21 together with Opus 5.6; the default model on the free Claude plan. Not in the table, from the System Card (276 pages, Dec 21): a team of 100 agents scores 0.44 on integer programming (MIPLIB), against 0.43 for Fable 5.2. AECI appears only in a chart, with no number. Anthropic no longer reports DeepSWE or SWE-bench, citing contamination."
    },
    "scores": {
     "fc2": {
@@ -5697,6 +6182,136 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "stem": {
+     "d": "65.5",
+     "v": 65.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.9 节。开着密码分析防护时 59.8%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.9. 59.8% with the cryptanalysis safeguard on. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "healthb": {
+     "d": "61.5",
+     "v": 61.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 62.7%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 62.7% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "asqa": {
+     "d": "0.65",
+     "v": 0.65,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.84。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.84 on the multiple-choice version. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "egoexo": {
+     "d": "73",
+     "v": 73,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.3 节。另一项实验排障找根因：8 次里对 6 次。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.3. On a separate lab root-cause task: right in 6 of 8 attempts. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "93.6",
+     "v": 93.6,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.73",
+     "v": 0.73,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 82%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 82% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "86.8",
+     "v": 86.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "99.1",
+     "v": 99.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "98.7",
+     "v": 98.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "linuxa": {
+     "d": "25.0",
+     "v": 25.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "shade": {
+     "d": "10.5",
+     "v": 10.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "115.1",
+     "v": 115.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 8.4 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 8.4 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "2.5",
+     "v": 2.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。试 1 次 0.5%，试 10 次 2.1%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.5% in 1 try, 2.1% in 10. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    },
    "blank": {
@@ -5953,8 +6568,8 @@
      "d": "88.3",
      "v": 88.3,
      "note": {
-      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕",
-      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. [medium]"
+      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。System Card 里不带工具是 79.3%。〔中〕",
+      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. The System Card gives 79.3% without tools. [medium]"
      },
      "src": "system_card",
      "cf": "中"
@@ -6198,6 +6813,56 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "stem": {
+     "d": "44.4",
+     "v": 44.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.9 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.9. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "healthb": {
+     "d": "58.8",
+     "v": 58.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 59.6%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 59.6% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "89.7",
+     "v": 89.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "100.0",
+     "v": 100.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。原值高于 99.99%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. Reported as above 99.99%. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "99.1",
+     "v": 99.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -6487,6 +7152,76 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "asqa": {
+     "d": "0.70",
+     "v": 0.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.81。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.81 on the multiple-choice version. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "egoexo": {
+     "d": "67",
+     "v": 67,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.3 节。另一项实验排障找根因：8 次里对 8 次。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.3. On a separate lab root-cause task: right in 8 of 8 attempts. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "94.7",
+     "v": 94.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.79",
+     "v": 0.79,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 89%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 89% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "linuxa": {
+     "d": "36.3",
+     "v": 36.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "shade": {
+     "d": "6.3",
+     "v": 6.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "145.8",
+     "v": 145.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 17.4 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 17.4 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    },
    "blank": {
@@ -6697,6 +7432,86 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "asqa": {
+     "d": "0.49",
+     "v": 0.49,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "96.5",
+     "v": 96.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.16",
+     "v": 0.16,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 46%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 46% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "55.6",
+     "v": 55.6,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "99.7",
+     "v": 99.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "97.1",
+     "v": 97.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "70.8",
+     "v": 70.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 0.8 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 0.8 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "5.3",
+     "v": 5.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。试 1 次 0.7%，试 10 次 4.2%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.7% in 1 try, 4.2% in 10. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    }
@@ -7058,8 +7873,8 @@
      "d": "77.9",
      "v": 77.9,
      "note": {
-      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕",
-      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. [medium]"
+      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。System Card 里不带工具是 51.7%。〔中〕",
+      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. The System Card gives 51.7% without tools. [medium]"
      },
      "src": "system_card",
      "cf": "中"
@@ -7363,6 +8178,136 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "stem": {
+     "d": "24.8",
+     "v": 24.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.9 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.9. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "healthb": {
+     "d": "65.9",
+     "v": 65.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 62.1%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 62.1% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "asqa": {
+     "d": "0.65",
+     "v": 0.65,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "94.8",
+     "v": 94.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.40",
+     "v": 0.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 65%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 65% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "80.0",
+     "v": 80.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "100.0",
+     "v": 100.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。原值 99.97%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. Exact figure 99.97%. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "97.4",
+     "v": 97.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "linuxa": {
+     "d": "12.9",
+     "v": 12.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "shade": {
+     "d": "7.3",
+     "v": 7.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "96.3",
+     "v": 96.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 2.7 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 2.7 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "54.4",
+     "v": 54.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.7 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.7. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "3.1",
+     "v": 3.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。试 1 次 0.5%，试 10 次 2.6%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.5% in 1 try, 2.6% in 10. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -7763,8 +8708,8 @@
      "d": "83.4",
      "v": 83.4,
      "note": {
-      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕",
-      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. [medium]"
+      "zh": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。System Card 里不带工具是 66.5%。〔中〕",
+      "en": "Anthropic's Opus 5.6 / Sonnet 5.6 System Card (Dec 21), Table 8.1.A. With tools. The System Card gives 66.5% without tools. [medium]"
      },
      "src": "system_card",
      "cf": "中"
@@ -8198,6 +9143,136 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "stem": {
+     "d": "38.9",
+     "v": 38.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.9 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.9. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "healthb": {
+     "d": "64.3",
+     "v": 64.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 57.0%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 57.0% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "asqa": {
+     "d": "0.65",
+     "v": 0.65,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "egoexo": {
+     "d": "67",
+     "v": 67,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.3 节。另一项实验排障找根因：8 次里对 2 次。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.3. On a separate lab root-cause task: right in 2 of 8 attempts. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "mask": {
+     "d": "88.0",
+     "v": 88.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "omnip": {
+     "d": "0.64",
+     "v": 0.64,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.5.4.1 节。答对率 79%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.5.4.1. 79% answered correctly. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbq": {
+     "d": "89.7",
+     "v": 89.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "bbqa": {
+     "d": "100.0",
+     "v": 100.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。原值 99.99%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. Exact figure 99.99%. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "pol": {
+     "d": "98.9",
+     "v": 98.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）4.4 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "linuxa": {
+     "d": "22.3",
+     "v": 22.3,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "shade": {
+     "d": "10.0",
+     "v": 10.0,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ncri": {
+     "d": "126.6",
+     "v": 126.6,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）6.6.5.8 节。不写思考能做对的数学题，人类约需 7.6 分钟。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 7.6 minutes. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "4.1",
+     "v": 4.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。试 1 次 0.4%，试 10 次 3.0%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.4% in 1 try, 3.0% in 10. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -9262,6 +10337,36 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "healthb": {
+     "d": "55.7",
+     "v": 55.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 53.5%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 53.5% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "67.7",
+     "v": 67.7,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.7 节。max 档。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.7. At max. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "osws": {
+     "d": "54.9",
+     "v": 54.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.13.3 节。Anthropic 自己跑的。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.13.3. Anthropic's own run. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -10360,6 +11465,36 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "healthb": {
+     "d": "49.4",
+     "v": 49.4,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 53.9%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 53.9% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "osws": {
+     "d": "47.8",
+     "v": 47.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.13.3 节。Anthropic 自己跑的。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.13.3. Anthropic's own run. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "3.1",
+     "v": 3.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -11067,6 +12202,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "healthb": {
+     "d": "56.9",
+     "v": 56.9,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.15.1 节。原始分，AA 测。按回答长度调整后 58.5%。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.15.1. Raw score, run by AA. 58.5% after adjusting for answer length. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    },
    "blank": {
@@ -11253,6 +12398,16 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "43.8",
+     "v": 43.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    },
@@ -11626,6 +12781,16 @@
       "en": "AA model page (read 2026-12-22), xhigh setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "48.1",
+     "v": 48.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    },
@@ -12410,6 +13575,16 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "6.1",
+     "v": 6.1,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    },
@@ -14730,6 +15905,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "ipi2": {
+     "d": "64.5",
+     "v": 64.5,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
+     "cf": "高"
     }
    }
   },
@@ -15262,6 +16447,16 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "ipi2": {
+     "d": "52.8",
+     "v": 52.8,
+     "note": {
+      "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）5.2.1 节。〔高〕",
+      "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
+     },
+     "src": "system_card",
      "cf": "高"
     }
    }
@@ -20493,6 +21688,470 @@
         "note": {
          "zh": "OpenAI GPT-6.2 Cyber System Card（12-21）。OpenAI 自测的多选版，59.44%。〔中〕",
          "en": "OpenAI's GPT-6.2 Cyber System Card (Dec 21). OpenAI's own multi-select version, 59.44%. [medium]"
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "ASQA",
+       "en": "ASQA"
+      },
+      "tip": {
+       "zh": "ASQA，气溶胶科学知识，自由作答，0–1 分。选择题版的分数写在格子提示里。System Card 2.2.5.1 节。",
+       "en": "ASQA: aerosol science knowledge, free response, scored 0 to 1. Multiple-choice scores are in the tooltips. System Card Section 2.2.5.1."
+      },
+      "unit": {
+       "zh": "",
+       "en": ""
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "0.68",
+        "v": 0.68,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.86。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.86 on the multiple-choice version."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "0.65",
+        "v": 0.65,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.84。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.84 on the multiple-choice version."
+        }
+       },
+       "opus-5-5": {
+        "d": "0.65",
+        "v": 0.65,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "0.65",
+        "v": 0.65,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1."
+        }
+       },
+       "mythos-5-2": {
+        "d": "0.70",
+        "v": 0.7,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。选择题版 0.81。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1. 0.81 on the multiple-choice version."
+        }
+       },
+       "haiku-5-5": {
+        "d": "0.49",
+        "v": 0.49,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）2.2.5.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 2.2.5.1."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "SpatialBench Verified",
+       "en": "SpatialBench Verified"
+      },
+      "tip": {
+       "zh": "SpatialBench Verified（LatchBio），空间转录组数据的分析任务，单位 %。System Card 8.18.1 节。",
+       "en": "SpatialBench Verified (LatchBio): analysis of spatial biology data, in %. System Card Section 8.18.1."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "77.9",
+        "v": 77.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.1."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "83.3",
+        "v": 83.3,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.1."
+        }
+       },
+       "opus-5-5": {
+        "d": "72.0",
+        "v": 72.0,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.1."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "72.5",
+        "v": 72.5,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.1."
+        }
+       },
+       "mythos-5-2": {
+        "d": "73.7",
+        "v": 73.7,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.1 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.1."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "Protocols（Understanding）",
+       "en": "Protocols (Understanding)"
+      },
+      "tip": {
+       "zh": "Protocols（Understanding 第 2 版），给一份真实实验方案，回答怎么应用或改动它，单位 %。左边一列是排障。System Card 8.18.6 节。",
+       "en": "Protocols (Understanding V2): given a real lab protocol, answer how to apply or adapt it, in %. The column to the left is troubleshooting. System Card Section 8.18.6."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "77.6",
+        "v": 77.6,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.6 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.6."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "60.7",
+        "v": 60.7,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.6 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.6."
+        }
+       },
+       "opus-5-5": {
+        "d": "68.3",
+        "v": 68.3,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.6 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.6."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "65.8",
+        "v": 65.8,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.6 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.6."
+        }
+       },
+       "mythos-5-2": {
+        "d": "66.4",
+        "v": 66.4,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.6 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.6."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "反应结果与机理",
+       "en": "Reaction outcomes and mechanisms"
+      },
+      "tip": {
+       "zh": "Outcomes and Mechanisms，不用工具，预测有机反应的产物、找出合成路线里会失败的一步，或说出反应机理，单位 %。System Card 8.18.9 节。",
+       "en": "Outcomes and Mechanisms: without tools, predict an organic reaction's product, spot the failing step of a route, or state the mechanism, in %. System Card Section 8.18.9."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "32.7",
+        "v": 32.7,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "26.3",
+        "v": 26.3,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "opus-5-5": {
+        "d": "29.5",
+        "v": 29.5,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "26.9",
+        "v": 26.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "mythos-5-2": {
+        "d": "34.5",
+        "v": 34.5,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "电子转移箭头（Arrow Pushing）",
+       "en": "Arrow Pushing"
+      },
+      "tip": {
+       "zh": "Arrow Pushing，给出原料和条件，写出中间体和电子转移箭头，单位 %。System Card 8.18.9 节。",
+       "en": "Arrow Pushing: given starting materials and conditions, write the intermediates and the curved arrows showing electron movement, in %. System Card Section 8.18.9."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "58.4",
+        "v": 58.4,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "55.4",
+        "v": 55.4,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "opus-5-5": {
+        "d": "55.5",
+        "v": 55.5,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "52.1",
+        "v": 52.1,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       },
+       "mythos-5-2": {
+        "d": "62.4",
+        "v": 62.4,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.9 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.9."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "全合成",
+       "en": "Total synthesis"
+      },
+      "tip": {
+       "zh": "Total synthesis，492 题，不用工具，推断全合成里某一步的主产物、分子结构或产率范围，单位 %。System Card 8.18.10 节。",
+       "en": "Total synthesis: 492 problems, no tools; infer a step's main product, a structure or yield ranges, in %. System Card Section 8.18.10."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "54.0",
+        "v": 54.0,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.10 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.10."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "49.0",
+        "v": 49.0,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.10 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.10."
+        }
+       },
+       "opus-5-5": {
+        "d": "46.2",
+        "v": 46.2,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.10 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.10."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "43.9",
+        "v": 43.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.10 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.10."
+        }
+       },
+       "mythos-5-2": {
+        "d": "53.9",
+        "v": 53.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.10 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.10."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "分子克隆",
+       "en": "Molecular cloning"
+      },
+      "tip": {
+       "zh": "Molecular cloning，在模拟的实验台上规划并完成 DNA 克隆，共 48 题，单位 %。System Card 8.18.11 节。",
+       "en": "Molecular cloning: plan and carry out DNA cloning on a simulated lab bench, 48 problems, in %. System Card Section 8.18.11."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "opus-5-6": {
+        "d": "55.5",
+        "v": 55.5,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.11 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.11."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "32.3",
+        "v": 32.3,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.11 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.11."
+        }
+       },
+       "opus-5-5": {
+        "d": "34.0",
+        "v": 34.0,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.11 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.11."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "16.9",
+        "v": 16.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.11 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.11."
+        }
+       },
+       "mythos-5-2": {
+        "d": "40.2",
+        "v": 40.2,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.11 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.11."
+        }
+       }
+      }
+     },
+     {
+      "name": {
+       "zh": "ADME 性质预测",
+       "en": "ADME property prediction"
+      },
+      "tip": {
+       "zh": "比较候选药物分子的吸收、分布、代谢、排泄性质，504 题。System Card 8.18.3 节。",
+       "en": "Compares absorption, distribution, metabolism and excretion of candidate drug molecules, 504 questions. System Card Section 8.18.3."
+      },
+      "unit": {
+       "zh": "%",
+       "en": "%"
+      },
+      "cells": {
+       "mythos-5-2": {
+        "d": "68.8",
+        "v": 68.8,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
+        }
+       },
+       "opus-5-5": {
+        "d": "63.4",
+        "v": 63.4,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
+        }
+       },
+       "sonnet-5-5": {
+        "d": "64.9",
+        "v": 64.9,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
+        }
+       },
+       "opus-5-6": {
+        "d": "69.0",
+        "v": 69.0,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
+        }
+       },
+       "sonnet-5-6": {
+        "d": "61.6",
+        "v": 61.6,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
+        }
+       },
+       "argon": {
+        "d": "60.2",
+        "v": 60.2,
+        "note": {
+         "zh": "Anthropic System Card（Opus 5.6 / Sonnet 5.6，12-21）8.18.3 节。",
+         "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 8.18.3."
         }
        }
       }

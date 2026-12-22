@@ -96,7 +96,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 | `meta.snapshot` | 快照日期 `YYYY-MM-DD`。顶栏、首屏、图 3-x 来源提示、附录「核对方式」、**图 2-1 的整个横轴**（第 7 节）都从这里来 |
 | `meta.title` / `appendix_hints` | 报告标题（h1、顶栏、`<title>` 同源）、附录提示（`{snapshot}` 会被替换） |
 | `layout.t21` / `layout.t22` | 列宽（em），中英共用一套。t21：`model`、各基本列、`bench`（Bench 列默认宽），也可按 bench key 单独设（现在 `progb`、`swem`）。原值是浏览器实测的；新列沿用同组宽度。脚本按中英两种文字估算放不下时会打印提示，这时调大这里的值或把英文写短 |
-| `t21` | 表 2-1（全部模型）的列配置，见第 13.2 节：`toc`、`c0`、`groups[]`（`key`＝basic / indep / general / ext / cyber / life、`label`、`short`（「怎么读」提示里用）、`tip`、**`cols`**）、`basic`（release / price_in / price_out / license / params 的表头文字与提示，`{max}`＝公开模型最高价）、`hints`（占位 `{n_models}` `{n_bench}` `{n_groups_zh}`（中文「四」/ 英文 four，取自 `ui.groups_zh_digits`）`{group_names}` `{price_in_max}` `{price_out_max}`） |
+| `t21` | 表 2-1（全部模型）的列配置，见第 13.2 节：`toc`、`c0`、`groups[]`（`key`＝basic / indep / general / ext / airnd / cyber / life / safety / lic、`label`、`short`（「怎么读」提示里用）、`tip`、**`cols`**）、`basic`（release / price_in / price_out / license / params 的表头文字与提示，`{max}`＝公开模型最高价）、`hints`（占位 `{n_models}` `{n_bench}` `{n_groups_zh}`（中文「四」/ 英文 four，取自 `ui.groups_zh_digits`）`{group_names}` `{price_in_max}` `{price_out_max}`） |
 | `benches[]` | 每个 Bench 一列；表 2-1 的列序由 `t21.groups[].cols` 决定，每个 bench 都必须被某组点名。`key`、`label`、`name`、`unit`（`%`、` 个` / ` hijacks`、空）、`group`、`direction`（`higher` / `lower`）、`bar`（`auto` / `zero` / `minmax`，见 build_tables.py 开头）、`desc`（表头提示；脚本会自动接上「有分数的模型：N 个。」） |
 | `models[]` | 每个模型一行。`id`、`name`、`short`、`vendor`、`status`（`public` / `restricted` / `internal`）、`tag`（`text`、`tip`）、`release`、`release_star` + `release_tip`、`trained`（`label`、`tip`、`end`）、`price`（`in`、`out`、可选 `in_next` / `out_next`、`tip`）、`scores`、`blank` |
 | `models[].scores.<bench>` | `d` 显示文本（照来源写）、`v` 数值、`note`（格子提示里「名次」之后的全部文字：出处＋测试条件＋可信度〔高/中/低〕）、`src`、`cf`（可信度 高 / 中 / 低） |
@@ -385,6 +385,9 @@ python3 watch/scores.py --apply   # 写进 models.json
 | `cysb` | Anthropic、Irregular | 平均成功率；两家题集不同，note 写明 | — |
 | `exbench` / `explus` | 厂商 | V8 题集按能力计分 / Chrome 任意代码执行比例 | 两列互填 |
 | AI 研发组 | OpenAI、Epoch AI | GPT-Ada System Card 表 5 的算法；`nano` 只收 GPT-Ada 卡里的算法 | NanoGPT v5、72 小时预算的（GPT-6.2 Cyber 卡）；`epeci`、`oaeci`、`aeci` 三种指数互填 |
+| `ipi2` | Gray Swan | 每个场景试 15 次的得手率，越低越好 | 试 1 次、10 次的（写进 note） |
+| `omnip` / `healthb` | Anthropic 自测 / AA 测，经 System Card | AA-Omniscience 公开子集净得分 / HealthBench 原始分 | AA 完整版（进 `aaomni`）/ 按长度调整的分（写进 note）、专业版（进 `hbpro`） |
+| 安全与对齐组（`safety`） | Anthropic | 同一张 System Card 里各代 Claude 一起测的值；`linuxa`、`shade` 越低越好 | 拒答率、模型福利等没有列的，只留在 `research/` |
 | 生命科学组 | Anthropic | 防护关；同一张卡同批重跑的值 | 防护开；旧卡的值（写进 note） |
 | `vct` | Anthropic、OpenAI | 0–1 分；Anthropic 用 v2，OpenAI 用多选版，note 写明 | — |
 
