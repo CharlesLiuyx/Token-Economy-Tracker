@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-22
+    items:
+      - tag: DC
+        text:
+          zh: 据 FT 12-21 报道（StockAnalysis 转述），Nscale 为 Anthropic 建的西弗吉尼亚 Monarch 园区 12 月初在大风中有一段钢结构倒塌，砸中一台移动式起重机的驾驶室和至少两台叉车，无人在场；倒塌发生在 12-09 停工前几天，此前未公开。Nscale 须在 2 月前落实融资，否则 Anthropic 可解除这份 450 亿美元、460 MW 的合同。
+          en: "Part of a steel frame at Nscale's Monarch campus in West Virginia, being built for Anthropic, collapsed in high winds in early December, hitting the cab of a mobile crane and at least two forklifts with no one on site, the FT reported on Dec 21 (as relayed by StockAnalysis). It happened days before the Dec 9 work pause and had not been disclosed. Nscale has until February to secure financing, or Anthropic can end the $45B, 460 MW contract."
+        source_url: https://stockanalysis.com/news/nscale-monarch-steel-frame-collapse/
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-22 为 307.3 万亿 token，与前一天（307.8 万亿）持平，一周的猛涨停下。DeepSeek V4.1 Flash 新旧版继续交接：1214 版升到 120.9 万亿（占 39%），1017 版从 50.8 万亿降到 44.1 万亿；DeepSeek 合计占比升到 59%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 307.3T tokens on Dec 22, flat versus 307.8T a day earlier, ending a week of sharp gains. DeepSeek V4.1 Flash keeps handing over between versions: the 1214 build rose to 120.9T (39% of the platform) while the 1017 build fell from 50.8T to 44.1T; DeepSeek's combined share reached 59%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: 12-17 发布的 Mistral 5 Flash 在 OpenRouter 上滚动 7 天用量到 1.38 万亿 token，Nano 为 1.09 万亿，四天里两者都翻了约三倍（12-19 时各约 0.37 万亿），但合计仍不到全平台的 1%。
+          en: "Mistral 5 Flash, released Dec 17, reached 1.38T tokens of rolling 7-day usage on OpenRouter and Nano 1.09T, each roughly tripling in four days (about 0.37T each on Dec 19), though together still under 1% of the platform."
+        source_url: "#p-or_top"
   - date: 2026-12-21
     items:
       - tag: Token
