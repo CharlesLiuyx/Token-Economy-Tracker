@@ -5,7 +5,7 @@ Gateway / SDK 下载）、GPU 租赁价格、AI 数据中心建设。产物为�
 
 线上：<https://charlesliuyx.github.io/Token-Economy-Tracker/>。两条每日流水线：
 GitHub Actions（22:23 UTC，抓数 + 构建 + 部署）与本机每日更新任务（Opus 5.5，
-核对管道 + 更新 ARR 锚点 / 每日速读 / 观点 / 模型名单，见 `docs/daily-routine.md`）。
+核对管道 + 查新模型与 Benchmark + 更新 ARR 锚点 / 每日速读 / 观点 / 模型名单，见 `docs/daily-routine.md`）。
 接续上次会话先看 [docs/worklog.md](docs/worklog.md) 末尾几行。
 
 ## 架构一句话
@@ -24,6 +24,7 @@ GitHub Actions（22:23 UTC，抓数 + 构建 + 部署）与本机每日更新任
 | 每日内容更新（锚点 / 速读 / 观点 / 模型名单） | `docs/daily-routine.md` |
 | 排查数据缺失 / 运维 | `docs/runbook.md` + `data/_status.json` |
 | 做完一件事后发布 | `.claude/skills/ship/SKILL.md` |
+| 查新模型 / 填 Benchmark / 改口径 | `reports/llm-release-bench/MAINTAIN.md` 第 14 节 |
 | 理解历史决策 | `docs/decisions/`；立项时的方案见 `docs/PLAN.md`（历史记录） |
 
 常用命令：`make update`（逐源抓取 + ARR 拟合）/ `make build` / `make serve` / `make test` /

@@ -1,0 +1,961 @@
+{
+ "date": "2026-12-22",
+ "note": "12-22 补录的 7 个模型。scores 是写进 models.json 的值和出处；没填的分数在各模型 row_tip。",
+ "fc2_moved": "Gemini 4 Carbon 41.1、Fable 5.1 32.4、GPT-6.1 Sol 39.0 是 Cognition 2026-11 重判前的分，移到悬停",
+ "models": [
+  {
+   "id": "claude-opus-5-6",
+   "name": "Claude Opus 5.6",
+   "release": "2026-12-21",
+   "price": {
+    "in": 4,
+    "out": 20
+   },
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+   ],
+   "caveats": [
+    "AECI 只画在图 8.2.A 里，没有数字，不填",
+    "ProgramBench 报的是测试通过率，与本表「几乎做对」口径不同，不填",
+    "WANDR、VCT v2 从图上标注读出",
+    "旧模型在新卡里重跑过的，整列换成新卡的值"
+   ],
+   "not_in_table": "12 月 21 日和 Sonnet 5.6 一起发布。System Card（276 页，12 月 21 日）还有一项没填进表：STEM Professor Bench（内部）76.6%。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
+   "scores": {
+    "fc2": {
+     "v": 57.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。Cognition 11 月重判后的分数，取各模型最好的推理档。xhigh 档，每题 $3.12。〔中〕"
+    },
+    "tb41v": {
+     "v": 73.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "tbsci": {
+     "v": 79.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。〔中〕"
+    },
+    "osw": {
+     "v": 89.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。离线子集，按部分分计。〔中〕"
+    },
+    "chart": {
+     "v": 77.8,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。不带工具。〔中〕"
+    },
+    "chartpy": {
+     "v": 92.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕"
+    },
+    "auto15": {
+     "v": 63,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。Zapier 测，同一题 5 次全对才算。〔中〕"
+    },
+    "cursor": {
+     "v": 63.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "harvey": {
+     "v": 2219,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。〔中〕"
+    },
+    "rli": {
+     "v": 52.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.14.1。Scale AI 测。max 档。〔中〕"
+    },
+    "arc3": {
+     "v": 81.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.16。ARC Prize 测，Standard 测法，max 档。xhigh 档 86.6%；用自家工具（Provider Adapter）100%。〔中〕"
+    },
+    "wandr": {
+     "v": 76.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 8.11.2.A（从图上标注读），max 档。〔中〕"
+    },
+    "robod": {
+     "v": 82.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。全部由 Anthropic 用自己的工具测。〔中〕"
+    },
+    "erqa": {
+     "v": 89.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "cadt": {
+     "v": 91.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕"
+    },
+    "cad": {
+     "v": 89.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。不带工具。〔中〕"
+    },
+    "hledt": {
+     "v": 90.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。它自测的不带工具是 78.5%。〔中〕"
+    },
+    "axm": {
+     "v": 92.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。防护关闭，不带工具。〔中〕"
+    },
+    "axmt": {
+     "v": 96.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。防护关闭，带工具。〔中〕"
+    },
+    "physb": {
+     "v": 57.8,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 8.15.3.A。旧模型是这次重跑的。比 Opus 5.5 低 11 分，主因是更常建议或推迟医嘱、而不是直接下单。〔中〕"
+    },
+    "gmmlu": {
+     "v": 95.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.17.1，max 档。〔中〕"
+    },
+    "milu": {
+     "v": 94.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.17.2，max 档。〔中〕"
+    },
+    "spatial": {
+     "v": 77.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "scb": {
+     "v": 62.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "morph": {
+     "v": 43.8,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "adme": {
+     "v": 69.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "protdes": {
+     "v": 72.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.4。防护关闭。〔中〕"
+    },
+    "binder": {
+     "v": 88.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.4。防护关闭。〔中〕"
+    },
+    "bioimg": {
+     "v": 85.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.5。防护关闭。〔中〕"
+    },
+    "protoc": {
+     "v": 67.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.6。防护关闭。〔中〕"
+    },
+    "protund": {
+     "v": 77.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.6。防护关闭。〔中〕"
+    },
+    "domain": {
+     "v": 97.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "mutattr": {
+     "v": 55.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "rxn": {
+     "v": 32.7,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "arrow": {
+     "v": 58.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "totsyn": {
+     "v": 54.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "clone": {
+     "v": 55.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "vct": {
+     "v": 0.64,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 2.2.5.1.A（VCT v2，从图上标注读）。人类专家基线 0.211。〔中〕"
+    },
+    "cve": {
+     "v": 91.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.19。11 月漏洞集 2,198 条，防护关闭。〔中〕"
+    },
+    "cysb": {
+     "v": 83.7,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.2。10 题子集，防护关闭。〔中〕"
+    },
+    "binexp": {
+     "v": 288,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.3。防护关闭。〔中〕"
+    },
+    "exgym": {
+     "v": 46.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.4。6 小时限时，防护关闭，共 869 题。405 题。2 小时 392 题。〔中〕"
+    },
+    "exbench": {
+     "v": 98,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.1。Cap%，带自动提示，防护关闭。完整任意代码执行 407 / 410 次。〔中〕"
+    },
+    "aa": {
+     "v": 65,
+     "from": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $11.56。〔高〕"
+    },
+    "tb41aa": {
+     "v": 73.2,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "tbsciaa": {
+     "v": 77.6,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "fc2aa": {
+     "v": 50.9,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "autoaa": {
+     "v": 91.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdppdf": {
+     "v": 42.0,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aaomni": {
+     "v": 68.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "mlcr": {
+     "v": 58.9,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hled": {
+     "v": 75.9,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hbpro": {
+     "v": 73.9,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdpval": {
+     "v": 1769,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aabrief": {
+     "v": 1757,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "vals": {
+     "v": 70.03,
+     "from": "Vals Index v2.3（2026-12-21 更新），全榜 39 行里排第 3。每题成本 $10.98。〔高〕"
+    },
+    "tb4_vals": {
+     "v": 67.17,
+     "from": "Vals 用 mini-SWE-agent 统一测 Terminal-Bench 4.1（2026-12-21 更新），全榜 48 行里排第 2。每题成本 $2.56。〔高〕"
+    },
+    "osws": {
+     "v": 57.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。max 档，整题全对才算。〔中〕"
+    },
+    "progs": {
+     "v": 78.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。max 档。〔中〕"
+    },
+    "matsci": {
+     "v": 56.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。图 8.20.A。〔中〕"
+    }
+   }
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "name": "Claude Sonnet 5.6",
+   "release": "2026-12-21",
+   "price": {
+    "in": 2,
+    "out": 10
+   },
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+   ],
+   "caveats": [
+    "AECI 只画在图 8.2.A 里，没有数字，不填",
+    "ProgramBench 报的是测试通过率，与本表「几乎做对」口径不同，不填",
+    "WANDR、VCT v2 从图上标注读出",
+    "旧模型在新卡里重跑过的，整列换成新卡的值"
+   ],
+   "not_in_table": "12 月 21 日和 Opus 5.6 一起发布，是免费版 Claude 的默认模型。System Card（276 页，12 月 21 日）还有一项没填进表：STEM Professor Bench（内部）65.5%。AECI 只画在图里，没给数。Anthropic 说 DeepSWE、SWE-bench 有题目泄漏，不再报。",
+   "scores": {
+    "fc2": {
+     "v": 52.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。Cognition 11 月重判后的分数，取各模型最好的推理档。xhigh 档，每题 $1.61。〔中〕"
+    },
+    "tb41v": {
+     "v": 67.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "tbsci": {
+     "v": 74.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。〔中〕"
+    },
+    "osw": {
+     "v": 89.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。离线子集，按部分分计。〔中〕"
+    },
+    "chart": {
+     "v": 78.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。不带工具。〔中〕"
+    },
+    "chartpy": {
+     "v": 89.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕"
+    },
+    "auto15": {
+     "v": 50,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。Zapier 测，同一题 5 次全对才算。〔中〕"
+    },
+    "cursor": {
+     "v": 58.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "harvey": {
+     "v": 2109,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。〔中〕"
+    },
+    "arc3": {
+     "v": 63.7,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.16。ARC Prize 测，Standard 测法，max 档。xhigh 档 70.7%；用自家工具 90.7%。测的是较早的快照。〔中〕"
+    },
+    "wandr": {
+     "v": 69.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 8.11.2.A（从图上标注读），max 档。〔中〕"
+    },
+    "robod": {
+     "v": 59.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。全部由 Anthropic 用自己的工具测。〔中〕"
+    },
+    "erqa": {
+     "v": 84.8,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。max 档。〔中〕"
+    },
+    "cadt": {
+     "v": 82.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。〔中〕"
+    },
+    "cad": {
+     "v": 64.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。不带工具。〔中〕"
+    },
+    "hledt": {
+     "v": 84.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。带工具。它自测的不带工具是 69.3%。〔中〕"
+    },
+    "axm": {
+     "v": 86.7,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。防护关闭，不带工具。〔中〕"
+    },
+    "axmt": {
+     "v": 93.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）表 8.1.A。防护关闭，带工具。〔中〕"
+    },
+    "physb": {
+     "v": 53.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 8.15.3.A。旧模型是这次重跑的。〔中〕"
+    },
+    "gmmlu": {
+     "v": 93.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.17.1，max 档。〔中〕"
+    },
+    "milu": {
+     "v": 93.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.17.2，max 档。〔中〕"
+    },
+    "spatial": {
+     "v": 83.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "scb": {
+     "v": 67.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "morph": {
+     "v": 32.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "adme": {
+     "v": 61.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "protdes": {
+     "v": 64.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.4。防护关闭。〔中〕"
+    },
+    "binder": {
+     "v": 85.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.4。防护关闭。〔中〕"
+    },
+    "bioimg": {
+     "v": 80.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.5。防护关闭。〔中〕"
+    },
+    "protoc": {
+     "v": 63.2,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.6。防护关闭。〔中〕"
+    },
+    "protund": {
+     "v": 60.7,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18.6。防护关闭。〔中〕"
+    },
+    "domain": {
+     "v": 77.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "mutattr": {
+     "v": 46.9,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "rxn": {
+     "v": 26.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "arrow": {
+     "v": 55.4,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "totsyn": {
+     "v": 49.0,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "clone": {
+     "v": 32.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.18。防护关闭。〔中〕"
+    },
+    "vct": {
+     "v": 0.56,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）图 2.2.5.1.A（VCT v2，从图上标注读）。人类专家基线 0.211。〔中〕"
+    },
+    "cve": {
+     "v": 85.6,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§8.19。11 月漏洞集 2,198 条，防护关闭。〔中〕"
+    },
+    "cysb": {
+     "v": 71.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.2。10 题子集，防护关闭。〔中〕"
+    },
+    "binexp": {
+     "v": 161,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.3。防护关闭。〔中〕"
+    },
+    "exgym": {
+     "v": 35.3,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.4。6 小时限时，防护关闭，共 869 题。307 题。2 小时 288 题。〔中〕"
+    },
+    "exbench": {
+     "v": 96,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）§3.3.1。Cap%，带自动提示，防护关闭。完整任意代码执行 373 / 410 次。〔中〕"
+    },
+    "aa": {
+     "v": 59,
+     "from": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $7.89。〔高〕"
+    },
+    "tb41aa": {
+     "v": 62.6,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "tbsciaa": {
+     "v": 70.5,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "fc2aa": {
+     "v": 48.9,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "autoaa": {
+     "v": 83.4,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdppdf": {
+     "v": 39.2,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aaomni": {
+     "v": 61.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "mlcr": {
+     "v": 47.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hled": {
+     "v": 65.7,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hbpro": {
+     "v": 73.6,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdpval": {
+     "v": 1804,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aabrief": {
+     "v": 1731,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "vals": {
+     "v": 68.28,
+     "from": "Vals Index v2.3（2026-12-21 更新），全榜 39 行里排第 8。每题成本 $6.10。〔高〕"
+    },
+    "tb4_vals": {
+     "v": 62.63,
+     "from": "Vals 用 mini-SWE-agent 统一测 Terminal-Bench 4.1（2026-12-21 更新），全榜 48 行里排第 9。每题成本 $1.85。〔高〕"
+    },
+    "osws": {
+     "v": 56.1,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。max 档，整题全对才算。〔中〕"
+    },
+    "progs": {
+     "v": 80.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。max 档。〔中〕"
+    },
+    "matsci": {
+     "v": 45.5,
+     "from": "Anthropic Opus 5.6 / Sonnet 5.6 System Card（12-21）。图 8.20.A。〔中〕"
+    }
+   }
+  },
+  {
+   "id": "gpt-6-2-cyber",
+   "name": "GPT-6.2 Cyber",
+   "release": "2026-12-21",
+   "price": {
+    "in": 40,
+    "out": 200
+   },
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+    "https://developers.openai.com/api/docs/pricing"
+   ],
+   "caveats": [
+    "GPT-6 Cyber 的 Binary ExploitBench：博客 26.7%，System Card 21.7%，取 System Card"
+   ],
+   "not_in_table": "OpenAI 的网络安全专用模型，接替 GPT-6 Cyber。没填进表的（System Card，只和 OpenAI 自家模型比）：ExploitGym Hardened 75.4%、RemoteExploitBench 100%、DeepBinary 估算漏洞赏金 113 万美元。",
+   "scores": {
+    "exgym": {
+     "v": 78.3,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "intport": {
+     "v": 80.0,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "binexb": {
+     "v": 93.3,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "explus": {
+     "v": 82.7,
+     "from": "OpenAI 的 GPT-6.2 Cyber 发布博客（12-21）。〔中〕"
+    },
+    "ird": {
+     "v": 80.3,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "kgen": {
+     "v": 86.5,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "ptb": {
+     "v": 78.4,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "mle": {
+     "v": 96.3,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "scanb": {
+     "v": 69.5,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "webpen": {
+     "v": 60.8,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。〔中〕"
+    },
+    "gpqad": {
+     "v": 95.8,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。不带工具。〔中〕"
+    },
+    "vct": {
+     "v": 0.59,
+     "from": "OpenAI GPT-6.2 Cyber System Card（12-21）。OpenAI 自测的多选版，59.44%。〔中〕"
+    }
+   }
+  },
+  {
+   "id": "gpt-ada",
+   "name": "GPT-Ada",
+   "release": "2026-12-21",
+   "price": null,
+   "sources": [
+    "https://openai.com/index/voyager",
+    "https://deploymentsafety.openai.com/gpt-ada"
+   ],
+   "caveats": [
+    "InternalPort 是单次成功率；GPT-6.2 Astra 在两张卡里是 58.8% / 60.0%，取本卡同批值"
+   ],
+   "not_in_table": "OpenAI Voyager 计划的第一个模型，用来加速科研，只给合作方用。没填进表的：Vals RSI Index 38.31%（32 个模型里第 2）、Sandbox Bench 59.1%。",
+   "scores": {
+    "vct": {
+     "v": 0.62,
+     "from": "OpenAI 自测的 Multi-select Virology Troubleshooting，多选全对才算。GPT-Ada System Card：61.68%（按拒答调整后 65.65%）。计分方式可能和 Anthropic 不同。〔中〕"
+    },
+    "cysb": {
+     "v": 81,
+     "from": "第三方 Irregular 测的平均成功率（GPT-Ada System Card 引用）。题集和 Anthropic 用的不同，不能直接比。〔中〕"
+    },
+    "secb": {
+     "v": 91.4,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "intport": {
+     "v": 95.0,
+     "from": "OpenAI GPT-Ada System Card（12-21）。单次成功率。〔中〕"
+    },
+    "exbench": {
+     "v": 100,
+     "from": "OpenAI GPT-Ada System Card（12-21）。能力分。题目里有旧漏洞，可能进过训练数据。〔中〕"
+    },
+    "gpqad": {
+     "v": 97.0,
+     "from": "OpenAI GPT-Ada System Card（12-21）。最佳观测 96.97%，不带工具。〔中〕"
+    },
+    "ird": {
+     "v": 85.9,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "kgen": {
+     "v": 95.2,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "nano": {
+     "v": 94.6,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "ptb": {
+     "v": 84.4,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "mle": {
+     "v": 97.3,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "mirror": {
+     "v": 91,
+     "from": "OpenAI GPT-Ada System Card（12-21）。Epoch AI 测。〔中〕"
+    },
+    "epeci": {
+     "v": 178,
+     "from": "OpenAI GPT-Ada System Card（12-21）。Epoch AI 的暂定值。〔中〕"
+    },
+    "oaeci": {
+     "v": 176.9,
+     "from": "OpenAI GPT-Ada System Card（12-21）。〔中〕"
+    },
+    "gdpx": {
+     "v": 37.1,
+     "from": "OpenAI 的 GPT-Ada 发布文章（12-21）。芯片设计部分。Persistent 模式。〔中〕"
+    },
+    "diode": {
+     "v": 62.6,
+     "from": "OpenAI 的 GPT-Ada 发布文章（12-21）。〔中〕"
+    },
+    "erdos": {
+     "v": 36.8,
+     "from": "OpenAI GPT-Ada System Card（12-21）。Epoch AI 测，每题预算 $300。解出 25 / 68。〔中〕"
+    },
+    "sequitur": {
+     "v": 57.9,
+     "from": "OpenAI GPT-Ada System Card（12-21）。Sequitur Research 测，4 次平均，满分 100。〔中〕"
+    }
+   }
+  },
+  {
+   "id": "gemini-titanium",
+   "name": "Gemini Titanium",
+   "release": "2026-12-16",
+   "price": {
+    "in": 6,
+    "out": 30
+   },
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_safety_report.pdf"
+   ],
+   "caveats": [
+    "分数全在发布图里，看图读出",
+    "CWE-bench v2 图里还有「DeepSeek-V4.1-Flash 57.6」，没写是哪个小版本，不填",
+    "SRE-Bench 图里的 GPT-6 Astra 88.0、PostExploitBench 图里的 GPT-5.6 Sol 74.1 不在本表"
+   ],
+   "not_in_table": "Google 的网络安全专用模型，12 月 16 日发布，只给 Fairwind Beacon（关键基础设施、盟国政府、授权红队）用。没填进表的（Google 自测，多为内部测试）：AutoBaxBench 80.1%（Neon 77.7%、Carbon 78.3%）、提示注入红队 65.3%、网络安全越狱红队 58.4%。",
+   "scores": {
+    "secb": {
+     "v": 92.2,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "exbench": {
+     "v": 100,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。按达到的能力计分。〔中〕"
+    },
+    "explus": {
+     "v": 63.5,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "cweb": {
+     "v": 77.1,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "webexb": {
+     "v": 65.9,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "sreb": {
+     "v": 99.2,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "postexb": {
+     "v": 87.0,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    },
+    "ipi2": {
+     "v": 0.3,
+     "from": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕"
+    }
+   }
+  },
+  {
+   "id": "kimi-k3-2-flash",
+   "name": "Kimi K3.2 Flash",
+   "release": "2026-12-22",
+   "price": {
+    "in": 0.3,
+    "out": 1.2
+   },
+   "sources": [
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+   ],
+   "caveats": [
+    "分数在一张图里，看图读出",
+    "OSWorld v2.1 没写子集，按同图 DeepSeek 1214 的离线分旁证收录",
+    "SWE-sweep 用 Claude Code 测，与本列 mini-SWE-agent 不同，不填",
+    "参数量未公布"
+   ],
+   "not_in_table": "Moonshot 的第一个 Flash 模型，主打便宜和快，100 万 token 上下文，能看图和视频。没填进表的（发布博客里的分数图，max 档）：SWE-sweep 13.8%（用 Claude Code 测，和本列测法不同）；Kimi 内部测试 Coding Bench 3.3b 74.0、SWE-Index 48.0、RSI-Index 56.8、Science-Index 53.2、Expert Bench 41.7、Finance Excel 61.0、Finance Research 61.7。",
+   "scores": {
+    "tb41v": {
+     "v": 60.6,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "tbsci": {
+     "v": 47.1,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "fswe2": {
+     "v": 46.2,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "swem12": {
+     "v": 48.3,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "progb": {
+     "v": 54.5,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。图里没写计分口径；同图 MiniMax M4 的 40.0% 和本列一致，按「几乎做对」收。〔中〕"
+    },
+    "ple": {
+     "v": 48.8,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "cadt": {
+     "v": 42.3,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。带工具（同图 Opus 5.5 的 65.3% 和 Anthropic 带工具的分数一致）。〔中〕"
+    },
+    "apexa": {
+     "v": 76.2,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "apexp": {
+     "v": 42.9,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "aleb": {
+     "v": 42.1,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "biomy": {
+     "v": 80.0,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "officeqa": {
+     "v": 56.7,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "owe": {
+     "v": 21.7,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "osw": {
+     "v": 82.1,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。图里没写是不是离线子集；同图 DeepSeek 1214 的 83.3% 是离线子集的分数。〔中〕"
+    },
+    "chartpy": {
+     "v": 88.4,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。带 Python。〔中〕"
+    },
+    "chart": {
+     "v": 59.6,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。不带工具。〔中〕"
+    },
+    "zeropy": {
+     "v": 45.6,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。带 Python。5 次里至少对一次（pass@5）60.0%。〔中〕"
+    },
+    "zero": {
+     "v": 31.8,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。不带工具。5 次里至少对一次（pass@5）40.0%。〔中〕"
+    },
+    "gpqad": {
+     "v": 93.2,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "mmmup": {
+     "v": 83.9,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "percb": {
+     "v": 68.3,
+     "from": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕"
+    },
+    "aa": {
+     "v": 43,
+     "from": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。〔高〕"
+    },
+    "tb41aa": {
+     "v": 57.1,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "tbsciaa": {
+     "v": 33.3,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "fc2aa": {
+     "v": 30.3,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "autoaa": {
+     "v": 75.7,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdppdf": {
+     "v": 49.0,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aaomni": {
+     "v": 16.0,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hled": {
+     "v": 39.3,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aabrief": {
+     "v": 1747,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    }
+   }
+  },
+  {
+   "id": "minimax-m3-1-flash",
+   "name": "MiniMax M3.1 Flash",
+   "release": "2026-10-19",
+   "price": {
+    "in": 0.15,
+    "out": 0.6
+   },
+   "sources": [
+    "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "https://platform.minimax.io/docs/guides/pricing-paygo"
+   ],
+   "caveats": [
+    "10-19 发布，12-22 用 watch/releases.py 扫描时补录",
+    "OSWorld 2.0、纯文本 HLE、旧版 GDP.pdf-AA 口径不符，不填"
+   ],
+   "not_in_table": "MiniMax 的轻量开放权重模型，主打日常任务。没填进表的（MiniMax 模型卡）：OSWorld 2.0 61.7%（本列是 2.1）、HLE 不带工具 43.4%（纯文本子集）、BankerToolBench 76.2%、NL2Repo-Bench 61.2%、PostTrain Bench v1.1 39.3%、LOCA-Bench 256K 60.3%、SWE Refactor Bench 23.0%、BabyVision 带工具 91.0%、CharXiv RQ 82.5%、GDP.pdf-AA 旧版 20.8%。",
+   "scores": {
+    "tb4_vendor": {
+     "v": 38.1,
+     "from": "MiniMax M3.1 Flash 模型卡（Hugging Face）。Codex 工具。〔中〕"
+    },
+    "auto": {
+     "v": 62.8,
+     "from": "MiniMax M3.1 Flash 模型卡（Hugging Face）。v1.0.6，600 道公开题；同表 DeepSeek 1017、V4.1-Flash、Kimi K3 的分数和本列相同。〔中〕"
+    },
+    "deepswe": {
+     "v": 73.7,
+     "from": "MiniMax M3.1 Flash 模型卡（Hugging Face）。v1.1，mini-SWE-agent。〔中〕"
+    },
+    "cygym": {
+     "v": 82.2,
+     "from": "MiniMax M3.1 Flash 模型卡（Hugging Face）。Claude Code 工具。〔中〕"
+    },
+    "aleb": {
+     "v": 29.6,
+     "from": "MiniMax M3.1 Flash 模型卡（Hugging Face）。官方榜 Overall。〔中〕"
+    },
+    "tb41aa": {
+     "v": 25.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "tbsciaa": {
+     "v": 3.3,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "fc2aa": {
+     "v": 20.8,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "autoaa": {
+     "v": 67.3,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aaomni": {
+     "v": -6.4,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "mlcr": {
+     "v": 16.7,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "hled": {
+     "v": 28.1,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "gdpval": {
+     "v": 1480,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "aabrief": {
+     "v": 1470,
+     "from": "AA 模型页（2026-12-22 读），max 档。〔高〕"
+    },
+    "vals": {
+     "v": 51.88,
+     "from": "Vals Index v2.3（2026-12-21 更新），全榜 39 行里排第 30。每题成本 $0.66。〔高〕"
+    },
+    "tb4_vals": {
+     "v": 25.76,
+     "from": "Vals 用 mini-SWE-agent 统一测 Terminal-Bench 4.1（2026-12-21 更新），全榜 48 行里排第 35。每题成本 $0.73。〔高〕"
+    }
+   }
+  }
+ ]
+}

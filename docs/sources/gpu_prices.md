@@ -38,7 +38,7 @@ query 形如：
   RTX 5090 64 / RTX 4090 64 / RTX 5080 64 / RTX 3090 64。
 - 探测过但没收：GB300（1 条）、GB200（3 条）、H100 NVL（3 条）、L40（4 条）、A10（5 条）报价太少；
   A100 PCIE、A40、RTX PRO 6000 WS / Max-Q、RTX PRO 5000、RTX 5070 Ti、Tesla V100 / T4 与已收
-  卡型定位重叠。增删判据见 daily-routine.md 第 4 步。
+  卡型定位重叠。增删判据见 daily-routine.md 第 5 步。
 
 ## 坑
 

@@ -30,7 +30,7 @@ D['models'].append({'id': 'test-model', 'name': 'TEST Model', 'short': 'TEST Mod
     'release': '2026-11-21', 'price': {'in': 5, 'out': 25, 'tip': L('演练数据：API 标准价。')},
     'license': {'d': L('否'), 'tip': L('演练数据。')}, 'params': {'d': '1T / 50B', 'tip': L('演练数据。')}, 'row_tip': L('演练用虚构模型。'),
     'scores': {
-        'aa51': {'d': '72', 'v': 72, 'note': L('演练数据。推理强度 max。'), 'src': 'artificial_analysis', 'cf': '高'},
+        'aa': {'d': '72', 'v': 72, 'note': L('演练数据。推理强度 max。'), 'src': 'artificial_analysis', 'cf': '高'},
         'vals': {'d': '72.50', 'v': 72.5, 'note': L('演练数据。每题成本 $5.00。'), 'src': 'vals_ai', 'cf': '高'},
         'tb4_vals': {'d': '66.00', 'v': 66.0, 'note': L('演练数据。每题成本 $3.00。'), 'src': 'vals_ai', 'cf': '高'},
         'osw': {'d': '88.0', 'v': 88.0, 'note': L('演练数据。xAI 发布表。'), 'src': 'release_table', 'cf': '低'},
@@ -43,7 +43,7 @@ V['timeline_lanes'].append({'lane': 'testv', 'vendor': 'testv'})
 D['models'].append({'id': 'test-open', 'name': 'TEST Open', 'short': 'TEST Open', 'vendor': 'testv', 'status': 'public', 'open_weights': True,
     'release': '2026-11-01', 'price': {'in': 0.2, 'out': 0.8, 'tip': L('演练数据。')},
     'license': {'d': L('MIT'), 'tip': L('演练数据。')}, 'params': {'d': '100B / 10B', 'tip': L('演练数据。')},
-    'scores': {'aa51': {'d': '30', 'v': 30, 'note': L('演练数据。'), 'src': 'artificial_analysis', 'cf': '高'},
+    'scores': {'aa': {'d': '30', 'v': 30, 'note': L('演练数据。'), 'src': 'artificial_analysis', 'cf': '高'},
                'tb4_vals': {'d': '20.00', 'v': 20.0, 'note': L('演练数据。每题成本 $0.50。'), 'src': 'vals_ai', 'cf': '高'}}})
 D['timeline_events'].append({'lane': 'testv', 'date': '2026-11-01', 'label': L('TEST Open'), 'tip': L('TEST Open（演练用虚构模型）。')})
 # 新模型必须填 open_weights（开源 / 闭源标签的唯一来源；内部代号模型不填）

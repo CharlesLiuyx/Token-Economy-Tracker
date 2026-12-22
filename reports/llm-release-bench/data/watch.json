@@ -1,0 +1,394 @@
+{
+ "_readme": "watch/ 两个脚本的配置。vendors 必须和 vendors.json 一一对应；name_re 用来从官方页正文里认模型名；ignore 是人工确认过不进表的名字和原因。",
+ "since": "2026-11-01",
+ "vendors": {
+  "google": {
+   "official": [
+    "https://deepmind.google/blog/rss.xml",
+    "https://blog.google/rss/",
+    "https://ai.google.dev/gemini-api/docs/changelog"
+   ],
+   "gateway": [
+    "google"
+   ],
+   "hf": [],
+   "name_re": "\\b[Gg]emini[- ](?:(?:\\d(?:\\.\\d+)?[- ])?(?i:[a-z]+ium|[a-z]+gen|neon|carbon|argon|flash|pro)|[4-9](?:\\.\\d+)?[- ][A-Z][a-z]+)\\b"
+  },
+  "anthropic": {
+   "official": [
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/system-cards",
+    "https://platform.claude.com/docs/en/release-notes/overview.md"
+   ],
+   "gateway": [
+    "anthropic"
+   ],
+   "hf": [],
+   "name_re": "\\b[Cc]laude[- ](?:(?i:opus|sonnet|haiku|fable|mythos)|[A-Z][a-z]+)[- ]\\d(?:[.-]\\d{1,2})?\\b"
+  },
+  "openai": {
+   "official": [
+    "https://openai.com/news/rss.xml",
+    "https://deploymentsafety.openai.com/",
+    "https://developers.openai.com/api/docs/changelog"
+   ],
+   "gateway": [
+    "openai"
+   ],
+   "hf": [
+    "openai"
+   ],
+   "name_re": "\\b(?:GPT|gpt)[-‑](?:[6-9](?:\\.\\d+)?(?:[- ](?:[A-Z][a-z]+|astra|sol|terra|luna|cyber))?|[A-Z][a-z]+)\\b"
+  },
+  "xai": {
+   "official": [
+    "https://docs.x.ai/developers/release-notes"
+   ],
+   "gateway": [
+    "x-ai",
+    "xai",
+    "spacexai"
+   ],
+   "hf": [
+    "xai-org"
+   ],
+   "name_re": "(?i)\\bgrok[- ][4-9](?:[.-]\\d+)?\\b"
+  },
+  "meta": {
+   "official": [
+    "https://research.meta.ai/blog"
+   ],
+   "gateway": [
+    "meta",
+    "meta-llama"
+   ],
+   "hf": [
+    "meta-models"
+   ],
+   "name_re": "\\bMuse (?:Wonder|Ember|Spark|Glimmer)(?: Full| Open)?(?: \\d(?:\\.\\d+)?)?\\b|(?i:\\bmuse-(?:wonder|ember|spark|glimmer)[a-z0-9.-]*)"
+  },
+  "amazon": {
+   "official": [],
+   "gateway": [
+    "amazon"
+   ],
+   "hf": [
+    "amazon"
+   ],
+   "name_re": "\\bAmazon (?:Ergo|Nova)(?: [A-Z0-9][\\w.]*)?|(?i:\\bergo-\\d[\\d.]*|\\bnova-\\d[\\w.-]*)",
+   "feeds": [
+    "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+   ]
+  },
+  "nemotron": {
+   "official": [
+    "https://developer.nvidia.com/blog/feed/"
+   ],
+   "gateway": [
+    "nvidia"
+   ],
+   "hf": [
+    "nvidia"
+   ],
+   "name_re": "(?i)\\bnemotron[- ]\\d(?:\\.\\d+)?(?:[- ][a-z]+){0,2}"
+  },
+  "alibaba": {
+   "official": [
+    "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+   ],
+   "gateway": [
+    "qwen",
+    "alibaba"
+   ],
+   "hf": [
+    "Qwen"
+   ],
+   "name_re": "(?i)\\bqwen-?[4-9](?:\\.\\d+)?(?:-[a-z0-9.]+)*"
+  },
+  "deepseek": {
+   "official": [
+    "https://api-docs.deepseek.com/updates"
+   ],
+   "gateway": [
+    "deepseek"
+   ],
+   "hf": [
+    "deepseek-ai"
+   ],
+   "name_re": "(?i)\\bdeepseek-v[4-9](?:\\.\\d+)?(?:-[a-z0-9]+)*"
+  },
+  "moonshot": {
+   "official": [
+    "https://www.kimi.com/blog",
+    "https://platform.kimi.ai/docs/changelog"
+   ],
+   "gateway": [
+    "moonshotai"
+   ],
+   "hf": [
+    "moonshotai"
+   ],
+   "name_re": "(?i)\\bkimi[- ]k[3-9](?:\\.\\d+)?(?:[- ](?:pro|flash|code|cyber|mini|max))*"
+  },
+  "zhipu": {
+   "official": [
+    "https://docs.z.ai/release-notes/new-released"
+   ],
+   "gateway": [
+    "z-ai",
+    "zai"
+   ],
+   "hf": [
+    "zai-org"
+   ],
+   "name_re": "(?i)\\bglm-[5-9](?:\\.\\d+)?(?:-[a-z]+)*"
+  },
+  "thinkingmachines": {
+   "official": [
+    "https://thinkingmachines.ai/news/",
+    "https://thinkingmachines.ai/blog/"
+   ],
+   "gateway": [
+    "thinkingmachines"
+   ],
+   "hf": [
+    "thinkingmachines"
+   ],
+   "name_re": "(?i)\\binkling[- ](?:\\d(?:\\.\\d+)?[- ])?(?:small|mini|large|max|pro)\\b"
+  },
+  "minimax": {
+   "official": [
+    "https://www.minimax.io/news",
+    "https://platform.minimax.io/docs/release-notes/models"
+   ],
+   "gateway": [
+    "minimax"
+   ],
+   "hf": [
+    "MiniMaxAI"
+   ],
+   "name_re": "(?i)\\bminimax[- ]m[3-9](?:\\.\\d+)?(?:[- ]flash)?"
+  }
+ },
+ "aliases": {
+  "amazon-ergo": [
+   "ergo-1.0",
+   "Amazon Ergo 1.0",
+   "ergo"
+  ],
+  "gemini-4-neon": [
+   "Gemini Neon"
+  ],
+  "gemini-4-carbon": [
+   "Gemini Carbon"
+  ],
+  "gemini-4-hydrogen": [
+   "Gemini Hydrogen"
+  ],
+  "gemini-4-argon": [
+   "Gemini Argon"
+  ],
+  "gemini-helium": [
+   "Gemini 4 Helium"
+  ],
+  "muse-ember": [
+   "Muse Ember 1.0"
+  ],
+  "muse-wonder": [
+   "Muse Wonder 1.0"
+  ],
+  "muse-spark-open": [
+   "Muse-Spark-Open-816B-A42B"
+  ],
+  "muse-glimmer-1-5": [
+   "Muse-Glimmer-1.5-30B"
+  ]
+ },
+ "variant_suffixes": [
+  "batch",
+  "tee",
+  "free",
+  "fast",
+  "ultrafast",
+  "thinking",
+  "high",
+  "xhigh",
+  "low",
+  "latest",
+  "fp8",
+  "nvfp4",
+  "mxfp8",
+  "bf16",
+  "pro-batch"
+ ],
+ "ignore": {
+  "claude-opus-5": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "claude-sonnet-5": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "claude-mythos-5": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "gemini-3-flash": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "gemini-3-pro": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "gemini-3-1-pro": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "deepseek-v4-flash": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "deepseek-v4-flash-preview": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "deepseek-v4-pro": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "minimax-m3": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "muse-spark": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "glm-5": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "glm-5-1": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "glm-5-turbo": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "grok-4": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "grok-4-1": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "grok-4-20": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "qwen-7": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "inkling-small": "2026-12-22 早于本表起点（2026 年 7 月）",
+  "gemini-flash": "2026-12-22 只是系列名，不是单独一个模型",
+  "gemini-pro": "2026-12-22 只是系列名，不是单独一个模型",
+  "deepseek-v4": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-6": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-6-1": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-6-2": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-6-3": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-6-2-system": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-rosalind": "2026-12-22 只是系列名，不是单独一个模型",
+  "muse-glimmer": "2026-12-22 只是系列名，不是单独一个模型",
+  "gpt-image": "2026-12-22 不是通用语言模型（图像 / 语音 / 视频 / 实时）",
+  "gpt-live": "2026-12-22 不是通用语言模型（图像 / 语音 / 视频 / 实时）",
+  "gpt-realtime": "2026-12-22 不是通用语言模型（图像 / 语音 / 视频 / 实时）",
+  "gpt-transcribe": "2026-12-22 不是通用语言模型（图像 / 语音 / 视频 / 实时）",
+  "gemini-3-1-flash": "2026-12-22 Gemini 3 系列 Flash 不在收录范围（第 3 章「选了哪些模型」）；更新的版本会重新报出来，要重新判断",
+  "gemini-3-5-flash": "2026-12-22 Gemini 3 系列 Flash 不在收录范围（第 3 章「选了哪些模型」）；更新的版本会重新报出来，要重新判断",
+  "gemini-3-6-flash": "2026-12-22 Gemini 3 系列 Flash 不在收录范围（第 3 章「选了哪些模型」）；更新的版本会重新报出来，要重新判断",
+  "gemini-3-7-flash": "2026-12-22 Gemini 3 系列 Flash 不在收录范围（第 3 章「选了哪些模型」）；更新的版本会重新报出来，要重新判断",
+  "gemini-3-8-flash": "2026-12-22 Gemini 3 系列 Flash 不在收录范围（第 3 章「选了哪些模型」）；更新的版本会重新报出来，要重新判断",
+  "claude-mythos-5-1": "2026-12-22 受限旧代，分数在表 1-2",
+  "gpt-6-astra": "2026-12-22 已被 GPT-6.2 / 6.3 Astra 取代",
+  "gpt-red": "2026-12-22 安全研究里的模型，没有发布",
+  "deepseek-v4-flash-0731": "2026-12-22 节点在图 1-1，后续版本已在表里",
+  "deepseek-v4-flash-vision-exp": "2026-12-22 实验版",
+  "inkling-2-mini-base": "2026-12-22 基座权重，正式版已在表里",
+  "glm-5-3-flashx": "2026-12-22 加速 / 法律专用变体，本体已在表里",
+  "glm-5-3-flashx-legal": "2026-12-22 加速 / 法律专用变体，本体已在表里",
+  "qwen4-max-preview": "2026-12-22 预览版，正式版已在表里",
+  "gemini-4-live": "2026-12-22 不是通用语言模型（实时语音）"
+ },
+ "ignore_patterns": [
+  "claude-(haiku|sonnet|opus)-[34](-\\d)?",
+  "gemini-[0-2]-\\d-(flash|pro)",
+  "muse-glimmer-1-5-30b-.+",
+  "nemotron-3-5-decision(-.+)?",
+  "gemini-nano-banana-.+",
+  "lyria-.+"
+ ],
+ "aa": {
+  "index_version": "v5.1",
+  "slugs": {
+   "claude-opus-5-6": "claude-opus-5-6",
+   "claude-sonnet-5-6": "claude-sonnet-5-6",
+   "kimi-k3-2-flash": "kimi-k3-2-flash",
+   "gemini-helium": "gemini-helium",
+   "gemini-4-neon": "gemini-4-neon",
+   "gemini-4-hydrogen": "gemini-4-hydrogen",
+   "gemini-4-carbon": "gemini-4-carbon",
+   "gemini-4-argon": "gemini-4-argon",
+   "claude-fable-5-2": "claude-fable-5-2",
+   "claude-haiku-5-5": "claude-haiku-5-5",
+   "claude-sonnet-5-5": "claude-sonnet-5-5",
+   "claude-opus-5-5": "claude-opus-5-5",
+   "claude-fable-5-1": "claude-fable-5-1",
+   "claude-fable-5": "claude-fable-5",
+   "gpt-6-3-astra": "gpt-6-3-astra",
+   "gpt-6-2-astra": "gpt-6-2-astra",
+   "gpt-6-2-sol": "gpt-6-2-sol",
+   "gpt-6-1-terra": "gpt-6-1-terra",
+   "gpt-6-1-sol": "gpt-6-1-sol",
+   "gpt-6-luna": "gpt-6-luna",
+   "gpt-6-sol": "gpt-6-sol",
+   "grok-4-7": "grok-4-7",
+   "grok-4-6": "grok-4-6",
+   "grok-4-5": "grok-4-5",
+   "muse-glimmer-1-5": "muse-glimmer-1-5",
+   "muse-wonder-full": "muse-wonder-full",
+   "muse-wonder": "muse-wonder",
+   "muse-ember-1-1": "muse-ember-1-1",
+   "muse-ember": "muse-ember",
+   "muse-spark-open": "muse-spark-open",
+   "deepseek-v4-1-flash-1214": "deepseek-v4-1-flash",
+   "deepseek-v4-1-flash-1017": "deepseek-v4-1-flash-1017",
+   "kimi-k3-1-pro": "kimi-k3-1-pro",
+   "kimi-k3": "kimi-k3",
+   "kimi-k2-7-code": "kimi-k2-7-code",
+   "glm-5-4": "glm-5-4",
+   "glm-5-3": "glm-5-3",
+   "glm-5-3-flash": "glm-5-3-flash",
+   "glm-5-2": "glm-5-2",
+   "inkling-2-small": "inkling-2-small",
+   "inkling-2-mini": "inkling-2-mini",
+   "minimax-m4": "minimax-m4",
+   "amazon-ergo": "amazon-ergo",
+   "nemotron-3-5-super-vl": "nemotron-3-5-super-vl",
+   "qwen4-max": "qwen4-max",
+   "qwen4-35b-a3b": "qwen4-35b-a3b",
+   "minimax-m3-1-flash": "minimax-m3-1-flash"
+  },
+  "ignore": [
+   "mistral-5-0-flash",
+   "solar-mini-4-5",
+   "tencent-hy4"
+  ]
+ },
+ "vals": {
+  "names": {
+   "gemini-helium": "Gemini Helium",
+   "gemini-4-neon": "Gemini 4 Neon",
+   "gemini-4-hydrogen": "Gemini 4 Hydrogen",
+   "gemini-4-carbon": "Gemini 4 Carbon",
+   "claude-opus-5-6": "Claude Opus 5.6",
+   "claude-sonnet-5-6": "Claude Sonnet 5.6",
+   "claude-fable-5-2": "Claude Fable 5.2",
+   "claude-haiku-5-5": "Claude Haiku 5.5",
+   "claude-sonnet-5-5": "Claude Sonnet 5.5",
+   "claude-opus-5-5": "Claude Opus 5.5",
+   "gpt-6-3-astra": "GPT-6.3 Astra",
+   "gpt-6-2-astra": "GPT-6.2 Astra",
+   "gpt-6-2-sol": "GPT-6.2 Sol",
+   "gpt-6-1-terra": "GPT-6.1 Terra",
+   "gpt-6-1-sol": "GPT-6.1 Sol",
+   "muse-glimmer-1-5": "Muse Glimmer 1.5 30B",
+   "muse-wonder-full": "Wonder Full",
+   "muse-wonder": "Wonder",
+   "muse-ember-1-1": "Muse Ember 1.1",
+   "muse-ember": "Muse Ember",
+   "muse-spark-open": "Muse Spark Open",
+   "deepseek-v4-1-flash-1214": "DeepSeek V4.1 Flash 1214",
+   "deepseek-v4-1-flash-1017": "DeepSeek V4.1 Flash 1017",
+   "kimi-k3-2-flash": "Kimi K3.2 Flash",
+   "kimi-k3-1-pro": "Kimi K3.1 Pro",
+   "kimi-k3": "Kimi K3",
+   "glm-5-4": "GLM 5.4",
+   "glm-5-3-flash": "GLM 5.3 Flash",
+   "inkling-2-small": "Inkling 2 Small",
+   "inkling-2-mini": "Inkling 2 Mini",
+   "minimax-m4": "MiniMax-M4",
+   "amazon-ergo": "Ergo 1.0",
+   "nemotron-3-5-super-vl": "Nemotron 3.5 Super VL",
+   "qwen4-max": "Qwen 4 Max",
+   "minimax-m3-1-flash": "MiniMax-M3.1-Flash"
+  },
+  "ignore": [
+   "Beam 1.0",
+   "DeepSeek V4",
+   "Ember-1",
+   "Ergo 1.0 (12/11/26)",
+   "Hy4",
+   "Hy4 Flash",
+   "Inkling",
+   "Inkling Small",
+   "Mercury 3",
+   "MiMo V2.5 Pro",
+   "Mistral Large 4",
+   "Mistral Large 4 Preview",
+   "Qwen 3.8 Max 0902",
+   "Step 5 Preview"
+  ]
+ }
+}

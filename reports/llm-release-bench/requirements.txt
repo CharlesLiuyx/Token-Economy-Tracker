@@ -3,3 +3,4 @@
 playwright>=1.40        # qa/browser_check.py（另需 Chromium：python3 -m playwright install chromium，或传入本机 Chrome 路径）
 beautifulsoup4>=4.12    # qa/oneoff/extract.py（一次性反抽脚本，留档）
 # qa/palette_check.py 需要 Skill dataviz 的 scripts/validate_palette.py（纯标准库），把它所在目录作为第一个参数传入
+pymupdf   # watch/evidence.py 读 PDF 模型卡

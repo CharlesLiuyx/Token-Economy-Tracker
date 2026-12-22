@@ -1,13 +1,13 @@
 # 大模型发布和 Bench 跟进：维护说明书
 
-给以后维护这份报告的 Claude 看。先读完这一页再动手。
+给以后维护这份报告的 Claude 看。先读完这一页再动手。**每日任务从第 14 节开始做。**
 
 ## 0. 仓库是唯一正式版本
 
 - 正式版本在 GitHub 仓库 `CharlesLiuyx/Token-Economy-Tracker` 的 `reports/llm-release-bench/`（2026-11-22 从 Info 库 `04 行业与宏观数据/大模型发布跟进和算力/` 迁来）。**只在仓库里改**，改完 commit。
 - 备份靠 git 历史，不再存 `backup/`。要看旧版：`git log -- "reports/llm-release-bench/<报告文件名>"`，`git show <commit>:"reports/llm-release-bench/<报告文件名>" > /tmp/old.html`。
 - 用户电脑上还有一份只读副本（见第 11 节），不在那里改。
-- 本目录和仓库主体（`scripts/`、`data/`、`site/`）互不相干：`make build` / `make test` / `daily.yml` 都不碰这里，这里的脚本也不碰它们。
+- 本目录的脚本不碰仓库主体（`scripts/`、`data/`、`site/`）。反过来只有两处：`make build` 把报告复制进 `site/`（第 10b 节），`make test` 里的 `tests/test_bench_watch.py` 检查 `watch/` 和分数口径。
 
 ## 1. 文件在哪
 
@@ -26,7 +26,9 @@
 | `compute/web/` | Epoch AI 公开数据（两份 CSV）与由它生成的 `findings.json`，见第 1.1 节 |
 | `qa/` | 双语检查、中文等价检查、第 2 章一致性检查（合并后只适用于不改数据的改动，见第 3 节）、浏览器检查、换快照日演练、加模型 / 加厂商演练、配色校验 |
 | `qa/oneoff/` | 一次性脚本留档（2026-11-22 数据化、双语迁移、第 3 章导入 `ch3_import.py`、改章骨架 `ch34_skeleton.py`），不要再跑 |
-| `requirements.txt` | 可选检查脚本的依赖（构建本身只用标准库） |
+| `watch/` | 每日流程用的三个脚本（第 14 节）：`releases.py` 扫官方来源找新模型，`evidence.py` 把文章、截图、PDF 模型卡存下来读，`scores.py` 同步 AA 与 Vals 分数 |
+| `data/watch.json` | `watch/` 的配置：每家的官方来源、别名、不收的名字和原因、AA / Vals 名字对应、AA 指数版本 |
+| `requirements.txt` | 可选脚本的依赖（构建本身只用标准库） |
 
 ### 1.1 不进仓库的东西（公开仓库）
 
@@ -97,7 +99,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 | `t21` | 表 2-1（全部模型）的列配置，见第 13.2 节：`toc`、`c0`、`groups[]`（`key`＝basic / indep / general / ext / cyber / life、`label`、`short`（「怎么读」提示里用）、`tip`、**`cols`**）、`basic`（release / price_in / price_out / license / params 的表头文字与提示，`{max}`＝公开模型最高价）、`hints`（占位 `{n_models}` `{n_bench}` `{n_groups_zh}`（中文「四」/ 英文 four，取自 `ui.groups_zh_digits`）`{group_names}` `{price_in_max}` `{price_out_max}`） |
 | `benches[]` | 每个 Bench 一列；表 2-1 的列序由 `t21.groups[].cols` 决定，每个 bench 都必须被某组点名。`key`、`label`、`name`、`unit`（`%`、` 个` / ` hijacks`、空）、`group`、`direction`（`higher` / `lower`）、`bar`（`auto` / `zero` / `minmax`，见 build_tables.py 开头）、`desc`（表头提示；脚本会自动接上「有分数的模型：N 个。」） |
 | `models[]` | 每个模型一行。`id`、`name`、`short`、`vendor`、`status`（`public` / `restricted` / `internal`）、`tag`（`text`、`tip`）、`release`、`release_star` + `release_tip`、`trained`（`label`、`tip`、`end`）、`price`（`in`、`out`、可选 `in_next` / `out_next`、`tip`）、`scores`、`blank` |
-| `models[].scores.<bench>` | `d` 显示文本（照来源写；可带角标 `<sup>AA</sup>`）、`v` 数值、`note`（格子提示里「名次」之后的全部文字：出处＋测试条件＋可信度〔高/中/低〕）、`src`、`cf`（可信度 高 / 中 / 低） |
+| `models[].scores.<bench>` | `d` 显示文本（照来源写）、`v` 数值、`note`（格子提示里「名次」之后的全部文字：出处＋测试条件＋可信度〔高/中/低〕）、`src`、`cf`（可信度 高 / 中 / 低） |
 | `models[].open_weights` | **新模型必须填**（内部代号模型不填）：true＝开源（开放权重），false＝闭源。决定模型名后的「开源 / 闭源」小标签（表 2-1、图 3-1…3-5）、图 3-4 的空心 / 实心说明和悬停文字。缺了构建会提示并按闭源处理，`qa/rehearsal.py` 断言演练模型都填了。时间轴节点（`timeline_events[].open_weights`）和表 2-2 列（`t22.columns[].open_weights`）放不下标签，只在悬停末尾补一句 |
 | `models[]` 大厂与开源另有 | `license`（`{d, tip}`，d＝MIT / Modified MIT / 自定义 / 否，tip 写许可证要点；前沿三家不写，表里自动显示「否」，参数显示「—」）、`params`（`{d, tip}`，d＝「总 / 激活」，tip 写出处与可信度）、`row_tip`（模型名悬停：一句简介＋没填进表的分数和原因）、`blank.price_in/price_out`（没有 API 价时的说明） |
 | `models[].blank.<bench>` | 没有分数但要写说明的格子：`d`（如「同上」/ ditto、「—」）、`tip` |
@@ -131,18 +133,18 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 
 ## 5. 加一个新模型
 
-0. **先逐家查有没有新模型**（2026-12-22 漏查 Opus / Sonnet 5.6 后加）：对 `vendors.json` 里每一家，各打开一次官方新闻页或模型页，再按「厂商名＋new model＋当天日期」各搜一次；受限模型（网络安全、邀请制）也算。汇总站只作补充，页面抓取时间早于当天的不能拿来证明「没有新模型」。
+0. 有没有新模型、材料怎么读全，见第 14 节。
 1. **先找出处，按优先级**：
    - 发布日、价格：官方发布博客 + 官方 API 定价页，至少两个来源一致才写；受限模型可以单来源，但 `price.tip` 末尾标〔低〕/ [low]。
    - 厂商自报分数：官方发布博客里的分数表、System Card、模型卡。写清是哪一家的表。
-   - 独立分数：Artificial Analysis 模型页（取最高推理强度；v5.1 填 `aa51`（显示为「AA」，图 2-1、2-4 用它），`aa`（显示为「AA 5.0」）是旧版 v5.0.2，不再加新分）、Vals AI 榜单（写每题成本）、LMArena（如果以后加列）。
+   - 独立分数：Artificial Analysis 模型页（取最高推理强度，写版本号）、Vals AI 榜单（写每题成本），都用 `watch/scores.py` 写入（第 14.4 节）。
    - 转录站（BenchLM、explainx、LLM Stats）只能做核对或在一手来源打不开时用，note 里写「经 X 转录」/ "via X's transcription"。
 2. **每个分数都要写 note**，中英两份：出处＋测试条件。格子提示＝「{name}：{d}{unit}。本列第 N 名。{note}」，名次由脚本加。Vals 两列的 note 必须中文含「每题成本 $X」、英文含「Cost per task $X」（图 3-2 从这里取，两边的 $X 必须一样）。
 3. 在 `models.json → models` 里加一条。`status` 选对；受限模型加 `tag`：`{"text": {"zh": "受限", "en": "Gated"}, "tip": {"zh": "只对通过审核的机构开放，普通开发者不能直接调用。", "en": "Available only to vetted organizations; general developers cannot call it directly."}}`。
 4. 在 `timeline_events` 里加节点：先宣布后开放的，加一个 `hollow: true` 的宣布节点和一个开放节点，模型的 `release` 写开放日，`release_star: true`，`release_tip` 写两个日期。同一天同一家发多个模型，合成一个节点（label 用「A · B」）。
 5. 有 System Card 专项分数的，在 `t22` 里加列或补格子。
 6. 跑第 3 节的命令。看提示行：列宽、轴外扩、节点在横轴外、英文缺失都会提示。
-7. **人工判断**：第 3 章「怎么读」（`blocks.ch5`）是否还成立（原第 1 章结论与 `check_ch1()` 已于 2026-12-12 删除）；附录来源（`blocks.src`，中英两份都加新链接；大厂与开源的来源加到 `models.json → sources_ch3`）。
+7. **人工判断**：第 3 章「怎么读」（`blocks.ch5`）是否还成立（原第 1 章结论与 `check_ch1()` 已于 2026-12-12 删除）；附录来源（`blocks.src`，中英两份都加新链接；大厂与开源的来源加到 `models.json → sources_ch3`），`data/watch.json` 的 `aa.slugs` / `vals.names`。
 8. **大厂与开源的模型**（厂商不带「前沿」标签）另外要写 `license`、`params`、`row_tip`（前沿模型也可以写 `row_tip`）。厂商自报分数只填版本、单位、子集都和那一列一致的；不一致的不填，写进 `row_tip`（「没填进表的：…」）。同一个数各家表里不一样时，先用模型自家的表，再用别家表里口径一致的，note 里写清是谁报的、别家是多少。先整理成 `research/` 下的 JSON（出处、条件、caveats），再进 `models.json`。
 
 ## 6. 加一个新 Bench 列
@@ -255,12 +257,11 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 | ProgB（ProgramBench） | 从零写完整程序 | 「几乎做对」：一题测试通过 ≥95% 才算 1；按测试通过率的部分分不填 |
 | Marathon（SWE-Marathon） | 要做几个小时的长程编码 | v1.1；更早或没写版本的不填 |
 | HLE | Humanity's Last Exam | 全集、带工具；不带工具、纯文本子集不填 |
-| GDPval（GDPval-AA） | AA 的职业任务两两比较 | v2，单位 Elo；取数时间不同会漂，note 里写 AA 现值 |
 | CyberGym | 按描述复现真实漏洞 | 多为关掉防护；单位 % |
-FrontierCode 2.0 列里带 `<sup>AA</sup>` 角标的是 Artificial Analysis 自己测的 FrontierCode-AA 2.0（132 题私有集），不是厂商自报。
+全部列的口径见第 14.5 节。
 
 ### 13.4 散点图（图 3-4）规则
-- 横轴输出价（对数），纵轴 AA v5.1（bench key `aa51`，2026-12-22 起；没有 v5.1 分数的旧模型不画）。只画同时有 AA 和 API 价的模型；有 AA 没价格的进图注（现在是 Muse Wonder Full）。
+- 横轴输出价（对数），纵轴 AA 指数（只用现行版本，见第 14.5 节）。只画同时有 AA 和 API 价的模型；有 AA 没价格的进图注（现在是 Muse Wonder Full）。
 - 点色＝厂商色；实心＝不开放权重，空心＝开放权重（2026-12-05 起按 `open_weights`，与第 2 章图里模型名后的开源 / 闭源小标签一致；许可证格写「未放出」的 GLM-5.4、MiniMax M4 算闭源、画实心）。完全重合的点左右错开 12px。
 - 标签：页面 JS `fitScatter` 按 AA 从高到低依次在 12 个候选位置里找不压点、不压别的标签、不出绘图区的位置；找不到就隐藏标签（悬停仍有完整提示）。`qa/browser_check.py` 断言可见标签互不重叠、不压点，并打印被隐藏的标签。
 - 横轴刻度在 `figures.f44.xaxis.ticks`；有模型的输出价超出 `min` / `max` 时构建打印提示，去改范围。
@@ -291,3 +292,104 @@ FrontierCode 2.0 列里带 `<sup>AA</sup>` 角标的是 Artificial Analysis 自�
 - 格子里自带 `data-tip` 的子元素（如价格格的 →$4）仍走普通提示。
 - 每行在名次前有两个标记：开发公司所在国小标签（美 / 中；按厂商键 `k-*` 在 `CMP` 的 `CN` 表里查，不在表里的算美国，新加中国厂商要补进去）和开源 / 闭源锁图标（开锁绿色＝开放权重，取行里的 `.tag.ow-o`）。对比范围标签里也有「美国 / 中国」。
 - 提示框里的行用 `.cq` 类，不要改回 `.cr`：`.cr` 是图 3-5 的全局行样式（24px 高、20px 行高），会把提示框的行撑歪。
+
+## 14. 每天的更新流程：先确定有没有新模型，再填 Benchmark（2026-12-22 建）
+
+起因：12-21 的 Claude Opus 5.6 / Sonnet 5.6、GPT-6.2 Cyber / GPT-Ada，12-22 的 Kimi K3.2 Flash，以及 12-16 的 Gemini Titanium 都漏了。当时主要靠搜索引擎找新模型，搜索结果滞后；没有逐家核对官方来源，查不到也不报。以后**不拿搜索结果判断「没有新模型」**。
+
+两条每日任务都照本节做：本机任务（`docs/daily-routine.md` 第 3 步，约 11:44）先做，云端任务（13:30）复核。动手前 `git pull`，推送前再 `git pull --rebase`；对方已经填好的不重做，只补漏。
+
+### 14.1 第一步：扫官方来源，确定有没有新模型
+
+```bash
+cd reports/llm-release-bench
+python3 watch/releases.py
+```
+
+范围＝`data/vendors.json` 里已有的厂商。脚本按 `data/watch.json` 逐家扫官方新闻页 / 更新日志 / System Card 列表，加 OpenRouter、Vercel 上架和 Hugging Face 官方组织的新仓库，列出本表没见过的名字。
+
+| 退出码 | 意思 | 怎么办 |
+|---|---|---|
+| 0 | 没有候选，来源全部抓到 | 今天没有新模型。继续 14.4 |
+| 10 | 有候选 | 逐个打开官方页判断，按下面三选一处理 |
+| 2 | 有来源抓取失败，或厂商清单对不上 | **不能写「没有新模型」**。用浏览器打开失败的来源人工看；改版了就改 `watch.json`。看不成的，在汇报和 worklog 里点名是哪一家没核对 |
+
+每个候选只有三种去向：
+1. **是新模型** → 14.2。正式发布、受限发布（只给审核过的机构）都算；预览版、只宣布没开放的，只加时间轴空心节点。
+2. **是已有模型的别名** → 加进 `watch.json` 的 `aliases`。
+3. **不收** → `python3 watch/releases.py --ignore 名字 "原因"`。不收的只有：图像 / 语音 / 视频 / 实时模型、只换速度或量化的变体、基座权重、早于 2026 年 7 月的旧模型。拿不准就收。
+
+脚本之外，每家再搜一次「厂商名＋new model＋当天日期」作补充：搜到的要核实并补进表；**没搜到不能当成没有**。
+
+加新厂商时，`vendors.json` 和 `watch.json` 要一起加，否则脚本退出码是 2，`tests/test_bench_watch.py` 也会失败。
+
+### 14.2 第二步：把官方材料读全
+
+每个新模型都要拿到下面几样，缺哪样在 `research/` 底稿的 `caveats` 里写明：
+
+| 材料 | 怎么读 |
+|---|---|
+| 官方发布文章 | `python3 -I watch/evidence.py 网址 新目录`：存正文和正文里的图 |
+| **文章里的截图和图表** | **逐张打开看**。很多分数只在图里（Kimi K3.2 Flash、Gemini Titanium 的分数全在图里），只读文字会漏。图太大先裁成几块。没标数字的柱子不要目测，不填 |
+| **模型卡 / System Card，一般是 PDF** | 同一个脚本，网址换成 PDF：下载、抽全文、列出带图的页；再用 `--pages 页码` 把图表页存成图片看。表格抽出来的文字常串列，填表前对着页图核一遍 |
+| 开源模型的 Hugging Face 模型卡 | 用 `https://huggingface.co/组织/仓库/raw/main/README.md` |
+| 官方定价页 | 价格、缓存价、长上下文加价、许可证 |
+| Artificial Analysis、Vals AI | 不手抄，见 14.4 |
+
+官方材料的入口：Anthropic `anthropic.com/system-cards`，OpenAI `deploymentsafety.openai.com`，Google `deepmind.google/models/model-cards` 和安全报告 PDF。
+
+### 14.3 第三步：填 Benchmark
+
+1. 先写 `research/日期-模型.json`：来源、每张表的原始数字、测试条件、没填的和原因。
+2. 按第 5 节加模型。**材料里出现的每一项测试都要有去向**：口径对得上的进列；两个以上模型有分、表里没有的加新列（第 6 节）；其余写进 `row_tip` 的「没填进表的」。
+3. 发布表里给**别家模型和旧模型**的分数也要填：先用模型自家报的，自家没有才用别家报的，note 写清是谁报的。
+4. 新卡把旧模型重跑过的（Anthropic 常这么做），同一列的旧模型一起换成新卡的值，保证同一批可比。
+
+### 14.4 第四步：同步独立榜单（没有新模型的日子也做）
+
+```bash
+python3 watch/scores.py           # 只比对
+python3 watch/scores.py --apply   # 写进 models.json
+```
+
+一次更新全部独立列的分数、名次、每题成本。新模型先在 `watch.json` 的 `aa.slugs` / `vals.names` 里加对应名字。AA 指数换版本时，先改 `aa.index_version`、`benches` 里 `aa` 的说明和第 3 章，再整列一起换，不留两个版本。退出码 2＝有页面没抓到，这一天的独立列不算核对过。
+
+然后跑第 3 节全部命令和仓库根目录的 `make test`，提交、推送、确认部署。
+
+### 14.5 每列的口径
+
+一列只收一种口径：同一测试、同一版本、同一单位、同一题集、同一计分法、同一类测试方。**正式定义是 `benches[].desc`（页面表头悬停）**，改口径就改那里；下表是容易填错的地方。对不上的一律不填，写进 `row_tip`。
+
+| 列（key） | 谁测 | 只收 | 不收 |
+|---|---|---|---|
+| `aa` | AA | 指数 v5.1，最高推理档 | v5.0.x 及更早（移到 `blank.aa`） |
+| `vals` `tb4_vals` | Vals | Index v2.3；TB 4.1，统一用 mini-SWE-agent | 厂商转引的 Vals 分数 |
+| `tb41aa` `tbsciaa` `fc2aa` `autoaa` `gdppdf` `gdpval` `aabrief` `hled` `mlcr` `aaomni` `hbpro` | AA | AA 模型页现值，最高推理档。`autoaa` 是部分分，`hled` 不带工具，`gdpval` / `aabrief` 是 Elo | 厂商自测的同名测试；厂商转引的旧读数（Elo 会漂） |
+| `fc2` | Cognition | 2026 年 11 月重新判分之后的 FrontierCode 2.0 | 重判前的分；AA 测的（进 `fc2aa`） |
+| `tb4_vendor` / `tb41v` | 厂商 | 分别是 TB 4.0 / 4.1，各家自己的工具 | 两个版本互填；没写版本的 |
+| `ale` / `aleb` | 厂商 | `ale`＝Google、OpenAI 发布表口径；`aleb`＝官方榜 Overall、全部题 | 两列互填（同一模型差 30 分）；CLI 子集、Linux 子集、没写版本的 |
+| `tbsci` | 厂商 | TB-Science 0.1 | AA 测的 |
+| `osw` / `osws` | 厂商 | OSWorld 2.1 离线子集：部分分 / 整题全对。没写子集的要有旁证，note 标明 | 108 题全集、Verified、2.0；两列互填 |
+| `chart` / `chartpy` | 厂商 | 不带工具 / 带 Python | 两列互填；提高图片分辨率的 |
+| `auto` / `auto15` | 厂商 / Zapier | v1.0.6（600 道公开题）/ v1.5 的 Pass^5 | AA 的部分分和严格计分版 |
+| `deepswe` | 厂商 | v1.1 | v1.0、没写版本的 |
+| `progb` / `progs` | 厂商 | 「几乎做对」（一题 ≥95% 测试通过才算）/ 测试通过率（Anthropic 报的是这种） | 两列互填；没写算法又没旁证的 |
+| `swem` / `swem12` | 厂商 | SWE-Marathon v1.1 / v1.2 | 没写版本的 |
+| `swesw` | 厂商 | mini-SWE-agent 口径 | 用 Claude Code 等自家工具测的 |
+| `hle` / `hledt` | 厂商 | HLE 全集带工具 / HLE-Diamond 带工具 | 不带工具、纯文本子集 |
+| `cad` / `cadt`、`zero` / `zeropy`、`axm` / `axmt` | 厂商 | 前者不带工具，后者带工具；ZeroBench 是 avg@5；ArXivMath 是 2026-11 题集 | pass@5（写进 note）；别的月份 |
+| `arc3` | ARC Prize | Standard 测法，max 档 | Provider Adapter、xhigh（写进 note） |
+| `wandr` `robod` | Anthropic | Anthropic 用自己的测法统一测的 | 主办方公布的分数 |
+| `cve` | Anthropic | 2026-11 漏洞集（2,198 条），防护关 | 旧集。换新集时整列一起换 |
+| `exgym` | 厂商 | 解出比例 %；note 写限时和防护开关 | 只给「超过 X」的 |
+| `cysb` | Anthropic、Irregular | 平均成功率；两家题集不同，note 写明 | — |
+| `exbench` / `explus` | 厂商 | V8 题集按能力计分 / Chrome 任意代码执行比例 | 两列互填 |
+| AI 研发组 | OpenAI、Epoch AI | GPT-Ada System Card 表 5 的算法；`nano` 只收 GPT-Ada 卡里的算法 | NanoGPT v5、72 小时预算的（GPT-6.2 Cyber 卡）；`epeci`、`oaeci`、`aeci` 三种指数互填 |
+| 生命科学组 | Anthropic | 防护关；同一张卡同批重跑的值 | 防护开；旧卡的值（写进 note） |
+| `vct` | Anthropic、OpenAI | 0–1 分；Anthropic 用 v2，OpenAI 用多选版，note 写明 | — |
+
+其余列只有一种口径，按表头悬停的说明填。`tests/test_bench_watch.py` 会拦住三种错：独立列里混进厂商数字、厂商列里混进 AA / Vals 数字、AA 指数混版本。
+
+### 14.6 每天都要留一句结论
+
+有没有更新都写进 `docs/worklog.md` 和汇报：扫了几家、几个来源；新模型是哪几个（或「没有」）；哪些来源没核对成。**没有新模型、分数也没变时，也要写这一句**，这样漏跑和没有新模型能分得开。
