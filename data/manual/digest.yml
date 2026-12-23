@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-23
+    items:
+      - tag: Token
+        text:
+          zh: Meta 12-08 发布的 muse-ember-1.1 在 OpenRouter 的滚动 7 天用量 12-17 冲到 22.8 万亿 token 后连跌 6 天，12-23 为 6.9 万亿（−70%）。全平台 7 天用量 307.4 万亿，连续三天持平；DeepSeek V4.1 Flash 1214 版升到 131.2 万亿（占 42.7%），DeepSeek 合计占 61.0%。
+          en: "Meta's muse-ember-1.1, released Dec 8, peaked at 22.8T tokens of rolling 7-day usage on OpenRouter on Dec 17 and has fallen for six straight days, to 6.9T on Dec 23 (-70%). Platform-wide 7-day volume was 307.4T, flat for a third day; DeepSeek V4.1 Flash 1214 rose to 131.2T (42.7% of the platform), and DeepSeek's combined share reached 61.0%."
+        source_url: "#p-or_top"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 上线两天，OpenRouter 滚动 7 天用量 0.32 万亿 token，Sonnet 5.6 为 0.14 万亿；同期 Opus 5.5 为 8.03 万亿，比 12-13 的 11.85 万亿低 32%。
+          en: "Two days after launch, Claude Opus 5.6 has 0.32T tokens of rolling 7-day usage on OpenRouter and Sonnet 5.6 0.14T. Opus 5.5 stands at 8.03T, 32% below its 11.85T on Dec 13."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: 数据中心卡租价一周普遍走低（12-16 → 12-23 中位价）：B200 $8.12 → $7.50/小时（−7.7%），H200 $4.41 → $4.21（−4.4%），B300 $10.00 → $9.80，同期 B300 报价数由 11 条增到 30 条。
+          en: "Data center GPU rental prices fell broadly over the week (median, Dec 16 to Dec 23): B200 $8.12 to $7.50/hr (-7.7%), H200 $4.41 to $4.21 (-4.4%), and B300 $10.00 to $9.80 as its offer count rose from 11 to 30."
+        source_url: "#p-gpu_table"
+      - tag: DC
+        text:
+          zh: 怀俄明州土地委员会 12-18 推翻此前否决，批准 Google 位于夏延的 2.7 GW 数据中心园区用地：Tallgrass 约 1250 英亩、Google 子公司 Jupiter Star 约 440 英亩，租期最长 70 年；承租方把首付款提高到三倍、约 660 万美元。
+          en: "Wyoming's State Board of Land Commissioners reversed an earlier denial on Dec 18 and approved state trust land for Google's 2.7 GW Cheyenne data center campus: about 1,250 acres for Tallgrass and about 440 acres for Google subsidiary Jupiter Star, on leases of up to 70 years. The lessee tripled its upfront payment to about $6.6M."
+        source_url: https://cowboystatedaily.com/2026/12/18/google-triples-offer-and-state-land-board-oks-70-year-lease-on-state-trust-land/
   - date: 2026-12-22
     items:
       - tag: DC
