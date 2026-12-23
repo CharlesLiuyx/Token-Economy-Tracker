@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-22",
+  "snapshot": "2026-12-23",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -18400,8 +18400,8 @@
     }
    },
    "row_tip": {
-    "zh": "Nvidia 这段时间里放出权重的最强通用模型，主打长上下文的快速智能体任务，推理可开可关。12 月 1 日宣布的 Nemotron 4 以 Super 打头，预计 2027 年初推出，还没有参数和分数。没填进表的（来自 Nvidia 的 Hugging Face 模型卡和技术报告，都是 Nvidia 自己重跑的「离线」版本，普遍比 AA、Vals 独立测高）：Terminal-Bench 4（离线）1%、AutomationBench-AA（离线）32.44%（AA 测 14.8%）、DeepSWE（离线，没写版本）24.65%；HLE 全集 29.20%（没写是否带工具，本列只收带工具的；AA 测 30.7%）；GDPval-AA 用开源复刻跑出 1211（表里取 AA 的 1162）；OSWorld-Verified 51.14%（不是离线子集）。AA 测 TB-Science 0.0%。同期还有 Nemotron 3.5 Bolt 74B（本地 24GB 内存可跑），AA 还没给指数。",
-    "en": "Nvidia's strongest general model with weights released in this period, built for fast long-context agentic work; reasoning can be switched on or off. Nemotron 4, announced Dec 1 and led by Super, is expected in early 2027 and has no parameters or scores yet. Not in the table (from Nvidia's Hugging Face card and technical report; all are Nvidia's own \"offline\" reruns, which run well above AA's and Vals' independent results): Terminal-Bench 4 (offline) 1%, AutomationBench-AA (offline) 32.44% (AA measured 14.8%), DeepSWE (offline, version not stated) 24.65%; HLE full set 29.20% (tool use not stated, and this column takes with-tools runs only; AA measured 30.7%); GDPval-AA 1211 from an open-source re-implementation (the table uses AA's 1162); OSWorld-Verified 51.14% (not the offline subset). AA measured 0.0% on TB-Science. Also out in this period: Nemotron 3.5 Bolt 74B, which runs locally in 24GB of memory and has no AA Index score yet."
+    "zh": "Nvidia 这段时间里放出权重的最强通用模型，主打长上下文的快速智能体任务，推理可开可关。12 月 1 日宣布的 Nemotron 4 以 Super 打头，预计 2027 年初推出；Nvidia 在 GTC 演讲里给了规模：Super 422B 总参数 / 24B 激活，Ultra 2T / 约 100B，Lightning 100B / 约 5B（The New Stack 转述，新闻稿没写）。〔中〕还没有分数。没填进表的（来自 Nvidia 的 Hugging Face 模型卡和技术报告，都是 Nvidia 自己重跑的「离线」版本，普遍比 AA、Vals 独立测高）：Terminal-Bench 4（离线）1%、AutomationBench-AA（离线）32.44%（AA 测 14.8%）、DeepSWE（离线，没写版本）24.65%；HLE 全集 29.20%（没写是否带工具，本列只收带工具的；AA 测 30.7%）；GDPval-AA 用开源复刻跑出 1211（表里取 AA 的 1162）；OSWorld-Verified 51.14%（不是离线子集）。AA 测 TB-Science 0.0%。同期还有 Nemotron 3.5 Bolt 74B（本地 24GB 内存可跑），AA 还没给指数。",
+    "en": "Nvidia's strongest general model with weights released in this period, built for fast long-context agentic work; reasoning can be switched on or off. Nemotron 4, announced Dec 1 and led by Super, is expected in early 2027; Nvidia gave sizes in its GTC talk: Super 422B total / 24B active, Ultra 2T / about 100B, Lightning 100B / about 5B (as reported by The New Stack; not in the press release). [medium] No scores yet. Not in the table (from Nvidia's Hugging Face card and technical report; all are Nvidia's own \"offline\" reruns, which run well above AA's and Vals' independent results): Terminal-Bench 4 (offline) 1%, AutomationBench-AA (offline) 32.44% (AA measured 14.8%), DeepSWE (offline, version not stated) 24.65%; HLE full set 29.20% (tool use not stated, and this column takes with-tools runs only; AA measured 30.7%); GDPval-AA 1211 from an open-source re-implementation (the table uses AA's 1162); OSWorld-Verified 51.14% (not the offline subset). AA measured 0.0% on TB-Science. Also out in this period: Nemotron 3.5 Bolt 74B, which runs locally in 24GB of memory and has no AA Index score yet."
    },
    "scores": {
     "aa": {
@@ -19766,8 +19766,8 @@
     "en": "Nemotron 4 announced"
    },
    "tip": {
-    "zh": "Nemotron 4 在 GTC Washington 宣布：Super 打头，预计 2027 年初推出；Ultra、Lightning 在后面，没给日期。还没有参数和分数。",
-    "en": "Nemotron 4 announced at GTC Washington: Super comes first, expected in early 2027; Ultra and Lightning follow with no dates. No parameters or scores yet."
+    "zh": "Nemotron 4 在 GTC Washington 宣布：Super 打头，预计 2027 年初推出；Ultra、Lightning 在后面，没给日期。GTC 演讲给的规模：Super 422B / 24B 激活，Ultra 2T / 约 100B，Lightning 100B / 约 5B（The New Stack 转述）。还没有分数。",
+    "en": "Nemotron 4 announced at GTC Washington: Super comes first, expected in early 2027; Ultra and Lightning follow with no dates. Sizes from the GTC talk: Super 422B / 24B active, Ultra 2T / about 100B, Lightning 100B / about 5B (via The New Stack). No scores yet."
    }
   },
   {
@@ -22865,6 +22865,12 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
       "date": "2026-12-01",
       "accessed": "2026-12-05"
+     },
+     {
+      "title": "The New Stack: Nvidia Nemotron 4 models (parameter counts from the GTC talk)",
+      "url": "https://thenewstack.io/nvidia-nemotron-4-models/",
+      "date": "2026-12-03",
+      "accessed": "2026-12-23"
      },
      {
       "title": "Artificial Analysis: Nemotron 3.5 Super VL",
