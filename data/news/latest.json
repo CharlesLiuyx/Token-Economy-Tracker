@@ -1,13 +1,41 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-22",
- "fetched_at": "2026-12-22T03:22:16+00:00",
+ "snapshot_date": "2026-12-23",
+ "fetched_at": "2026-12-23T02:33:08+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDJkclpYdXd1Ni1OQ1ROeHU1MDZYQk1SRGQtRjNELXUwOElva0lYUkRKVmNFcktxcEZHM1FfX0d2SkVUNWRkQm1MS1VIUEZNTTV5Z1VkNTNpbEVFNWRPYWhJQld0Z2s2UWp4cTlIUzNMUkZKaEdRZ2g3R1VvOHVVckQ1NlUtTFpWLUdTYnBqbHJxRE50M2l5aUtic3lwQnFYUWVjZEpuWWpKQQ?oc=5",
+    "source_name": "WSJ",
+    "source_url": "https://www.wsj.com",
+    "published": "2026-12-22T21:00:00+00:00"
+   },
+   {
+    "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMlFNZDJLLTdsS0Itbl80TVFJNVEwYTFUVUlsaUZJRGROdmM1TzJ2Q1otaVJ4UjlnSVJGQXZSVHduRmdlZnZmdkxRX2g2azV5NHUya3NrdVMxc3FZazZiV1k4ZVZVenpyZ2thRmIwUnZKZWpQTENmRVBmQ0k0NFRvUlJscFg4cWRYUzBORGEzWC1KUFVEWFVadEtkOVZ5N2phX0VpVzVYeVVCU2MwVHBsWmZEaGdOUjEtRnZwOGkwWFBmb3lp?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-22T17:20:38+00:00"
+   },
+   {
+    "title": "IREN Has the Power at Childress. What Does It Take to Bring Microsoft’s AI Clusters Online? - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYUNVdmJEM0VvanJNSWcxZFdLZEdMd2ZvMTVWbUNOLXRVbXRYUTdqUkd1alEyNFFkYjJhb2Zia3p0ZXJhb1hablNJTldZcFZKcjRNZllMNzJkZmY2YlQ2a01XSm5yeFZQTVZVLVlWZzJRckxzNndDQjlfN19FLWJsQk9SMVJpdDNHMDNudE5FeXJTcEoybGp0b3BsQjRma1V2UFpVc2UtN084allJTXliWXcwZ1NuSEQ5UVloMGhERHRCbWNJYWh4X1d4VDBYU2FhbmdNczJiUXpGd25RSHdocksxUkdCXzVhcS1ycVd3?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-22T15:50:40+00:00"
+   },
+   {
+    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQZUZBclhxRUU5S2NGNGQ0ak51dGZjOU5zUjdrQjk3bFBGS3g3UEJMNGNnQUpMWVRRWjdpV20ydnJmcHM3dG40N2wzVWItUjF1aEhBTU1Fd0pzZnNsSmRubWpkUUZuRFdneW1WbHFpU2N6ZVVGaTEzMTNlaUdleVl5R05yMnpWN0R6cEZoc0pGbFdIU0NVenV2UWNDSkVoRnZ5U0YyaWZ2NHdrV2s4M1lUZl95UkZabk1uUHVfTHlrdVVOTm1Db05WMTNmNE0wQTJuaEE4SG9VdFdsNTNJd3ZvOTBmaTBvZ2ljQUMzcFZYV0lPMjFjVS1OS1F4cXlYczZuWE5MVkZXTkhTNDM5M1JpeEI4TlJ6N3ZWUXI3S0MycVp3ZkFoTVpTS3hoaVhSdFVm?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-22T12:55:42+00:00"
+   },
    {
     "title": "Americans voted to stop data centers. See what’s happening instead. - The Washington Post",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFhM3BJN2ZHbTlVeHpHY0ZqSWQycGhTeXdmaVE3aE9ONmgwRTU4aUNwdVRkUWpzWmxUbzNzNWRZa290QnFBV2tXa1F5V2ptem9YOC1fTktzYktPR095ZlFlY0ZhQUJKRzU4cTdZekhhRXU3WndfYmtvTWdvMXUyNlFndy1kZnozSEp1dXFlTTBCZ1JsaGlTSDBod29DNk16REpMemptSllCckFSZ1c5SW94cWFiZkg2dHFwcWVEV1ZjQQ?oc=5",
@@ -2079,34 +2107,6 @@
     "source_name": "markets.businessinsider.com",
     "source_url": "https://markets.businessinsider.com",
     "published": "2026-11-18T20:46:41+00:00"
-   },
-   {
-    "title": "VodafoneThree pairs with Nokia, Nvidia to trial AI-RAN in UK - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGF2NVhlMzJpajhyWTRQRjc5VHU3c1FJZU5oYUJuTTN3WGQwRGdCX2pKTVVwQzZXQWZLa0pDZmVKYlh3N3dUWGt4TE82a1BTaEtiNHVCaFFQUE5CbE9lMnY4MGduUlp1NW1MYkNyN0lBWU1NWlJlVzJtUlg5YUliaWNpb1JYbjItOWd6YTVfbjhYMDZXT0Z0dmM0V1dhUnhRUG9hWWZ3?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-18T16:34:44+00:00"
-   },
-   {
-    "title": "Beyond cooling: Why heat and noise matter in sustainable AI data center design - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlJuZ2djMTk4Qk1YY28taGR0eWI3VEE4M2FfR1lBQ0NvOWVhd3ZSU2EtMGJNUEk2Q21WZmxNWjhMTU94eDhwWVVUMU1ITHRVY3ZCQnV5dHJzRGFoOHVtRzMtaTJWNE9ndzJUWHlycWFWakQ5NnZKYnVVN1Jld2VSSUloRl9fcHNjbk1SSWdDV1hTLUp1Nzd0MWlIbEdraGpzREhmaFhDMENzQWhsaFZUZEVuUE5BTXpXNmFXNG1rTC1KdEE?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-18T16:04:43+00:00"
-   },
-   {
-    "title": "DCF Video: CoolIT's 3 MW CDU Brings Smart Monitoring and Fanless Cooling to AI Infrastructure - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2ZPOFJ4SVhNTlhMQnpqV0FBdXVoTVNuRm56NGFuel9ncmd3c0tEcTdNeDl3YUcwZy1SZUo2SlA3Mm0zZTB3NnRDSUJYaEJuZzFsLWg5N1Ztb3NxdE40OHJpQzE4Z3ZreUlURnVsM1pnTk1rT3cwdWZSa2xyX284QVpUOXhDOS1UWUlva05OX3lDV0hoeFJDcl9YbzBISkUyeG9OM25EYXpxWVJ4dG1ZSWJScFFlOXBfSFRZMzdIMnRWc2dJdUYzM0NTSHpWbUNVN3QycVEwSFFrTHNYVEFZSl9rVQ?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-18T15:59:10+00:00"
-   },
-   {
-    "title": "Leaked Ohio bill could allow AI data center companies to seize private land for their buildouts using eminent domain law — proposed law would expand list of beneficiaries - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPWDhxendxcDVzRVNBaFVyZDZlZVNUSFhhb3F4TDYzM2tRQ05JQkFtVUw4YTNfV25oSWszcnNNVHVESDlyaU95RFc2SFJnaUZvTU5kRXg0MkJkeFZGU01FakRqRGlDYUpfRFhUN3dWYmZNekZMWGd0dkxfYkNZTGg5MjljbXlJa3FJc2E4VC05SnhlbjFBREo4SDhQT3RfMnFJUVM3V0R4UUV2UWFDNEVVS2Z6X3p5S3V4Vm1RZXg2V3JVRno2LUlVV1dIMGRwZS1Ca2MzNy1IbGNpUW8yS1JnU1lfSVVvYTkzMnFoa0M3a0FXME1oMXF4RmtXTEZza0tZZmN3R2pUV1o2amJSd3JKNEVzYUdKNlB4WW1PZmRpdjJTUTJtdnBVb0NTY0lEbGlKeGs5MGhUZ080ejc3d3FWRk82OWdLeDA?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-18T15:30:00+00:00"
    }
   ],
   "queries": [

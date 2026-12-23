@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-22",
- "fetched_at": "2026-12-22T03:22:18+00:00",
+ "snapshot_date": "2026-12-23",
+ "fetched_at": "2026-12-23T02:33:09+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -17,7 +17,12 @@
    {
     "day": "2025-10-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.926
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -35,7 +40,12 @@
    {
     "day": "2025-10-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1319
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -53,7 +63,12 @@
    {
     "day": "2025-10-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6972
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -71,7 +86,12 @@
    {
     "day": "2025-10-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7995
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -89,7 +109,12 @@
    {
     "day": "2025-10-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7087
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -107,7 +132,12 @@
    {
     "day": "2025-10-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      10.0829
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -125,7 +155,12 @@
    {
     "day": "2025-10-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3213
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -143,7 +178,12 @@
    {
     "day": "2025-10-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9736
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -161,7 +201,12 @@
    {
     "day": "2025-10-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6938
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -179,7 +224,12 @@
    {
     "day": "2025-10-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.5027
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -197,7 +247,12 @@
    {
     "day": "2025-10-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.5692
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -215,7 +270,12 @@
    {
     "day": "2025-10-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.1322
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -233,7 +293,12 @@
    {
     "day": "2025-10-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3527
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -251,7 +316,12 @@
    {
     "day": "2025-10-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9837
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -269,7 +339,12 @@
    {
     "day": "2025-10-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4835
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -287,7 +362,12 @@
    {
     "day": "2025-10-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -305,7 +385,12 @@
    {
     "day": "2025-10-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.221
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -323,7 +408,12 @@
    {
     "day": "2025-10-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3902
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -341,7 +431,12 @@
    {
     "day": "2025-10-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6346
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -359,7 +454,12 @@
    {
     "day": "2025-10-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4087
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -377,7 +477,12 @@
    {
     "day": "2025-10-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8259
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -395,7 +500,12 @@
    {
     "day": "2025-10-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1441
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -413,7 +523,12 @@
    {
     "day": "2025-10-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7118
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -431,7 +546,12 @@
    {
     "day": "2025-10-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2073
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -449,7 +569,12 @@
    {
     "day": "2025-10-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7858
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -467,7 +592,12 @@
    {
     "day": "2025-10-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2473
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -485,7 +615,12 @@
    {
     "day": "2025-10-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5728
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -503,7 +638,12 @@
    {
     "day": "2025-10-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.75
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -521,7 +661,12 @@
    {
     "day": "2025-10-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6374
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -539,7 +684,12 @@
    {
     "day": "2025-10-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.579
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -557,7 +707,12 @@
    {
     "day": "2025-10-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8521
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -575,7 +730,12 @@
    {
     "day": "2025-11-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4958
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -593,7 +753,12 @@
    {
     "day": "2025-11-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6522
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -611,7 +776,12 @@
    {
     "day": "2025-11-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7033
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -629,7 +799,12 @@
    {
     "day": "2025-11-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6464
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -647,7 +822,12 @@
    {
     "day": "2025-11-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5107
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -665,7 +845,12 @@
    {
     "day": "2025-11-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7761
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -683,7 +868,12 @@
    {
     "day": "2025-11-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2362
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -701,7 +891,12 @@
    {
     "day": "2025-11-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9728
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -719,7 +914,12 @@
    {
     "day": "2025-11-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -737,7 +937,12 @@
    {
     "day": "2025-11-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4613
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -755,7 +960,12 @@
    {
     "day": "2025-11-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5568
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -773,7 +983,12 @@
    {
     "day": "2025-11-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9139
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -791,7 +1006,12 @@
    {
     "day": "2025-11-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.0873
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -809,7 +1029,12 @@
    {
     "day": "2025-11-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.5722
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -827,7 +1052,12 @@
    {
     "day": "2025-11-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.3671
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -845,7 +1075,12 @@
    {
     "day": "2025-11-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.76
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -863,7 +1098,12 @@
    {
     "day": "2025-11-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1345
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -881,7 +1121,12 @@
    {
     "day": "2025-11-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3969
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -899,7 +1144,12 @@
    {
     "day": "2025-11-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0065
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -917,7 +1167,12 @@
    {
     "day": "2025-11-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4369
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -935,7 +1190,12 @@
    {
     "day": "2025-11-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9764
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -953,7 +1213,12 @@
    {
     "day": "2025-11-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3718
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -971,7 +1236,12 @@
    {
     "day": "2025-11-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.742
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -989,7 +1259,12 @@
    {
     "day": "2025-11-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6668
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1007,7 +1282,12 @@
    {
     "day": "2025-11-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.7325
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1025,7 +1305,12 @@
    {
     "day": "2025-11-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3959
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1043,7 +1328,12 @@
    {
     "day": "2025-11-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.283
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1061,7 +1351,12 @@
    {
     "day": "2025-11-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3876
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1079,7 +1374,12 @@
    {
     "day": "2025-11-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5493
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1097,7 +1397,12 @@
    {
     "day": "2025-11-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5923
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1115,7 +1420,12 @@
    {
     "day": "2025-12-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3075
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1133,7 +1443,12 @@
    {
     "day": "2025-12-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8226
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1151,7 +1466,12 @@
    {
     "day": "2025-12-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5345
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1169,7 +1489,12 @@
    {
     "day": "2025-12-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1187,7 +1512,12 @@
    {
     "day": "2025-12-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8055
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1205,7 +1535,12 @@
    {
     "day": "2025-12-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.0223
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1223,7 +1558,12 @@
    {
     "day": "2025-12-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5631
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1241,7 +1581,12 @@
    {
     "day": "2025-12-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0032
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1259,7 +1604,12 @@
    {
     "day": "2025-12-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4594
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1277,7 +1627,12 @@
    {
     "day": "2025-12-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9176
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1295,7 +1650,12 @@
    {
     "day": "2025-12-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.218
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1313,7 +1673,12 @@
    {
     "day": "2025-12-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9613
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1331,7 +1696,12 @@
    {
     "day": "2025-12-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.0118
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1349,7 +1719,12 @@
    {
     "day": "2025-12-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8568
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1367,7 +1742,12 @@
    {
     "day": "2025-12-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4342
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1385,7 +1765,12 @@
    {
     "day": "2025-12-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0964
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1403,7 +1788,12 @@
    {
     "day": "2025-12-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1421,7 +1811,12 @@
    {
     "day": "2025-12-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7008
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1439,7 +1834,12 @@
    {
     "day": "2025-12-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2207
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1457,7 +1857,12 @@
    {
     "day": "2025-12-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1508
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1475,7 +1880,12 @@
    {
     "day": "2025-12-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.1983
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1493,7 +1903,12 @@
    {
     "day": "2025-12-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1199
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1511,7 +1926,12 @@
    {
     "day": "2025-12-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.616
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1529,7 +1949,12 @@
    {
     "day": "2025-12-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1185
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1547,7 +1972,12 @@
    {
     "day": "2025-12-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.3489
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1565,7 +1995,12 @@
    {
     "day": "2025-12-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8645
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1583,7 +2018,12 @@
    {
     "day": "2025-12-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.8189
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1601,7 +2041,12 @@
    {
     "day": "2025-12-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.5457
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1619,7 +2064,12 @@
    {
     "day": "2025-12-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4656
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1637,7 +2087,12 @@
    {
     "day": "2025-12-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7841
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1655,7 +2110,12 @@
    {
     "day": "2025-12-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5083
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1673,7 +2133,12 @@
    {
     "day": "2026-01-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6642
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1691,7 +2156,12 @@
    {
     "day": "2026-01-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4849
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1709,7 +2179,12 @@
    {
     "day": "2026-01-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.6602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1727,7 +2202,12 @@
    {
     "day": "2026-01-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.3391
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1745,7 +2225,12 @@
    {
     "day": "2026-01-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.9867
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1763,7 +2248,12 @@
    {
     "day": "2026-01-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8418
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1781,7 +2271,12 @@
    {
     "day": "2026-01-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3776
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1799,7 +2294,12 @@
    {
     "day": "2026-01-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5452
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1817,7 +2317,12 @@
    {
     "day": "2026-01-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.0872
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1835,7 +2340,12 @@
    {
     "day": "2026-01-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4794
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1853,7 +2363,12 @@
    {
     "day": "2026-01-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8947
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1871,7 +2386,12 @@
    {
     "day": "2026-01-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2578
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1889,7 +2409,12 @@
    {
     "day": "2026-01-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2648
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1907,7 +2432,12 @@
    {
     "day": "2026-01-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2155
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1925,7 +2455,12 @@
    {
     "day": "2026-01-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9284
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1943,7 +2478,12 @@
    {
     "day": "2026-01-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6826
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1961,7 +2501,12 @@
    {
     "day": "2026-01-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3454
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1979,7 +2524,12 @@
    {
     "day": "2026-01-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5989
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1997,7 +2547,12 @@
    {
     "day": "2026-01-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3555
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2015,7 +2570,12 @@
    {
     "day": "2026-01-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7332
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2033,7 +2593,12 @@
    {
     "day": "2026-01-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2532
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2051,7 +2616,12 @@
    {
     "day": "2026-01-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7145
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2069,7 +2639,12 @@
    {
     "day": "2026-01-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7052
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2087,7 +2662,12 @@
    {
     "day": "2026-01-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6656
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2105,7 +2685,12 @@
    {
     "day": "2026-01-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9022
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2123,7 +2708,12 @@
    {
     "day": "2026-01-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1418
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2141,7 +2731,12 @@
    {
     "day": "2026-01-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6559
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2159,7 +2754,12 @@
    {
     "day": "2026-01-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1648
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2177,7 +2777,12 @@
    {
     "day": "2026-01-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8948
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2195,7 +2800,12 @@
    {
     "day": "2026-01-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5433
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2213,7 +2823,12 @@
    {
     "day": "2026-01-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4551
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2231,7 +2846,12 @@
    {
     "day": "2026-02-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8363
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2249,7 +2869,12 @@
    {
     "day": "2026-02-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.232
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2267,7 +2892,12 @@
    {
     "day": "2026-02-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0187
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2285,7 +2915,12 @@
    {
     "day": "2026-02-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.566
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2303,7 +2938,12 @@
    {
     "day": "2026-02-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4644
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2321,7 +2961,12 @@
    {
     "day": "2026-02-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1009
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2339,7 +2984,12 @@
    {
     "day": "2026-02-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2386
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2357,7 +3007,12 @@
    {
     "day": "2026-02-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1772
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2375,7 +3030,12 @@
    {
     "day": "2026-02-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5107
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2393,7 +3053,12 @@
    {
     "day": "2026-02-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4625
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2411,7 +3076,12 @@
    {
     "day": "2026-02-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8659
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2429,7 +3099,12 @@
    {
     "day": "2026-02-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4384
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2447,7 +3122,12 @@
    {
     "day": "2026-02-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2472
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2465,7 +3145,12 @@
    {
     "day": "2026-02-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6742
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2483,7 +3168,12 @@
    {
     "day": "2026-02-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2783
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2501,7 +3191,12 @@
    {
     "day": "2026-02-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.351
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2519,7 +3214,12 @@
    {
     "day": "2026-02-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.3476
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2537,7 +3237,12 @@
    {
     "day": "2026-02-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.2863
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2555,7 +3260,12 @@
    {
     "day": "2026-02-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.756
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2573,7 +3283,12 @@
    {
     "day": "2026-02-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7548
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2591,7 +3306,12 @@
    {
     "day": "2026-02-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7293
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2609,7 +3329,12 @@
    {
     "day": "2026-02-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.4525
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2627,7 +3352,12 @@
    {
     "day": "2026-02-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.5891
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2645,7 +3375,12 @@
    {
     "day": "2026-02-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.19
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2663,7 +3398,12 @@
    {
     "day": "2026-02-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8534
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2681,7 +3421,12 @@
    {
     "day": "2026-02-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8019
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2699,7 +3444,12 @@
    {
     "day": "2026-02-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7983
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2717,7 +3467,12 @@
    {
     "day": "2026-02-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9665
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2735,7 +3490,12 @@
    {
     "day": "2026-03-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6961
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2753,7 +3513,12 @@
    {
     "day": "2026-03-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6499
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2771,7 +3536,12 @@
    {
     "day": "2026-03-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2439
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2789,7 +3559,12 @@
    {
     "day": "2026-03-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.6908
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2807,7 +3582,12 @@
    {
     "day": "2026-03-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.824
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2825,7 +3605,12 @@
    {
     "day": "2026-03-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0005
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2843,7 +3628,12 @@
    {
     "day": "2026-03-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7995
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2861,7 +3651,12 @@
    {
     "day": "2026-03-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.968
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2879,7 +3674,12 @@
    {
     "day": "2026-03-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.975
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2897,7 +3697,12 @@
    {
     "day": "2026-03-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5007
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2915,7 +3720,12 @@
    {
     "day": "2026-03-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2829
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2933,7 +3743,12 @@
    {
     "day": "2026-03-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6736
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2951,7 +3766,12 @@
    {
     "day": "2026-03-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3785
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2969,7 +3789,12 @@
    {
     "day": "2026-03-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6003
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2987,7 +3812,12 @@
    {
     "day": "2026-03-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6483
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3005,7 +3835,12 @@
    {
     "day": "2026-03-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0102
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3023,7 +3858,12 @@
    {
     "day": "2026-03-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7088
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3041,7 +3881,12 @@
    {
     "day": "2026-03-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2271
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3059,7 +3904,12 @@
    {
     "day": "2026-03-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8813
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3077,7 +3927,12 @@
    {
     "day": "2026-03-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0515
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3095,7 +3950,12 @@
    {
     "day": "2026-03-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5729
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3113,7 +3973,12 @@
    {
     "day": "2026-03-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5117
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3131,7 +3996,12 @@
    {
     "day": "2026-03-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.7222
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3149,7 +4019,12 @@
    {
     "day": "2026-03-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8964
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3167,7 +4042,12 @@
    {
     "day": "2026-03-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.9428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3185,7 +4065,12 @@
    {
     "day": "2026-03-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3434
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3203,7 +4088,12 @@
    {
     "day": "2026-03-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1069
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3221,7 +4111,12 @@
    {
     "day": "2026-03-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6244
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3239,7 +4134,12 @@
    {
     "day": "2026-03-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.1001
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3257,7 +4157,12 @@
    {
     "day": "2026-03-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.8285
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3275,7 +4180,12 @@
    {
     "day": "2026-03-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3928
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3293,7 +4203,12 @@
    {
     "day": "2026-04-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4444
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3311,7 +4226,12 @@
    {
     "day": "2026-04-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4244
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3329,7 +4249,12 @@
    {
     "day": "2026-04-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      1.872
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3347,7 +4272,12 @@
    {
     "day": "2026-04-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.0719
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3365,7 +4295,12 @@
    {
     "day": "2026-04-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.2135
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3383,7 +4318,12 @@
    {
     "day": "2026-04-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6525
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3401,7 +4341,12 @@
    {
     "day": "2026-04-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.3411
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3419,7 +4364,12 @@
    {
     "day": "2026-04-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5089
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3437,7 +4387,12 @@
    {
     "day": "2026-04-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5436
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3455,7 +4410,12 @@
    {
     "day": "2026-04-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6905
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3473,7 +4433,12 @@
    {
     "day": "2026-04-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.324
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3491,7 +4456,12 @@
    {
     "day": "2026-04-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6862
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3509,7 +4479,12 @@
    {
     "day": "2026-04-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.196
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3527,7 +4502,12 @@
    {
     "day": "2026-04-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2238
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3545,7 +4525,12 @@
    {
     "day": "2026-04-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.831
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3563,7 +4548,12 @@
    {
     "day": "2026-04-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9701
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3581,7 +4571,12 @@
    {
     "day": "2026-04-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5953
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3599,7 +4594,12 @@
    {
     "day": "2026-04-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3706
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3617,7 +4617,12 @@
    {
     "day": "2026-04-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7686
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3635,7 +4640,12 @@
    {
     "day": "2026-04-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8916
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3653,7 +4663,12 @@
    {
     "day": "2026-04-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.606
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3671,7 +4686,12 @@
    {
     "day": "2026-04-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7805
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3689,7 +4709,12 @@
    {
     "day": "2026-04-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.5515
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3707,7 +4732,12 @@
    {
     "day": "2026-04-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8404
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3725,7 +4755,12 @@
    {
     "day": "2026-04-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4102
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3743,7 +4778,12 @@
    {
     "day": "2026-04-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0559
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3761,7 +4801,12 @@
    {
     "day": "2026-04-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6208
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3779,7 +4824,12 @@
    {
     "day": "2026-04-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6554
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3797,7 +4847,12 @@
    {
     "day": "2026-04-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7802
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3815,7 +4870,12 @@
    {
     "day": "2026-04-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2035
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3827,18 +4887,18 @@
    {
     "day": "2026-05-01",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0205
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.4969
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3850,18 +4910,18 @@
    {
     "day": "2026-05-02",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1253
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.003
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3873,18 +4933,18 @@
    {
     "day": "2026-05-03",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.265
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7002
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3896,18 +4956,18 @@
    {
     "day": "2026-05-04",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0843
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3319
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3919,18 +4979,18 @@
    {
     "day": "2026-05-05",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0429
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3692
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3942,18 +5002,18 @@
    {
     "day": "2026-05-06",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0402
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8455
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3965,18 +5025,18 @@
    {
     "day": "2026-05-07",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1247
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8981
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3988,18 +5048,18 @@
    {
     "day": "2026-05-08",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1213
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3158
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4011,18 +5071,18 @@
    {
     "day": "2026-05-09",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1732
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7208
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4034,18 +5094,18 @@
    {
     "day": "2026-05-10",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1737
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3344
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4057,18 +5117,18 @@
    {
     "day": "2026-05-11",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1286
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0146
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4080,18 +5140,18 @@
    {
     "day": "2026-05-12",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0779
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9811
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4103,18 +5163,18 @@
    {
     "day": "2026-05-13",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0428
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.3158
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4126,18 +5186,18 @@
    {
     "day": "2026-05-14",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0327
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.0259
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4149,18 +5209,18 @@
    {
     "day": "2026-05-15",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0331
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.906
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4172,18 +5232,18 @@
    {
     "day": "2026-05-16",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0431
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.6166
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4195,18 +5255,18 @@
    {
     "day": "2026-05-17",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0439
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9209
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4218,18 +5278,18 @@
    {
     "day": "2026-05-18",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0401
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9769
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4241,18 +5301,18 @@
    {
     "day": "2026-05-19",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0463
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.87
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4264,18 +5324,18 @@
    {
     "day": "2026-05-20",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0574
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5294
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4287,18 +5347,18 @@
    {
     "day": "2026-05-21",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.044
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.7256
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4310,18 +5370,18 @@
    {
     "day": "2026-05-22",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0431
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.355
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4333,18 +5393,18 @@
    {
     "day": "2026-05-23",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0557
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.301
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4356,18 +5416,18 @@
    {
     "day": "2026-05-24",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.075
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7198
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4379,18 +5439,18 @@
    {
     "day": "2026-05-25",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0463
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.3662
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4402,18 +5462,18 @@
    {
     "day": "2026-05-26",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0835
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2848
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4425,18 +5485,18 @@
    {
     "day": "2026-05-27",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0488
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.9912
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4448,18 +5508,18 @@
    {
     "day": "2026-05-28",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0517
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7984
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4471,18 +5531,18 @@
    {
     "day": "2026-05-29",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1093
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.8814
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4494,18 +5554,18 @@
    {
     "day": "2026-05-30",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1191
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.9256
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4517,18 +5577,18 @@
    {
     "day": "2026-05-31",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1121
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-05-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.638
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4540,18 +5600,18 @@
    {
     "day": "2026-06-01",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0739
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9151
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4563,18 +5623,18 @@
    {
     "day": "2026-06-02",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0817
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.2687
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4586,18 +5646,18 @@
    {
     "day": "2026-06-03",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0882
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2069
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4609,18 +5669,18 @@
    {
     "day": "2026-06-04",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1168
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.6252
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4632,18 +5692,18 @@
    {
     "day": "2026-06-05",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1056
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9496
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4655,18 +5715,18 @@
    {
     "day": "2026-06-06",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1522
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.4951
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4678,18 +5738,18 @@
    {
     "day": "2026-06-07",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1636
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3274
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4701,18 +5761,18 @@
    {
     "day": "2026-06-08",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1097
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4724,18 +5784,18 @@
    {
     "day": "2026-06-09",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1044
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6163
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4747,18 +5807,18 @@
    {
     "day": "2026-06-10",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0828
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.0174
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4770,18 +5830,18 @@
    {
     "day": "2026-06-11",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0877
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3569
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4793,18 +5853,18 @@
    {
     "day": "2026-06-12",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1217
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.8434
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4816,18 +5876,18 @@
    {
     "day": "2026-06-13",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1968
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8319
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4839,18 +5899,18 @@
    {
     "day": "2026-06-14",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1329
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.2075
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4862,18 +5922,18 @@
    {
     "day": "2026-06-15",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.082
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0307
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4885,18 +5945,18 @@
    {
     "day": "2026-06-16",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0783
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      9.1908
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4908,18 +5968,18 @@
    {
     "day": "2026-06-17",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1003
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.7985
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4931,18 +5991,18 @@
    {
     "day": "2026-06-18",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0703
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.7156
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4954,18 +6014,18 @@
    {
     "day": "2026-06-19",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0738
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5037
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4977,18 +6037,18 @@
    {
     "day": "2026-06-20",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0598
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.693
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5000,18 +6060,18 @@
    {
     "day": "2026-06-21",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0778
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.8649
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5023,18 +6083,18 @@
    {
     "day": "2026-06-22",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.3923
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5046,18 +6106,18 @@
    {
     "day": "2026-06-23",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.8441
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5954
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5069,18 +6129,18 @@
    {
     "day": "2026-06-24",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0878
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.5977
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5092,18 +6152,18 @@
    {
     "day": "2026-06-25",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.12
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.1982
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5115,18 +6175,18 @@
    {
     "day": "2026-06-26",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.104
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.1453
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5138,18 +6198,18 @@
    {
     "day": "2026-06-27",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1097
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.0077
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5161,18 +6221,18 @@
    {
     "day": "2026-06-28",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0719
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5783
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5184,18 +6244,18 @@
    {
     "day": "2026-06-29",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0903
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9771
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5207,18 +6267,18 @@
    {
     "day": "2026-06-30",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0853
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-06-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.951
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5230,18 +6290,18 @@
    {
     "day": "2026-07-01",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.082
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.1554
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5253,18 +6313,18 @@
    {
     "day": "2026-07-02",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0763
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.6596
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5276,18 +6336,18 @@
    {
     "day": "2026-07-03",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1193
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5503
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5299,18 +6359,18 @@
    {
     "day": "2026-07-04",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0987
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.1707
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5322,18 +6382,18 @@
    {
     "day": "2026-07-05",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0955
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.7789
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5345,18 +6405,18 @@
    {
     "day": "2026-07-06",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0906
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.7789
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5368,18 +6428,18 @@
    {
     "day": "2026-07-07",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1143
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5533
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5391,18 +6451,18 @@
    {
     "day": "2026-07-08",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1074
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.6734
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5414,18 +6474,18 @@
    {
     "day": "2026-07-09",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1165
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9144
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5437,18 +6497,18 @@
    {
     "day": "2026-07-10",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1168
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0383
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5460,18 +6520,18 @@
    {
     "day": "2026-07-11",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.405
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.345
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5483,18 +6543,18 @@
    {
     "day": "2026-07-12",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.3885
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.0491
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5506,18 +6566,18 @@
    {
     "day": "2026-07-13",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.3664
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5386
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5529,18 +6589,18 @@
    {
     "day": "2026-07-14",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1842
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.2036
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5552,18 +6612,18 @@
    {
     "day": "2026-07-15",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1561
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      6.4826
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5575,18 +6635,18 @@
    {
     "day": "2026-07-16",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0925
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5087
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5598,18 +6658,18 @@
    {
     "day": "2026-07-17",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1078
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8996
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5621,18 +6681,18 @@
    {
     "day": "2026-07-18",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1432
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2405
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5644,18 +6704,18 @@
    {
     "day": "2026-07-19",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.163
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2194
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5667,18 +6727,18 @@
    {
     "day": "2026-07-20",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1333
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8854
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5690,18 +6750,18 @@
    {
     "day": "2026-07-21",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1025
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.465
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5713,18 +6773,18 @@
    {
     "day": "2026-07-22",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1112
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.238
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5736,18 +6796,18 @@
    {
     "day": "2026-07-23",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0911
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9023
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5759,18 +6819,18 @@
    {
     "day": "2026-07-24",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0725
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9598
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5782,18 +6842,18 @@
    {
     "day": "2026-07-25",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1453
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.1528
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5805,18 +6865,18 @@
    {
     "day": "2026-07-26",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1293
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.2044
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5828,18 +6888,18 @@
    {
     "day": "2026-07-27",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0618
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.7637
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5851,18 +6911,18 @@
    {
     "day": "2026-07-28",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0602
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.3359
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5874,18 +6934,18 @@
    {
     "day": "2026-07-29",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0632
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.9481
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5897,18 +6957,18 @@
    {
     "day": "2026-07-30",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0551
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      5.3058
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5920,18 +6980,18 @@
    {
     "day": "2026-07-31",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0676
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-07-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.4722
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5943,18 +7003,18 @@
    {
     "day": "2026-08-01",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0759
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.672
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5966,18 +7026,18 @@
    {
     "day": "2026-08-02",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0796
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.7924
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5989,18 +7049,18 @@
    {
     "day": "2026-08-03",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0616
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      7.7753
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6012,18 +7072,18 @@
    {
     "day": "2026-08-04",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0553
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      11.6761
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6035,18 +7095,18 @@
    {
     "day": "2026-08-05",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0506
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.1341
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6058,18 +7118,18 @@
    {
     "day": "2026-08-06",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0492
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.729
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6081,18 +7141,18 @@
    {
     "day": "2026-08-07",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0529
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      13.2139
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6104,18 +7164,18 @@
    {
     "day": "2026-08-08",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0837
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      16.5332
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6127,18 +7187,18 @@
    {
     "day": "2026-08-09",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0891
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      15.2494
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6150,18 +7210,18 @@
    {
     "day": "2026-08-10",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0484
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      12.3277
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6173,18 +7233,18 @@
    {
     "day": "2026-08-11",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0484
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      14.2497
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6196,18 +7256,18 @@
    {
     "day": "2026-08-12",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0474
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      8.638
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6219,18 +7279,18 @@
    {
     "day": "2026-08-13",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0454
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4731
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6242,18 +7302,18 @@
    {
     "day": "2026-08-14",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0368
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.4919
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6265,18 +7325,18 @@
    {
     "day": "2026-08-15",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0404
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.9245
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6288,18 +7348,18 @@
    {
     "day": "2026-08-16",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0592
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      4.5451
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6311,18 +7371,18 @@
    {
     "day": "2026-08-17",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0504
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8384
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6334,18 +7394,18 @@
    {
     "day": "2026-08-18",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0442
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.567
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6357,18 +7417,18 @@
    {
     "day": "2026-08-19",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.045
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.5961
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6380,18 +7440,18 @@
    {
     "day": "2026-08-20",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.049
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.8161
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6403,18 +7463,18 @@
    {
     "day": "2026-08-21",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0427
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0101
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6426,18 +7486,18 @@
    {
     "day": "2026-08-22",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0505
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6056
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6449,18 +7509,18 @@
    {
     "day": "2026-08-23",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0499
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      3.0297
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6472,18 +7532,18 @@
    {
     "day": "2026-08-24",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0401
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.9594
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6495,18 +7555,18 @@
    {
     "day": "2026-08-25",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0436
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "text-embedding-3-small",
+      2.6029
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -6518,18 +7578,17 @@
    {
     "day": "2026-08-26",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0494
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-26",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.8163
+     ],
      [
       "GLM 5.3 Flash",
       0.6588
@@ -6551,18 +7610,17 @@
    {
     "day": "2026-08-27",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0482
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-27",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.0154
+     ],
      [
       "GLM 5.3 Flash",
       2.3326
@@ -6584,18 +7642,17 @@
    {
     "day": "2026-08-28",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0367
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-28",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.9333
+     ],
      [
       "GLM 5.3 Flash",
       1.5977
@@ -6617,18 +7674,17 @@
    {
     "day": "2026-08-29",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0493
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-29",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.3024
+     ],
      [
       "GLM 5.3 Flash",
       1.9518
@@ -6650,18 +7706,17 @@
    {
     "day": "2026-08-30",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0439
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-30",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.7796
+     ],
      [
       "GLM 5.3 Flash",
       1.8442
@@ -6683,18 +7738,17 @@
    {
     "day": "2026-08-31",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0532
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-08-31",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.4632
+     ],
      [
       "GLM 5.3 Flash",
       2.1159
@@ -6716,18 +7770,17 @@
    {
     "day": "2026-09-01",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0567
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-01",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.7406
+     ],
      [
       "GLM 5.3 Flash",
       2.1571
@@ -6749,18 +7802,17 @@
    {
     "day": "2026-09-02",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0656
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-02",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.1573
+     ],
      [
       "GLM 5.3 Flash",
       2.08
@@ -6782,18 +7834,17 @@
    {
     "day": "2026-09-03",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0528
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-03",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      2.8334
+     ],
      [
       "GLM 5.3 Flash",
       2.1322
@@ -6815,18 +7866,17 @@
    {
     "day": "2026-09-04",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0567
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-04",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.1482
+     ],
      [
       "GLM 5.3 Flash",
       2.4279
@@ -6848,18 +7898,17 @@
    {
     "day": "2026-09-05",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0829
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-05",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.3213
+     ],
      [
       "GLM 5.3 Flash",
       3.9518
@@ -6881,18 +7930,17 @@
    {
     "day": "2026-09-06",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1002
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-06",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.4061
+     ],
      [
       "GLM 5.3 Flash",
       2.6687
@@ -6914,18 +7962,17 @@
    {
     "day": "2026-09-07",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0489
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-07",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      4.3692
+     ],
      [
       "GLM 5.3 Flash",
       3.1456
@@ -6947,18 +7994,17 @@
    {
     "day": "2026-09-08",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.04
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-08",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.4125
+     ],
      [
       "GLM 5.3 Flash",
       2.9514
@@ -6984,18 +8030,17 @@
    {
     "day": "2026-09-09",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0439
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
     "day": "2026-09-09",
     "metric": "requests",
     "shares": [
+     [
+      "text-embedding-3-small",
+      3.1492
+     ],
      [
       "GLM 5.3 Flash",
       2.8396
@@ -7017,12 +8062,7 @@
    {
     "day": "2026-09-10",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0418
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7032,6 +8072,10 @@
      [
       "DeepSeek V4.1 Flash",
       10.0405
+     ],
+     [
+      "text-embedding-3-small",
+      3.1001
      ],
      [
       "GLM 5.3 Flash",
@@ -7054,12 +8098,7 @@
    {
     "day": "2026-09-11",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1684
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7069,6 +8108,10 @@
      [
       "DeepSeek V4.1 Flash",
       15.9941
+     ],
+     [
+      "text-embedding-3-small",
+      2.678
      ],
      [
       "GLM 5.3 Flash",
@@ -7091,12 +8134,7 @@
    {
     "day": "2026-09-12",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.3981
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7106,6 +8144,10 @@
      [
       "DeepSeek V4.1 Flash",
       23.6157
+     ],
+     [
+      "text-embedding-3-small",
+      2.9494
      ],
      [
       "GLM 5.3 Flash",
@@ -7128,12 +8170,7 @@
    {
     "day": "2026-09-13",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.4634
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7143,6 +8180,10 @@
      [
       "DeepSeek V4.1 Flash",
       24.1887
+     ],
+     [
+      "text-embedding-3-small",
+      3.2763
      ],
      [
       "GLM 5.3 Flash",
@@ -7165,12 +8206,7 @@
    {
     "day": "2026-09-14",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.2314
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7180,6 +8216,10 @@
      [
       "DeepSeek V4.1 Flash",
       17.8112
+     ],
+     [
+      "text-embedding-3-small",
+      2.4308
      ],
      [
       "GLM 5.3 Flash",
@@ -7202,12 +8242,7 @@
    {
     "day": "2026-09-15",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.2021
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7221,6 +8256,10 @@
      [
       "GLM 5.3 Flash",
       2.354
+     ],
+     [
+      "text-embedding-3-small",
+      2.2928
      ]
     ],
     "others_share": 0
@@ -7239,12 +8278,7 @@
    {
     "day": "2026-09-16",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1707
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7258,6 +8292,10 @@
      [
       "GLM 5.3 Flash",
       3.2219
+     ],
+     [
+      "text-embedding-3-small",
+      2.1275
      ],
      [
       "Jev",
@@ -7284,12 +8322,7 @@
    {
     "day": "2026-09-17",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.1665
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7307,6 +8340,10 @@
      [
       "GLM 5.3 Flash",
       5.1568
+     ],
+     [
+      "text-embedding-3-small",
+      2.3039
      ]
     ],
     "others_share": 0
@@ -7329,12 +8366,7 @@
    {
     "day": "2026-09-18",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0712
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7352,6 +8384,10 @@
      [
       "GLM 5.3 Flash",
       6.6415
+     ],
+     [
+      "text-embedding-3-small",
+      2.126
      ]
     ],
     "others_share": 0
@@ -7374,12 +8410,7 @@
    {
     "day": "2026-09-19",
     "metric": "cost",
-    "shares": [
-     [
-      "Grok 4.3",
-      0.0351
-     ]
-    ],
+    "shares": [],
     "others_share": 0
    },
    {
@@ -7397,6 +8428,10 @@
      [
       "GLM 5.3 Flash",
       4.1986
+     ],
+     [
+      "text-embedding-3-small",
+      1.8317
      ]
     ],
     "others_share": 0
@@ -7421,8 +8456,8 @@
     "metric": "cost",
     "shares": [
      [
-      "Grok 4.3",
-      0.0298
+      "Grok 4.7",
+      0.0185
      ]
     ],
     "others_share": 0
@@ -7442,6 +8477,10 @@
      [
       "GLM 5.3 Flash",
       4.3388
+     ],
+     [
+      "text-embedding-3-small",
+      1.7119
      ]
     ],
     "others_share": 0
@@ -7466,8 +8505,8 @@
     "metric": "cost",
     "shares": [
      [
-      "Grok 4.3",
-      0.028
+      "Grok 4.7",
+      0.0694
      ]
     ],
     "others_share": 0
@@ -7487,6 +8526,10 @@
      [
       "GLM 5.3 Flash",
       4.5112
+     ],
+     [
+      "text-embedding-3-small",
+      1.7973
      ]
     ],
     "others_share": 0
@@ -7515,8 +8558,8 @@
       0.8558
      ],
      [
-      "Grok 4.3",
-      0.0328
+      "Grok 4.7",
+      0.2356
      ]
     ],
     "others_share": 0
@@ -7536,6 +8579,10 @@
      [
       "GLM 5.3 Flash",
       4.1573
+     ],
+     [
+      "text-embedding-3-small",
+      1.7737
      ],
      [
       "GPT-6 Luna",
@@ -7576,8 +8623,8 @@
       6.1022
      ],
      [
-      "Grok 4.3",
-      0.0371
+      "Grok 4.7",
+      0.4133
      ]
     ],
     "others_share": 0
@@ -7601,6 +8648,10 @@
      [
       "GPT-6 Luna",
       3.1997
+     ],
+     [
+      "text-embedding-3-small",
+      1.7216
      ]
     ],
     "others_share": 0
@@ -7637,8 +8688,8 @@
       9.8536
      ],
      [
-      "Grok 4.3",
-      0.0392
+      "Grok 4.7",
+      0.3252
      ]
     ],
     "others_share": 0
@@ -7662,6 +8713,10 @@
      [
       "GLM 5.3 Flash",
       3.6675
+     ],
+     [
+      "text-embedding-3-small",
+      1.8812
      ]
     ],
     "others_share": 0
@@ -7698,8 +8753,8 @@
       11.3524
      ],
      [
-      "Grok 4.3",
-      0.0383
+      "Grok 4.7",
+      0.3839
      ]
     ],
     "others_share": 0
@@ -7723,6 +8778,10 @@
      [
       "GPT-6 Luna",
       4.319
+     ],
+     [
+      "text-embedding-3-small",
+      2.0206
      ]
     ],
     "others_share": 0
@@ -7759,8 +8818,8 @@
       11.6707
      ],
      [
-      "Grok 4.3",
-      0.0498
+      "Grok 4.7",
+      0.2941
      ]
     ],
     "others_share": 0
@@ -7784,6 +8843,10 @@
      [
       "GPT-6 Luna",
       4.6205
+     ],
+     [
+      "text-embedding-3-small",
+      2.1508
      ]
     ],
     "others_share": 0
@@ -7820,8 +8883,8 @@
       13.4995
      ],
      [
-      "Grok 4.3",
-      0.057
+      "Grok 4.7",
+      0.3707
      ]
     ],
     "others_share": 0
@@ -7845,6 +8908,10 @@
      [
       "GPT-6 Luna",
       5.0009
+     ],
+     [
+      "text-embedding-3-small",
+      2.4486
      ]
     ],
     "others_share": 0
@@ -7881,12 +8948,12 @@
       17.5853
      ],
      [
-      "Claude Sonnet 5.5",
-      0.2893
+      "Grok 4.7",
+      0.573
      ],
      [
-      "Grok 4.3",
-      0.0483
+      "Claude Sonnet 5.5",
+      0.2893
      ]
     ],
     "others_share": 0
@@ -7912,8 +8979,8 @@
       5.1195
      ],
      [
-      "Claude Sonnet 5.5",
-      0.0677
+      "text-embedding-3-small",
+      2.3327
      ]
     ],
     "others_share": 0
@@ -7958,12 +9025,12 @@
       1.5446
      ],
      [
-      "GPT-6.1 Sol",
-      0.1604
+      "Grok 4.7",
+      1.0696
      ],
      [
-      "Grok 4.3",
-      0.0387
+      "GPT-6.1 Sol",
+      0.1604
      ]
     ],
     "others_share": 0
@@ -7989,8 +9056,8 @@
       3.7391
      ],
      [
-      "Claude Sonnet 5.5",
-      0.6651
+      "text-embedding-3-small",
+      2.0517
      ]
     ],
     "others_share": 0
@@ -8039,8 +9106,8 @@
       1.5382
      ],
      [
-      "Grok 4.3",
-      0.0341
+      "Grok 4.7",
+      0.5084
      ]
     ],
     "others_share": 0
@@ -8066,8 +9133,8 @@
       2.8491
      ],
      [
-      "Claude Sonnet 5.5",
-      0.638
+      "text-embedding-3-small",
+      2.0999
      ]
     ],
     "others_share": 0
@@ -8116,8 +9183,8 @@
       2.0414
      ],
      [
-      "Grok 4.3",
-      0.0397
+      "Grok 4.7",
+      1.6549
      ]
     ],
     "others_share": 0
@@ -8143,8 +9210,8 @@
       3.1397
      ],
      [
-      "Claude Sonnet 5.5",
-      0.4933
+      "text-embedding-3-small",
+      2.24
      ]
     ],
     "others_share": 0
@@ -8181,6 +9248,10 @@
     "metric": "cost",
     "shares": [
      [
+      "Grok 4.7",
+      15.4317
+     ],
+     [
       "Claude Opus 5.5",
       12.9496
      ],
@@ -8191,10 +9262,6 @@
      [
       "GPT-6.1 Sol",
       1.9733
-     ],
-     [
-      "Grok 4.3",
-      0.0359
      ]
     ],
     "others_share": 0
@@ -8220,8 +9287,8 @@
       2.9736
      ],
      [
-      "Claude Sonnet 5.5",
-      0.6724
+      "text-embedding-3-small",
+      2.1557
      ]
     ],
     "others_share": 0
@@ -8270,8 +9337,8 @@
       2.4826
      ],
      [
-      "Grok 4.3",
-      0.0592
+      "Grok 4.7",
+      0.3506
      ]
     ],
     "others_share": 0
@@ -8297,8 +9364,8 @@
       3.1523
      ],
      [
-      "Claude Sonnet 5.5",
-      0.5765
+      "text-embedding-3-small",
+      2.3093
      ]
     ],
     "others_share": 0
@@ -8347,8 +9414,8 @@
       2.7119
      ],
      [
-      "Grok 4.3",
-      0.0433
+      "Grok 4.7",
+      0.3159
      ]
     ],
     "others_share": 0
@@ -8374,8 +9441,8 @@
       4.2717
      ],
      [
-      "Claude Sonnet 5.5",
-      0.6816
+      "text-embedding-3-small",
+      2.487
      ]
     ],
     "others_share": 0
@@ -8424,8 +9491,8 @@
       3.744
      ],
      [
-      "Grok 4.3",
-      0.0475
+      "Grok 4.7",
+      0.7968
      ]
     ],
     "others_share": 0
@@ -8451,8 +9518,8 @@
       4.0847
      ],
      [
-      "Claude Sonnet 5.5",
-      1.0015
+      "text-embedding-3-small",
+      2.6141
      ]
     ],
     "others_share": 0
@@ -8501,8 +9568,8 @@
       3.8334
      ],
      [
-      "Grok 4.3",
-      0.0521
+      "Grok 4.7",
+      1.0171
      ]
     ],
     "others_share": 0
@@ -8528,8 +9595,8 @@
       2.7951
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1518
+      "text-embedding-3-small",
+      2.5167
      ]
     ],
     "others_share": 0
@@ -8578,8 +9645,8 @@
       4.2488
      ],
      [
-      "Grok 4.3",
-      0.0612
+      "Grok 4.7",
+      0.8054
      ]
     ],
     "others_share": 0
@@ -8601,12 +9668,12 @@
       5.8701
      ],
      [
-      "GLM 5.3 Flash",
-      3.2424
+      "text-embedding-3-small",
+      3.2987
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1533
+      "GLM 5.3 Flash",
+      3.2424
      ],
      [
       "Claude Haiku 5.5",
@@ -8659,8 +9726,8 @@
       3.7838
      ],
      [
-      "Grok 4.3",
-      0.0603
+      "Grok 4.7",
+      1.8484
      ]
     ],
     "others_share": 0
@@ -8686,12 +9753,12 @@
       3.7569
      ],
      [
-      "Claude Haiku 5.5",
-      1.3136
+      "text-embedding-3-small",
+      3.037
      ],
      [
-      "Claude Sonnet 5.5",
-      1.2068
+      "Claude Haiku 5.5",
+      1.3136
      ]
     ],
     "others_share": 0
@@ -8740,8 +9807,8 @@
       4.0525
      ],
      [
-      "Grok 4.3",
-      0.0758
+      "Grok 4.7",
+      1.3528
      ]
     ],
     "others_share": 0
@@ -8767,12 +9834,12 @@
       4.6767
      ],
      [
-      "Claude Haiku 5.5",
-      1.3013
+      "text-embedding-3-small",
+      2.9271
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1628
+      "Claude Haiku 5.5",
+      1.3013
      ]
     ],
     "others_share": 0
@@ -8821,8 +9888,8 @@
       3.867
      ],
      [
-      "Grok 4.3",
-      0.0895
+      "Grok 4.7",
+      1.6798
      ]
     ],
     "others_share": 0
@@ -8848,8 +9915,8 @@
       5.2496
      ],
      [
-      "Claude Sonnet 5.5",
-      1.2553
+      "text-embedding-3-small",
+      3.8212
      ],
      [
       "Claude Haiku 5.5",
@@ -8894,16 +9961,16 @@
       11.7315
      ],
      [
+      "Grok 4.7",
+      9.9174
+     ],
+     [
       "Claude Sonnet 5.5",
       3.8093
      ],
      [
       "GPT-6.1 Sol",
       3.3672
-     ],
-     [
-      "Grok 4.3",
-      0.0772
      ]
     ],
     "others_share": 0
@@ -8929,8 +9996,8 @@
       5.1588
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1249
+      "text-embedding-3-small",
+      2.7478
      ],
      [
       "Claude Haiku 5.5",
@@ -8983,8 +10050,8 @@
       4.5859
      ],
      [
-      "Grok 4.3",
-      0.0599
+      "Grok 4.7",
+      2.5587
      ]
     ],
     "others_share": 0
@@ -9010,12 +10077,12 @@
       4.45
      ],
      [
-      "Claude Haiku 5.5",
-      1.3917
+      "text-embedding-3-small",
+      2.473
      ],
      [
-      "Claude Sonnet 5.5",
-      1.3097
+      "Claude Haiku 5.5",
+      1.3917
      ]
     ],
     "others_share": 0
@@ -9064,8 +10131,8 @@
       3.4523
      ],
      [
-      "Grok 4.3",
-      0.0709
+      "Grok 4.7",
+      2.2289
      ]
     ],
     "others_share": 0
@@ -9091,12 +10158,12 @@
       3.7406
      ],
      [
-      "Claude Haiku 5.5",
-      1.4691
+      "text-embedding-3-small",
+      2.5864
      ],
      [
-      "Claude Sonnet 5.5",
-      1.4649
+      "Claude Haiku 5.5",
+      1.4691
      ]
     ],
     "others_share": 0
@@ -9149,8 +10216,8 @@
       3.9598
      ],
      [
-      "Grok 4.3",
-      0.0535
+      "Grok 4.7",
+      2.356
      ]
     ],
     "others_share": 0
@@ -9176,8 +10243,8 @@
       3.7163
      ],
      [
-      "Claude Sonnet 5.5",
-      1.607
+      "text-embedding-3-small",
+      3.4102
      ],
      [
       "Claude Haiku 5.5",
@@ -9226,16 +10293,16 @@
       15.3059
      ],
      [
+      "Grok 4.7",
+      5.9144
+     ],
+     [
       "Claude Sonnet 5.5",
       4.1352
      ],
      [
       "GPT-6.1 Sol",
       3.7238
-     ],
-     [
-      "Grok 4.3",
-      0.1397
      ]
     ],
     "others_share": 0
@@ -9261,8 +10328,8 @@
       4.1234
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6255
+      "text-embedding-3-small",
+      2.3868
      ],
      [
       "Claude Haiku 5.5",
@@ -9315,16 +10382,16 @@
       15.7856
      ],
      [
+      "Grok 4.7",
+      5.7313
+     ],
+     [
       "Claude Sonnet 5.5",
       4.6845
      ],
      [
       "GPT-6.1 Sol",
       4.0465
-     ],
-     [
-      "Grok 4.3",
-      0.0421
      ]
     ],
     "others_share": 0
@@ -9354,8 +10421,8 @@
       2.7396
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7436
+      "text-embedding-3-small",
+      2.6691
      ],
      [
       "Claude Haiku 5.5",
@@ -9412,8 +10479,8 @@
       3.1571
      ],
      [
-      "Grok 4.3",
-      0.0675
+      "Grok 4.7",
+      1.9427
      ]
     ],
     "others_share": 0
@@ -9443,8 +10510,8 @@
       4.8084
      ],
      [
-      "Claude Sonnet 5.5",
-      1.5057
+      "text-embedding-3-small",
+      2.7314
      ],
      [
       "Claude Haiku 5.5",
@@ -9505,12 +10572,12 @@
       4.3156
      ],
      [
-      "GPT-6.1 Sol",
-      3.1284
+      "Grok 4.7",
+      3.2503
      ],
      [
-      "Grok 4.3",
-      0.0428
+      "GPT-6.1 Sol",
+      3.1284
      ]
     ],
     "others_share": 0
@@ -9540,16 +10607,16 @@
       4.5088
      ],
      [
+      "text-embedding-3-small",
+      2.9709
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       2.4097
      ],
      [
       "Claude Haiku 5.5",
       1.3655
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.2822
      ]
     ],
     "others_share": 0
@@ -9606,8 +10673,8 @@
       3.6467
      ],
      [
-      "Grok 4.3",
-      0.0434
+      "Grok 4.7",
+      2.0569
      ]
     ],
     "others_share": 0
@@ -9641,8 +10708,8 @@
       3.3505
      ],
      [
-      "Claude Sonnet 5.5",
-      1.684
+      "text-embedding-3-small",
+      2.7364
      ],
      [
       "Claude Haiku 5.5",
@@ -9695,16 +10762,16 @@
       15.5093
      ],
      [
+      "Grok 4.7",
+      13.4184
+     ],
+     [
       "Claude Sonnet 5.5",
       5.1929
      ],
      [
       "GPT-6.1 Sol",
       3.0718
-     ],
-     [
-      "Grok 4.3",
-      0.0412
      ]
     ],
     "others_share": 0
@@ -9742,8 +10809,8 @@
       2.538
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0738
+      "text-embedding-3-small",
+      2.4845
      ]
     ],
     "others_share": 0
@@ -9792,16 +10859,16 @@
       17.4402
      ],
      [
+      "Grok 4.7",
+      12.9585
+     ],
+     [
       "Claude Sonnet 5.5",
       5.2311
      ],
      [
       "GPT-6.1 Sol",
       3.9983
-     ],
-     [
-      "Grok 4.3",
-      0.0372
      ]
     ],
     "others_share": 0
@@ -9831,16 +10898,16 @@
       4.8182
      ],
      [
+      "text-embedding-3-small",
+      2.8207
+     ],
+     [
       "GLM 5.3 Flash",
       2.508
      ],
      [
       "Claude Haiku 5.5",
       1.8188
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5867
      ]
     ],
     "others_share": 0
@@ -9889,16 +10956,16 @@
       18.2613
      ],
      [
+      "Grok 4.7",
+      8.1581
+     ],
+     [
       "Claude Sonnet 5.5",
       5.5777
      ],
      [
       "GPT-6.1 Sol",
       4.3391
-     ],
-     [
-      "Grok 4.3",
-      0.0457
      ]
     ],
     "others_share": 0
@@ -9932,12 +10999,12 @@
       4.3478
      ],
      [
-      "Claude Haiku 5.5",
-      1.9489
+      "text-embedding-3-small",
+      3.006
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6674
+      "Claude Haiku 5.5",
+      1.9489
      ]
     ],
     "others_share": 0
@@ -9994,12 +11061,8 @@
       5.092
      ],
      [
-      "Kimi K3.1 Pro",
-      0.1249
-     ],
-     [
-      "Grok 4.3",
-      0.0472
+      "Grok 4.7",
+      1.81
      ]
     ],
     "others_share": 0
@@ -10033,12 +11096,12 @@
       4.477
      ],
      [
-      "Claude Haiku 5.5",
-      1.8816
+      "text-embedding-3-small",
+      2.9449
      ],
      [
-      "Claude Sonnet 5.5",
-      1.554
+      "Claude Haiku 5.5",
+      1.8816
      ]
     ],
     "others_share": 0
@@ -10095,12 +11158,8 @@
       3.6526
      ],
      [
-      "Kimi K3.1 Pro",
-      0.7433
-     ],
-     [
-      "Grok 4.3",
-      0.0336
+      "Grok 4.7",
+      1.8749
      ]
     ],
     "others_share": 0
@@ -10134,12 +11193,12 @@
       3.3583
      ],
      [
-      "Claude Haiku 5.5",
-      2.0227
+      "text-embedding-3-small",
+      3.2538
      ],
      [
-      "Claude Sonnet 5.5",
-      1.2342
+      "Claude Haiku 5.5",
+      2.0227
      ]
     ],
     "others_share": 0
@@ -10188,20 +11247,16 @@
       15.5044
      ],
      [
+      "Grok 4.7",
+      7.6147
+     ],
+     [
       "Claude Sonnet 5.5",
       4.6448
      ],
      [
       "GPT-6.1 Sol",
       3.7504
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.5401
-     ],
-     [
-      "Grok 4.3",
-      0.0446
      ]
     ],
     "others_share": 0
@@ -10231,16 +11286,16 @@
       5.104
      ],
      [
+      "text-embedding-3-small",
+      3.4975
+     ],
+     [
       "Claude Haiku 5.5",
       2.7929
      ],
      [
       "GLM 5.3 Flash",
       1.859
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.2177
      ]
     ],
     "others_share": 0
@@ -10297,12 +11352,8 @@
       5.0503
      ],
      [
-      "Kimi K3.1 Pro",
-      0.4683
-     ],
-     [
-      "Grok 4.3",
-      0.0466
+      "Grok 4.7",
+      2.1568
      ]
     ],
     "others_share": 0
@@ -10332,16 +11383,16 @@
       4.5844
      ],
      [
+      "text-embedding-3-small",
+      3.3394
+     ],
+     [
       "Claude Haiku 5.5",
       2.8708
      ],
      [
       "GLM 5.3 Flash",
       2.2873
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.5266
      ]
     ],
     "others_share": 0
@@ -10390,20 +11441,16 @@
       20.8622
      ],
      [
+      "Grok 4.7",
+      9.2595
+     ],
+     [
       "Claude Sonnet 5.5",
       6.0169
      ],
      [
       "GPT-6.1 Sol",
       4.5025
-     ],
-     [
-      "Kimi K3.1 Pro",
-      1.6747
-     ],
-     [
-      "Grok 4.3",
-      0.0343
      ]
     ],
     "others_share": 0
@@ -10441,8 +11488,8 @@
       3.4548
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6247
+      "text-embedding-3-small",
+      3.2511
      ]
     ],
     "others_share": 0
@@ -10491,20 +11538,16 @@
       16.8423
      ],
      [
+      "Grok 4.7",
+      15.6617
+     ],
+     [
       "Claude Sonnet 5.5",
       5.0461
      ],
      [
-      "Kimi K3.1 Pro",
-      5.0261
-     ],
-     [
       "GPT-6.1 Sol",
       3.5809
-     ],
-     [
-      "Grok 4.3",
-      0.0266
      ]
     ],
     "others_share": 0
@@ -10538,12 +11581,12 @@
       4.119
      ],
      [
-      "Claude Haiku 5.5",
-      1.9241
+      "text-embedding-3-small",
+      3.4127
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7034
+      "Claude Haiku 5.5",
+      1.9241
      ]
     ],
     "others_share": 0
@@ -10592,20 +11635,16 @@
       20.1213
      ],
      [
+      "Grok 4.7",
+      11.1508
+     ],
+     [
       "Claude Sonnet 5.5",
       5.5396
      ],
      [
       "GPT-6.1 Sol",
       4.2399
-     ],
-     [
-      "Kimi K3.1 Pro",
-      4.1943
-     ],
-     [
-      "Grok 4.3",
-      0.0265
      ]
     ],
     "others_share": 0
@@ -10639,12 +11678,12 @@
       3.8581
      ],
      [
-      "Claude Haiku 5.5",
-      2.1324
+      "text-embedding-3-small",
+      3.0536
      ],
      [
-      "Claude Sonnet 5.5",
-      1.683
+      "Claude Haiku 5.5",
+      2.1324
      ]
     ],
     "others_share": 0
@@ -10693,20 +11732,16 @@
       19.2866
      ],
      [
+      "Grok 4.7",
+      17.7894
+     ],
+     [
       "Claude Sonnet 5.5",
       5.2008
      ],
      [
       "GPT-6.1 Sol",
       4.5761
-     ],
-     [
-      "Kimi K3.1 Pro",
-      2.6464
-     ],
-     [
-      "Grok 4.3",
-      0.0258
      ]
     ],
     "others_share": 0
@@ -10740,12 +11775,12 @@
       4.4971
      ],
      [
-      "Claude Haiku 5.5",
-      2.3174
+      "text-embedding-3-small",
+      3.7587
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7999
+      "Claude Haiku 5.5",
+      2.3174
      ]
     ],
     "others_share": 0
@@ -10794,20 +11829,16 @@
       19.3798
      ],
      [
+      "Grok 4.7",
+      12.4977
+     ],
+     [
       "Claude Sonnet 5.5",
       5.7044
      ],
      [
       "GPT-6.1 Sol",
       3.8938
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.741
-     ],
-     [
-      "Grok 4.3",
-      0.0507
      ]
     ],
     "others_share": 0
@@ -10841,12 +11872,12 @@
       4.2158
      ],
      [
-      "Claude Haiku 5.5",
-      2.0609
+      "text-embedding-3-small",
+      3.62
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6694
+      "Claude Haiku 5.5",
+      2.0609
      ]
     ],
     "others_share": 0
@@ -10891,6 +11922,10 @@
     "metric": "cost",
     "shares": [
      [
+      "Grok 4.7",
+      17.8336
+     ],
+     [
       "Claude Opus 5.5",
       17.2388
      ],
@@ -10901,14 +11936,6 @@
      [
       "GPT-6.1 Sol",
       3.5697
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.3717
-     ],
-     [
-      "Grok 4.3",
-      0.025
      ]
     ],
     "others_share": 0
@@ -10942,12 +11969,12 @@
       4.6174
      ],
      [
-      "Claude Haiku 5.5",
-      2.0964
+      "text-embedding-3-small",
+      4.1532
      ],
      [
-      "Claude Sonnet 5.5",
-      1.4097
+      "Claude Haiku 5.5",
+      2.0964
      ]
     ],
     "others_share": 0
@@ -10992,6 +12019,10 @@
     "metric": "cost",
     "shares": [
      [
+      "Grok 4.7",
+      23.5663
+     ],
+     [
       "Claude Opus 5.5",
       21.1055
      ],
@@ -11002,14 +12033,6 @@
      [
       "GPT-6.1 Sol",
       4.562
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.259
-     ],
-     [
-      "Grok 4.3",
-      0.0375
      ]
     ],
     "others_share": 0
@@ -11043,12 +12066,12 @@
       4.787
      ],
      [
-      "Claude Haiku 5.5",
-      2.1364
+      "text-embedding-3-small",
+      2.8087
      ],
      [
-      "Claude Sonnet 5.5",
-      1.5818
+      "Claude Haiku 5.5",
+      2.1364
      ]
     ],
     "others_share": 0
@@ -11097,20 +12120,16 @@
       23.3546
      ],
      [
+      "Grok 4.7",
+      16.3365
+     ],
+     [
       "Claude Sonnet 5.5",
       6.3497
      ],
      [
       "GPT-6.1 Sol",
       4.4322
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.2414
-     ],
-     [
-      "Grok 4.3",
-      0.0258
      ]
     ],
     "others_share": 0
@@ -11148,8 +12167,8 @@
       2.1598
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8552
+      "text-embedding-3-small",
+      2.1236
      ]
     ],
     "others_share": 0
@@ -11206,12 +12225,8 @@
       6.2952
      ],
      [
-      "Kimi K3.1 Pro",
-      0.453
-     ],
-     [
-      "Grok 4.3",
-      0.0339
+      "Grok 4.7",
+      1.6057
      ]
     ],
     "others_share": 0
@@ -11249,8 +12264,8 @@
       2.2472
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9795
+      "text-embedding-3-small",
+      2.2123
      ]
     ],
     "others_share": 0
@@ -11307,12 +12322,8 @@
       6.197
      ],
      [
-      "Kimi K3.1 Pro",
-      1.6518
-     ],
-     [
-      "Grok 4.3",
-      0.0262
+      "Grok 4.7",
+      2.5836
      ]
     ],
     "others_share": 0
@@ -11350,8 +12361,8 @@
       2.5035
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9063
+      "text-embedding-3-small",
+      1.8517
      ]
     ],
     "others_share": 0
@@ -11408,12 +12419,8 @@
       7.1632
      ],
      [
-      "Kimi K3.1 Pro",
-      3.6133
-     ],
-     [
-      "Grok 4.3",
-      0.0253
+      "Grok 4.7",
+      2.9314
      ]
     ],
     "others_share": 0
@@ -11451,8 +12458,8 @@
       2.4109
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7975
+      "text-embedding-3-small",
+      2.0368
      ]
     ],
     "others_share": 0
@@ -11509,12 +12516,8 @@
       5.9385
      ],
      [
-      "Kimi K3.1 Pro",
-      3.7295
-     ],
-     [
-      "Grok 4.3",
-      0.0225
+      "Grok 4.7",
+      4.0632
      ]
     ],
     "others_share": 0
@@ -11552,8 +12555,8 @@
       2.1042
      ],
      [
-      "Claude Sonnet 5.5",
-      1.4361
+      "text-embedding-3-small",
+      1.9731
      ]
     ],
     "others_share": 0
@@ -11610,12 +12613,8 @@
       6.9893
      ],
      [
-      "Kimi K3.1 Pro",
-      0.701
-     ],
-     [
-      "Grok 4.3",
-      0.029
+      "Grok 4.7",
+      1.6797
      ]
     ],
     "others_share": 0
@@ -11649,12 +12648,12 @@
       2.7627
      ],
      [
-      "GLM 5.3 Flash",
-      2.1018
+      "text-embedding-3-small",
+      2.5247
      ],
      [
-      "Claude Sonnet 5.5",
-      1.4694
+      "GLM 5.3 Flash",
+      2.1018
      ]
     ],
     "others_share": 0
@@ -11711,16 +12710,12 @@
       7.5706
      ],
      [
+      "Grok 4.7",
+      1.8057
+     ],
+     [
       "Claude Fable 5.2",
       0.8763
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.5812
-     ],
-     [
-      "Grok 4.3",
-      0.0253
      ]
     ],
     "others_share": 0
@@ -11754,8 +12749,8 @@
       2.2033
      ],
      [
-      "Claude Sonnet 5.5",
-      2.134
+      "text-embedding-3-small",
+      2.111
      ],
      [
       "GLM 5.3 Flash",
@@ -11820,12 +12815,8 @@
       4.5619
      ],
      [
-      "Kimi K3.1 Pro",
-      0.653
-     ],
-     [
-      "Grok 4.3",
-      0.0237
+      "Grok 4.7",
+      2.0904
      ]
     ],
     "others_share": 0
@@ -11863,8 +12854,8 @@
       2.5405
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0305
+      "text-embedding-3-small",
+      2.0682
      ]
     ],
     "others_share": 0
@@ -11917,20 +12908,16 @@
       5.5251
      ],
      [
+      "Grok 4.7",
+      5.0688
+     ],
+     [
       "GPT-6.1 Sol",
       5.0457
      ],
      [
       "Claude Fable 5.2",
       4.4512
-     ],
-     [
-      "Kimi K3.1 Pro",
-      2.3907
-     ],
-     [
-      "Grok 4.3",
-      0.021
      ]
     ],
     "others_share": 0
@@ -11968,8 +12955,8 @@
       3.1586
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7593
+      "text-embedding-3-small",
+      2.1097
      ]
     ],
     "others_share": 0
@@ -12018,10 +13005,6 @@
       23.5921
      ],
      [
-      "Kimi K3.1 Pro",
-      7.9593
-     ],
-     [
       "Claude Sonnet 5.5",
       5.2732
      ],
@@ -12030,12 +13013,12 @@
       4.4219
      ],
      [
-      "GPT-6.1 Sol",
-      3.9779
+      "Grok 4.7",
+      4.2663
      ],
      [
-      "Grok 4.3",
-      0.0195
+      "GPT-6.1 Sol",
+      3.9779
      ]
     ],
     "others_share": 0
@@ -12073,8 +13056,8 @@
       3.1219
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8767
+      "text-embedding-3-small",
+      1.7732
      ]
     ],
     "others_share": 0
@@ -12135,12 +13118,8 @@
       4.9007
      ],
      [
-      "Kimi K3.1 Pro",
-      1.2953
-     ],
-     [
-      "Grok 4.3",
-      0.0264
+      "Grok 4.7",
+      3.3925
      ]
     ],
     "others_share": 0
@@ -12178,8 +13157,8 @@
       2.8154
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9993
+      "text-embedding-3-small",
+      1.6134
      ]
     ],
     "others_share": 0
@@ -12236,16 +13215,12 @@
       5.5924
      ],
      [
+      "Grok 4.7",
+      4.7815
+     ],
+     [
       "Claude Fable 5.2",
       4.5958
-     ],
-     [
-      "Kimi K3.1 Pro",
-      1.6801
-     ],
-     [
-      "Grok 4.3",
-      0.0194
      ]
     ],
     "others_share": 0
@@ -12283,8 +13258,8 @@
       1.9785
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7882
+      "text-embedding-3-small",
+      1.6761
      ]
     ],
     "others_share": 0
@@ -12345,12 +13320,8 @@
       5.5795
      ],
      [
-      "Kimi K3.1 Pro",
-      2.7441
-     ],
-     [
-      "Grok 4.3",
-      0.0289
+      "Grok 4.7",
+      3.4991
      ]
     ],
     "others_share": 0
@@ -12384,12 +13355,12 @@
       3.5333
      ],
      [
-      "Claude Haiku 5.5",
-      1.9413
+      "text-embedding-3-small",
+      1.9774
      ],
      [
-      "Claude Sonnet 5.5",
-      1.421
+      "Claude Haiku 5.5",
+      1.9413
      ]
     ],
     "others_share": 0
@@ -12450,12 +13421,8 @@
       4.5607
      ],
      [
-      "Kimi K3.1 Pro",
-      1.2823
-     ],
-     [
-      "Grok 4.3",
-      0.03
+      "Grok 4.7",
+      1.6516
      ]
     ],
     "others_share": 0
@@ -12493,8 +13460,8 @@
       2.3942
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0827
+      "text-embedding-3-small",
+      2.0375
      ]
     ],
     "others_share": 0
@@ -12555,16 +13522,12 @@
       4.8064
      ],
      [
-      "Kimi K3.1 Pro",
-      2.2123
+      "Grok 4.7",
+      1.9476
      ],
      [
       "GPT-6.2 Sol",
       0.1924
-     ],
-     [
-      "Grok 4.3",
-      0.0267
      ]
     ],
     "others_share": 0
@@ -12602,8 +13565,8 @@
       2.6295
      ],
      [
-      "Claude Sonnet 5.5",
-      2.2763
+      "text-embedding-3-small",
+      2.0381
      ]
     ],
     "others_share": 0
@@ -12664,8 +13627,8 @@
       4.3834
      ],
      [
-      "Kimi K3.1 Pro",
-      1.5652
+      "Grok 4.7",
+      2.0621
      ],
      [
       "GPT-6.2 Sol",
@@ -12674,10 +13637,6 @@
      [
       "Gemini 4 Neon",
       0.2182
-     ],
-     [
-      "Grok 4.3",
-      0.0242
      ]
     ],
     "others_share": 0
@@ -12715,8 +13674,8 @@
       2.4059
      ],
      [
-      "Claude Sonnet 5.5",
-      2.3219
+      "text-embedding-3-small",
+      1.9224
      ]
     ],
     "others_share": 0
@@ -12769,6 +13728,10 @@
       10.3169
      ],
      [
+      "Grok 4.7",
+      9.0509
+     ],
+     [
       "Claude Sonnet 5.5",
       6.9044
      ],
@@ -12781,16 +13744,8 @@
       1.2188
      ],
      [
-      "Kimi K3.1 Pro",
-      0.6359
-     ],
-     [
       "Gemini 4 Neon",
       0.5228
-     ],
-     [
-      "Grok 4.3",
-      0.0211
      ]
     ],
     "others_share": 0
@@ -12820,16 +13775,16 @@
       5.0687
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8583
-     ],
-     [
       "Claude Haiku 5.5",
       2.5239
      ],
      [
       "DeepSeek V4.1 Flash",
       2.2719
+     ],
+     [
+      "text-embedding-3-small",
+      1.522
      ]
     ],
     "others_share": 0
@@ -12878,6 +13833,10 @@
       19.1836
      ],
      [
+      "Grok 4.7",
+      11.9547
+     ],
+     [
       "Claude Sonnet 5.5",
       8.7212
      ],
@@ -12896,14 +13855,6 @@
      [
       "Gemini 4 Neon",
       0.82
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.7557
-     ],
-     [
-      "Grok 4.3",
-      0.0252
      ]
     ],
     "others_share": 0
@@ -12933,16 +13884,16 @@
       5.312
      ],
      [
-      "Claude Sonnet 5.5",
-      3.3161
-     ],
-     [
       "Claude Haiku 5.5",
       2.5587
      ],
      [
       "DeepSeek V4.1 Flash",
       2.5522
+     ],
+     [
+      "text-embedding-3-small",
+      1.4515
      ]
     ],
     "others_share": 0
@@ -12995,6 +13946,10 @@
       9.8385
      ],
      [
+      "Grok 4.7",
+      6.2449
+     ],
+     [
       "Claude Fable 5.2",
       5.4165
      ],
@@ -13009,14 +13964,6 @@
      [
       "GPT-6.2 Sol",
       0.9308
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.8089
-     ],
-     [
-      "Grok 4.3",
-      0.0358
      ]
     ],
     "others_share": 0
@@ -13046,16 +13993,16 @@
       5.6125
      ],
      [
-      "Claude Sonnet 5.5",
-      3.1956
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9759
      ],
      [
       "Claude Haiku 5.5",
       2.2059
+     ],
+     [
+      "text-embedding-3-small",
+      1.9162
      ]
     ],
     "others_share": 0
@@ -13108,6 +14055,10 @@
       11.9683
      ],
      [
+      "Grok 4.7",
+      5.3399
+     ],
+     [
       "Claude Fable 5.2",
       5.3264
      ],
@@ -13122,14 +14073,6 @@
      [
       "Gemini 4 Neon",
       1.0602
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.6418
-     ],
-     [
-      "Grok 4.3",
-      0.0406
      ]
     ],
     "others_share": 0
@@ -13159,16 +14102,16 @@
       5.5403
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8865
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.8333
      ],
      [
       "Claude Haiku 5.5",
       2.05
+     ],
+     [
+      "text-embedding-3-small",
+      1.7425
      ]
     ],
     "others_share": 0
@@ -13229,20 +14172,16 @@
       4.5219
      ],
      [
+      "Grok 4.7",
+      1.9881
+     ],
+     [
       "Gemini 4 Neon",
       1.5544
      ],
      [
       "GPT-6.2 Sol",
       1.4904
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.6009
-     ],
-     [
-      "Grok 4.3",
-      0.0375
      ]
     ],
     "others_share": 0
@@ -13272,16 +14211,16 @@
       5.1547
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0954
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.0422
      ],
      [
       "Claude Haiku 5.5",
       2.3338
+     ],
+     [
+      "text-embedding-3-small",
+      1.8912
      ]
     ],
     "others_share": 0
@@ -13346,16 +14285,12 @@
       1.6319
      ],
      [
+      "Grok 4.7",
+      1.6192
+     ],
+     [
       "GPT-6.2 Sol",
       1.5474
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.4747
-     ],
-     [
-      "Grok 4.3",
-      0.032
      ]
     ],
     "others_share": 0
@@ -13389,12 +14324,12 @@
       3.0662
      ],
      [
-      "Claude Sonnet 5.5",
-      2.3987
-     ],
-     [
       "Claude Haiku 5.5",
       2.0722
+     ],
+     [
+      "text-embedding-3-small",
+      2.0469
      ]
     ],
     "others_share": 0
@@ -13463,12 +14398,8 @@
       3.2045
      ],
      [
-      "Kimi K3.1 Pro",
-      1.6167
-     ],
-     [
-      "Grok 4.3",
-      0.0465
+      "Grok 4.7",
+      2.0395
      ]
     ],
     "others_share": 0
@@ -13506,8 +14437,8 @@
       2.3749
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9802
+      "text-embedding-3-small",
+      2.0373
      ]
     ],
     "others_share": 0
@@ -13576,12 +14507,8 @@
       3.217
      ],
      [
-      "Kimi K3.1 Pro",
-      1.2772
-     ],
-     [
-      "Grok 4.3",
-      0.0502
+      "Grok 4.7",
+      1.1431
      ]
     ],
     "others_share": 0
@@ -13619,8 +14546,8 @@
       2.7046
      ],
      [
-      "Claude Sonnet 5.5",
-      2.0139
+      "text-embedding-3-small",
+      2.4238
      ]
     ],
     "others_share": 0
@@ -13685,16 +14612,12 @@
       2.954
      ],
      [
+      "Grok 4.7",
+      2.1223
+     ],
+     [
       "Gemini 4 Neon",
       2.0655
-     ],
-     [
-      "Kimi K3.1 Pro",
-      1.459
-     ],
-     [
-      "Grok 4.3",
-      0.0429
      ]
     ],
     "others_share": 0
@@ -13732,8 +14655,8 @@
       2.4367
      ],
      [
-      "Claude Sonnet 5.5",
-      2.2965
+      "text-embedding-3-small",
+      2.1666
      ]
     ],
     "others_share": 0
@@ -13798,16 +14721,12 @@
       2.9181
      ],
      [
-      "Kimi K3.1 Pro",
-      2.5665
-     ],
-     [
       "GPT-6.2 Sol",
       1.9568
      ],
      [
-      "Grok 4.3",
-      0.0573
+      "Grok 4.7",
+      1.1349
      ]
     ],
     "others_share": 0
@@ -13841,12 +14760,12 @@
       3.4612
      ],
      [
-      "Claude Haiku 5.5",
-      2.1492
+      "text-embedding-3-small",
+      2.3929
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8942
+      "Claude Haiku 5.5",
+      2.1492
      ]
     ],
     "others_share": 0
@@ -13915,12 +14834,8 @@
       2.1413
      ],
      [
-      "Kimi K3.1 Pro",
-      0.5114
-     ],
-     [
-      "Grok 4.3",
-      0.0559
+      "Grok 4.7",
+      0.8449
      ]
     ],
     "others_share": 0
@@ -13954,12 +14869,12 @@
       4.305
      ],
      [
-      "Claude Haiku 5.5",
-      2.4429
+      "text-embedding-3-small",
+      2.9067
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8077
+      "Claude Haiku 5.5",
+      2.4429
      ]
     ],
     "others_share": 0
@@ -14028,12 +14943,8 @@
       2.5673
      ],
      [
-      "Kimi K3.1 Pro",
-      0.5829
-     ],
-     [
-      "Grok 4.3",
-      0.043
+      "Grok 4.7",
+      0.3223
      ]
     ],
     "others_share": 0
@@ -14059,12 +14970,12 @@
       5.808
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0416
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9988
+     ],
+     [
+      "text-embedding-3-small",
+      2.6245
      ],
      [
       "Claude Haiku 5.5",
@@ -14141,12 +15052,8 @@
       2.594
      ],
      [
-      "Kimi K3.1 Pro",
-      0.3556
-     ],
-     [
-      "Grok 4.3",
-      0.0435
+      "Grok 4.7",
+      0.31
      ]
     ],
     "others_share": 0
@@ -14176,12 +15083,12 @@
       3.2016
      ],
      [
-      "Claude Sonnet 5.5",
-      3.1758
-     ],
-     [
       "Claude Haiku 5.5",
       2.6547
+     ],
+     [
+      "text-embedding-3-small",
+      2.4706
      ],
      [
       "GLM 5.3 Flash",
@@ -14258,16 +15165,12 @@
       2.3272
      ],
      [
-      "Kimi K3.1 Pro",
-      0.4368
+      "Grok 4.7",
+      0.5506
      ],
      [
       "GLM 5.4",
       0.0526
-     ],
-     [
-      "Grok 4.3",
-      0.0387
      ]
     ],
     "others_share": 0
@@ -14293,12 +15196,12 @@
       5.4047
      ],
      [
-      "Claude Sonnet 5.5",
-      3.1631
-     ],
-     [
       "Claude Haiku 5.5",
       3.0399
+     ],
+     [
+      "text-embedding-3-small",
+      2.7292
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14375,6 +15278,10 @@
       4.4319
      ],
      [
+      "Grok 4.7",
+      3.7968
+     ],
+     [
       "Gemini 4 Neon",
       3.5864
      ],
@@ -14383,16 +15290,8 @@
       2.3832
      ],
      [
-      "Kimi K3.1 Pro",
-      0.8166
-     ],
-     [
       "GLM 5.4",
       0.3247
-     ],
-     [
-      "Grok 4.3",
-      0.0417
      ]
     ],
     "others_share": 0
@@ -14426,12 +15325,12 @@
       3.3413
      ],
      [
-      "Claude Sonnet 5.5",
-      2.993
-     ],
-     [
       "DeepSeek V4.1 Flash",
       2.9615
+     ],
+     [
+      "text-embedding-3-small",
+      2.3523
      ]
     ],
     "others_share": 0
@@ -14508,16 +15407,12 @@
       2.8887
      ],
      [
-      "Kimi K3.1 Pro",
-      1.1136
+      "Grok 4.7",
+      2.6809
      ],
      [
       "GLM 5.4",
       0.4448
-     ],
-     [
-      "Grok 4.3",
-      0.0383
      ]
     ],
     "others_share": 0
@@ -14551,12 +15446,12 @@
       3.1708
      ],
      [
-      "Claude Sonnet 5.5",
-      2.6637
-     ],
-     [
       "Claude Haiku 5.5",
       2.6439
+     ],
+     [
+      "text-embedding-3-small",
+      2.0273
      ]
     ],
     "others_share": 0
@@ -14625,6 +15520,10 @@
       4.0113
      ],
      [
+      "Grok 4.7",
+      3.2766
+     ],
+     [
       "GPT-6.1 Sol",
       3.262
      ],
@@ -14635,14 +15534,6 @@
      [
       "GLM 5.4",
       0.3985
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.35
-     ],
-     [
-      "Grok 4.3",
-      0.0474
      ]
     ],
     "others_share": 0
@@ -14680,8 +15571,8 @@
       1.611
      ],
      [
-      "Claude Sonnet 5.5",
-      1.1579
+      "text-embedding-3-small",
+      1.4584
      ]
     ],
     "others_share": 0
@@ -14750,6 +15641,10 @@
       3.9505
      ],
      [
+      "Grok 4.7",
+      3.2251
+     ],
+     [
       "GPT-6.1 Sol",
       3.1411
      ],
@@ -14760,14 +15655,6 @@
      [
       "GLM 5.4",
       0.447
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.3074
-     ],
-     [
-      "Grok 4.3",
-      0.0477
      ]
     ],
     "others_share": 0
@@ -14805,8 +15692,8 @@
       1.9618
      ],
      [
-      "Claude Sonnet 5.5",
-      1.3422
+      "text-embedding-3-small",
+      1.8063
      ]
     ],
     "others_share": 0
@@ -14883,16 +15770,12 @@
       1.8469
      ],
      [
-      "Kimi K3.1 Pro",
-      0.5496
+      "Grok 4.7",
+      1.7064
      ],
      [
       "GLM 5.4",
       0.5214
-     ],
-     [
-      "Grok 4.3",
-      0.0324
      ]
     ],
     "others_share": 0
@@ -14926,12 +15809,12 @@
       3.5412
      ],
      [
-      "Claude Sonnet 5.5",
-      3.385
-     ],
-     [
       "Claude Haiku 5.5",
       3.2923
+     ],
+     [
+      "text-embedding-3-small",
+      1.8317
      ]
     ],
     "others_share": 0
@@ -15004,20 +15887,16 @@
       3.8316
      ],
      [
+      "Grok 4.7",
+      3.3718
+     ],
+     [
       "GPT-6.2 Sol",
       2.0475
      ],
      [
       "GLM 5.4",
       0.8491
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.4991
-     ],
-     [
-      "Grok 4.3",
-      0.028
      ]
     ],
     "others_share": 0
@@ -15055,8 +15934,8 @@
       2.5505
      ],
      [
-      "Claude Sonnet 5.5",
-      2.3451
+      "text-embedding-3-small",
+      1.9843
      ]
     ],
     "others_share": 0
@@ -15125,6 +16004,10 @@
       5.9202
      ],
      [
+      "Grok 4.7",
+      3.887
+     ],
+     [
       "GPT-6.1 Sol",
       3.6896
      ],
@@ -15135,14 +16018,6 @@
      [
       "GPT-6.2 Sol",
       2.3466
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.2425
-     ],
-     [
-      "Grok 4.3",
-      0.0349
      ]
     ],
     "others_share": 0
@@ -15180,8 +16055,8 @@
       3.001
      ],
      [
-      "Claude Sonnet 5.5",
-      2.7732
+      "text-embedding-3-small",
+      2.444
      ]
     ],
     "others_share": 0
@@ -15250,6 +16125,10 @@
       5.6935
      ],
      [
+      "Grok 4.7",
+      4.0879
+     ],
+     [
       "GPT-6.1 Sol",
       4.0718
      ],
@@ -15260,14 +16139,6 @@
      [
       "GLM 5.4",
       2.3926
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.2726
-     ],
-     [
-      "Grok 4.3",
-      0.0315
      ]
     ],
     "others_share": 0
@@ -15305,8 +16176,8 @@
       3.0369
      ],
      [
-      "Claude Sonnet 5.5",
-      2.7256
+      "text-embedding-3-small",
+      1.8716
      ]
     ],
     "others_share": 0
@@ -15375,6 +16246,10 @@
       4.9904
      ],
      [
+      "Grok 4.7",
+      4.731
+     ],
+     [
       "GLM 5.4",
       3.8931
      ],
@@ -15387,16 +16262,8 @@
       2.2081
      ],
      [
-      "Kimi K3.1 Pro",
-      1.081
-     ],
-     [
       "GPT-6.3 Astra",
       0.8896
-     ],
-     [
-      "Grok 4.3",
-      0.0575
      ]
     ],
     "others_share": 0
@@ -15430,12 +16297,12 @@
       3.4802
      ],
      [
-      "Claude Sonnet 5.5",
-      2.67
-     ],
-     [
       "Claude Haiku 5.5",
       2.5731
+     ],
+     [
+      "text-embedding-3-small",
+      1.7559
      ]
     ],
     "others_share": 0
@@ -15500,6 +16367,10 @@
       7.8436
      ],
      [
+      "Grok 4.7",
+      5.3259
+     ],
+     [
       "Claude Fable 5.2",
       4.5596
      ],
@@ -15516,16 +16387,8 @@
       2.6138
      ],
      [
-      "Kimi K3.1 Pro",
-      1.7476
-     ],
-     [
       "GPT-6.2 Sol",
       1.7461
-     ],
-     [
-      "Grok 4.3",
-      0.0653
      ]
     ],
     "others_share": 0
@@ -15563,8 +16426,8 @@
       2.7473
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8837
+      "text-embedding-3-small",
+      2.142
      ]
     ],
     "others_share": 0
@@ -15629,10 +16492,6 @@
       7.5571
      ],
      [
-      "Kimi K3.1 Pro",
-      6.6065
-     ],
-     [
       "Claude Fable 5.2",
       3.9237
      ],
@@ -15649,12 +16508,12 @@
       2.1555
      ],
      [
-      "GPT-6.2 Sol",
-      1.9834
+      "Grok 4.7",
+      1.9986
      ],
      [
-      "Grok 4.3",
-      0.0722
+      "GPT-6.2 Sol",
+      1.9834
      ]
     ],
     "others_share": 0
@@ -15692,8 +16551,8 @@
       2.491
      ],
      [
-      "Claude Sonnet 5.5",
-      1.6324
+      "text-embedding-3-small",
+      2.0678
      ]
     ],
     "others_share": 0
@@ -15778,12 +16637,8 @@
       1.9216
      ],
      [
-      "Kimi K3.1 Pro",
-      0.4937
-     ],
-     [
-      "Grok 4.3",
-      0.0682
+      "Grok 4.7",
+      1.4252
      ]
     ],
     "others_share": 0
@@ -15821,8 +16676,8 @@
       2.7503
      ],
      [
-      "Claude Sonnet 5.5",
-      2.471
+      "text-embedding-3-small",
+      1.9582
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15895,6 +16750,10 @@
       9.3177
      ],
      [
+      "Grok 4.7",
+      4.2587
+     ],
+     [
       "Claude Fable 5.2",
       4.1565
      ],
@@ -15913,14 +16772,6 @@
      [
       "GPT-6.2 Sol",
       2.1683
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.4877
-     ],
-     [
-      "Grok 4.3",
-      0.061
      ]
     ],
     "others_share": 0
@@ -15958,8 +16809,8 @@
       3.0011
      ],
      [
-      "Claude Sonnet 5.5",
-      2.6465
+      "text-embedding-3-small",
+      1.8827
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -16048,16 +16899,12 @@
       2.7562
      ],
      [
+      "Grok 4.7",
+      2.6748
+     ],
+     [
       "GPT-6.2 Sol",
       2.2398
-     ],
-     [
-      "Kimi K3.1 Pro",
-      0.5285
-     ],
-     [
-      "Grok 4.3",
-      0.0628
      ]
     ],
     "others_share": 0
@@ -16095,12 +16942,12 @@
       2.751
      ],
      [
-      "Claude Sonnet 5.5",
-      2.1817
-     ],
-     [
       "DeepSeek V4.1 Flash 1214",
       1.9107
+     ],
+     [
+      "text-embedding-3-small",
+      1.8481
      ],
      [
       "Jev 1.16.0",
@@ -16193,12 +17040,8 @@
       1.9943
      ],
      [
-      "Kimi K3.1 Pro",
-      0.798
-     ],
-     [
-      "Grok 4.3",
-      0.0863
+      "Grok 4.7",
+      1.905
      ]
     ],
     "others_share": 0
@@ -16240,8 +17083,8 @@
       1.9549
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7874
+      "text-embedding-3-small",
+      1.5081
      ],
      [
       "Jev 1.16.0",
@@ -16326,20 +17169,16 @@
       3.435
      ],
      [
-      "Kimi K3.1 Pro",
-      2.548
-     ],
-     [
       "GPT-6.2 Sol",
       2.2518
      ],
      [
-      "GLM 5.4",
-      0.8534
+      "Grok 4.7",
+      1.4143
      ],
      [
-      "Grok 4.3",
-      0.1954
+      "GLM 5.4",
+      0.8534
      ]
     ],
     "others_share": 0
@@ -16381,12 +17220,12 @@
       2.2864
      ],
      [
-      "Claude Sonnet 5.5",
-      2.2624
-     ],
-     [
       "Jev 1.16.0",
       1.878
+     ],
+     [
+      "text-embedding-3-small",
+      1.73
      ]
     ],
     "others_share": 0
@@ -16467,20 +17306,16 @@
       3.7452
      ],
      [
-      "Kimi K3.1 Pro",
-      3.6444
-     ],
-     [
       "GPT-6.2 Sol",
       2.0737
      ],
      [
-      "GLM 5.4",
-      0.6877
+      "Grok 4.7",
+      0.8801
      ],
      [
-      "Grok 4.3",
-      0.3153
+      "GLM 5.4",
+      0.6877
      ]
     ],
     "others_share": 0
@@ -16522,12 +17357,12 @@
       2.2556
      ],
      [
-      "Jev 1.16.0",
-      1.8671
+      "text-embedding-3-small",
+      1.9097
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8052
+      "Jev 1.16.0",
+      1.8671
      ]
     ],
     "others_share": 0
@@ -16616,12 +17451,8 @@
       2.3144
      ],
      [
-      "Kimi K3.1 Pro",
-      2.1598
-     ],
-     [
-      "Grok 4.3",
-      0.6636
+      "Grok 4.7",
+      1.4969
      ]
     ],
     "others_share": 0
@@ -16663,12 +17494,12 @@
       2.3376
      ],
      [
-      "Claude Haiku 5.5",
-      1.8666
+      "text-embedding-3-small",
+      1.9743
      ],
      [
-      "Claude Sonnet 5.5",
-      1.7855
+      "Claude Haiku 5.5",
+      1.8666
      ]
     ],
     "others_share": 0
@@ -16757,12 +17588,12 @@
       3.094
      ],
      [
-      "Grok 4.3",
-      2.1005
+      "Grok 4.7",
+      1.5866
      ],
      [
-      "Kimi K3.1 Pro",
-      1.8905
+      "Claude Opus 5.6",
+      1.0167
      ]
     ],
     "others_share": 0
@@ -16808,8 +17639,8 @@
       2.2928
      ],
      [
-      "Claude Sonnet 5.5",
-      1.9619
+      "text-embedding-3-small",
+      1.8449
      ]
     ],
     "others_share": 0
@@ -16857,6 +17688,147 @@
      [
       "GLM 5.4",
       3.0515
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-22",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      22.1984
+     ],
+     [
+      "Claude Sonnet 5.5",
+      8.726
+     ],
+     [
+      "GLM 5.4",
+      7.184
+     ],
+     [
+      "GPT-6.3 Astra",
+      6.6785
+     ],
+     [
+      "Gemini 4 Neon",
+      4.1323
+     ],
+     [
+      "Claude Opus 5.6",
+      4.1247
+     ],
+     [
+      "GPT-6.1 Sol",
+      3.8694
+     ],
+     [
+      "Claude Fable 5.2",
+      2.8905
+     ],
+     [
+      "GPT-6.2 Sol",
+      2.3038
+     ],
+     [
+      "Grok 4.7",
+      2.2279
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-22",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      17.9253
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      11.7818
+     ],
+     [
+      "GPT-6 Luna",
+      8.3359
+     ],
+     [
+      "GLM 5.3 Flash",
+      4.7135
+     ],
+     [
+      "Jev 1.14.0",
+      4.447
+     ],
+     [
+      "Jev 1.16.0",
+      3.9589
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      3.0668
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      2.9032
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.6227
+     ],
+     [
+      "text-embedding-3-small",
+      2.0141
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-22",
+    "metric": "tokens",
+    "shares": [
+     [
+      "Beam 1.0 Contributor",
+      14.008
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      12.0553
+     ],
+     [
+      "GLM 5.3 Flash",
+      8.2277
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      6.7225
+     ],
+     [
+      "GLM 5.4",
+      6.3468
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.4974
+     ],
+     [
+      "GPT-6 Luna",
+      5.1378
+     ],
+     [
+      "Claude Opus 5.5",
+      4.9734
+     ],
+     [
+      "Jev",
+      4.3428
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.6921
      ]
     ],
     "others_share": 0

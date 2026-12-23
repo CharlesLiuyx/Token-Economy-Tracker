@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-22",
- "fetched_at": "2026-12-22T03:21:54+00:00",
+ "snapshot_date": "2026-12-23",
+ "fetched_at": "2026-12-23T02:32:37+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -744,6 +744,19 @@
     "country": "China"
    },
    {
+    "name": "Huawei Horinger",
+    "h100_equivalents": 103644.26478019201,
+    "power_mw": 216.4,
+    "capital_cost_busd": 8.1976648,
+    "owner": "Huawei",
+    "users": [],
+    "chip_types": [
+     "Ascend 910C",
+     "Ascend 910B"
+    ],
+    "country": "China"
+   },
+   {
     "name": "Google Papillion",
     "h100_equivalents": 100555.83628094998,
     "power_mw": 237.0,
@@ -844,19 +857,6 @@
      "Trainium2"
     ],
     "country": "United States"
-   },
-   {
-    "name": "Huawei Horinger",
-    "h100_equivalents": 81043.96159676605,
-    "power_mw": 169.9,
-    "capital_cost_busd": 6.4361518,
-    "owner": "Huawei",
-    "users": [],
-    "chip_types": [
-     "Ascend 910C",
-     "Ascend 910B"
-    ],
-    "country": "China"
    },
    {
     "name": "CoreWeave Marble NC",
@@ -3805,6 +3805,76 @@
     "h100_equivalents": 340576.0485093482
    },
    {
+    "site": "Huawei Horinger",
+    "date": "2023-10-08",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2025-02-24",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2025-06-08",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2025-06-11",
+    "it_power_mw": 42.4,
+    "power_mw": 53.0,
+    "h100_equivalents": 19002.67812026276
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2026-03-05",
+    "it_power_mw": 42.4,
+    "power_mw": 53.0,
+    "h100_equivalents": 19002.67812026276
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2026-05-12",
+    "it_power_mw": 86.8,
+    "power_mw": 108.6,
+    "h100_equivalents": 40622.132390096005
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2026-06-07",
+    "it_power_mw": 86.8,
+    "power_mw": 108.6,
+    "h100_equivalents": 40622.132390096005
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2026-08-18",
+    "it_power_mw": 169.9,
+    "power_mw": 212.4,
+    "h100_equivalents": 81043.96159676605
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2026-12-22",
+    "it_power_mw": 216.4,
+    "power_mw": 270.5,
+    "h100_equivalents": 103644.26478019201
+   },
+   {
+    "site": "Huawei Horinger",
+    "date": "2028-02-17",
+    "it_power_mw": 351.1,
+    "power_mw": 438.8,
+    "h100_equivalents": 140820.61647296615
+   },
+   {
     "site": "Google Papillion",
     "date": "2020-03-04",
     "it_power_mw": 0.0,
@@ -4118,76 +4188,6 @@
     "it_power_mw": 169.0,
     "power_mw": 212.0,
     "h100_equivalents": 145022.73875694795
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2023-10-08",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2025-02-24",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2025-06-08",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2025-06-11",
-    "it_power_mw": 42.4,
-    "power_mw": 53.0,
-    "h100_equivalents": 19002.67812026276
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2026-03-05",
-    "it_power_mw": 42.4,
-    "power_mw": 53.0,
-    "h100_equivalents": 19002.67812026276
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2026-05-12",
-    "it_power_mw": 86.8,
-    "power_mw": 108.6,
-    "h100_equivalents": 40622.132390096005
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2026-06-07",
-    "it_power_mw": 86.8,
-    "power_mw": 108.6,
-    "h100_equivalents": 40622.132390096005
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2026-08-18",
-    "it_power_mw": 169.9,
-    "power_mw": 212.4,
-    "h100_equivalents": 81043.96159676605
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2026-12-22",
-    "it_power_mw": 216.4,
-    "power_mw": 270.5,
-    "h100_equivalents": 103644.26478019201
-   },
-   {
-    "site": "Huawei Horinger",
-    "date": "2028-02-17",
-    "it_power_mw": 351.1,
-    "power_mw": 438.8,
-    "h100_equivalents": 140820.61647296615
    },
    {
     "site": "CoreWeave Marble NC",
@@ -5760,9 +5760,9 @@
   ],
   "aggregates": {
    "site_count": 101,
-   "total_power_mw": 16442.0,
-   "total_h100_equivalents": 17490505,
-   "total_capital_cost_busd": 622.86
+   "total_power_mw": 16488.5,
+   "total_h100_equivalents": 17513106,
+   "total_capital_cost_busd": 624.62
   }
  }
 }
