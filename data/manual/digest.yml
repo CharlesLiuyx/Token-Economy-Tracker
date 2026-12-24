@@ -4,6 +4,18 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-24
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-24 为 294.6 万亿 token，比前一天的 307.4 万亿低 4.2%，是连续三天持平后的首次回落。DeepSeek V4.1 Flash 1214 版从 131.2 万亿降到 124.6 万亿，仍占 42.3%；DeepSeek 合计占 60.5%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 294.6T tokens on Dec 24, 4.2% below 307.4T a day earlier - the first decline after three flat days. DeepSeek V4.1 Flash 1214 fell from 131.2T to 124.6T but still holds 42.3%; DeepSeek's combined share is 60.5%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量一天内翻倍到 0.65 万亿 token，Sonnet 5.6 从 0.14 万亿升到 0.32 万亿；Opus 5.5 为 7.52 万亿，仍是 Opus 5.6 的约 11 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter doubled in a day to 0.65T tokens, and Sonnet 5.6 rose from 0.14T to 0.32T. Opus 5.5 is at 7.52T, still about 11 times Opus 5.6."
+        source_url: "#p-or_tracked"
   - date: 2026-12-23
     items:
       - tag: Token
