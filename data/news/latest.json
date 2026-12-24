@@ -1,13 +1,41 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-23",
- "fetched_at": "2026-12-23T02:33:08+00:00",
+ "snapshot_date": "2026-12-24",
+ "fetched_at": "2026-12-24T02:43:42+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "After Years of AI Dominance, NVIDIA, AMD and Intel Turn Their Attention Back to Supercomputing - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUUZIMEdGWEM5Y205RGROZm9jTlVGZFpSNF9xRFR5OVVjRTNhVlF5NEpBVG9laC1VcHhpQUk2SFZJdjBpdjhvSE9lM1pWY1l3SWRWZllkaWNUWkdDb3JVM3RDdW1QcHhqT0l6ZjhKTDZFUWdDU2RUNjFTbktQXzhiU2t5NGV4M09QU2FZanllSGpZM0l2VnBOYVNQOHp4QVZ0TFRLTmVBSFhZMkJOYjcyOVE3RFNtWGZDVUw4SzI5cEVVZzNiV2JoMlFMbTY2aGdMZ3VLZ1J6XzJmZlRZZGpLNGJidTBmTzRXSzRQVllEcnY1cHNwLVE?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-23T17:41:35+00:00"
+   },
+   {
+    "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOazNtMFNjSGhwN2RjaWh3SkdMV1ZJZHl5NGdWaXhjNWM1amU3UW9HUkdTOENIeGtpMnB1RnJMcng4MjBIXzR3cEo3WFUyNlZFUGN6ZlU4SmZIR1B3WVVRSmdXYXZOaDJfV2lURDV5OXRMWXRxN0tYR0NiRTFrOGtrTGg3aHRSSWxWWHY5YjIwMmFxRTh3R0EyQ0RKd0FlUHplc0x1Q2lrTnZWNXFtX0JFVU1HODhfZW8xVURDSVJSMjRjVF90UEJ1a25rREJvUzl5SDREak5RZ0lmdG5fb1FHVWdjSTUwY0RDakk3ejE2WGJ4Y0xWbmpQUG8wdVFUWW1MMzB0blhJSjBhckpkNkpZeGEtMWFQUS0zT2ZBN2haaFdjbjEyWnJFODN3SnpETC1GSzBRb0RRQnI5Ymp6SnlxeEY4VFVURWRFU1NJdGFpbjNQOGVPZ21iNHNZYjZxZF9FdU1GSWpfWjU?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-23T16:20:00+00:00"
+   },
+   {
+    "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3p0SXZnY3ZxU1AxeTV5ZHhwZzhyR2p4bVhCWS0wcy1KRTFZQzlYaUtqa0VCeG1vMWJHR0xhTGx3LU15ZzJ1ajdDRGJSb0o5bk5JS2V1c1NWb0plY2JlQkNyY25qNEpxLWRKdXZBUEs3UmlKdWsyWjRJaGJQdEVJQ1pmYmFhODE2aDl3Z0pjaWg3b2twRTJvU3RBQzNtWEUwcFdpLTItcnZzc09BSEE3b0l0Uk1GeldhQVJZdk1LTEg?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-23T12:25:13+00:00"
+   },
+   {
+    "title": "Nvidia mulls development of data center in Albania, country’s prime minister says - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTm1WR2VSbmJua0xXMnlVUkhSZVp6cC03blJaaHphMl9HTXJEZ05XbTE3Y255Vm9sbkhWcmQxQjNlS1VWMTliV2pNWjFOXzRtY2xKOU9WUlNQM0pkWVM4RkFSVExieG9ZR0pkQlFnRGxOUnFhVC01VGh3TFMteXNreThGSDU3bG93V3RsWXdzb3VwS0FmdGc5ckZzb2tzTE5yZFlhR0dUS1FhUWtVTVNLenhBcFQtZkpXUVFCYk9VdFg?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-23T12:15:13+00:00"
+   },
    {
     "title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada - WSJ",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDJkclpYdXd1Ni1OQ1ROeHU1MDZYQk1SRGQtRjNELXUwOElva0lYUkRKVmNFcktxcEZHM1FfX0d2SkVUNWRkQm1MS1VIUEZNTTV5Z1VkNTNpbEVFNWRPYWhJQld0Z2s2UWp4cTlIUzNMUkZKaEdRZ2g3R1VvOHVVckQ1NlUtTFpWLUdTYnBqbHJxRE50M2l5aUtic3lwQnFYUWVjZEpuWWpKQQ?oc=5",
@@ -2079,34 +2107,6 @@
     "source_name": "Bloomberg.com",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-11-18T22:12:38+00:00"
-   },
-   {
-    "title": "New York to Face Electricity Shortage in 2033 as Demand Climbs - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnpxWDNGY2tlTFBadDg0czhfMTNpNGhhRzFrUjhIVkxYMEdmVExjWFZvMzZ2WDRTbVBKdklYRVZ4bkFRbm1hM19JcFJ4VFNlZ2htSGtCZnplTmlmMm9aRGF1eXRhZXZVQzJzZTJBRm5HUVI5MFhzNG9nbGluMzBkWTZselJkTENreWh5X0FSRUdxX2ZkVThMNE9RMXZPa1FXUVJGeG1GRDZicmNDM21LMEx2MA?oc=5",
-    "source_name": "Bloomberg",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T21:51:39+00:00"
-   },
-   {
-    "title": "Alberta Tightens Data Center Rules After Public Backlash on AI - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbmlRemhKVWxoMUdUaGN1akN1dnlTV1ZfRzgtbExESURfMUczS0NlTWo0RUFHWUNzR2R2VnprNWIxcm9HYVRwS3ZSSW9uU2VnX2lSeGVfdXFJZi1NbzZIdV9ZdDdmNFlTLTFlRE9BX1RncGJqV2tMdE5LcXRDZGZLM3FsZ0lrbUx5OWpsUXRvaVBhelowZFFuc2lnMWpYQ2QtQlVqZDhNdVNCbDNrZ29JRmVJZUM1eTB5?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T21:28:55+00:00"
-   },
-   {
-    "title": "Texas resumes issuing data center air permits, regulator says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNURMb2podnB3UVNJaXNFVkR1RzhINldCNmF4YlM3WDU0ZVZjZUc2ZGloRkJFU05DMmFrTWJJTWZKcVZhb3NGaVp1b00zVFJuaElEeFpMZDkwOFBSY3dBSk5qcWMyWWo3RlpEN19QX2x0UzNlY2lZRU5Ealp2N2RDRkh6b2J1VGFnanhhUVZUZ0NIZDhNMlg5aFZzRE45VnQ5Y2tPZHE2OUZjdkU?oc=5",
-    "source_name": "Reuters",
-    "source_url": "https://www.reuters.com",
-    "published": "2026-11-18T21:24:15+00:00"
-   },
-   {
-    "title": "STN and ChronoScale Form Partnership to Develop Odessa AI Campus - markets.businessinsider.com",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTjVmVjdwTzdlOXZuZGtpeEJDeDZvcGNUMXoybHdacHBvRjdwQXhycExpTUNnOWozYmV1RGZmd0ktdW4yeklPcDJNYkRsSVJidXE1MEhRdUp6ODhOeGdBVWJiWUNHMkl1dlg0UlhLWVBqNDd1WVNhNFUtenJTVkJYdmF6aDJ6MnBOWnY3RGd3VVFPNFFvUnRULXprSVJvbTBsaGhRWWEtLVh6YUVwU1lNQnk0MXZhWEhGWEdrMEJtVUo?oc=5",
-    "source_name": "markets.businessinsider.com",
-    "source_url": "https://markets.businessinsider.com",
-    "published": "2026-11-18T20:46:41+00:00"
    }
   ],
   "queries": [
