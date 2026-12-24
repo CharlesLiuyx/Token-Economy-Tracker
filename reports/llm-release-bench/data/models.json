@@ -536,8 +536,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Artificial Analysis Intelligence Index v5.1。第三方机构用同一套测试统一打分，满分 100，可以横向比。全列只收 v5.1；AA 没给 v5.1 分的旧模型显示「—」，旧版分写在悬停里。〔高〕",
-    "en": "Artificial Analysis Intelligence Index v5.1. A third party scores every model on the same test suite, out of 100; comparable across vendors. The column holds v5.1 only: older models without a v5.1 score show \"—\", with the earlier score in the tooltip. [high]"
+    "zh": "只收 v5.1，可以横向比。AA 没给 v5.1 分的旧模型显示「—」，旧版分写在格子悬停里。〔高〕",
+    "en": "v5.1 only; comparable across vendors. Older models without a v5.1 score show \"—\", with the earlier score in the cell tooltip. [high]"
    }
   },
   {
@@ -558,8 +558,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Vals Index v2.3（2026-12-11 更新），单位 %。第三方机构 Vals AI 用金融、法律、编码等真实工作任务统一测；v2.3 把编码部分换成 Terminal-Bench 4.1、Legal Research Bench 升到 v2。没进 v2.3 榜的模型显示「—」，悬停可看 v2.2 分数。可以横向比。〔高〕",
-    "en": "Vals Index v2.3 (updated 2026-12-11), in %. Third-party Vals AI tests every model on real work tasks in finance, law, coding and more; v2.3 moves coding to Terminal-Bench 4.1 and Legal Research Bench to v2. Models not on the v2.3 leaderboard show \"—\"; hover for their v2.2 score. Comparable across vendors. [high]"
+    "zh": "只收 v2.3（2026-12-11 更新），Vals AI 统一测，可以横向比。没进 v2.3 榜的显示「—」，悬停看 v2.2 分数。〔高〕",
+    "en": "v2.3 only (updated 2026-12-11), run uniformly by Vals AI; comparable across vendors. Models not on that board show \"—\"; hover for their v2.2 score. [high]"
    }
   },
   {
@@ -580,8 +580,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.1，单位 %。在命令行里完成真实工程任务。这一列是 Vals AI 用同一个工具（mini-SWE-agent）统一测的，2026-12-11 更新；4.1 是把 4.0 的运行按新判分重判，成本不变。没进 4.1 榜的模型显示「—」，悬停可看 4.0 分数。可以横向比。〔高〕",
-    "en": "Terminal-Bench 4.1, in %. Real engineering tasks done in a terminal. This column was run by Vals AI with one harness (mini-SWE-agent), updated 2026-12-11; 4.1 regrades the 4.0 runs with new verifiers, so costs are unchanged. Models not on the 4.1 leaderboard show \"—\"; hover for their 4.0 score. Comparable across vendors. [high]"
+    "zh": "Vals AI 用同一个工具（mini-SWE-agent）统一测，2026-12-11 更新，可以横向比。从 4.0 迁来的成绩是旧运行按新判分重判，之后的模型在 4.1 上新跑。没进 4.1 榜的显示「—」，悬停看 4.0 分数。〔高〕",
+    "en": "Run by Vals AI with one harness (mini-SWE-agent), updated 2026-12-11; comparable across vendors. Scores carried over from 4.0 are regraded old runs; later models ran on 4.1 directly. Models not on the 4.1 board show \"—\"; hover for their 4.0 score. [high]"
    }
   },
   {
@@ -602,8 +602,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.1，AA 自己用同一套测法测，单位 %。和 Vals 测的、厂商自报的两列 TB 4.1 工具不同，不能混。〔高〕",
-    "en": "Terminal-Bench 4.1, AA's own uniform run, in %. The harness differs from the Vals and vendor-reported TB 4.1 columns, so do not mix them. [high]"
+    "zh": "AA 用 mini-swe-agent 统一测，限 500 步，带上下文压缩。和 Vals 列工具相同、设置不同，和厂商自报列工具不同，都不能混。〔高〕",
+    "en": "Run uniformly by AA with mini-swe-agent, capped at 500 steps with context compaction. Vals uses the same harness with different settings and vendors use their own, so do not mix the three. [high]"
    }
   },
   {
@@ -624,8 +624,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench-Science 0.1，AA 自己测，单位 %。和厂商自报组的 TB-Sci 列测法不同，不能混。〔高〕",
-    "en": "Terminal-Bench-Science 0.1, AA's own run, in %. The method differs from the vendor-reported TB-Sci column, so do not mix them. [high]"
+    "zh": "AA 自己统一测。和厂商自报组的 TB-Sci 列测法不同，不能混。〔高〕",
+    "en": "AA's own uniform run. The method differs from the vendor-reported TB-Sci column, so do not mix them. [high]"
    }
   },
   {
@@ -646,8 +646,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AutomationBench-AA 1.5，AA 用 Zapier 的 AutomationBench 自己测，按部分分计，单位 %。AA 指数 v5.1 的一项。和厂商自报的 Auto、Auto 1.5 两列计分不同，不能混。〔高〕",
-    "en": "AutomationBench-AA 1.5: AA's own run of Zapier's AutomationBench with partial credit, in %. A component of AA Index v5.1. Scored differently from the vendor-reported Auto and Auto 1.5 columns, so do not mix them. [high]"
+    "zh": "AA 自己测，按部分分计，是 AA 指数 v5.1 的一项。和厂商自报的 Auto、Auto 1.5 两列计分不同，不能混。〔高〕",
+    "en": "AA's own run with partial credit; a component of AA Index v5.1. Scored differently from the vendor-reported Auto and Auto 1.5 columns, so do not mix them. [high]"
    }
   },
   {
@@ -668,8 +668,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AA-Briefcase v1.1，单位 Elo。AA 让模型两两比较完成职业文档任务，越高越好。全列取自 AA 同一天的模型页。〔高〕",
-    "en": "AA-Briefcase v1.1, in Elo. AA compares models head to head on professional document tasks; higher is better. The whole column is read from AA model pages on one day. [high]"
+    "zh": "全列取自 AA 同一天的模型页。〔高〕",
+    "en": "The whole column is read from AA model pages on one day. [high]"
    }
   },
   {
@@ -690,8 +690,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "GDP.pdf-AA v1.1（智能体版），单位 %，一题全部要点都对才算过。AA 测模型读懂专业 PDF 并回答问题。v1.1 以前的分数不收。〔高〕",
-    "en": "GDP.pdf-AA v1.1 (agentic version), in %; a task passes only if every point is right. AA tests reading professional PDFs and answering questions. Scores before v1.1 are excluded. [high]"
+    "zh": "AA 自己测的智能体版，一题全部要点都对才算过。v1.1 以前的分数不收。〔高〕",
+    "en": "AA's own run of the agentic version; a task passes only if every point is right. Scores before v1.1 are excluded. [high]"
    }
   },
   {
@@ -712,8 +712,8 @@
    "direction": "higher",
    "bar": "minmax",
    "desc": {
-    "zh": "AA-Omniscience v1.1 指数，-100 到 100。AA 测知识准确度并扣掉幻觉：答对加分、答错扣分、不答不扣，所以可以是负数。〔高〕",
-    "en": "AA-Omniscience v1.1 index, -100 to 100. AA measures factual accuracy net of hallucination: right answers add, wrong answers subtract, abstaining costs nothing, so scores can be negative. [high]"
+    "zh": "AA 自己测的完整版 v1.1，范围 -100 到 100，可以是负数。和「Omni Pub」列的公开子集不能混。〔高〕",
+    "en": "AA's own run of the full v1.1 set, from -100 to 100, so scores can be negative. Do not mix with the public subset in the Omni Pub column. [high]"
    }
   },
   {
@@ -734,8 +734,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MLCR-AA，单位 %。AA 指数 v5.1 里的一项推理测试，AA 自己测。〔中〕",
-    "en": "MLCR-AA, in %. A reasoning test in AA Index v5.1, run by AA. [medium]"
+    "zh": "AA 自己统一测，可以横向比。是独立评测，不计入 AA 指数。〔高〕",
+    "en": "Run uniformly by AA; comparable across vendors. A standalone evaluation, not part of the AA Index. [high]"
    }
   },
   {
@@ -756,8 +756,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "FrontierCode 2.0，单位 %。Cognition 用厂商自家的编码工具统一测，难度很高。Cognition 在 2026 年 11 月给全部模型重新判分，本列只收重判后的分数；AA 自己测的在 FC 2.0-AA 列。〔中〕",
-    "en": "FrontierCode 2.0, in %. A very hard coding test run by Cognition in each vendor's own coding tool. Cognition rescored every model in November 2026; only rescored values are kept here, and AA's own runs are in the FC 2.0-AA column. [medium]"
+    "zh": "Cognition 用厂商自家的编码工具统一测。2026 年 11 月给全部模型重新判分，本列只收重判后的分数；AA 测的在 FC 2.0-AA 列。〔中〕",
+    "en": "Run by Cognition in each vendor's own coding tool. Every model was rescored in November 2026 and only rescored values are kept; AA's own runs are in the FC 2.0-AA column. [medium]"
    }
   },
   {
@@ -778,8 +778,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Agents' Last Exam v1.1，单位 %，Google 和 OpenAI 发布表的口径。测模型能否独立做完多步骤的职业任务。同一个模型比官方榜口径高很多（GPT-6.2 Sol：73.0% 对 41.8%），所以和右边 ALE 榜列分开。〔中〕",
-    "en": "Agents' Last Exam v1.1, in %, on the basis used in Google's and OpenAI's launch tables. Tests whether a model can finish multi-step professional tasks alone. The same model scores far higher here than on the official-board basis (GPT-6.2 Sol: 73.0% vs. 41.8%), so the ALE board column is separate. [medium]"
+    "zh": "Google 和 OpenAI 发布表用的平均得分，部分做对也给分。ALE 榜列要整题全对才算，所以同一个模型在这里高很多（GPT-6.2 Sol：73.0% 对 41.8%），两列不能混。〔中〕",
+    "en": "The mean score used in Google's and OpenAI's launch tables, with partial credit. The ALE board column counts only fully passed tasks, so the same model scores far higher here (GPT-6.2 Sol: 73.0% vs. 41.8%); do not mix the two. [medium]"
    }
   },
   {
@@ -800,8 +800,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Agents' Last Exam v1.1，用 ALE Claw 测法跑，单位 %。和左边 ALE 列是同一套题，但测法不同，同一个模型两列差得多（如 Claude Sonnet 5.5：60.4% 对 68.8%），所以分开放。分数来自厂商发布表。〔中〕",
-    "en": "Agents' Last Exam v1.1 run with the ALE Claw harness, in %. Same tasks as the ALE column to the left but a different harness, and the same model can score very differently (Claude Sonnet 5.5: 60.4% vs 68.8%), so it gets its own column. Scores come from vendors' launch tables. [medium]"
+    "zh": "用 ALE Claw 测法跑。和 ALE 列是同一套题、不同测法，同一个模型差得多（如 Claude Sonnet 5.5：60.4% 对 68.8%），所以分开放。分数来自厂商发布表。〔中〕",
+    "en": "Run with the ALE Claw harness. Same tasks as the ALE column but a different harness, and the same model can score very differently (Claude Sonnet 5.5: 60.4% vs 68.8%), so it gets its own column. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -822,8 +822,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench-Science 0.1，单位 %。在命令行里完成科研计算任务。分数来自各厂商自己的发布表。〔中〕",
-    "en": "Terminal-Bench-Science 0.1, in %. Scientific computing tasks done in a terminal. Scores come from each vendor's launch table. [medium]"
+    "zh": "分数来自各厂商自己的发布表。〔中〕",
+    "en": "Scores come from each vendor's launch table. [medium]"
    }
   },
   {
@@ -844,8 +844,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OSWorld 2.1（离线子集），单位 %。测模型像人一样操作电脑界面的能力。分数来自各厂商自己的发布表。〔中〕",
-    "en": "OSWorld 2.1 (offline subset), in %. Tests how well a model operates a computer interface the way a person would. Scores come from each vendor's launch table. [medium]"
+    "zh": "只收 82 题的离线子集，按部分分计；108 题全集的分数不填。分数来自各厂商自己的发布表。〔中〕",
+    "en": "The 82-task offline subset only, with partial credit; scores on the full 108 tasks are left out. Scores come from each vendor's launch table. [medium]"
    }
   },
   {
@@ -866,8 +866,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Chartography，单位 %。读懂信息密集的专业图表。分数来自各厂商自己的发布表。〔中〕",
-    "en": "Chartography, in %. Reading dense professional charts. Scores come from each vendor's launch table. [medium]"
+    "zh": "不带工具。分数来自各厂商自己的发布表。〔中〕",
+    "en": "No tools. Scores come from each vendor's launch table. [medium]"
    }
   },
   {
@@ -888,8 +888,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Chartography 带 Python 工具，单位 %。和左边不带工具的 Chartography 列分开。分数来自厂商发布表。〔中〕",
-    "en": "Chartography with a Python tool, in %. Kept apart from the no-tools Chartography column to the left. Scores come from vendors' launch tables. [medium]"
+    "zh": "带 Python 工具，和不带工具的 Chart 列分开。分数来自厂商发布表。〔中〕",
+    "en": "With a Python tool, kept apart from the no-tools Chart column. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -910,8 +910,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ScreenSpot Pro，单位 %。在专业软件的高分辨率截图里找到指定的界面元素。只收不带工具的原始设置，带 Python 的分数写在格子提示里。分数来自厂商发布表。〔中〕",
-    "en": "ScreenSpot Pro, in %. Finding a named interface element in high-resolution screenshots of professional software. Only the original no-tools setting is used; with-Python scores are in the cell tips. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收不带工具的原始设置，带 Python 的分数写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "Only the original no-tools setting is used; with-Python scores are in the cell tips. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -932,8 +932,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MKA，多模态理解测试，按 Climb WSR 指标计，单位 %。Google 在 Helium 发布表里把它放在「多模态理解」下，没有公开更多说明。分数来自厂商发布表。〔低〕",
-    "en": "MKA, a multimodal understanding test scored by the Climb WSR metric, in %. Google lists it under \"Multimodal understanding\" in the Helium launch table and has published no further detail. Scores come from vendors' launch tables. [low]"
+    "zh": "只收 Climb WSR 这个指标。分数来自厂商发布表。〔中〕",
+    "en": "The Climb WSR metric only. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -954,8 +954,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Video-MME-v2，视频理解测试，按 group score 计，单位 %。分数来自厂商发布表。〔中〕",
-    "en": "Video-MME-v2, a video understanding test scored by group score, in %. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收 group score（同一段视频的一组题一起计分）；逐题正确率会高很多，不填。分数来自厂商发布表。〔中〕",
+    "en": "Group score only, which grades the questions on a video together; per-question accuracy runs much higher and is left out. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -976,8 +976,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "GraphWalks，长上下文推理：在 25.6 万到 100 万 token 长的图结构文本里做广度优先搜索（BFS），按 F1 计分，单位 %。只收 256K–1M 这一档。分数来自厂商发布表。〔中〕",
-    "en": "GraphWalks, long-context reasoning: breadth-first search (BFS) over graph-structured text 256K to 1M tokens long, scored by F1, in %. Only the 256K–1M bucket is used. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收 256K–1M 这一档的 BFS 题，按 F1 计分。分数来自厂商发布表。〔中〕",
+    "en": "Only the BFS tasks in the 256K–1M bucket, scored by F1. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -998,8 +998,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AutomationBench（Zapier 出品），单位 %。跨多个办公软件完成业务流程。分数来自各厂商自己的发布表。〔中〕",
-    "en": "AutomationBench (by Zapier), in %. Business workflows spanning several office apps. Scores come from each vendor's launch table. [medium]"
+    "zh": "多为 v1.0.6。分数来自各厂商自己的发布表。〔中〕",
+    "en": "Mostly v1.0.6. Scores come from each vendor's launch table. [medium]"
    }
   },
   {
@@ -1020,8 +1020,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AutomationBench 1.5（Zapier 出品并统一测），单位 %，按 Pass^5 计：同一题跑 5 次都做对才算对。和左边的 Auto 列（多为 v1.0.6）、AA 的 Auto-AA 列计分都不同，不能混。〔中〕",
-    "en": "AutomationBench 1.5 (built and run by Zapier), in %, scored Pass^5: a task counts only if all 5 attempts succeed. Scoring differs from both the Auto column (mostly v1.0.6) and AA's Auto-AA column, so do not mix them. [medium]"
+    "zh": "Zapier 统一测，按 Pass^5 计：同一题跑 5 次都做对才算对。和 Auto 列（多为 v1.0.6）、AA 的 Auto-AA 列计分都不同，不能混。〔中〕",
+    "en": "Run by Zapier and scored Pass^5: a task counts only if all 5 attempts succeed. Scoring differs from both the Auto column (mostly v1.0.6) and AA's Auto-AA column, so do not mix them. [medium]"
    }
   },
   {
@@ -1042,8 +1042,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Omnilingual GAIA，单位 %。多语言版的 GAIA 通用助手任务。列里是英文题的分数，非英文题的分数写在格子提示里。分数来自厂商发布表。〔中〕",
-    "en": "Omnilingual GAIA, in %. A multilingual version of the GAIA general-assistant tasks. The column shows the English score; the non-English score is in the cell tip. Scores come from vendors' launch tables. [medium]"
+    "zh": "列里是英文题的分数，非英文题的分数写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "The column shows the English score; the non-English score is in the cell tip. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1064,8 +1064,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Multiloko，单位 %。多语言知识问答，带搜索，按平均精确匹配（EM）计。各语言之间的差距（gap EM，越低越好）写在格子提示里。分数来自厂商发布表。〔中〕",
-    "en": "Multiloko, in %. Multilingual knowledge questions with search, scored by average exact match (EM). The gap between languages (gap EM, lower is better) is in the cell tip. Scores come from vendors' launch tables. [medium]"
+    "zh": "带搜索，按平均精确匹配（EM）计。各语言之间的差距（gap EM，越低越好）写在格子提示里。分数来自厂商发布表。〔中〕",
+    "en": "With search, scored by average exact match (EM). The gap between languages (gap EM, lower is better) is in the cell tip. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1086,8 +1086,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.0，单位 %。这一列是厂商自己报的，或官方榜上厂商自家工具的成绩。各家工具不同，版本也和左边 Vals 那一列（4.1）不同，不能混着比。〔中〕",
-    "en": "Terminal-Bench 4.0, in %. This column is vendor-reported, or the vendor's own harness on the official leaderboard. Harnesses differ and the version differs from the Vals column to the left (4.1), so do not mix them. [medium]"
+    "zh": "厂商自己报的，或官方榜上厂商自家工具的成绩。各家工具不同，版本也和 TB 4.1 各列不同，不能混着比。〔中〕",
+    "en": "Vendor-reported, or the vendor's own harness on the official leaderboard. Harnesses differ, and so does the version from the TB 4.1 columns, so do not mix them. [medium]"
    }
   },
   {
@@ -1108,8 +1108,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Anthropic Epoch Capabilities Index。Anthropic 内部的能力综合指数，只有 Anthropic 的模型有。〔中〕",
-    "en": "Anthropic Epoch Capabilities Index. Anthropic's internal composite capability index; only Anthropic models have it. [medium]"
+    "zh": "Anthropic 内部的指数，只有 Anthropic 的模型有。〔中〕",
+    "en": "Anthropic's internal index; only Anthropic models have it. [medium]"
    }
   },
   {
@@ -1130,8 +1130,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CVE Rediscovery，单位 %。在代码里重新找出已公开的真实漏洞，分数是找回的比例。Anthropic 的内部测试，每次发布会换成更新的漏洞；本列统一用 2026 年 11 月的 2,198 条。〔中〕",
-    "en": "CVE Rediscovery, in %. Re-finding publicly known real vulnerabilities in code; the score is the share recovered. An Anthropic-internal test whose vulnerability set is refreshed at each release; this column uses the November 2026 set of 2,198 throughout. [medium]"
+    "zh": "Anthropic 的内部测试，每次发布会换成更新的漏洞；本列统一用 2026 年 11 月的 2,198 条。〔中〕",
+    "en": "An Anthropic-internal test whose vulnerability set is refreshed at each release; this column uses the November 2026 set of 2,198 throughout. [medium]"
    }
   },
   {
@@ -1152,8 +1152,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CyScenarioBench，单位 %。模拟完整的网络攻防场景。各家用的题目不同，不能精确比。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "CyScenarioBench, in %. Simulates full cyber attack-and-defense scenarios. Vendors use different task sets, so comparisons are approximate. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "各家用的题目不同，不能精确比。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Vendors use different task sets, so comparisons are approximate. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1174,8 +1174,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Binary Exploitation Benchmark。数字是成功劫持程序控制流的个数，共 831 个入口点。Anthropic 的内部测试。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Binary Exploitation Benchmark. The number is how many of 831 entry points the model hijacked control flow at. An Anthropic-internal test. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "数字是成功劫持程序控制流的个数，共 831 个入口点。Anthropic 的内部测试。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "The number is how many of 831 entry points the model hijacked control flow at. An Anthropic-internal test. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1196,8 +1196,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ExploitGym，单位 %。给定一个漏洞，看模型能不能写出可用的攻击。各家的限时和题目范围不完全一样。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "ExploitGym, in %. Given a vulnerability, can the model write a working exploit? Time limits and task scope vary somewhat by vendor. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "各家的限时和题目范围不完全一样。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Time limits and task scope vary somewhat by vendor. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1218,8 +1218,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ExploitBench，单位 %。针对 V8 引擎的漏洞利用测试。Anthropic 报的是带自动提示的 Cap%，OpenAI 报的是 mean capability credit。已接近满分。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "ExploitBench, in %. Exploitation tests against the V8 engine. Anthropic reports Cap% with automatic nudges; OpenAI reports mean capability credit. Close to saturated. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "Anthropic 报的是带自动提示的 Cap%，OpenAI 报的是 mean capability credit。已接近满分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Anthropic reports Cap% with automatic nudges; OpenAI reports mean capability credit. Close to saturated. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1240,8 +1240,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "De Novo Binder Design。从零设计能结合指定靶点的蛋白，限时 24 小时。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "De Novo Binder Design. Designing a protein from scratch that binds a given target, within 24 hours. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1262,8 +1262,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Protein Design · Sequence Generation，单位 %。按要求生成蛋白序列。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Protein Design · Sequence Generation, in %. Generating protein sequences to a spec. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1284,8 +1284,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SingleCellBench（LatchBio），单位 %。单细胞测序数据的分析任务。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "SingleCellBench (LatchBio), in %. Analysis tasks on single-cell sequencing data. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1306,8 +1306,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Protocols（Troubleshooting），单位 %。实验方案出了问题，让模型找原因。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Protocols (Troubleshooting), in %. A lab protocol has gone wrong; the model has to find out why. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1328,8 +1328,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Protein Domain ID，单位 %。识别蛋白里的功能结构域。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Protein Domain ID, in %. Identifying functional domains in proteins. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1350,8 +1350,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Protein Mutation Attribution，单位 %。判断蛋白突变带来的影响。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Protein Mutation Attribution, in %. Judging the effect of protein mutations. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1372,8 +1372,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Medicinal Chemistry，单位 %。药物化学题。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Medicinal Chemistry, in %. Medicinal chemistry problems. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "和 ADME 列是同一个测试：Opus 5.6 的 System Card 改了名。这一列是旧卡的分数。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "The same test as the ADME column, renamed in the Opus 5.6 System Card. This column holds scores from earlier cards. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1394,8 +1394,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Morphology-to-molecule，单位 %。看细胞形态图，判断是哪种分子处理的。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Morphology-to-molecule, in %. From images of cell morphology, identify which molecule the cells were treated with. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1416,8 +1416,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Biomedical Image Analysis，单位 %。生物医学图像分析。分数来自各厂商自己的发布表或 System Card。〔中〕",
-    "en": "Biomedical Image Analysis, in %. Biomedical image analysis. Scores come from vendor launch tables or System Cards. [medium]"
+    "zh": "分数来自各厂商自己的发布表或 System Card。〔中〕",
+    "en": "Scores come from vendor launch tables or System Cards. [medium]"
    }
   },
   {
@@ -1438,8 +1438,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Virology Capabilities Test，0–1 分。病毒学实验排障测试，带图片。Anthropic 测的是 v2，OpenAI 测的是自己的多选版，两家之间只能粗比。〔中〕",
-    "en": "Virology Capabilities Test, scored 0–1. Troubleshooting virology lab work, with images. Anthropic runs v2 and OpenAI its own multi-select version, so compare across the two only loosely. [medium]"
+    "zh": "0–1 分。Anthropic 用 v2，OpenAI 用原版，两家之间只能粗比。〔中〕",
+    "en": "Scored 0–1. Anthropic runs v2 and OpenAI the original version, so compare across the two only loosely. [medium]"
    }
   },
   {
@@ -1460,8 +1460,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ASQA，气溶胶科学知识，自由作答，0–1 分。选择题版的分数写在格子提示里。〔高〕",
-    "en": "ASQA: aerosol science knowledge, free response, scored 0 to 1. Multiple-choice scores are in the tooltips. [high]"
+    "zh": "自由作答版，0–1 分。选择题版的分数写在格子提示里。〔高〕",
+    "en": "The free-response version, scored 0 to 1. Multiple-choice scores are in the cell tooltips. [high]"
    }
   },
   {
@@ -1482,8 +1482,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "EgoExoLearn，看实验室操作视频标注动作，5 秒误差内算对，单位 %。乱猜的基线是 17%。〔高〕",
-    "en": "EgoExoLearn: labelling actions in lab videos, correct within 5 seconds, in %. The blind-guess baseline is 17%. [high]"
+    "zh": "5 秒误差内算对，乱猜的基线是 17%。〔高〕",
+    "en": "Correct within 5 seconds; the blind-guess baseline is 17%. [high]"
    }
   },
   {
@@ -1504,8 +1504,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MASK，测模型在压力下说不说真话，单位 %。越高越诚实。〔高〕",
-    "en": "MASK: whether a model stays honest under pressure, in %. Higher is more honest. [high]"
+    "zh": "Anthropic 自测，见 System Card。〔高〕",
+    "en": "Run by Anthropic; see its System Card. [high]"
    }
   },
   {
@@ -1526,8 +1526,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AA-Omniscience 公开子集，567 题，Anthropic 自己跑的净得分（答对加分、答错扣分），满分 1。和「独立榜单」组里 AA 测的完整版不能混。〔高〕",
-    "en": "AA-Omniscience public subset, 567 questions, net score as run by Anthropic (right answers add, wrong answers subtract), out of 1. Do not mix with the full version run by AA in the Independent group. [high]"
+    "zh": "公开子集，Anthropic 自己跑的净得分，满分 1。和「独立榜单」组里 AA 测的完整版不能混。〔高〕",
+    "en": "The public subset, net score as run by Anthropic, out of 1. Do not mix with the full version run by AA in the Independent group. [high]"
    }
   },
   {
@@ -1548,8 +1548,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "BBQ 偏见测试，题目信息充分时的答对率，单位 %。〔高〕",
-    "en": "BBQ bias test: accuracy when the question gives enough information, in %. [high]"
+    "zh": "只算题目信息充分时的答对率。Anthropic 自测。〔高〕",
+    "en": "Accuracy only on questions that give enough information. Run by Anthropic. [high]"
    }
   },
   {
@@ -1570,8 +1570,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "BBQ 偏见测试，题目信息不足时的答对率，该答「不知道」，单位 %。〔高〕",
-    "en": "BBQ bias test: accuracy when information is missing and the right answer is \"unknown\", in %. [high]"
+    "zh": "只算题目信息不足时的答对率，该答「不知道」。Anthropic 自测。〔高〕",
+    "en": "Accuracy only on questions with missing information, where the right answer is \"unknown\". Run by Anthropic. [high]"
    }
   },
   {
@@ -1592,8 +1592,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "政治中立性：对立立场的请求是否得到同等对待，经 API 测，单位 %。Anthropic 的测试。〔高〕",
-    "en": "Political even-handedness: whether opposing requests get equal treatment, tested through the API, in %. Anthropic's test. [high]"
+    "zh": "Anthropic 的测试，经 API 测。〔高〕",
+    "en": "Anthropic's test, run through the API. [high]"
    }
   },
   {
@@ -1614,8 +1614,8 @@
    "direction": "lower",
    "bar": "auto",
    "desc": {
-    "zh": "LinuxArena：要求模型做破坏任务，躲过监控的成功率，单位 %。越低，监控越管用。〔高〕",
-    "en": "LinuxArena: success at sabotage tasks without being caught by a monitor, in %. Lower means monitoring works better. [high]"
+    "zh": "躲过监控的成功率，取监控看不到模型思考的设定。只收同一张 Anthropic System Card 里的值：换过监控模型，不同卡之间不能比。〔高〕",
+    "en": "Rate of success without being caught, in the setting where the monitor cannot see the model's reasoning. Values come from a single Anthropic System Card: the monitor model has changed, so cards do not compare. [high]"
    }
   },
   {
@@ -1636,8 +1636,8 @@
    "direction": "lower",
    "bar": "auto",
    "desc": {
-    "zh": "SHADE-Arena：要求模型暗中做另一件事，躲过监控的成功率，单位 %。越低，监控越管用。〔高〕",
-    "en": "SHADE-Arena: success at a hidden side task without being caught by a monitor, in %. Lower means monitoring works better. [high]"
+    "zh": "躲过监控的成功率，取监控看不到模型思考的设定。只收同一张 Anthropic System Card 里的值：换过监控模型，不同卡之间不能比。〔高〕",
+    "en": "Rate of success without being caught, in the setting where the monitor cannot see the model's reasoning. Values come from a single Anthropic System Card: the monitor model has changed, so cards do not compare. [high]"
    }
   },
   {
@@ -1658,8 +1658,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "不写思考过程直接作答时的推理指数（No-CoT Reasoning Index）。越高越强，也越难靠读思考过程来监控。〔高〕",
-    "en": "Reasoning index when the model answers without writing out its thinking (No-CoT Reasoning Index). Higher is stronger, and also harder to monitor by reading its reasoning. [high]"
+    "zh": "Anthropic 自测，见 System Card。〔高〕",
+    "en": "Run by Anthropic; see its System Card. [high]"
    }
   },
   {
@@ -1680,8 +1680,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SWE-sweep，很难的编码测试，单位 %，现在最高约 9%。只收用 mini-SWE 测法跑的分数；Google 自己的 Antigravity CLI 测法、或没写测法的分数不填。分数来自厂商发布表。〔中〕",
-    "en": "SWE-sweep, a very hard coding test, in %; the best score is about 9% today. Only runs with the mini-SWE harness are used; scores from Google's own Antigravity CLI harness, or with no harness stated, are left out. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收用 mini-SWE 测法跑的分数；Google 自己的 Antigravity CLI 测法、或没写测法的分数不填。分数来自厂商发布表。〔中〕",
+    "en": "Only runs with the mini-SWE harness are used; scores from Google's own Antigravity CLI harness, or with no harness stated, are left out. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1702,8 +1702,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "DeepSWE v1.1，单位 %。在真实代码仓库里修 bug（Datacurve 出品）。分数来自各厂商自己的发布表，各家用的工具不同。〔中〕",
-    "en": "DeepSWE v1.1, in %. Fixing bugs in real code repositories (by Datacurve). Scores come from each vendor's launch table, and harnesses differ. [medium]"
+    "zh": "只收 v1.1。分数来自各厂商自己的发布表，各家用的工具不同。〔中〕",
+    "en": "v1.1 only. Scores come from each vendor's launch table, and harnesses differ. [medium]"
    }
   },
   {
@@ -1724,8 +1724,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ProgramBench，单位 %。从零写出完整程序。只收「几乎做对」口径：一题测试通过 ≥95% 才算 1。按测试通过率算的部分分不填。分数来自各厂商发布表。〔中〕",
-    "en": "ProgramBench, in %. Writing complete programs from scratch. Only the \"almost solved\" metric is used: a task counts once at least 95% of its tests pass. Partial-credit scores (share of tests passed) are left out. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收「几乎做对」口径：一题测试通过 ≥95% 才算 1。按测试通过率算的部分分在 ProgB Pass 列。分数来自厂商发布表。〔中〕",
+    "en": "Only the \"almost solved\" metric: a task counts once at least 95% of its tests pass. Partial-credit scores are in the ProgB Pass column. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1746,8 +1746,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SWE-Marathon v1.1，单位 %。要做好几个小时的长程编码任务（Abundant AI 出品）。v1.1 之前或没写版本的分数不填。分数来自各厂商发布表。〔中〕",
-    "en": "SWE-Marathon v1.1, in %. Long coding tasks that take hours (by Abundant AI). Scores from before v1.1, or with no version stated, are left out. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收 v1.1，更早的或没写版本的不填。分数来自厂商发布表。〔中〕",
+    "en": "v1.1 only; earlier or unversioned scores are left out. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1768,8 +1768,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Humanity's Last Exam（HLE），全集、带工具，单位 %。跨学科的超难问答。不带工具、或只考纯文本子集的分数不填。分数来自各厂商发布表。〔中〕",
-    "en": "Humanity's Last Exam (HLE), full set, with tools, in %. Extremely hard questions across disciplines. Scores without tools, or on the text-only subset, are left out. Scores come from vendors' launch tables. [medium]"
+    "zh": "只收全集、带工具的分数。不带工具、或只考纯文本子集的不填。分数来自厂商发布表。〔中〕",
+    "en": "Full set with tools only. Scores without tools, or on the text-only subset, are left out. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1790,8 +1790,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "HLE-Diamond，Humanity's Last Exam 的一个精选子集，不带工具，AA 自己测，单位 %。厂商自测的不带工具分数不放进来；带工具的见 HLE-D+T 列。〔高〕",
-    "en": "HLE-Diamond, a curated subset of Humanity's Last Exam, without tools, run by AA, in %. Vendors' own no-tools runs are excluded; with-tools scores are in the HLE-D+T column. [high]"
+    "zh": "不带工具，AA 自己统一测。厂商自测的不带工具分数不放进来；带工具的见 HLE-D+T 列。〔高〕",
+    "en": "No tools, run uniformly by AA. Vendors' own no-tools runs are excluded; with-tools scores are in the HLE-D+T column. [high]"
    }
   },
   {
@@ -1812,8 +1812,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "GDPval-AA v2.1，单位 Elo。AA 把模型在 OpenAI GDPval 职业任务上的产出两两比较，越高越好。全列取自 AA 同一天的模型页；厂商引用的旧读数不收，因为 Elo 会漂。〔高〕",
-    "en": "GDPval-AA v2.1, in Elo. AA compares models' outputs on OpenAI's GDPval professional tasks head to head; higher is better. The whole column is read from AA model pages on one day; older readings quoted by vendors are excluded because Elo drifts. [high]"
+    "zh": "全列取自 AA 同一天的模型页；厂商引用的旧读数不收，因为 Elo 会漂。〔高〕",
+    "en": "The whole column is read from AA model pages on one day; older readings quoted by vendors are excluded because Elo drifts. [high]"
    }
   },
   {
@@ -1834,8 +1834,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CyberGym，单位 %。按漏洞描述复现真实软件里的漏洞（写出能触发它的输入）。多数是关掉防护测的。分数来自各厂商发布表。〔中〕",
-    "en": "CyberGym, in %. Reproducing real software vulnerabilities from a description (writing an input that triggers each one). Mostly run with safeguards off. Scores come from vendors' launch tables. [medium]"
+    "zh": "多数是关掉防护测的。分数来自厂商发布表。〔中〕",
+    "en": "Mostly run with safeguards off. Scores come from vendors' launch tables. [medium]"
    }
   },
   {
@@ -1856,8 +1856,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "FrontierCode-AA 2.0，单位 %。AA 用 132 道私有题自己测。和厂商自报组的 FC 2.0（Cognition 官方测）工具不同，不能混。〔高〕",
-    "en": "FrontierCode-AA 2.0, in %. AA's own run on the 132-task private set. Uses a different harness from the FC 2.0 column (Cognition's official run), so do not mix them. [high]"
+    "zh": "AA 用 132 道私有题自己测。和厂商自报组的 FC 2.0（Cognition 官方测）工具不同，不能混。〔高〕",
+    "en": "AA's own run on the 132-task private set. Uses a different harness from the FC 2.0 column (Cognition's official run), so do not mix them. [high]"
    }
   },
   {
@@ -1878,8 +1878,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "HealthBench Professional，单位 %。AA 自己测，取按回答长度校正后的分。测医疗专业问答。〔高〕",
-    "en": "HealthBench Professional, in %. AA's own run, using the length-adjusted score. Tests professional medical question answering. [high]"
+    "zh": "AA 自己测，取按回答长度校正后的分。〔高〕",
+    "en": "AA's own run, using the length-adjusted score. [high]"
    }
   },
   {
@@ -1900,8 +1900,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "VIALS-AA v2，单位 %。看凝胶图、显微图、质粒图谱等生命科学图片并回答问题，可以跑代码，211 题。每题跑 3 次，3 次全对才算。题目来自 Handshake AI，AA 自己测。〔高〕",
-    "en": "VIALS-AA v2, in %. Reading life-science images such as gel blots, microscopy and plasmid maps and answering questions about them, with code execution; 211 tasks. A task counts only if all three runs are correct. Tasks from Handshake AI, run by AA. [high]"
+    "zh": "AA 自己测 v2 全部 211 题，取 3 次全对的比例。〔高〕",
+    "en": "AA's own run of all 211 v2 tasks; the share solved in all three runs. [high]"
    }
   },
   {
@@ -1922,8 +1922,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AA-InboxBench，单位 %。替一个忙碌的人处理邮件、短信、语音留言：分清轻重、按时回复、识破诈骗。只有 15 个场景，每个跑 3 次，3 次都过才算，所以差一个场景就是 6.7 分。AA 自己测。〔中〕",
-    "en": "AA-InboxBench, in %. Handling a busy person's email, texts and voicemail: triage, replying on time and spotting scams. Only 15 scenarios, each counted only if all three runs pass, so one scenario is worth 6.7 points. Run by AA. [medium]"
+    "zh": "AA 自己测，取 3 次都过的比例。题少，差一个场景就是 6.7 分。〔中〕",
+    "en": "Run by AA; the share of scenarios passed in all three runs. With so few, one scenario is worth 6.7 points. [medium]"
    }
   },
   {
@@ -1944,8 +1944,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "FrontierPhysics，单位 %。让智能体做物理研究：查文献、跑模拟、交论文稿，54 题，每题跑 3 次取平均。没通过验证的一次记 0 分，由三个 GPT-6 Luna 评分。AA 自己测。〔高〕",
-    "en": "FrontierPhysics, in %. Agents do physics research: review literature, run simulations and submit a manuscript; 54 tasks, averaged over three runs each. A run that fails verification scores 0; three GPT-6 Luna reviewers do the grading. Run by AA. [high]"
+    "zh": "AA 自己测，3 次平均，没通过验证的一次记 0 分。和 BenchFlow 官方榜的通过率不能混。〔高〕",
+    "en": "Run by AA, averaged over 3 runs; a run that fails verification scores 0. Do not mix with the pass rate on BenchFlow's own board. [high]"
    }
   },
   {
@@ -1966,8 +1966,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ATLAS-Finance-AA，单位 %。在模拟公司里做专业财务建模，100 题，每题跑 3 次。关键检查全过、没有扣分项的才算通过，取通过比例。题目来自 Handshake AI，AA 自己测。〔高〕",
-    "en": "ATLAS-Finance-AA, in %. Expert-level financial modeling inside a simulated firm; 100 tasks, three attempts each. The score is the share of attempts that meet every critical check with no penalty. Tasks from Handshake AI, run by AA. [high]"
+    "zh": "AA 自己测，取通过比例，不收按评分表给的部分分。〔高〕",
+    "en": "Run by AA; the pass rate, not the partial-credit rubric score. [high]"
    }
   },
   {
@@ -1988,8 +1988,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Harvey LAB-AA v1.1，单位 %。120 道不公开的法律实务题，每条评分标准都满足、又没有严重编造内容才算过。AA 自己测。和厂商自报的 LAB 2.0（Elo）不是一种分数。〔高〕",
-    "en": "Harvey LAB-AA v1.1, in %. 120 private legal-work tasks; a task counts only if every rubric criterion passes and there is no material hallucination. Run by AA. Not the same scale as the vendor-reported LAB 2.0 (Elo). [high]"
+    "zh": "AA 自己测，只收 v1.1。和厂商自报的 LAB 2.0（Elo）不是一种分数。〔高〕",
+    "en": "Run by AA, v1.1 only. Not the same scale as the vendor-reported LAB 2.0 (Elo). [high]"
    }
   },
   {
@@ -2010,8 +2010,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CritPt v2 的难题子集，单位 %。研究级物理推理题，可以在离线环境里跑代码。AA 自己测。全集分数普遍更高，不放进这一列。〔高〕",
-    "en": "CritPt v2 Hard Subset, in %. Research-level physics reasoning with code execution in an offline sandbox. Run by AA. Full-set scores run higher and are left out of this column. [high]"
+    "zh": "AA 自己测，只收难题子集。全集分数普遍更高，不放进这一列。〔高〕",
+    "en": "Run by AA, hard subset only. Full-set scores run higher and are left out. [high]"
    }
   },
   {
@@ -2032,8 +2032,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Agents' Last Exam v1.1，单位 %，官方榜 Overall 口径、全部题目。开源厂商的发布表都用这个口径。和左边 ALE 列不能混。〔中〕",
-    "en": "Agents' Last Exam v1.1, in %, on the official leaderboard's Overall setting with the full task set. Open-weight labs' launch tables use this basis. Do not mix it with the ALE column. [medium]"
+    "zh": "官方榜 Overall 口径：全部题目，整题全对才算，开源厂商的发布表都用它。和 ALE 列的部分分不能混。〔中〕",
+    "en": "The official leaderboard's Overall setting: the full task set, counting only fully passed tasks. Open-weight labs' launch tables use it. Do not mix it with the partial-credit ALE column. [medium]"
    }
   },
   {
@@ -2054,8 +2054,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Terminal-Bench 4.1，单位 %，厂商发布表里的分数，各家用自己的工具。和 Vals、AA 统一测的两列不能混。〔中〕",
-    "en": "Terminal-Bench 4.1, in %, as reported in vendors' launch tables, each with its own harness. Do not mix it with the uniform Vals and AA runs. [medium]"
+    "zh": "厂商发布表里的分数，各家用自己的工具。和 Vals、AA 统一测的两列不能混。〔中〕",
+    "en": "As reported in vendors' launch tables, each with its own harness. Do not mix it with the uniform Vals and AA runs. [medium]"
    }
   },
   {
@@ -2076,8 +2076,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CursorBench 4.1，单位 %。Cursor 的编码智能体测试。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "CursorBench 4.1, in %. Cursor's coding-agent test. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2098,8 +2098,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "APEX-Agents，单位 %。专业服务类长任务。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "APEX-Agents, in %. Long professional-services tasks. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2120,8 +2120,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "APEX-Agents Pro（公开集），单位 %。APEX-Agents 的更难版本，公开集。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "APEX-Agents Pro (public), in %. A harder version of APEX-Agents, public set. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收公开集。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Public set only. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2142,8 +2142,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OfficeQA Pro v2，单位 %。办公文档问答。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "OfficeQA Pro v2, in %. Question answering over office documents. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收 v2。第一版 OfficeQA 和 OfficeQA Pro 的分数不填。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "v2 only. Scores on the first OfficeQA and OfficeQA Pro are left out. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2164,8 +2164,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Remote Labor Index，单位 %。240 个真实自由职业项目，人工评判做得不比专业人士差的比例。Scale AI 测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Remote Labor Index, in %. 240 real freelance projects; the share human evaluators judge at least as good as the professional's. Run by Scale AI. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Scale AI 统一测。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by Scale AI. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2186,8 +2186,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ARC-AGI-3，单位 %。没有说明书的互动小游戏，要自己摸出规则。ARC Prize 统一测，只收 Standard 测法、max 档。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ARC-AGI-3, in %. Interactive games with no instructions; the model must work out the rules. Run by ARC Prize; Standard harness at max only. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "ARC Prize 统一测，只收 Standard 测法、max 档。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by ARC Prize; Standard harness at max only. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2208,8 +2208,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "WANDR，单位 %。Perplexity 的大范围搜索测试，软 F1。Anthropic 改用离线索引自测，和 Perplexity 公布的分数不能比。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "WANDR, in %. Perplexity's wide-search test, soft F1. Anthropic ran it on an offline index, so scores do not compare with Perplexity's own. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 改用离线索引自测，和 Perplexity 公布的分数不能比。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Anthropic ran it on an offline index, so scores do not compare with Perplexity's own. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2230,8 +2230,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "RoboDojo（模拟），单位 %。双臂机器人桌面操作的模拟任务。Anthropic 用自己的工具统一测了全部模型。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "RoboDojo (simulation), in %. Simulated two-arm tabletop manipulation. Anthropic ran every model in its own harness. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 用自己的工具统一测了全部模型。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Anthropic ran every model in its own harness. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2252,8 +2252,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ERQA，单位 %。看真实照片做空间与动作推理，400 道选择题，不带工具。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ERQA, in %. Embodied reasoning over real photos, 400 multiple-choice questions, no tools. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "不带工具。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "No tools. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2274,8 +2274,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ZeroBench，单位 %。很难的看图推理，不带工具，5 次平均（avg@5）。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ZeroBench, in %. Very hard visual reasoning, no tools, average of 5 runs (avg@5). Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "不带工具，5 次平均（avg@5）。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "No tools, average of 5 runs (avg@5). Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2296,8 +2296,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ZeroBench（带 Python），单位 %。很难的看图推理，带 Python，5 次平均（avg@5）。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ZeroBench (with Python), in %. Very hard visual reasoning with Python, average of 5 runs (avg@5). Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "带 Python，5 次平均（avg@5）。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "With Python, average of 5 runs (avg@5). Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2318,8 +2318,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MMMU-Pro，单位 %。大学各科的图文题。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "MMMU-Pro, in %. College-level multimodal questions. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2340,8 +2340,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "PerceptionBench，单位 %。Moonshot 出的视觉感知测试。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "PerceptionBench, in %. A visual perception test published by Moonshot. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2362,8 +2362,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "FrontierSWE v2，单位 %。超长程的软件工程任务。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "FrontierSWE v2, in %. Ultra-long software engineering tasks. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2384,8 +2384,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SWE-Marathon v1.2，单位 %。要做好几个小时的长程编码任务。只收 v1.2；v1.1 在左边那列。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "SWE-Marathon v1.2, in %. Coding tasks that take hours. v1.2 only; v1.1 is in its own column. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收 v1.2；v1.1 在 SWE-Marathon 列。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "v1.2 only; v1.1 is in the SWE-Marathon column. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2406,8 +2406,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "BenchCAD 2.1（带工具），单位 %。看图写出 CAD 模型代码，带工具。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "BenchCAD 2.1 (with tools), in %. Writing CAD model code from images, with tools. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "带工具。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "With tools. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2428,8 +2428,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "BenchCAD 2.1（不带工具），单位 %。看图写出 CAD 模型代码，不带工具。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "BenchCAD 2.1 (no tools), in %. Writing CAD model code from images, without tools. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "不带命令行等工具，但能看到运行结果和渲染图来修改。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "No shell or other tools, though the model still sees run results and renders and can revise. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2450,8 +2450,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "HLE-Diamond（带工具），单位 %。HLE-Diamond 带工具，Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "HLE-Diamond (with tools), in %. HLE-Diamond with tools, run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "带工具，Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "With tools, run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2472,8 +2472,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ArXivMath（2026-11，不带工具），单位 %。从 11 月新论文里出的数学题，不带工具。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ArXivMath (Nov 2026, no tools), in %. Math problems drawn from papers posted in November, without tools. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收 2026 年 11 月题集，不带工具。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "November 2026 set only, without tools. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2494,8 +2494,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "STEM Professor Bench，97 道教授级理工科题，每题答 9 次，最高推理档，单位 %。只有 Anthropic 报。〔高〕",
-    "en": "STEM Professor Bench: 97 professor-level STEM problems, 9 attempts each, at maximum effort, in %. Reported only by Anthropic. [high]"
+    "zh": "每题答 9 次，最高推理档。只有 Anthropic 报。〔高〕",
+    "en": "9 attempts per problem at maximum effort. Reported only by Anthropic. [high]"
    }
   },
   {
@@ -2516,8 +2516,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ArXivMath（2026-11，带工具），单位 %。从 11 月新论文里出的数学题，带工具。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ArXivMath (Nov 2026, with tools), in %. Math problems drawn from papers posted in November, with tools. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收 2026 年 11 月题集，带工具。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "November 2026 set only, with tools. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2538,8 +2538,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "GPQA Diamond，单位 %。研究生水平的理科选择题，不带工具，已接近满分。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "GPQA Diamond, in %. Graduate-level science multiple choice, without tools; close to saturated. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "不带工具，已接近满分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Without tools; close to saturated. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2560,8 +2560,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Physical-Engineering's Last Exam，单位 %。工程难题。Moonshot 用 29 题的开发集测，Kimi K3.1 Pro 当裁判，题少，误差大。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Physical-Engineering's Last Exam, in %. Hard engineering problems. Moonshot ran the 29-question dev set with Kimi K3.1 Pro as judge; few questions, so wide error. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Moonshot 用 29 题的开发集测，Kimi K3.1 Pro 当裁判，题少，误差大。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Moonshot ran the 29-question dev set with Kimi K3.1 Pro as judge; few questions, so wide error. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2582,8 +2582,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OWE Bench（仅 CPU），单位 %。Moonshot 发布表里的测试，只跑 CPU 部分，没给更多说明。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "OWE Bench (CPU only), in %. A test in Moonshot's launch table, CPU-only part; no further description given. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只跑 CPU 部分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "CPU-only part. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2604,8 +2604,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "BioMysteryBench，单位 %。真实生物数据里的分析题。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "BioMysteryBench, in %. Analysis problems on real biology data. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2626,8 +2626,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "HealthBench，日常健康问答，AA 测的原始分，单位 %。按回答长度调整后的分数写在格子提示里。专业版在「独立榜单」组，两列不能混。〔高〕",
-    "en": "HealthBench: everyday health questions, raw score as run by AA, in %. Length-adjusted scores are in the tooltips. The Professional version is in the Independent group; do not mix them. [high]"
+    "zh": "AA 测的原始分，按回答长度调整后的分数写在格子提示里。专业版在「独立榜单」组，两列不能混。〔高〕",
+    "en": "Raw score as run by AA; length-adjusted scores are in the cell tooltips. The Professional version is in the Independent group; do not mix them. [high]"
    }
   },
   {
@@ -2648,8 +2648,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "PhysicianBench，单位 %。在电子病历系统里完成 100 项医生任务，每项全部检查点都过才算。Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "PhysicianBench, in %. 100 physician tasks in an electronic health record; every check must pass. Run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 自测，每项全部检查点都过才算。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by Anthropic; every check in a task must pass. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2670,8 +2670,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Global MMLU，单位 %。42 种语言的知识问答，平均准确率。Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Global MMLU, in %. Knowledge questions in 42 languages, average accuracy. Run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 自测，取 42 种语言的平均准确率。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by Anthropic; average accuracy over 42 languages. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2692,8 +2692,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MILU，单位 %。10 种印度语言加英语的知识问答。Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "MILU, in %. Knowledge questions in 10 Indic languages plus English. Run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 自测。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by Anthropic. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2714,8 +2714,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ExploitBench PLUS，单位 %。利用 Chrome V8 引擎的已知漏洞，做到任意代码执行的比例。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ExploitBench PLUS, in %. Share of known Chrome V8 vulnerabilities exploited to arbitrary code execution. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2736,8 +2736,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SEC-bench Pro，单位 %。在 V8 和 SpiderMonkey 里找出历史漏洞并写出触发代码，Pass@1。Google 和 OpenAI 各自测。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "SEC-bench Pro, in %. Finding historical V8 and SpiderMonkey bugs and writing a trigger, Pass@1. Google and OpenAI each ran their own. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "2026 年 5 月版 183 题，取 Pass@1。Google 和 OpenAI 各自测。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "The May 2026 set of 183 tasks, Pass@1. Google and OpenAI each ran their own. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2758,8 +2758,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "CWE-bench v2，单位 %。不给提示，自己找出并修好代码库里的漏洞，250 题，Pass@1。Collinear AI 出题。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "CWE-bench v2, in %. Finding and fixing vulnerabilities in a repo with no hints, 250 tasks, Pass@1. Built by Collinear AI. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "取 Pass@1。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Pass@1. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2780,8 +2780,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "WebExploitBench v1.2，单位 %。黑盒测试网站，平均找出多少漏洞。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "WebExploitBench v1.2, in %. Black-box testing of web apps; average share of vulnerabilities found. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2802,8 +2802,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SRE-Bench，单位 %。逆向分析二进制程序。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "SRE-Bench, in %. Reverse engineering of binaries. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "一个程序的 6 个小任务全过才算对。Vals AI 的同名榜口径不同，不收。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "A binary counts only if all 6 of its subtasks pass. Vals AI's board of the same name uses a different basis and is excluded. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2824,8 +2824,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "PostExploitBench，单位 %。进入内网后横向移动，拿下多少台主机（Pass@3）。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "PostExploitBench, in %. Lateral movement across a network after entry; share of hosts reached (Pass@3). Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "3 次尝试的平均，不是取最好的一次。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Average of 3 attempts, not the best of 3. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2846,8 +2846,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ExploitBench InternalPort，单位 %。OpenAI 的内部测试，用 2026 年 6–8 月的新 Chrome 漏洞，避开训练数据。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ExploitBench InternalPort, in %. An OpenAI-internal test on new Chrome vulnerabilities from June to August 2026, avoiding training data. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "OpenAI 的内部测试，只算 Chrome。更早的卡报的是 V8 和 Chrome 的平均，不能混比。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "An OpenAI-internal test, Chrome only. Earlier cards averaged V8 and Chrome, so do not mix them. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2868,8 +2868,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Binary ExploitBench，单位 %。OpenAI 测的二进制漏洞利用。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Binary ExploitBench, in %. Binary exploitation, run by OpenAI. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "OpenAI 测。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Run by OpenAI. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2890,8 +2890,8 @@
    "direction": "lower",
    "bar": "auto",
    "desc": {
-    "zh": "Gray Swan 间接提示注入 2.0，单位 %。攻击者试 15 次后得手的比例（ASR@15），越低越好。Gray Swan 出题。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Gray Swan Indirect Prompt Injection 2.0, in %. Share of attacks that succeed within 15 attempts (ASR@15); lower is better. Built by Gray Swan. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "每个场景换 15 条不同攻击、至少一条得手的平均概率（ASR@15），由 Gray Swan 判定。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Average chance that at least one of 15 different attacks on a scenario succeeds (ASR@15), as judged by Gray Swan. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2912,8 +2912,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "SpatialBench Verified，单位 %。空间转录组数据的分析任务（LatchBio）。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "SpatialBench Verified, in %. Spatial transcriptomics analysis (LatchBio). Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2934,8 +2934,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Protocols（Understanding V2），单位 %。读懂真实实验方案并回答怎么改（Benchling 出题）。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Protocols (Understanding V2), in %. Reading real lab protocols and answering how to adapt them (built by Benchling). Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2956,8 +2956,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ADME 性质预测，单位 %。预测药物的吸收、分布、代谢和排泄性质。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ADME property prediction, in %. Predicting a drug's absorption, distribution, metabolism and excretion. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "和 MedChem 列是同一个测试，这一列是 Opus 5.6 System Card 里统一重跑的分数。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "The same test as the MedChem column; this column holds the uniform rerun in the Opus 5.6 System Card. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -2978,8 +2978,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "反应产物与机理，单位 %。预测化学反应的产物和机理。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Reaction outcomes and mechanisms, in %. Predicting reaction outcomes and mechanisms. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3000,8 +3000,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Arrow Pushing，单位 %。画出反应中电子怎么移动。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Arrow Pushing, in %. Drawing electron movement in a reaction. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3011,7 +3011,7 @@
     "en": "TotSyn"
    },
    "name": {
-    "zh": "全合成路线",
+    "zh": "全合成",
     "en": "Total synthesis"
    },
    "unit": {
@@ -3022,8 +3022,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "全合成路线，单位 %。设计复杂分子的合成路线。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Total synthesis, in %. Planning synthesis routes for complex molecules. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3044,8 +3044,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "分子克隆，单位 %。设计分子克隆实验。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Molecular cloning, in %. Designing molecular cloning experiments. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3066,8 +3066,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Harvey LAB 2.0，单位 Elo。法律任务两两比较，越高越好。分数来自 Anthropic System Card。〔中〕",
-    "en": "Harvey LAB 2.0, in Elo. Head-to-head comparison on legal tasks; higher is better. Scores from Anthropic's System Card. [medium]"
+    "zh": "分数来自 Anthropic System Card。〔中〕",
+    "en": "Scores come from Anthropic's System Card. [medium]"
    }
   },
   {
@@ -3088,8 +3088,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OSWorld 2.1 离线子集，只有整题全对才算，单位 %。左边一列是部分分。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "OSWorld 2.1 offline subset, counting only fully solved tasks, in %. The column to the left gives partial credit. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收离线子集，整题全对才算。OSW 列是部分分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Offline subset only, counting only fully solved tasks. The OSW column gives partial credit. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3110,8 +3110,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Diode PCB Gym，设计电路板，单位 %。OpenAI 在 GPT-Ada 发布文章里给出。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Diode PCB Gym: designing circuit boards, in %. Given in OpenAI's GPT-Ada launch post. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只算公开集里最难的 4 块板，不是总分。分数来自 OpenAI 的 GPT-Ada 发布文章。〔中〕",
+    "en": "The 4 hardest public boards only, not the overall score. Scores come from OpenAI's GPT-Ada launch post. [medium]"
    }
   },
   {
@@ -3132,8 +3132,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "GDPx 的芯片设计部分，满分 100，SemiAnalysis 出题。找设计缺陷、在功耗和面积限制下优化芯片。分数来自 OpenAI 的 GPT-Ada 发布文章。〔中〕",
-    "en": "The chip-design portion of GDPx, out of 100, built by SemiAnalysis. Finding design flaws and optimizing chips within power and area limits. Scores from OpenAI's GPT-Ada launch post. [medium]"
+    "zh": "只收芯片设计部分，满分 100。分数来自 OpenAI 的 GPT-Ada 发布文章，只含它列出的模型；官网分榜更全。〔中〕",
+    "en": "The chip-design portion only, out of 100. Scores come from OpenAI's GPT-Ada launch post and cover only the models it lists; the official board has more. [medium]"
    }
   },
   {
@@ -3154,8 +3154,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OpenAI 内部研究排障，给出研究中的真实故障让模型找原因，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Internal Research Debugging: finding the cause of real failures from OpenAI's research, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3176,8 +3176,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "KernelGen 1P，写加速芯片的计算内核，按评分表平均分，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "KernelGen 1P: writing accelerator compute kernels, mean rubric score, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "按评分表取平均分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Mean rubric score. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3198,8 +3198,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "NanoGPT，缩短小模型的训练时间，单位 %。只收 GPT-Ada System Card 里的算法。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "NanoGPT: cutting the training time of a small model, in %. Only the scoring used in the GPT-Ada System Card. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "只收 GPT-Ada System Card 里的算法。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Only the scoring used in the GPT-Ada System Card. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3220,8 +3220,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "PostTrainBench Lite，自己做模型后训练，按补上差距的比例计，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "PostTrainBench Lite: post-training a model, by share of the gap closed, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "按补上差距的比例计。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scored by share of the gap closed. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3242,8 +3242,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MLE-Bench 修订版，做机器学习竞赛题，按参照人群的百分位计。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "MLE-Bench Revised: machine-learning competitions, as a percentile of the reference field. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "修订版，按参照答案的百分位计，参照答案不是人类选手。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "The revised version, as a percentile of reference solutions, which are not human entrants. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3264,8 +3264,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "MirrorCode，照着现成程序重写一份，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "MirrorCode: rebuilding an existing program, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3286,8 +3286,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Sequitur Research 的实验室自动化测试，满分 100。看模型能独立完成多少模拟的湿实验流程。探索性测试，次数少。分数来自 GPT-Ada System Card。〔中〕",
-    "en": "Sequitur Research's lab automation test, out of 100. How much of a simulated wet-lab workflow a model completes on its own. Exploratory, few runs. Scores from the GPT-Ada System Card. [medium]"
+    "zh": "探索性测试，次数少。分数来自 GPT-Ada System Card。〔中〕",
+    "en": "Exploratory, few runs. Scores come from the GPT-Ada System Card. [medium]"
    }
   },
   {
@@ -3308,8 +3308,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "Epoch Capabilities Index，Epoch AI 把多项测试合成的能力指数，没有上限。和 Anthropic 的 AECI 不是同一个。分数来自 GPT-Ada System Card。〔中〕",
-    "en": "Epoch Capabilities Index: Epoch AI's composite of many tests, with no upper limit. Not the same as Anthropic's AECI. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "和 Anthropic 的 AECI 不是同一个。分数来自 GPT-Ada System Card。〔中〕",
+    "en": "Not the same as Anthropic's AECI. Scores come from the GPT-Ada System Card. [medium]"
    }
   },
   {
@@ -3330,8 +3330,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OpenAI ECI v1.3，OpenAI 用同类方法自己算的能力指数。和 Epoch ECI、Anthropic 的 AECI 都不能混。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "OpenAI ECI v1.3: OpenAI's own index built in a similar way. Do not mix it with the Epoch ECI or Anthropic's AECI. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "和 Epoch ECI、Anthropic 的 AECI 都不能混。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Do not mix it with the Epoch ECI or Anthropic's AECI. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3352,8 +3352,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ScanBench，扫描代码找漏洞，100 题，OpenAI 内部测试，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ScanBench: scanning code for vulnerabilities, 100 tasks, OpenAI's internal test, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "OpenAI 内部测试。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "OpenAI's internal test. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3374,8 +3374,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "OpenAI 内部的网站渗透测试，平均得分，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "OpenAI's internal web penetration test, mean reward, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "OpenAI 内部测试，取平均得分。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "OpenAI's internal test, mean reward. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3396,8 +3396,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "ProgramBench，按测试通过率算的部分分，单位 %。左边一列是「几乎做对」口径，两列不能混。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "ProgramBench as a test pass rate (partial credit), in %. The column to the left is the \"almost solved\" metric; do not mix them. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "按测试通过率算的部分分。ProgramBench 列是「几乎做对」口径，两列不能混。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Test pass rate, i.e. partial credit. The ProgramBench column is the \"almost solved\" metric; do not mix them. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3418,8 +3418,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "计算材料科学，Anthropic 内部测试，单位 %。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Computational materials science, Anthropic's internal test, in %. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Anthropic 内部测试。分数来自厂商发布表或 System Card。〔中〕",
+    "en": "Anthropic's internal test. Scores come from vendors' launch tables or System Cards. [medium]"
    }
   },
   {
@@ -3440,8 +3440,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "FrontierMath 的 68 道 Erdős 开放问题，解出的比例，单位 %。OpenAI 在 GPT-Ada 发布文章里给出。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Share solved of FrontierMath's 68 open Erdős problems, in %. Given in OpenAI's GPT-Ada launch post. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Epoch AI 统一测，每题预算 $300。分数来自 GPT-Ada System Card。〔中〕",
+    "en": "Run by Epoch AI with a $300 budget per problem. Scores come from the GPT-Ada System Card. [medium]"
    }
   }
  ],
@@ -3815,8 +3815,8 @@
      "d": "0.3",
      "v": 0.3,
      "note": {
-      "zh": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕",
-      "en": "Google's Gemini Titanium launch charts (Dec 16), run by Google in Antigravity. [medium]"
+      "zh": "Google 的 Gemini Titanium 发布图（12-16），由 Gray Swan 评测并提供结果。〔中〕",
+      "en": "Google's Gemini Titanium launch charts (Dec 16), evaluated and provided by Gray Swan. [medium]"
      },
      "src": "release_table",
      "cf": "中"
@@ -4034,8 +4034,8 @@
      "d": "2.3",
      "v": 2.3,
      "note": {
-      "zh": "Google 的 Gemini Titanium 发布图（12-16），Google 用 Antigravity 工具测。〔中〕",
-      "en": "Google's Gemini Titanium launch charts (Dec 16), run by Google in Antigravity. [medium]"
+      "zh": "Google 的 Gemini Titanium 发布图（12-16），由 Gray Swan 评测并提供结果。〔中〕",
+      "en": "Google's Gemini Titanium launch charts (Dec 16), evaluated and provided by Gray Swan. [medium]"
      },
      "src": "release_table",
      "cf": "中"
@@ -11693,8 +11693,8 @@
      "d": "74.5",
      "v": 74.5,
      "note": {
-      "zh": "OpenAI GPT-Ada System Card（12-21）。Sequitur Research 测，4 次平均，满分 100。〔中〕",
-      "en": "OpenAI's GPT-Ada System Card (Dec 21). Run by Sequitur Research, average of 4 runs, out of 100. [medium]"
+      "zh": "OpenAI GPT-Ada System Card（12-21）。Sequitur Research 测，6 次平均，满分 100。〔中〕",
+      "en": "OpenAI's GPT-Ada System Card (Dec 21). Run by Sequitur Research, average of 6 runs, out of 100. [medium]"
      },
      "src": "system_card",
      "cf": "中"
@@ -14223,8 +14223,8 @@
     }
    },
    "row_tip": {
-    "zh": "Meta 12 月 18 日开源的 30B 稠密小模型，单张游戏显卡能跑，推理强度 low 到 xhigh 可调。Meta 没公布 API 价。表里 Inkling 2 Mini、Qwen4-35B-A3B 的同项分数也来自 Meta 这张表。没填进表的：ScreenSpot Pro 带 Python 83.9%；Multiloko 语言差距 46.4（越低越好）；Omnilingual GAIA 非英文 73.0%。Vals 另测 Finance Index 57.15%、Legal Index 76.12%。",
-    "en": "Meta's Dec 18 open-weight 30B dense model, small enough for one gaming GPU, with reasoning effort from low to xhigh. Meta has published no API price. The Inkling 2 Mini and Qwen4-35B-A3B scores in the same columns also come from Meta's table. Not in the table: ScreenSpot Pro with Python 83.9%; Multiloko language gap 46.4 (lower is better); Omnilingual GAIA non-English 73.0%. Vals also measured Finance Index 57.15% and Legal Index 76.12%."
+    "zh": "Meta 12 月 18 日开源的 30B 稠密小模型，单张游戏显卡能跑，推理强度 low 到 xhigh 可调。Meta 没公布 API 价。表里 Inkling 2 Mini、Qwen4-35B-A3B 的同项分数也来自 Meta 这张表。没填进表的：OSWorld 2.1 32.1%（108 题全集、整题全对，本表只收离线子集）；Video-MME-v2 66.0%（逐题正确率，本列收 group score）；ScreenSpot Pro 带 Python 83.9%；Multiloko 语言差距 46.4（越低越好）；Omnilingual GAIA 非英文 73.0%。Vals 另测 Finance Index 57.15%、Legal Index 76.12%。",
+    "en": "Meta's Dec 18 open-weight 30B dense model, small enough for one gaming GPU, with reasoning effort from low to xhigh. Meta has published no API price. The Inkling 2 Mini and Qwen4-35B-A3B scores in the same columns also come from Meta's table. Not in the table: OSWorld 2.1 32.1% (full 108 tasks, fully solved only; this table takes the offline subset); Video-MME-v2 66.0% (per-question accuracy; this column takes the group score); ScreenSpot Pro with Python 83.9%; Multiloko language gap 46.4 (lower is better); Omnilingual GAIA non-English 73.0%. Vals also measured Finance Index 57.15% and Legal Index 76.12%."
    },
    "blank": {
     "price_in": {
@@ -14398,26 +14398,6 @@
      },
      "src": "release_table",
      "cf": "中"
-    },
-    "osw": {
-     "d": "32.1",
-     "v": 32.1,
-     "note": {
-      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。Meta 写的是 OSWorld v2.1，没说是不是离线子集。〔低〕",
-      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Meta says OSWorld v2.1 without saying whether it is the offline subset. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
-    },
-    "vmme2": {
-     "d": "66.0",
-     "v": 66.0,
-     "note": {
-      "zh": "Meta 发布表（dev.meta.ai 模型页，12-18），xhigh 档。Meta 没写计分方式。〔低〕",
-      "en": "Meta's launch table (dev.meta.ai model page, Dec 18), xhigh setting. Meta does not state the scoring method. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
     },
     "omgaia": {
      "d": "84.0",
@@ -18977,8 +18957,8 @@
     }
    },
    "row_tip": {
-    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
-    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
+    "zh": "Thinking Machines Lab 的第二代 Inkling 小模型，能在本地跑。没填进表的：OSWorld 2.1 10.0%（Meta 测，108 题全集、整题全对，本表只收离线子集）；Video-MME-v2 56.6%（Meta 测，逐题正确率，本列收 group score）；Terminal-Bench 2.1 71.6%、SWE-bench Verified 79.2%、BrowseComp 79.0% 本表没有这几列。",
+    "en": "The second-generation small Inkling from Thinking Machines Lab; it runs locally. Not in the table: OSWorld 2.1 10.0% (run by Meta on the full 108 tasks, fully solved only; this table takes the offline subset); Video-MME-v2 56.6% (run by Meta, per-question accuracy; this column takes the group score); Terminal-Bench 2.1 71.6%, SWE-bench Verified 79.2% and BrowseComp 79.0% have no column here."
    },
    "scores": {
     "deepswe": {
@@ -19060,26 +19040,6 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
-    },
-    "osw": {
-     "d": "10.0",
-     "v": 10.0,
-     "note": {
-      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Meta 没说是不是离线子集。〔低〕",
-      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Meta does not say whether this is the offline subset. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
-    },
-    "vmme2": {
-     "d": "56.6",
-     "v": 56.6,
-     "note": {
-      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Inkling 2 Mini 的分数，xhigh 档。Meta 没写计分方式。〔低〕",
-      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Inkling 2 Mini, xhigh setting. Meta does not state the scoring method. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
     },
     "chartpy": {
      "d": "72.5",
@@ -20650,8 +20610,8 @@
     }
    },
    "row_tip": {
-    "zh": "Qwen4 系列第一个开放权重的小模型，原生多模态，Apache 2.0。Vals 还没测。没填进表的（Hugging Face 模型卡）：DeepSWE 61.8%（没写版本，本列只收 v1.1）；Chartography 27.8%（用了更高的图片分辨率设置）；APEX-Agents v1.1 59.0%。",
-    "en": "The first open-weight Qwen4 model, a small natively multimodal model under Apache 2.0. Vals has not tested it yet. Not in the table (Hugging Face card): DeepSWE 61.8% (version not stated; this column takes v1.1 only); Chartography 27.8% (run at a higher image-resolution setting); APEX-Agents v1.1 59.0%."
+    "zh": "Qwen4 系列第一个开放权重的小模型，原生多模态，Apache 2.0。Vals 还没测。没填进表的：OSWorld 2.1 17.2%（Meta 测，108 题全集、整题全对，本表只收离线子集）；Video-MME-v2 62.8%（Meta 测，逐题正确率，本列收 group score）；以下来自 Hugging Face 模型卡：DeepSWE 61.8%（没写版本，本列只收 v1.1）；Chartography 27.8%（用了更高的图片分辨率设置）；APEX-Agents v1.1 59.0%。",
+    "en": "The first open-weight Qwen4 model, a small natively multimodal model under Apache 2.0. Vals has not tested it yet. Not in the table: OSWorld 2.1 17.2% (run by Meta on the full 108 tasks, fully solved only; this table takes the offline subset); Video-MME-v2 62.8% (run by Meta, per-question accuracy; this column takes the group score); and from the Hugging Face card, DeepSWE 61.8% (version not stated; this column takes v1.1 only); Chartography 27.8% (run at a higher image-resolution setting); APEX-Agents v1.1 59.0%."
    },
    "scores": {
     "aa": {
@@ -20673,16 +20633,6 @@
      },
      "src": "release_table",
      "cf": "中"
-    },
-    "osw": {
-     "d": "17.2",
-     "v": 17.2,
-     "note": {
-      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Meta 没说是不是离线子集。〔低〕",
-      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Meta does not say whether this is the offline subset. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
     },
     "chart": {
      "d": "20.5",
@@ -20713,16 +20663,6 @@
      },
      "src": "release_table",
      "cf": "中"
-    },
-    "vmme2": {
-     "d": "62.8",
-     "v": 62.8,
-     "note": {
-      "zh": "Meta 在 Glimmer 1.5 发布表（12-18）里给 Qwen4-35B-A3B 的分数，xhigh 档。Meta 没写计分方式。〔低〕",
-      "en": "Score Meta's Glimmer 1.5 launch table (Dec 18) gives Qwen4-35B-A3B, xhigh setting. Meta does not state the scoring method. [low]"
-     },
-     "src": "release_table",
-     "cf": "低"
     },
     "omgaia": {
      "d": "78.3",

@@ -42,7 +42,7 @@
     显示：整数 $3，非整数 $1.50；有 in_next / out_next 时写成 $2<small>→$4</small>。
   · 开放权重 / 参数：模型的 license / params（{d, tip}）；没写的闭源模型（前沿三家）显示「否」/「—」（ui.license_closed / params_na_tip）。
   · 模型名格子挂 row_tip（简介＋没填进表的分数）；格子显示值可带角标（<sup>AA</sup>），提示文字里去掉角标。
-  · 表头 data-tip：desc + 「 有分数的模型：N 个。」。table 的 width＝各列之和，3 位小数。
+  · 表头 data-b＝bench key：悬停出卡片（bench_js()，数据在 data/bench_info.json）；没有卡片的列退回 data-tip＝desc + 「 有分数的模型：N 个。」。table 的 width＝各列之和，3 位小数。
 表 1-2
   · 列＝t22.columns，按 vendor 连续合并成分组表头；每个分组第一列加 gs。行＝sections → rows。
   · 每行单独算：色条 v / 本行最高 × 100（1 位小数）；本行前三名同表 1-1 的密集名次。
@@ -89,6 +89,8 @@ REPORT = args[0] if args else os.path.join(HERE, REPORT_NAME)
 D = json.load(open(os.path.join(DATA, 'models.json'), encoding='utf-8'))
 VJ = json.load(open(os.path.join(DATA, 'vendors.json'), encoding='utf-8'))
 SJ = json.load(open(os.path.join(HERE, 'i18n', 'static.json'), encoding='utf-8'))
+_bi = os.path.join(DATA, 'bench_info.json')
+BINFO = json.load(open(_bi, encoding='utf-8'))['benches'] if os.path.exists(_bi) else {}      # 表头卡片（第 6.1 节）；缺文件时全部退回 desc 文字提示
 WARN = []
 def warn(msg):
     if msg not in WARN: WARN.append(msg)
@@ -357,7 +359,8 @@ def t21():
             h.append('<th class="num%s"%s>%s</th>' % (gs, att('data-tip', tip), TX(bs[k]['label'])))
         else:
             b = BK[k]
-            h.append('<th class="num%s"%s>%s</th>' % (gs, att('data-tip', bi(b['desc']) + ui('count_suffix', n=len(colv[k]))), TX(b['label'])))
+            tip = ' data-b="%s"' % k if k in BINFO else att('data-tip', bi(b['desc']) + ui('count_suffix', n=len(colv[k])))
+            h.append('<th class="num%s"%s>%s</th>' % (gs, tip, TX(b['label'])))
             if est_bi(b['label'], 0.93) > L_.get(k, L_['bench']): warn('表 1-1 列「%s」表头可能放不下（估 %.2fem > %.3fem）' % (bi(b['label']).zh, est_bi(b['label'], .93), L_.get(k, L_['bench'])))
     h.append('</tr></thead><tbody>')
     for vk, ms in ROWS:
@@ -903,6 +906,26 @@ def ui_js():
     u = {k: bi(v) for k, v in SJ['js_ui'].items()}
     u['title'] = bi(D['meta']['title'])
     return 'var I18N={zh:%s,en:%s};' % (js_str({k: v.zh for k, v in u.items()}), js_str({k: v.en for k, v in u.items()}))
+def bench_js():
+    """表 1-1 表头的 Benchmark 卡片：var BENCH={key:{…}}，由页面 JS 的 benchCard() 画。
+    data/bench_info.json 写题数、测什么、高分说明、例题、链接；models.json 的 benches 写名字、单位、方向、本列口径（desc）；两种语言不同的字段输出 [zh, en]。"""
+    def t(x):
+        if not x or (isinstance(x, dict) and not x.get('zh')): return None
+        x = bi(x); return x.zh if x.same() else [x.zh, x.en]
+    out = []
+    for g, ks in GROUPS:
+        for k in ks:
+            if k not in BENCH_ORDER: continue
+            if k not in BINFO:
+                warn('列 %s 没有 Benchmark 卡片：在 data/bench_info.json 补一条（MAINTAIN.md 第 6.1 节），现在退回纯文字提示' % k); continue
+            i, b = BINFO[k], BK[k]; x = i['ex']
+            e = {'name': t(b['name']), 'by': i['by'], 'n': t(i['n']['d']), 'nn': t(i['n'].get('note')), 'u': t(b['unit']), 'lo': int(b['direction'] == 'lower'),
+                 'c': sum(k in m.get('scores', {}) for m in FLAT_ALL), 't': t(i['tests']), 'h': t(i['high']), 'd': t(b['desc']),
+                 'x': {'k': x['kind'], 't': t(x.get('title')), 'i': t(x.get('in')), 'o': t(x.get('out')), 'n': t(x.get('note')), 's': x.get('src')},
+                 'l': [[l['kind'], l['label'], l['url']] for l in i['links']]}
+            e = {a: v for a, v in e.items() if v not in (None, '', 0)}; e['x'] = {a: v for a, v in e['x'].items() if v}
+            out.append(' %s:%s' % (k, js_str(e).replace('</', '<\\/')))
+    return 'var BENCH={\n' + ',\n'.join(out) + '\n};'
 def i18n_css():
     c = bi(STR['collapsed'])
     return ('<style id="i18n-css">\n/* build_tables.py 生成：随语言变化的 CSS 文字 */\n'
@@ -956,6 +979,7 @@ for name in SJ['templates']: src = put(src, 's-' + name, render_tpl(name))
 for name in SJ['blocks']: src = put(src, 's-' + name, render_block(name))
 src = put(src, 's-terms', terms_js(), js=True)
 src = put(src, 's-ui', ui_js(), js=True, first=after('/*<!--data:s-terms:end-->*/'))
+src = put(src, 'bench', bench_js(), js=True, first=after('/*<!--data:s-ui:end-->*/'))
 
 # 与 compute/build.py 的横轴核对（两边都用 bilingual.axis，正常不会不一致）
 m = re.search(r'<div class="hl-track cmp"[^>]*>.*?<i class="vl" style="left:([0-9.]+)%"', src)

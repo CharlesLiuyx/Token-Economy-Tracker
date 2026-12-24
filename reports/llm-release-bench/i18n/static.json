@@ -669,6 +669,102 @@
   "tl_sum": {
    "zh": "合计",
    "en": "total"
+  },
+  "bk_n": {
+   "zh": "题数",
+   "en": "Size"
+  },
+  "bk_nna": {
+   "zh": "未公开",
+   "en": "Not disclosed"
+  },
+  "bk_unit": {
+   "zh": "计分",
+   "en": "Score"
+  },
+  "bk_pts": {
+   "zh": "分",
+   "en": "points"
+  },
+  "bk_hi": {
+   "zh": "越高越好",
+   "en": "higher is better"
+  },
+  "bk_lo": {
+   "zh": "越低越好",
+   "en": "lower is better"
+  },
+  "bk_cnt": {
+   "zh": "有分模型",
+   "en": "Models"
+  },
+  "bk_t": {
+   "zh": "测什么",
+   "en": "Tests"
+  },
+  "bk_high": {
+   "zh": "高分说明",
+   "en": "High score"
+  },
+  "bk_low": {
+   "zh": "低分说明",
+   "en": "Low score"
+  },
+  "bk_ex": {
+   "zh": "例题",
+   "en": "Example"
+  },
+  "bk_real": {
+   "zh": "真题",
+   "en": "Real task"
+  },
+  "bk_typical": {
+   "zh": "按官方描述",
+   "en": "From official description"
+  },
+  "bk_none": {
+   "zh": "未公开",
+   "en": "Not public"
+  },
+  "bk_src": {
+   "zh": "出处",
+   "en": "source"
+  },
+  "bk_in": {
+   "zh": "输入",
+   "en": "Input"
+  },
+  "bk_out": {
+   "zh": "输出",
+   "en": "Output"
+  },
+  "bk_scope": {
+   "zh": "本列口径",
+   "en": "This column"
+  },
+  "bk_k_paper": {
+   "zh": "论文",
+   "en": "Paper"
+  },
+  "bk_k_site": {
+   "zh": "官网",
+   "en": "Site"
+  },
+  "bk_k_github": {
+   "zh": "GitHub",
+   "en": "GitHub"
+  },
+  "bk_k_dataset": {
+   "zh": "数据集",
+   "en": "Dataset"
+  },
+  "bk_k_post": {
+   "zh": "文章",
+   "en": "Post"
+  },
+  "bk_k_card": {
+   "zh": "System Card",
+   "en": "System card"
   }
  }
 }

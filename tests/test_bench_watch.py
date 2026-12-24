@@ -6,7 +6,9 @@ from pathlib import Path
 
 REPORT = Path(__file__).resolve().parent.parent / "reports" / "llm-release-bench"
 sys.path.insert(0, str(REPORT / "watch"))
+sys.path.insert(0, str(REPORT / "qa"))
 
+import bench_info_check  # noqa: E402
 import releases  # noqa: E402
 import scores  # noqa: E402
 
@@ -90,3 +92,8 @@ def test_aa_values():
     assert scores.aa_value({"omniscience": -6.4}, "aaomni") == "-6.4"
     assert scores.aa_value({"gdpval": {"overall": {"elo": 1480.2}}}, "gdpval") == "1480"
     assert scores.aa_value({}, "aa") is None
+
+
+def test_every_bench_column_has_a_card():
+    """表头悬停卡片：每列都有题数、测什么、高分说明、例题、官方链接，中英齐全。"""
+    assert bench_info_check.problems(*bench_info_check.load()) == []

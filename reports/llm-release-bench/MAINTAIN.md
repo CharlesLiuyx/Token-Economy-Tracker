@@ -17,6 +17,7 @@
 |---|---|
 | `大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM.html` | 正式报告（单文件，中英双语） |
 | `data/models.json` | 模型、Bench 列、分数、价格、许可证、参数、发布日、时间轴节点、表 2-1 列配置、表 2-2、图 3-x 配置、快照日期、大厂与开源来源（`sources_ch3`） |
+| `data/bench_info.json` | 表 1-1 每个 Bench 列的表头卡片：官方链接、题数、测什么、高分说明、例题（第 6.1 节） |
 | `data/vendors.json` | 厂商表：顺序、颜色、泳道顺序、主分组 `group` 与筛选标签 `tags`（groups：前沿 / 大厂 / 开源；一家可多个标签，Google＝前沿＋大厂，Amazon、Nvidia、Alibaba＝大厂＋开源） |
 | `i18n/static.json` | 不属于上面两个文件的全部固定文字：顶栏控件、目录头、各章标题、第 3 章（怎么读）、附录手写来源、图 1-1 图注图例、术语表 TERMS、页面 JS 的界面字 |
 | `research/` | 加模型前的调研底稿（每份 JSON 带分数、价格、出处与 caveats）、官方品牌色调研 `2026-11-22-brand-colors.json` 和改章裁定 `decisions-ch3.md`。构建不读它；第 3 章数据由 `qa/oneoff/ch3_import.py` 从这里一次性导入 |
@@ -97,7 +98,7 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 | `meta.title` / `appendix_hints` | 报告标题（h1、顶栏、`<title>` 同源）、附录提示（`{snapshot}` 会被替换） |
 | `layout.t21` / `layout.t22` | 列宽（em），中英共用一套。t21：`model`、各基本列、`bench`（Bench 列默认宽），也可按 bench key 单独设（现在 `progb`、`swem`）。原值是浏览器实测的；新列沿用同组宽度。脚本按中英两种文字估算放不下时会打印提示，这时调大这里的值或把英文写短 |
 | `t21` | 表 2-1（全部模型）的列配置，见第 13.2 节：`toc`、`c0`、`groups[]`（`key`＝basic / indep / general / ext / airnd / cyber / life / safety / lic、`label`、`short`（「怎么读」提示里用）、`tip`、**`cols`**）、`basic`（release / price_in / price_out / license / params 的表头文字与提示，`{max}`＝公开模型最高价）、`hints`（占位 `{n_models}` `{n_bench}` `{n_groups_zh}`（中文「四」/ 英文 four，取自 `ui.groups_zh_digits`）`{group_names}` `{price_in_max}` `{price_out_max}`） |
-| `benches[]` | 每个 Bench 一列；表 2-1 的列序由 `t21.groups[].cols` 决定，每个 bench 都必须被某组点名。`key`、`label`、`name`、`unit`（`%`、` 个` / ` hijacks`、空）、`group`、`direction`（`higher` / `lower`）、`bar`（`auto` / `zero` / `minmax`，见 build_tables.py 开头）、`desc`（表头提示；脚本会自动接上「有分数的模型：N 个。」） |
+| `benches[]` | 每个 Bench 一列；表 2-1 的列序由 `t21.groups[].cols` 决定，每个 bench 都必须被某组点名。`key`、`label`、`name`、`unit`（`%`、` 个` / ` hijacks`、空）、`group`、`direction`（`higher` / `lower`）、`bar`（`auto` / `zero` / `minmax`，见 build_tables.py 开头）、`desc`（本列口径：谁测的、收哪个版本 / 子集、能不能横向比、可信度；显示在表头卡片的「本列口径」。名字、单位、测什么由卡片别处写，不要在这里重复） |
 | `models[]` | 每个模型一行。`id`、`name`、`short`、`vendor`、`status`（`public` / `restricted` / `internal`）、`tag`（`text`、`tip`）、`release`、`release_star` + `release_tip`、`trained`（`label`、`tip`、`end`）、`price`（`in`、`out`、可选 `in_next` / `out_next`、`tip`）、`scores`、`blank` |
 | `models[].scores.<bench>` | `d` 显示文本（照来源写）、`v` 数值、`note`（格子提示里「名次」之后的全部文字：出处＋测试条件＋可信度〔高/中/低〕）、`src`、`cf`（可信度 高 / 中 / 低） |
 | `models[].open_weights` | **新模型必须填**（内部代号模型不填）：true＝开源（开放权重），false＝闭源。决定模型名后的「开源 / 闭源」小标签（表 2-1、图 3-1…3-5）、图 3-4 的空心 / 实心说明和悬停文字。缺了构建会提示并按闭源处理，`qa/rehearsal.py` 断言演练模型都填了。时间轴节点（`timeline_events[].open_weights`）和表 2-2 列（`t22.columns[].open_weights`）放不下标签，只在悬停末尾补一句 |
@@ -149,12 +150,38 @@ python3 compute/qa_browser.py "$R" /tmp/qa-c /usr/bin/google-chrome --lang en
 
 ## 6. 加一个新 Bench 列
 
-1. 在 `benches` 里按想要的列位置插入一条。`key` 用英文短键；`desc` 中英都写清：全名、单位、测什么、谁测的、能不能横向比，结尾加可信度〔高 / 中 / 低〕/ [high / medium / low]。
+1. 在 `benches` 里按想要的列位置插入一条。`key` 用英文短键；`desc` 中英都写清本列口径：谁测的、收哪个版本 / 子集、能不能横向比，结尾加可信度〔高 / 中 / 低〕/ [high / medium / low]。
 2. 在 `t21.groups[].cols` 里点名，位置就是表 2-1 里的列位置（每个 bench 都必须被点名，否则构建断言失败）。新组：在 `t21.groups` 里加 `{key, label, short, tip, cols}`。
 3. 越低越好的指标设 `direction: "lower"`。
 4. 给已有模型补 `scores.<key>`。没有分数的格子不用写，自动显示「—」。
 5. 如果它也该进图 3-5，在 `figures.f45.panels` 加 `{bench, title, sub}`；图 3-5 标题里的「六项」/ "Six" 是写在 `figures.f45.caption` 和 `hd_h45` 里的，要一起改。
-6. 跑命令。表头太长会提示列宽不够，调 `layout.t21.bench`（Bench 列默认宽），或给这一列单独设 `layout.t21.<key>`。演练：`python3 qa/rehearsal.py`（副本里加虚构的列、大厂模型和新开源厂商，结果在 `qa/rehearsal/`，不进 git）。
+6. 在 `data/bench_info.json` 补一条卡片（第 6.1 节）。缺了构建会提示，表头退回 `desc` 纯文字，`make test` 不过。
+7. 跑命令。表头太长会提示列宽不够，调 `layout.t21.bench`（Bench 列默认宽），或给这一列单独设 `layout.t21.<key>`。演练：`python3 qa/rehearsal.py`（副本里加虚构的列、大厂模型和新开源厂商，结果在 `qa/rehearsal/`，不进 git）。
+
+### 6.1 表头卡片（2026-12-24 建）
+
+悬停表 1-1 的 Bench 列头出一张卡片：题数 / 计分 / 有分模型数，测什么，高分说明（越低越好的列显示「低分说明」），一道例题的输入和输出，本列口径，官方链接。名字、单位、方向、口径取自 `models.json → benches`，其余取自 `data/bench_info.json → benches.<key>`：
+
+| 字段 | 说明 |
+|---|---|
+| `by` | 出题方，不含汉字 |
+| `links[]` | 1–3 条，最权威的放第一。`kind`＝paper / site / github / dataset / post / card（System Card）；`label` 两种语言共用，不含汉字。内部测试没有官网时，链接到定义它的 System Card |
+| `n` | 题数：`d`（显示文字，没查到写 null）、`note`（子集、版本、指数由几项组成；`d` 为 null 时必填）、`cf` 可信度 |
+| `tests` / `high` | 给什么场景、考哪种能力 / 分数高说明模型实际能做什么，以及封顶、人类基线、乱猜基线等读数要知道的事 |
+| `ex` | 例题：`kind`＝`real`（官方公开的真题）/ `typical`（官方只描述了形式，按描述写）/ `none`（没公开，`note` 写明）；`title`、`in`、`out`、`src` 出处 |
+| `caveats` | 只给维护者看：查了哪里、哪里没对上 |
+
+规矩：只写在官方来源里亲眼看到的，查不到就写 null 和 `none`，不凭记忆补；例题用自己的话浓缩转述，不抄原文（HLE、GPQA 等作者要求不公开题面的，只写题型）；网络攻防、生物、化学类只写到任务形式和判分方式。不写会过期的「目前最高 X」（发布时的最高分可以写，注明是发布时），不写「左边 / 右边那列」（列序会变，用列名）。中英都填，字数上限在 `qa/bench_info_check.py` 的 `MAX`。
+
+```bash
+python3 qa/bench_info_check.py           # 结构检查，make test 也跑
+python3 qa/bench_info_check.py --gaps    # 题数或例题还缺的列，附上次查到哪里
+python3 qa/bench_info_check.py --links   # 打开全部链接，列出失效的
+```
+
+**持续补**：每日流程读到新的发布材料时，顺手看 `--gaps` 里有没有能补上的；测试换版本（题数、题集变了）时，`n`、`ex` 和 `links` 跟着 `name` 一起改。`--links` 每月跑一次。
+
+实现：`build_tables.py` 的 `bench_js()` 输出 `var BENCH={…}`，表头写 `data-b="<key>"`；页面 JS 的 `benchCard()` 画卡片，样式是 `#tip.bk`，界面字在 `i18n/static.json → js_ui` 的 `bk_*`。卡片和格子的对比框一样可以移进去点链接；放不下时在卡片里滚动，不盖住列头。
 
 ## 7. 快照日期与图 2-1 横轴
 
@@ -358,7 +385,7 @@ python3 watch/scores.py --apply   # 写进 models.json
 
 ### 14.5 每列的口径
 
-一列只收一种口径：同一测试、同一版本、同一单位、同一题集、同一计分法、同一类测试方。**正式定义是 `benches[].desc`（页面表头悬停）**，改口径就改那里；下表是容易填错的地方。对不上的一律不填，写进 `row_tip`。
+一列只收一种口径：同一测试、同一版本、同一单位、同一题集、同一计分法、同一类测试方。**正式定义是 `benches[].desc`（页面表头卡片的「本列口径」）**，改口径就改那里；下表是容易填错的地方。对不上的一律不填，写进 `row_tip`。
 
 | 列（key） | 谁测 | 只收 | 不收 |
 |---|---|---|---|
@@ -369,7 +396,8 @@ python3 watch/scores.py --apply   # 写进 models.json
 | `tb4_vendor` / `tb41v` | 厂商 | 分别是 TB 4.0 / 4.1，各家自己的工具 | 两个版本互填；没写版本的 |
 | `ale` / `aleb` | 厂商 | `ale`＝Google、OpenAI 发布表口径；`aleb`＝官方榜 Overall、全部题 | 两列互填（同一模型差 30 分）；CLI 子集、Linux 子集、没写版本的 |
 | `tbsci` | 厂商 | TB-Science 0.1 | AA 测的 |
-| `osw` / `osws` | 厂商 | OSWorld 2.1 离线子集：部分分 / 整题全对。没写子集的要有旁证，note 标明 | 108 题全集、Verified、2.0；两列互填 |
+| `osw` / `osws` | 厂商 | OSWorld 2.1 离线子集：部分分 / 整题全对。没写子集的要有旁证，note 标明 | 108 题全集（Meta 的表用这个）、Verified、2.0；两列互填 |
+| `vmme2` | 厂商 | group score（同一视频的一组题一起计分） | 逐题正确率，会高很多（Meta 的表用这个） |
 | `chart` / `chartpy` | 厂商 | 不带工具 / 带 Python | 两列互填；提高图片分辨率的 |
 | `auto` / `auto15` | 厂商 / Zapier | v1.0.6（600 道公开题）/ v1.5 的 Pass^5 | AA 的部分分和严格计分版 |
 | `deepswe` | 厂商 | v1.1 | v1.0、没写版本的 |
@@ -389,7 +417,7 @@ python3 watch/scores.py --apply   # 写进 models.json
 | `omnip` / `healthb` | Anthropic 自测 / AA 测，经 System Card | AA-Omniscience 公开子集净得分 / HealthBench 原始分 | AA 完整版（进 `aaomni`）/ 按长度调整的分（写进 note）、专业版（进 `hbpro`） |
 | 安全与对齐组（`safety`） | Anthropic | 同一张 System Card 里各代 Claude 一起测的值；`linuxa`、`shade` 越低越好 | 拒答率、模型福利等没有列的，只留在 `research/` |
 | 生命科学组 | Anthropic | 防护关；同一张卡同批重跑的值 | 防护开；旧卡的值（写进 note） |
-| `vct` | Anthropic、OpenAI | 0–1 分；Anthropic 用 v2，OpenAI 用多选版，note 写明 | — |
+| `vct` | Anthropic、OpenAI | 0–1 分；Anthropic 用 v2（279 题），OpenAI 用原版（322 题），note 写明 | — |
 
 其余列只有一种口径，按表头悬停的说明填。`tests/test_bench_watch.py` 会拦住三种错：独立列里混进厂商数字、厂商列里混进 AA / Vals 数字、AA 指数混版本。
 

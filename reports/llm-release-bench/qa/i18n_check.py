@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """双语检查。三层：
-  1 数据：data/models.json、data/vendors.json、i18n/static.json、compute/model.json 里每个 {zh, en} 字段——zh 非空时 en 必须非空、
+  1 数据：data/models.json、data/bench_info.json、data/vendors.json、i18n/static.json、compute/model.json 里每个 {zh, en} 字段——zh 非空时 en 必须非空、
     英文里不能有汉字（白名单除外）；static.json 的 TERMS 每条都要有英文名和释义。
   2 HTML（静态，只用标准库）：
     · 每个 .lz（中文）后面紧跟一个 .le（英文），两边都有文字；
@@ -46,7 +46,7 @@ def walk(x, path, f):
     if isinstance(x, list): return sum(walk(v, '%s[%d]' % (path, i), f) for i, v in enumerate(x))
     return 0
 n_fields = 0
-for rel in ('data/models.json', 'data/vendors.json', 'i18n/static.json', 'compute/model.json'):
+for rel in ('data/models.json', 'data/bench_info.json', 'data/vendors.json', 'i18n/static.json', 'compute/model.json'):
     n_fields += walk(json.load(open(os.path.join(ROOT, rel), encoding='utf-8')), '', rel)
 S = json.load(open(os.path.join(ROOT, 'i18n', 'static.json'), encoding='utf-8'))
 for k, e in S['terms'].items():
