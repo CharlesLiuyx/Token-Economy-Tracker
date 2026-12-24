@@ -19,6 +19,8 @@ AA_COLS = {
     'autoaa': ('automationbenchPartialScore', 100, 1), 'gdppdf': ('gdpPdfAllPass', 100, 1),
     'aaomni': ('omniscience', 1, 1), 'mlcr': ('mlcrOverall', 100, 1), 'hled': ('hleDiamond', 100, 1),
     'hbpro': ('healthbenchProfessional', 100, 1), 'gdpval': ('gdpval', 1, 0), 'aabrief': ('briefcaseBreakdown', 1, 0),
+    'vialsaa': ('vials', 100, 1), 'inbox': ('inboxbench', 100, 1), 'frphys': ('frontierphysics', 100, 1),
+    'atlasf': ('atlasFinance', 100, 1), 'labaa': ('harveyLab', 100, 1), 'critpt': ('critptAgenticHard', 100, 1),
 }
 VALS = {'vals': 'https://www.vals.ai/benchmarks/vals_index', 'tb4_vals': 'https://www.vals.ai/benchmarks/terminal-bench-4-1'}
 

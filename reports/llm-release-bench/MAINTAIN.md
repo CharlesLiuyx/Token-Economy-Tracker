@@ -364,7 +364,7 @@ python3 watch/scores.py --apply   # 写进 models.json
 |---|---|---|---|
 | `aa` | AA | 指数 v5.1，最高推理档 | v5.0.x 及更早（移到 `blank.aa`） |
 | `vals` `tb4_vals` | Vals | Index v2.3；TB 4.1，统一用 mini-SWE-agent | 厂商转引的 Vals 分数 |
-| `tb41aa` `tbsciaa` `fc2aa` `autoaa` `gdppdf` `gdpval` `aabrief` `hled` `mlcr` `aaomni` `hbpro` | AA | AA 模型页现值，最高推理档。`autoaa` 是部分分，`hled` 不带工具，`gdpval` / `aabrief` 是 Elo | 厂商自测的同名测试；厂商转引的旧读数（Elo 会漂） |
+| `tb41aa` `tbsciaa` `fc2aa` `autoaa` `gdppdf` `gdpval` `aabrief` `hled` `mlcr` `aaomni` `hbpro` `vialsaa` `inbox` `frphys` `atlasf` `labaa` `critpt` | AA | AA 模型页现值，最高推理档。`vialsaa` 是 v2 的 pass^3，`labaa` 是 LAB-AA v1.1，`critpt` 是 v2 难题子集。`autoaa` 是部分分，`hled` 不带工具，`gdpval` / `aabrief` 是 Elo | 厂商自测的同名测试；厂商转引的旧读数（Elo 会漂） |
 | `fc2` | Cognition | 2026 年 11 月重新判分之后的 FrontierCode 2.0 | 重判前的分；AA 测的（进 `fc2aa`） |
 | `tb4_vendor` / `tb41v` | 厂商 | 分别是 TB 4.0 / 4.1，各家自己的工具 | 两个版本互填；没写版本的 |
 | `ale` / `aleb` | 厂商 | `ale`＝Google、OpenAI 发布表口径；`aleb`＝官方榜 Overall、全部题 | 两列互填（同一模型差 30 分）；CLI 子集、Linux 子集、没写版本的 |

@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-23",
+  "snapshot": "2026-12-24",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -81,7 +81,13 @@
    "pol": 6,
    "linuxa": 7,
    "shade": 5.6,
-   "ncri": 6
+   "ncri": 6,
+   "vialsaa": 5.6,
+   "inbox": 5.6,
+   "frphys": 7,
+   "atlasf": 7,
+   "labaa": 6.2,
+   "critpt": 6.4
   },
   "t22": {
    "test": 18.6,
@@ -153,7 +159,13 @@
      "hled",
      "mlcr",
      "aaomni",
-     "hbpro"
+     "hbpro",
+     "vialsaa",
+     "inbox",
+     "frphys",
+     "atlasf",
+     "labaa",
+     "critpt"
     ]
    },
    {
@@ -1871,6 +1883,138 @@
    }
   },
   {
+   "key": "vialsaa",
+   "label": {
+    "zh": "VIALS",
+    "en": "VIALS"
+   },
+   "name": {
+    "zh": "VIALS-AA v2（AA 测）",
+    "en": "VIALS-AA v2 (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "VIALS-AA v2，单位 %。看凝胶图、显微图、质粒图谱等生命科学图片并回答问题，可以跑代码，211 题。每题跑 3 次，3 次全对才算。题目来自 Handshake AI，AA 自己测。〔高〕",
+    "en": "VIALS-AA v2, in %. Reading life-science images such as gel blots, microscopy and plasmid maps and answering questions about them, with code execution; 211 tasks. A task counts only if all three runs are correct. Tasks from Handshake AI, run by AA. [high]"
+   }
+  },
+  {
+   "key": "inbox",
+   "label": {
+    "zh": "Inbox",
+    "en": "Inbox"
+   },
+   "name": {
+    "zh": "AA-InboxBench",
+    "en": "AA-InboxBench"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA-InboxBench，单位 %。替一个忙碌的人处理邮件、短信、语音留言：分清轻重、按时回复、识破诈骗。只有 15 个场景，每个跑 3 次，3 次都过才算，所以差一个场景就是 6.7 分。AA 自己测。〔中〕",
+    "en": "AA-InboxBench, in %. Handling a busy person's email, texts and voicemail: triage, replying on time and spotting scams. Only 15 scenarios, each counted only if all three runs pass, so one scenario is worth 6.7 points. Run by AA. [medium]"
+   }
+  },
+  {
+   "key": "frphys",
+   "label": {
+    "zh": "F-Physics",
+    "en": "F-Physics"
+   },
+   "name": {
+    "zh": "FrontierPhysics（AA 测）",
+    "en": "FrontierPhysics (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "FrontierPhysics，单位 %。让智能体做物理研究：查文献、跑模拟、交论文稿，54 题，每题跑 3 次取平均。没通过验证的一次记 0 分，由三个 GPT-6 Luna 评分。AA 自己测。〔高〕",
+    "en": "FrontierPhysics, in %. Agents do physics research: review literature, run simulations and submit a manuscript; 54 tasks, averaged over three runs each. A run that fails verification scores 0; three GPT-6 Luna reviewers do the grading. Run by AA. [high]"
+   }
+  },
+  {
+   "key": "atlasf",
+   "label": {
+    "zh": "ATLAS-Fin",
+    "en": "ATLAS-Fin"
+   },
+   "name": {
+    "zh": "ATLAS-Finance-AA",
+    "en": "ATLAS-Finance-AA"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "ATLAS-Finance-AA，单位 %。在模拟公司里做专业财务建模，100 题，每题跑 3 次。关键检查全过、没有扣分项的才算通过，取通过比例。题目来自 Handshake AI，AA 自己测。〔高〕",
+    "en": "ATLAS-Finance-AA, in %. Expert-level financial modeling inside a simulated firm; 100 tasks, three attempts each. The score is the share of attempts that meet every critical check with no penalty. Tasks from Handshake AI, run by AA. [high]"
+   }
+  },
+  {
+   "key": "labaa",
+   "label": {
+    "zh": "LAB-AA",
+    "en": "LAB-AA"
+   },
+   "name": {
+    "zh": "Harvey LAB-AA v1.1（AA 测）",
+    "en": "Harvey LAB-AA v1.1 (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Harvey LAB-AA v1.1，单位 %。120 道不公开的法律实务题，每条评分标准都满足、又没有严重编造内容才算过。AA 自己测。和厂商自报的 LAB 2.0（Elo）不是一种分数。〔高〕",
+    "en": "Harvey LAB-AA v1.1, in %. 120 private legal-work tasks; a task counts only if every rubric criterion passes and there is no material hallucination. Run by AA. Not the same scale as the vendor-reported LAB 2.0 (Elo). [high]"
+   }
+  },
+  {
+   "key": "critpt",
+   "label": {
+    "zh": "CritPt-H",
+    "en": "CritPt-H"
+   },
+   "name": {
+    "zh": "CritPt v2 难题子集（AA 测）",
+    "en": "CritPt v2 Hard Subset (AA run)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "CritPt v2 的难题子集，单位 %。研究级物理推理题，可以在离线环境里跑代码。AA 自己测。全集分数普遍更高，不放进这一列。〔高〕",
+    "en": "CritPt v2 Hard Subset, in %. Research-level physics reasoning with code execution in an offline sandbox. Run by AA. Full-set scores run higher and are left out of this column. [high]"
+   }
+  },
+  {
    "key": "aleb",
    "label": {
     "zh": "ALE 榜",
@@ -3532,6 +3676,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "inbox": {
+     "d": "26.7",
+     "v": 26.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "20.1",
+     "v": 20.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "63.0",
+     "v": 63.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {}
@@ -3995,6 +4169,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "71.1",
+     "v": 71.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "40.0",
+     "v": 40.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "24.6",
+     "v": 24.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "23.3",
+     "v": 23.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "5.8",
+     "v": 5.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "60.5",
+     "v": 60.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -4263,6 +4497,56 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "64.9",
+     "v": 64.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "20.0",
+     "v": 20.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "14.8",
+     "v": 14.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "16.7",
+     "v": 16.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "66.0",
+     "v": 66.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    },
@@ -4542,6 +4826,46 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "66.4",
+     "v": 66.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "12.7",
+     "v": 12.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "3.9",
+     "v": 3.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "69.0",
+     "v": 69.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -4765,6 +5089,26 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），high 档。〔高〕",
       "en": "AA model page (read 2026-12-22), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "3.9",
+     "v": 3.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "52.5",
+     "v": 52.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -5557,6 +5901,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "67.8",
+     "v": 67.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。16% 的尝试触发防护，改由旧模型作答。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. 16% of attempts hit safeguards and fell back to an older model. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "53.3",
+     "v": 53.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "34.4",
+     "v": 34.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "30.7",
+     "v": 30.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "70.5",
+     "v": 70.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -6312,6 +6716,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "69.2",
+     "v": 69.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。20% 的尝试触发防护，改由旧模型作答。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. 20% of attempts hit safeguards and fell back to an older model. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "33.3",
+     "v": 33.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "27.0",
+     "v": 27.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "28.7",
+     "v": 28.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "6.4",
+     "v": 6.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "66.0",
+     "v": 66.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -6862,6 +7326,66 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 4.4. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "69.2",
+     "v": 69.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "26.7",
+     "v": 26.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "32.9",
+     "v": 32.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "24.7",
+     "v": 24.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "7.2",
+     "v": 7.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "76.5",
+     "v": 76.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    }
@@ -7512,6 +8036,66 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.7% in 1 try, 4.2% in 10. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "50.7",
+     "v": 50.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "5.9",
+     "v": 5.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "6.0",
+     "v": 6.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "0.6",
+     "v": 0.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "43.5",
+     "v": 43.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    }
@@ -8307,6 +8891,56 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. 0.5% in 1 try, 2.6% in 10. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "62.1",
+     "v": 62.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "13.3",
+     "v": 13.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "23.4",
+     "v": 23.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "2.8",
+     "v": 2.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "59.0",
+     "v": 59.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    }
@@ -9273,6 +9907,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "64.5",
+     "v": 64.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "20.0",
+     "v": 20.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "23.9",
+     "v": 23.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "24.0",
+     "v": 24.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "4.2",
+     "v": 4.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "68.0",
+     "v": 68.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -9429,6 +10123,26 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-22), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "6.4",
+     "v": 6.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "52.5",
+     "v": 52.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -10367,6 +11081,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "70.1",
+     "v": 70.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "60.0",
+     "v": 60.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "35.2",
+     "v": 35.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "29.3",
+     "v": 29.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "17.5",
+     "v": 17.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "72.0",
+     "v": 72.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -10934,6 +11708,46 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "vialsaa": {
+     "d": "67.8",
+     "v": 67.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "26.3",
+     "v": 26.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "15.0",
+     "v": 15.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "71.5",
+     "v": 71.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -11495,6 +12309,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "64.9",
+     "v": 64.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "26.7",
+     "v": 26.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "21.8",
+     "v": 21.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "19.7",
+     "v": 19.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "11.1",
+     "v": 11.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "62.5",
+     "v": 62.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -11977,6 +12851,46 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "vialsaa": {
+     "d": "63.0",
+     "v": 63.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "26.7",
+     "v": 26.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "15.1",
+     "v": 15.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "68.0",
+     "v": 68.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -12212,6 +13126,36 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "frphys": {
+     "d": "16.1",
+     "v": 16.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "6.9",
+     "v": 6.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "69.5",
+     "v": 69.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -12409,6 +13353,66 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "27.0",
+     "v": 27.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "3.1",
+     "v": 3.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "4.3",
+     "v": 4.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "3.3",
+     "v": 3.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "42.5",
+     "v": 42.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -12577,6 +13581,26 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-22), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "3.6",
+     "v": 3.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "66.5",
+     "v": 66.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -12791,6 +13815,66 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "38.9",
+     "v": 38.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "5.7",
+     "v": 5.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "9.7",
+     "v": 9.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "9.4",
+     "v": 9.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "33.5",
+     "v": 33.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    },
@@ -13374,6 +14458,26 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "frphys": {
+     "d": "1.5",
+     "v": 1.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "38.5",
+     "v": 38.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -13585,6 +14689,46 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 5.2.1. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "15.7",
+     "v": 15.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "13.7",
+     "v": 13.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "13.1",
+     "v": 13.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "56.5",
+     "v": 56.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    },
@@ -13828,6 +14972,56 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "58.3",
+     "v": 58.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "10.3",
+     "v": 10.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "8.7",
+     "v": 8.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "10.0",
+     "v": 10.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "50.5",
+     "v": 50.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -13988,6 +15182,46 @@
      },
      "src": "vals_ai",
      "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "7.0",
+     "v": 7.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "10.0",
+     "v": 10.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "46.5",
+     "v": 46.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {}
@@ -14136,6 +15370,36 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-22), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "49.8",
+     "v": 49.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "3.5",
+     "v": 3.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "39.0",
+     "v": 39.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -14330,6 +15594,16 @@
       "en": "Vals Index v2.3 (updated 2026-12-22), #35 of 41 rows. Cost per task $4.75. [high]"
      },
      "src": "vals_ai",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "29.5",
+     "v": 29.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    },
@@ -14713,6 +15987,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "3.1",
+     "v": 3.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "42.0",
+     "v": 42.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -14993,6 +16297,46 @@
      },
      "src": "model_card",
      "cf": "中"
+    },
+    "vialsaa": {
+     "d": "37.9",
+     "v": 37.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "1.1",
+     "v": 1.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "2.3",
+     "v": 2.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "25.0",
+     "v": 25.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -15661,6 +17005,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "frphys": {
+     "d": "10.4",
+     "v": 10.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "35.5",
+     "v": 35.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -15925,6 +17289,56 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "44.5",
+     "v": 44.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "5.0",
+     "v": 5.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "4.7",
+     "v": 4.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "39.0",
+     "v": 39.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -16149,6 +17563,26 @@
      },
      "src": "model_card",
      "cf": "中"
+    },
+    "labaa": {
+     "d": "5.3",
+     "v": 5.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "40.5",
+     "v": 40.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -16468,6 +17902,56 @@
      },
      "src": "system_card",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "35.5",
+     "v": 35.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "2.2",
+     "v": 2.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "3.0",
+     "v": 3.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "52.0",
+     "v": 52.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -16690,6 +18174,36 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-22), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "2.0",
+     "v": 2.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "0.3",
+     "v": 0.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "33.5",
+     "v": 33.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -16935,6 +18449,46 @@
      },
      "src": "model_card",
      "cf": "中"
+    },
+    "vialsaa": {
+     "d": "39.8",
+     "v": 39.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "1.5",
+     "v": 1.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "0.8",
+     "v": 0.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "24.5",
+     "v": 24.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -17349,6 +18903,46 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "42.2",
+     "v": 42.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "2.5",
+     "v": 2.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "35.0",
+     "v": 35.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -17606,6 +19200,26 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "frphys": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读）。〔高〕",
+      "en": "AA model page (read 2026-12-24). [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "17.0",
+     "v": 17.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读）。〔高〕",
+      "en": "AA model page (read 2026-12-24). [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -17950,6 +19564,114 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "vialsaa": {
+     "d": "47.9",
+     "v": 47.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "4.6",
+     "v": 4.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "49.0",
+     "v": 49.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    }
+   }
+  },
+  {
+   "id": "minimax-mim",
+   "name": "MiniMax MIM",
+   "short": "MIM",
+   "vendor": "minimax",
+   "status": "restricted",
+   "open_weights": false,
+   "tag": {
+    "text": {
+     "zh": "受限",
+     "en": "Gated"
+    },
+    "tip": {
+     "zh": "只对通过审核的机构开放，普通开发者不能直接调用。",
+     "en": "Available only to vetted organizations; general developers cannot call it directly."
+    }
+   },
+   "release": "2026-12-11",
+   "release_star": true,
+   "release_tip": {
+    "zh": "11 月 20 日在官方博客公开密码分析成果，当时只在内部用；12 月 11 日开始小范围内测，需要申请。〔中〕",
+    "en": "Its cryptanalysis results were published on the official blog on Nov 20, when it was internal only; a small application-only test opened Dec 11. [medium]"
+   },
+   "license": {
+    "d": {
+     "zh": "否",
+     "en": "No"
+    },
+    "tip": {
+     "zh": "只开放内测，没有说会放出权重。〔中〕",
+     "en": "Limited testing only; no weights release has been mentioned. [medium]"
+    }
+   },
+   "params": {
+    "d": "—",
+    "tip": {
+     "zh": "MiniMax 没有公布参数量。",
+     "en": "MiniMax has not disclosed the parameter count."
+    }
+   },
+   "row_tip": {
+    "zh": "MiniMax Internal Model，MiniMax 的内部模型，保留了公开版 M4 里受限的部分前沿能力，比如密码分析。只向通过审核的机构、企业和研究人员开放；据新浪科技报道，申请人要是中国公民。官方没有公布通用测试分数。没填进表的（官方博客）：TII McEliece 挑战解出 94 个实例，其中 55 个此前没人解开；HAWK-256 用单核 30 分钟找到等价密钥。",
+    "en": "MiniMax Internal Model, which keeps some frontier abilities restricted in the public M4, such as cryptanalysis. Open only to vetted institutions, companies and researchers; Sina Tech reports that applicants must be Chinese citizens. MiniMax has published no general benchmark scores. Not in the table (official blog): 94 TII McEliece challenge instances solved, 55 of them previously unsolved, and an equivalent HAWK-256 key found in 30 minutes on one core."
+   },
+   "scores": {},
+   "blank": {
+    "price_in": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "没有公布价格。〔中〕",
+      "en": "No price has been published. [medium]"
+     }
+    },
+    "price_out": {
+     "d": {
+      "zh": "—",
+      "en": "—"
+     },
+     "tip": {
+      "zh": "没有公布价格。〔中〕",
+      "en": "No price has been published. [medium]"
+     }
     }
    }
   },
@@ -18153,6 +19875,26 @@
       "en": "Vals' uniform mini-SWE-agent run of Terminal-Bench 4.1 (updated 2026-12-22), #37 of 50 rows. Cost per task $0.73. [high]"
      },
      "src": "vals_ai",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "30.3",
+     "v": 30.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "32.5",
+     "v": 32.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
      "cf": "高"
     }
    }
@@ -18358,6 +20100,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读）。〔高〕",
+      "en": "AA model page (read 2026-12-24). [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "1.4",
+     "v": 1.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读）。〔高〕",
+      "en": "AA model page (read 2026-12-24). [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "38.0",
+     "v": 38.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读）。〔高〕",
+      "en": "AA model page (read 2026-12-24). [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -18540,6 +20312,36 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），high 档。〔高〕",
       "en": "AA model page (read 2026-12-22), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "13.5",
+     "v": 13.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), high setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -18735,6 +20537,66 @@
      "note": {
       "zh": "AA 模型页（2026-12-22 读），xhigh 档。〔高〕",
       "en": "AA model page (read 2026-12-22), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "vialsaa": {
+     "d": "31.8",
+     "v": 31.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "inbox": {
+     "d": "6.7",
+     "v": 6.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "2.5",
+     "v": 2.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "atlasf": {
+     "d": "5.3",
+     "v": 5.3,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "labaa": {
+     "d": "9.4",
+     "v": 9.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "43.0",
+     "v": 43.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -18991,6 +20853,36 @@
      },
      "src": "model_card",
      "cf": "中"
+    },
+    "inbox": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "frphys": {
+     "d": "2.0",
+     "v": 2.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "critpt": {
+     "d": "13.5",
+     "v": 13.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-24 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-24), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   }
@@ -19910,6 +21802,23 @@
     "en": "MiniMax M3.1 Flash: 428B total / 23B active, $0.15 / $0.60, open weights."
    },
    "open_weights": true
+  },
+  {
+   "lane": "minimax",
+   "date": "2026-12-11",
+   "label": {
+    "zh": "MIM",
+    "en": "MIM"
+   },
+   "tag": {
+    "zh": "受限",
+    "en": "Gated"
+   },
+   "tip": {
+    "zh": "MiniMax 内部模型 MIM 开始小范围内测，只给审核过的机构和研究人员。没有价格和通用分数。",
+    "en": "MiniMax's internal model MIM opens for limited testing by vetted institutions and researchers. No price or general scores."
+   },
+   "open_weights": false
   }
  ],
  "t22": {
@@ -23438,6 +25347,24 @@
       },
       "url": "https://www.minimax.io/blog/m4",
       "date": "2026-12-03",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "MiniMax：MIM 的密码分析成果（官方博客）",
+       "en": "MiniMax: Practical cryptanalysis with MIM (official blog)"
+      },
+      "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model",
+      "date": "2026-11-20",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "The Next Web：MiniMax 向审核过的机构开放 MIM",
+       "en": "The Next Web: MiniMax opens MIM to vetted institutions"
+      },
+      "url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+      "date": "2026-12-11",
       "accessed": true
      },
      {

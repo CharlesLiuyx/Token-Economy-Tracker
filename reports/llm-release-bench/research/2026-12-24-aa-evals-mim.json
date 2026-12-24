@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-24",
+ "sources": {
+  "AA model pages (Chrome, page data)": "https://artificialanalysis.ai/models/<slug>",
+  "VIALS-AA v2": "https://artificialanalysis.ai/articles/vials-aa-v2",
+  "AA-InboxBench": "https://artificialanalysis.ai/evaluations/aa-inboxbench",
+  "MIM blog": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model",
+  "MIM access (secondary)": [
+   "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+   "https://www.qbitai.com/2026/12/516558.html",
+   "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcufxm4931637.shtml"
+  ]
+ },
+ "aa_fields": {
+  "vialsaa": "vials",
+  "inbox": "inboxbench",
+  "frphys": "frontierphysics",
+  "atlasf": "atlasFinance",
+  "labaa": "harveyLab",
+  "critpt": "critptAgenticHard"
+ },
+ "scores": {
+  "claude-opus-5-6": {
+   "vialsaa": "67.8",
+   "inbox": "53.3",
+   "frphys": "34.4",
+   "atlasf": "30.7",
+   "labaa": "6.7",
+   "critpt": "70.5",
+   "effort": "max"
+  },
+  "claude-sonnet-5-6": {
+   "vialsaa": "69.2",
+   "inbox": "33.3",
+   "frphys": "27",
+   "atlasf": "28.7",
+   "labaa": "6.4",
+   "critpt": "66",
+   "effort": "max"
+  },
+  "kimi-k3-2-flash": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "10.4",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "35.5",
+   "effort": "max"
+  },
+  "gemini-helium": {
+   "vialsaa": "",
+   "inbox": "26.7",
+   "frphys": "20.1",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "63",
+   "effort": "xhigh"
+  },
+  "gemini-4-neon": {
+   "vialsaa": "71.1",
+   "inbox": "40",
+   "frphys": "24.6",
+   "atlasf": "23.3",
+   "labaa": "5.8",
+   "critpt": "60.5",
+   "effort": "xhigh"
+  },
+  "gemini-4-hydrogen": {
+   "vialsaa": "64.9",
+   "inbox": "20",
+   "frphys": "14.8",
+   "atlasf": "16.7",
+   "labaa": "",
+   "critpt": "66",
+   "effort": "xhigh"
+  },
+  "gemini-4-carbon": {
+   "vialsaa": "66.4",
+   "inbox": "",
+   "frphys": "12.7",
+   "atlasf": "",
+   "labaa": "3.9",
+   "critpt": "69",
+   "effort": "high"
+  },
+  "gemini-4-argon": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "3.9",
+   "critpt": "52.5",
+   "effort": "high"
+  },
+  "claude-fable-5-2": {
+   "vialsaa": "69.2",
+   "inbox": "26.7",
+   "frphys": "32.9",
+   "atlasf": "24.7",
+   "labaa": "7.2",
+   "critpt": "76.5",
+   "effort": "max"
+  },
+  "claude-haiku-5-5": {
+   "vialsaa": "50.7",
+   "inbox": "6.7",
+   "frphys": "5.9",
+   "atlasf": "6",
+   "labaa": "0.6",
+   "critpt": "43.5",
+   "effort": "max"
+  },
+  "claude-sonnet-5-5": {
+   "vialsaa": "62.1",
+   "inbox": "13.3",
+   "frphys": "23.4",
+   "atlasf": "",
+   "labaa": "2.8",
+   "critpt": "59",
+   "effort": "max"
+  },
+  "claude-opus-5-5": {
+   "vialsaa": "64.5",
+   "inbox": "20",
+   "frphys": "23.9",
+   "atlasf": "24",
+   "labaa": "4.2",
+   "critpt": "68",
+   "effort": "max"
+  },
+  "claude-fable-5-1": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "6.4",
+   "critpt": "52.5",
+   "effort": "max"
+  },
+  "gpt-6-3-astra": {
+   "vialsaa": "70.1",
+   "inbox": "60",
+   "frphys": "35.2",
+   "atlasf": "29.3",
+   "labaa": "17.5",
+   "critpt": "72",
+   "effort": "max"
+  },
+  "gpt-6-2-astra": {
+   "vialsaa": "67.8",
+   "inbox": "",
+   "frphys": "26.3",
+   "atlasf": "",
+   "labaa": "15",
+   "critpt": "71.5",
+   "effort": "max"
+  },
+  "gpt-6-2-sol": {
+   "vialsaa": "64.9",
+   "inbox": "26.7",
+   "frphys": "21.8",
+   "atlasf": "19.7",
+   "labaa": "11.1",
+   "critpt": "62.5",
+   "effort": "max"
+  },
+  "gpt-6-1-terra": {
+   "vialsaa": "63",
+   "inbox": "26.7",
+   "frphys": "15.1",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "68",
+   "effort": "max"
+  },
+  "gpt-6-1-sol": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "16.1",
+   "atlasf": "",
+   "labaa": "6.9",
+   "critpt": "69.5",
+   "effort": "max"
+  },
+  "gpt-6-luna": {
+   "vialsaa": "27",
+   "inbox": "0",
+   "frphys": "3.1",
+   "atlasf": "4.3",
+   "labaa": "3.3",
+   "critpt": "42.5",
+   "effort": "max"
+  },
+  "gpt-6-sol": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "3.6",
+   "critpt": "66.5",
+   "effort": "max"
+  },
+  "grok-4-7": {
+   "vialsaa": "38.9",
+   "inbox": "6.7",
+   "frphys": "5.7",
+   "atlasf": "9.7",
+   "labaa": "9.4",
+   "critpt": "33.5",
+   "effort": "xhigh"
+  },
+  "muse-glimmer-1-5": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "1.5",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "38.5",
+   "effort": "xhigh"
+  },
+  "muse-wonder-full": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "15.7",
+   "atlasf": "13.7",
+   "labaa": "13.1",
+   "critpt": "56.5",
+   "effort": "max"
+  },
+  "muse-wonder": {
+   "vialsaa": "58.3",
+   "inbox": "",
+   "frphys": "10.3",
+   "atlasf": "8.7",
+   "labaa": "10",
+   "critpt": "50.5",
+   "effort": "max"
+  },
+  "muse-ember-1-1": {
+   "vialsaa": "",
+   "inbox": "0",
+   "frphys": "7",
+   "atlasf": "10",
+   "labaa": "",
+   "critpt": "46.5",
+   "effort": "max"
+  },
+  "muse-ember": {
+   "vialsaa": "49.8",
+   "inbox": "",
+   "frphys": "3.5",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "39",
+   "effort": "max"
+  },
+  "muse-spark-open": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "29.5",
+   "effort": "xhigh"
+  },
+  "deepseek-v4-1-flash-1214": {
+   "vialsaa": "",
+   "inbox": "0",
+   "frphys": "3.1",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "42",
+   "effort": "max"
+  },
+  "deepseek-v4-1-flash-1017": {
+   "vialsaa": "37.9",
+   "inbox": "",
+   "frphys": "1.1",
+   "atlasf": "2.3",
+   "labaa": "",
+   "critpt": "25",
+   "effort": "max"
+  },
+  "kimi-k3-1-pro": {
+   "vialsaa": "44.5",
+   "inbox": "6.7",
+   "frphys": "5",
+   "atlasf": "4.7",
+   "labaa": "",
+   "critpt": "39",
+   "effort": "max"
+  },
+  "kimi-k3": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "5.3",
+   "critpt": "40.5",
+   "effort": "max"
+  },
+  "glm-5-4": {
+   "vialsaa": "35.5",
+   "inbox": "6.7",
+   "frphys": "2.2",
+   "atlasf": "3",
+   "labaa": "",
+   "critpt": "52",
+   "effort": "max"
+  },
+  "glm-5-3": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "2",
+   "atlasf": "",
+   "labaa": "0.3",
+   "critpt": "33.5",
+   "effort": "max"
+  },
+  "glm-5-3-flash": {
+   "vialsaa": "39.8",
+   "inbox": "",
+   "frphys": "1.5",
+   "atlasf": "",
+   "labaa": "0.8",
+   "critpt": "24.5",
+   "effort": "max"
+  },
+  "inkling-2-small": {
+   "vialsaa": "42.2",
+   "inbox": "0",
+   "frphys": "2.5",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "35",
+   "effort": "xhigh"
+  },
+  "inkling-2-mini": {
+   "vialsaa": "",
+   "inbox": "",
+   "frphys": "0",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "17",
+   "effort": ""
+  },
+  "minimax-m4": {
+   "vialsaa": "47.9",
+   "inbox": "6.7",
+   "frphys": "4.6",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "49",
+   "effort": "max"
+  },
+  "amazon-ergo": {
+   "vialsaa": "",
+   "inbox": "0",
+   "frphys": "1.4",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "38",
+   "effort": ""
+  },
+  "nemotron-3-5-super-vl": {
+   "vialsaa": "",
+   "inbox": "0",
+   "frphys": "0",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "13.5",
+   "effort": "high"
+  },
+  "qwen4-max": {
+   "vialsaa": "31.8",
+   "inbox": "6.7",
+   "frphys": "2.5",
+   "atlasf": "5.3",
+   "labaa": "9.4",
+   "critpt": "43",
+   "effort": "xhigh"
+  },
+  "qwen4-35b-a3b": {
+   "vialsaa": "",
+   "inbox": "0",
+   "frphys": "2",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "13.5",
+   "effort": "xhigh"
+  },
+  "minimax-m3-1-flash": {
+   "vialsaa": "30.3",
+   "inbox": "",
+   "frphys": "",
+   "atlasf": "",
+   "labaa": "",
+   "critpt": "32.5",
+   "effort": "max"
+  }
+ },
+ "caveats": [
+  "MIM: no official announcement page for the Dec 11 test was read; date and access come from press.",
+  "MIM: no price, parameters or general benchmark scores published.",
+  "AA-InboxBench has 15 scenarios, so scores move in steps of 6.7 points.",
+  "Claude scores on AA include fallback runs (Default Fallback) when safeguards trigger."
+ ]
+}

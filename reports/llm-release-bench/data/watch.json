@@ -167,7 +167,7 @@
    "hf": [
     "MiniMaxAI"
    ],
-   "name_re": "(?i)\\bminimax[- ]m[3-9](?:\\.\\d+)?(?:[- ]flash)?"
+   "name_re": "(?i)\\bminimax[- ]m[3-9](?:\\.\\d+)?(?:[- ]flash)?|\\bminimax (?:mim|internal model)\\b"
   }
  },
  "aliases": {
@@ -202,6 +202,9 @@
   ],
   "muse-glimmer-1-5": [
    "Muse-Glimmer-1.5-30B"
+  ],
+  "minimax-mim": [
+   "MiniMax Internal Model"
   ]
  },
  "variant_suffixes": [
