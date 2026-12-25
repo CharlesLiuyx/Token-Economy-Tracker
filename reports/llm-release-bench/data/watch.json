@@ -189,7 +189,8 @@
    "Gemini Argon"
   ],
   "gemini-helium": [
-   "Gemini 4 Helium"
+   "Gemini 4 Helium",
+   "Gemini Helium for cyber"
   ],
   "muse-ember": [
    "Muse Ember 1.0"
@@ -272,7 +273,8 @@
   "glm-5-3-flashx": "2026-12-22 加速 / 法律专用变体，本体已在表里",
   "glm-5-3-flashx-legal": "2026-12-22 加速 / 法律专用变体，本体已在表里",
   "qwen4-max-preview": "2026-12-22 预览版，正式版已在表里",
-  "gemini-4-live": "2026-12-22 不是通用语言模型（实时语音）"
+  "gemini-4-live": "2026-12-22 不是通用语言模型（实时语音）",
+  "nemotron-labs-dory-2-0-4b": "2026-12-25 研究用 4B 小模型，不是主线产品"
  },
  "ignore_patterns": [
   "claude-(haiku|sonnet|opus)-[34](-\\d)?",
@@ -283,7 +285,7 @@
   "lyria-.+"
  ],
  "aa": {
-  "index_version": "v5.1",
+  "index_version": "v5.1.1",
   "slugs": {
    "claude-opus-5-6": "claude-opus-5-6",
    "claude-sonnet-5-6": "claude-sonnet-5-6",

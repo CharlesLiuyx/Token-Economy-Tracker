@@ -21,6 +21,7 @@ AA_COLS = {
     'hbpro': ('healthbenchProfessional', 100, 1), 'gdpval': ('gdpval', 1, 0), 'aabrief': ('briefcaseBreakdown', 1, 0),
     'vialsaa': ('vials', 100, 1), 'inbox': ('inboxbench', 100, 1), 'frphys': ('frontierphysics', 100, 1),
     'atlasf': ('atlasFinance', 100, 1), 'labaa': ('harveyLab', 100, 1), 'critpt': ('critptAgenticHard', 100, 1),
+    'deeprsi': ('deeprsiElo', 1, 0), 'tinker': ('tinkerbench', 100, 1), 'calb': ('calendarbench', 100, 1),
 }
 VALS = {'vals': 'https://www.vals.ai/benchmarks/vals_index', 'tb4_vals': 'https://www.vals.ai/benchmarks/terminal-bench-4-1'}
 

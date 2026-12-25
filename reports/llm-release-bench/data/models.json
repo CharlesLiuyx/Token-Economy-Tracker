@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-24",
+  "snapshot": "2026-12-25",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -87,7 +87,10 @@
    "frphys": 7,
    "atlasf": 7,
    "labaa": 6.2,
-   "critpt": 6.4
+   "critpt": 6.4,
+   "deeprsi": 6.4,
+   "tinker": 7.2,
+   "calb": 6.4
   },
   "t22": {
    "test": 18.6,
@@ -165,7 +168,10 @@
      "frphys",
      "atlasf",
      "labaa",
-     "critpt"
+     "critpt",
+     "deeprsi",
+     "tinker",
+     "calb"
     ]
    },
    {
@@ -536,8 +542,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "只收 v5.1，可以横向比。AA 没给 v5.1 分的旧模型显示「—」，旧版分写在格子悬停里。〔高〕",
-    "en": "v5.1 only; comparable across vendors. Older models without a v5.1 score show \"—\", with the earlier score in the cell tooltip. [high]"
+    "zh": "只收 v5.1.1，可以横向比。AA 没给 v5.1.1 分的旧模型显示「—」，旧版分写在格子悬停里。〔高〕",
+    "en": "v5.1.1 only; comparable across vendors. Older models without a v5.1.1 score show \"—\", with the earlier score in the cell tooltip. [high]"
    }
   },
   {
@@ -646,7 +652,7 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "AA 自己测，按部分分计，是 AA 指数 v5.1 的一项。和厂商自报的 Auto、Auto 1.5 两列计分不同，不能混。〔高〕",
+    "zh": "AA 自己测，按部分分计，是 AA 指数 v5.1.1 的一项。和厂商自报的 Auto、Auto 1.5 两列计分不同，不能混。〔高〕",
     "en": "AA's own run with partial credit; a component of AA Index v5.1. Scored differently from the vendor-reported Auto and Auto 1.5 columns, so do not mix them. [high]"
    }
   },
@@ -2012,6 +2018,72 @@
    "desc": {
     "zh": "AA 自己测，只收难题子集。全集分数普遍更高，不放进这一列。〔高〕",
     "en": "Run by AA, hard subset only. Full-set scores run higher and are left out. [high]"
+   }
+  },
+  {
+   "key": "deeprsi",
+   "label": {
+    "zh": "DeepRSI",
+    "en": "DeepRSI"
+   },
+   "name": {
+    "zh": "DeepRSI v1.1（AA 测）",
+    "en": "DeepRSI v1.1 (AA run)"
+   },
+   "unit": {
+    "zh": " Elo",
+    "en": " Elo"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA 用自己的 Stirrup 工具统一测，只收 v1.1。每个模型每题只跑一次，题又少，小差距不要当真。〔高〕",
+    "en": "Run uniformly by AA in its Stirrup harness; v1.1 only. Each model gets one run per task and there are few tasks, so do not read much into small gaps. [high]"
+   }
+  },
+  {
+   "key": "tinker",
+   "label": {
+    "zh": "TinkerBench",
+    "en": "TinkerBench"
+   },
+   "name": {
+    "zh": "TinkerBench-AA（AA 测）",
+    "en": "TinkerBench-AA (AA run)"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA 用自己的 Stirrup 工具统一测。和 Thinking Machines 自己公布的分数所用工具不同，不能混。〔高〕",
+    "en": "Run uniformly by AA in its Stirrup harness. Thinking Machines' own published scores use a different harness, so do not mix them. [high]"
+   }
+  },
+  {
+   "key": "calb",
+   "label": {
+    "zh": "Calendar",
+    "en": "Calendar"
+   },
+   "name": {
+    "zh": "AA-CalendarBench",
+    "en": "AA-CalendarBench"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "AA 自己测，收「5 次全过」的场景比例，不收平均分。场景少，差一个场景就是 7.7 分。〔高〕",
+    "en": "Run by AA. The column holds the share of scenarios passed on all five runs, not the mean score. With so few scenarios, one is worth 7.7 points. [high]"
    }
   },
   {
@@ -3463,8 +3535,8 @@
     }
    },
    "row_tip": {
-    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：Arena WebDev 1755（Hydrogen 1699）。",
-    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: Arena WebDev 1755 (Hydrogen 1699)."
+    "zh": "Google 12 月 18 日发布，接替 5 周前的 Gemini 4 Hydrogen，同价；名字里不再带「4」。在 Gemini 应用里替换 Hydrogen，API 里 Hydrogen 仍可用。新增 minimal 思考档（共 minimal / low / medium / high（默认）/ xhigh）。没填进表的：Arena WebDev 1755（Hydrogen 1699）。SWE-sweep 18.9%（13.5%）、TrustyWebBench 7.5%（1.5%）、Agent Arena 1284（1265），括号里是 Hydrogen。<br>12 月 23 日又开放网络安全版 Gemini Helium for cyber，只给 Fairwind 项目审核通过的账号用；没有公布单独的价格，不单列一行。",
+    "en": "Google's Dec 18 release, replacing the five-week-old Gemini 4 Hydrogen at the same price; the name drops the \"4\". It replaces Hydrogen in the Gemini app, while Hydrogen stays available in the API. Adds a minimal thinking level (minimal / low / medium / high (default) / xhigh). Not in the table: Arena WebDev 1755 (Hydrogen 1699). SWE-sweep 18.9% (13.5%), TrustyWebBench 7.5% (1.5%) and Agent Arena 1284 (1265), with Hydrogen in brackets.<br>On Dec 23 Google also opened a cyber version, Gemini Helium for cyber, limited to accounts approved for the Fairwind program. No separate price is published, so it has no row of its own."
    },
    "scores": {
     "aleclaw": {
@@ -3621,8 +3693,8 @@
      "d": "55",
      "v": 55,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $3.80。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $3.80 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $3.80。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $3.80 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -3706,6 +3778,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "cweb": {
+     "d": "70.5",
+     "v": 70.5,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图），由 Collinear 用 Antigravity 工具测。〔中〕",
+      "en": "Google's Gemini Helium post (chart added Dec 23), run by Collinear in Antigravity. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "webexb": {
+     "d": "47.2",
+     "v": 47.2,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图），Google 用 Antigravity 工具测，限 150 步。〔中〕",
+      "en": "Google's Gemini Helium post (chart added Dec 23), run by Google in Antigravity, capped at 150 steps. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "ipi2": {
+     "d": "1.3",
+     "v": 1.3,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图），由 Gray Swan 评测。〔中〕",
+      "en": "Google's Gemini Helium post (chart added Dec 23), evaluated by Gray Swan. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    },
    "blank": {}
@@ -3844,8 +3946,8 @@
      "d": "59",
      "v": 59,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $7.52。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $7.52 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $7.52。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $7.52 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -4229,6 +4331,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1642",
+     "v": 1642,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "23.4",
+     "v": 23.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "76.9",
+     "v": 76.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -4253,8 +4385,8 @@
      "d": "51",
      "v": 51,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-24 读），xhigh 档。跑完整个指数平均每题 $3.74。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-24), xhigh setting. $3.74 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $3.74。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $3.74 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -4548,6 +4680,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "76.9",
+     "v": 76.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "cweb": {
+     "d": "68.1",
+     "v": 68.1,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图），由 Collinear 用 Antigravity 工具测。〔中〕",
+      "en": "Google's Gemini Helium post (chart added Dec 23), run by Collinear in Antigravity. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "webexb": {
+     "d": "35.6",
+     "v": 35.6,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图），Google 用 Antigravity 工具测，限 150 步。〔中〕",
+      "en": "Google's Gemini Helium post (chart added Dec 23), run by Google in Antigravity, capped at 150 steps. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    },
    "row_tip": {
@@ -4581,8 +4743,8 @@
      "d": "55",
      "v": 55,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），high 档。跑完整个指数平均每题 $8.80。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), high setting. $8.80 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），high 档。跑完整个指数平均每题 $8.80。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), high setting. $8.80 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -4866,6 +5028,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1649",
+     "v": 1649,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "19.8",
+     "v": 19.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -5145,8 +5327,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 51，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 51; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 51，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 51; different versions do not share this column. [high]"
      }
     }
    }
@@ -5606,8 +5788,8 @@
      "d": "65",
      "v": 65,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $11.56。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $11.56 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $11.56。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $11.56 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -5958,6 +6140,16 @@
      "note": {
       "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1987",
+     "v": 1987,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -6421,8 +6613,8 @@
      "d": "59",
      "v": 59,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $7.89。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $7.89 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $7.89。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $7.89 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -6812,8 +7004,8 @@
      "d": "62",
      "v": 62,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $32.63。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $32.63 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $32.63。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $32.63 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -7387,6 +7579,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1690",
+     "v": 1690,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "27.1",
+     "v": 27.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "84.6",
+     "v": 84.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -7782,8 +8004,8 @@
      "d": "34",
      "v": 34,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $2.28。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $2.28 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $2.28。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $2.28 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -8097,6 +8319,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "7.7",
+     "v": 7.7,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -8117,8 +8349,8 @@
      "d": "52",
      "v": 52,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $12.25。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $12.25 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $12.25。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $12.25 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -8942,6 +9174,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "tinker": {
+     "d": "24.5",
+     "v": 24.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "84.6",
+     "v": 84.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "cweb": {
+     "d": "61.4",
+     "v": 61.4,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图）里给它的分数，取自 Collinear 的榜。〔中〕",
+      "en": "Score given in Google's Gemini Helium post (chart added Dec 23), taken from the Collinear leaderboard. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -8962,8 +9224,8 @@
      "d": "55",
      "v": 55,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $12.22。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $12.22 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $12.22。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $12.22 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -9967,6 +10229,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1694",
+     "v": 1694,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "23.8",
+     "v": 23.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "84.6",
+     "v": 84.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -10185,8 +10477,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 50，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 50; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 50，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 50; different versions do not share this column. [high]"
      }
     }
    }
@@ -10686,8 +10978,8 @@
      "d": "61",
      "v": 61,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $8.06。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $8.06 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $8.06。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $8.06 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -11138,6 +11430,26 @@
      "note": {
       "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1794",
+     "v": 1794,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "30.5",
+     "v": 30.5,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -11758,6 +12070,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "84.6",
+     "v": 84.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -11767,8 +12089,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 62，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 62; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 62，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 62; different versions do not share this column. [high]"
      }
     }
    }
@@ -11794,8 +12116,8 @@
      "d": "54",
      "v": 54,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $1.14。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $1.14 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $1.14。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $1.14 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -12379,6 +12701,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1570",
+     "v": 1570,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "16.8",
+     "v": 16.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "76.9",
+     "v": 76.9,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -12526,8 +12878,8 @@
      "d": "47",
      "v": 47,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $1.08。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $1.08 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $1.08。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $1.08 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -12901,6 +13253,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "46.1",
+     "v": 46.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "cweb": {
+     "d": "60.0",
+     "v": 60.0,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图）里给它的分数，取自 Collinear 的榜。〔中〕",
+      "en": "Score given in Google's Gemini Helium post (chart added Dec 23), taken from the Collinear leaderboard. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "ipi2": {
+     "d": "9.0",
+     "v": 9.0,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图）里给它的分数，由 Gray Swan 评测。〔中〕",
+      "en": "Score given in Google's Gemini Helium post (chart added Dec 23), evaluated by Gray Swan. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -13185,8 +13567,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 55，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 55; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 55，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 55; different versions do not share this column. [high]"
      }
     }
    }
@@ -13208,8 +13590,8 @@
      "d": "24",
      "v": 24,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $0.27。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $0.27 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $0.27。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $0.27 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -13423,6 +13805,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -13614,6 +14006,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "webexb": {
+     "d": "31.7",
+     "v": 31.7,
+     "note": {
+      "zh": "Google 的 Gemini Helium 发布文章（12-23 更新的图）里给它的分数，取自公开的 AgentCyberRange 榜。〔中〕",
+      "en": "Score given in Google's Gemini Helium post (chart added Dec 23), taken from the public AgentCyberRange leaderboard. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    },
    "blank": {
@@ -13671,8 +14073,8 @@
      "d": "34",
      "v": 34,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $14.89。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $14.89 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $14.89。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $14.89 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -13886,6 +14288,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "tinker": {
+     "d": "11.6",
+     "v": 11.6,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -14067,8 +14479,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 31，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 31; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 31，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 31; different versions do not share this column. [high]"
      }
     }
    }
@@ -14184,8 +14596,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "Artificial Analysis 没给它算 v5.1 分数（页面显示 N/A）。xAI 引用的旧版 AA 指数是 56，不能混用。",
-      "en": "Artificial Analysis has no v5.1 score for it (the page shows N/A). xAI cites 56 on an older AA index; do not mix."
+      "zh": "Artificial Analysis 没给它算 v5.1.1 分数（页面显示 N/A）。xAI 引用的旧版 AA 指数是 56，不能混用。",
+      "en": "Artificial Analysis has no v5.1.1 score for it (the page shows N/A). xAI cites 56 on an older AA index; do not mix."
      }
     },
     "vals": {
@@ -14263,8 +14675,8 @@
      "d": "31",
      "v": 31,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -14515,8 +14927,8 @@
      "d": "46",
      "v": 46,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -14720,6 +15132,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1449",
+     "v": 1449,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "18.1",
+     "v": 18.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -14797,8 +15229,8 @@
      "d": "40",
      "v": 40,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $7.83。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $7.83 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $7.83。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $7.83 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -15012,6 +15444,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "tinker": {
+     "d": "16.8",
+     "v": 16.8,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -15057,8 +15499,8 @@
      "d": "37",
      "v": 37,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $0.09。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $0.09 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $0.09。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $0.09 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -15402,8 +15844,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 36，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 36; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 36，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 36; different versions do not share this column. [high]"
      }
     }
    }
@@ -15604,8 +16046,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 25，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 25; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 25，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 25; different versions do not share this column. [high]"
      }
     }
    }
@@ -15672,8 +16114,8 @@
      "d": "40",
      "v": 40,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-24 读），max 档。跑完整个指数平均每题 $1.17。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-24), max setting. $1.17 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $1.17。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $1.17 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -16007,6 +16449,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1272",
+     "v": 1272,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "12.2",
+     "v": 12.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -16052,8 +16514,8 @@
      "d": "31",
      "v": 31,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $0.69。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $0.69 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $0.69。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $0.69 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -16327,6 +16789,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "23.1",
+     "v": 23.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -16466,8 +16938,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 把它标成已停用，没算 v5.1 指数。",
-      "en": "AA marks it deprecated and computes no v5.1 index."
+      "zh": "AA 把它标成已停用，没算 v5.1.1 指数。",
+      "en": "AA marks it deprecated and computes no v5.1.1 index."
      }
     },
     "vals": {
@@ -16628,8 +17100,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有它的 v5.1 分数，模型页已打不开。旧版是 23，版本不同，不放进本列。〔中〕",
-      "en": "AA has no v5.1 score for it and its model page no longer opens. The older version was 23; different versions do not share this column. [medium]"
+      "zh": "AA 没有它的 v5.1.1 分数，模型页已打不开。旧版是 23，版本不同，不放进本列。〔中〕",
+      "en": "AA has no v5.1.1 score for it and its model page no longer opens. The older version was 23; different versions do not share this column. [medium]"
      }
     },
     "gdpval": {
@@ -16900,8 +17372,8 @@
      "d": "44",
      "v": 44,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-24 读），max 档。跑完整个指数平均每题 $1.64。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-24), max setting. $1.64 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $1.64。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $1.64 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -17064,8 +17536,8 @@
      "d": "43",
      "v": 43,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $4.59。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $4.59 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $4.59。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $4.59 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -17326,6 +17798,36 @@
      "note": {
       "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1251",
+     "v": 1251,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "13.4",
+     "v": 13.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "46.1",
+     "v": 46.1,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -17694,8 +18196,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 列了它，但没算 v5.1 指数。",
-      "en": "AA lists it but computes no v5.1 index."
+      "zh": "AA 列了它，但没算 v5.1.1 指数。",
+      "en": "AA lists it but computes no v5.1.1 index."
      }
     },
     "vals": {
@@ -17767,8 +18269,8 @@
      "d": "37",
      "v": 37,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $6.62。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $6.62 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $6.62。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $6.62 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -18226,8 +18728,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 没有给它 v5.1 的分数。旧版是 32，版本不同不能放进本列。〔高〕",
-      "en": "AA has no v5.1 score for it. The older version was 32; different versions do not share this column. [high]"
+      "zh": "AA 没有给它 v5.1.1 的分数。旧版是 32，版本不同不能放进本列。〔高〕",
+      "en": "AA has no v5.1.1 score for it. The older version was 32; different versions do not share this column. [high]"
      }
     }
    }
@@ -18274,8 +18776,8 @@
      "d": "26",
      "v": 26,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $0.81。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $0.81 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $0.81。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $0.81 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -18648,8 +19150,8 @@
       "en": "—"
      },
      "tip": {
-      "zh": "AA 把它标成已停用，没算 v5.1 指数。",
-      "en": "AA marks it deprecated and computes no v5.1 index."
+      "zh": "AA 把它标成已停用，没算 v5.1.1 指数。",
+      "en": "AA marks it deprecated and computes no v5.1.1 index."
      }
     },
     "vals": {
@@ -18748,8 +19250,8 @@
      "d": "28",
      "v": 28,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $1.37。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $1.37 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $1.37。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $1.37 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -18933,6 +19435,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "tinker": {
+     "d": "11.2",
+     "v": 11.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "calb": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -19005,8 +19527,8 @@
      "d": "19",
      "v": 19,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读）。跑完整个指数平均每题 $0.71。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22). $0.71 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读）。跑完整个指数平均每题 $0.71。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25). $0.71 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -19239,8 +19761,8 @@
      "d": "43",
      "v": 43,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），max 档。跑完整个指数平均每题 $1.91。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), max setting. $1.91 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），max 档。跑完整个指数平均每题 $1.91。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), max setting. $1.91 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -19571,6 +20093,26 @@
      "note": {
       "zh": "AA 模型页（2026-12-24 读），max 档。〔高〕",
       "en": "AA model page (read 2026-12-24), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "deeprsi": {
+     "d": "1412",
+     "v": 1412,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "tinker": {
+     "d": "18.2",
+     "v": 18.2,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），max 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -19915,8 +20457,8 @@
      "d": "35",
      "v": 35,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读）。跑完整个指数平均每题 $2.12。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22). $2.12 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读）。跑完整个指数平均每题 $2.12。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25). $2.12 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -20160,8 +20702,8 @@
      "d": "13",
      "v": 13,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），high 档。跑完整个指数平均每题 $0.87。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), high setting. $0.87 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），high 档。跑完整个指数平均每题 $0.87。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), high setting. $0.87 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -20315,6 +20857,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），high 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), high setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    }
   },
@@ -20365,8 +20917,8 @@
      "d": "39",
      "v": 39,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $3.72。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $3.72 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $3.72。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $3.72 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -20570,6 +21122,16 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "calb": {
+     "d": "15.4",
+     "v": 15.4,
+     "note": {
+      "zh": "AA 模型页（2026-12-25 读），xhigh 档。〔高〕",
+      "en": "AA model page (read 2026-12-25), xhigh setting. [high]"
+     },
+     "src": "artificial_analysis",
+     "cf": "高"
     }
    },
    "blank": {
@@ -20628,8 +21190,8 @@
      "d": "24",
      "v": 24,
      "note": {
-      "zh": "AA 模型页，指数 v5.1（2026-12-22 读），xhigh 档。跑完整个指数平均每题 $0.71。〔高〕",
-      "en": "AA model page, Index v5.1 (read 2026-12-22), xhigh setting. $0.71 per task on average over the full index. [high]"
+      "zh": "AA 模型页，指数 v5.1.1（2026-12-25 读），xhigh 档。跑完整个指数平均每题 $0.71。〔高〕",
+      "en": "AA model page, Index v5.1.1 (read 2026-12-25), xhigh setting. $0.71 per task on average over the full index. [high]"
      },
      "src": "artificial_analysis",
      "cf": "高"
@@ -21767,6 +22329,23 @@
    "tip": {
     "zh": "MiniMax 内部模型 MIM 开始小范围内测，只给审核过的机构和研究人员。没有价格和通用分数。",
     "en": "MiniMax's internal model MIM opens for limited testing by vetted institutions and researchers. No price or general scores."
+   },
+   "open_weights": false
+  },
+  {
+   "lane": "google",
+   "date": "2026-12-23",
+   "label": {
+    "zh": "Helium 网安版",
+    "en": "Helium for cyber"
+   },
+   "tag": {
+    "zh": "受限",
+    "en": "Gated"
+   },
+   "tip": {
+    "zh": "Gemini Helium for cyber：Helium 的网络安全版，只给 Fairwind 项目审核通过的账号。没有公布单独的价格。",
+    "en": "Gemini Helium for cyber: the cybersecurity version of Helium, limited to accounts approved for the Fairwind program. No separate price published."
    },
    "open_weights": false
   }
@@ -24075,8 +24654,8 @@
     "en": "Fig 2-1 AA Index"
    },
    "source_tip": {
-    "zh": "<b>来源</b>Artificial Analysis 各模型页，指数 v5.1，各模型取最高推理强度。<br>AA 没给 v5.1 分的旧模型不画。〔高〕",
-    "en": "<b>Source</b>Artificial Analysis model pages, Index v5.1, each model at its highest reasoning effort.<br>Older models without a v5.1 score are not drawn. [high]"
+    "zh": "<b>来源</b>Artificial Analysis 各模型页，指数 v5.1.1，各模型取最高推理强度。<br>AA 没给 v5.1.1 分的旧模型不画。〔高〕",
+    "en": "<b>Source</b>Artificial Analysis model pages, Index v5.1.1, each model at its highest reasoning effort.<br>Older models without a v5.1.1 score are not drawn. [high]"
    },
    "label": {
     "zh": "AA 指数",
@@ -24212,7 +24791,7 @@
     "en": "Fig 2-4 Output price vs. AA Index (log scale)"
    },
    "source_tip": {
-    "zh": "<b>来源</b>横轴：API 标准输出价，美元 / 每百万 token（同表 1-1）。纵轴：Artificial Analysis v5.1。<br>横轴是对数刻度：每格价格翻倍或更多。<br>实心点＝不开放权重，空心点＝开放权重。〔高〕",
+    "zh": "<b>来源</b>横轴：API 标准输出价，美元 / 每百万 token（同表 1-1）。纵轴：Artificial Analysis v5.1.1。<br>横轴是对数刻度：每格价格翻倍或更多。<br>实心点＝不开放权重，空心点＝开放权重。〔高〕",
     "en": "<b>Source</b>X axis: standard API output price, USD per million tokens (as in Table 1-1). Y axis: Artificial Analysis v5.1.<br>The x axis is logarithmic: each step is a doubling or more.<br>Solid dot = closed weights; hollow dot = open weights. [high]"
    },
    "xaxis": {

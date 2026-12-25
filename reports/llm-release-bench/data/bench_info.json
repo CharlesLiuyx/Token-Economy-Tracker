@@ -55,7 +55,7 @@
      "en": "The index has no tasks of its own; this is a public task from one component."
     }
    },
-   "caveats": "4,613 = 91+100+100+132+66+70+54+3000+1000，是我按方法页题数自行相加，AA 没有给出这个总数。AA 现已更新到 v5.1.1（TB 4.1 和 TB-Sci 换成 mini-swe-agent 3.1.0 并加上下文压缩；FrontierPhysics 判分微调），现有 desc 只写 v5.1。"
+   "caveats": "4,613 = 91+100+100+132+66+70+54+3000+1000，是我按方法页题数自行相加，AA 没有给出这个总数。AA 现已更新到 v5.1.1（TB 4.1 和 TB-Sci 换成 mini-swe-agent 3.1.0 并加上下文压缩；FrontierPhysics 判分微调）。2026-12-25 起本列标 v5.1.1。"
   },
   "vals": {
    "by": "Vals AI",
@@ -7550,6 +7550,181 @@
     "note": null
    },
    "caveats": "「26 题被解出」是 Epoch 页面 2026-12-16 的说法，含 Epoch 之外的人和 OpenAI 10 月公开的一批证明。GPT-Ada 的 25/68 出自 GPT-Ada System Card。例题里 GPT-6 Astra 的证明属于 Epoch 的额外尝试，不算正式成绩；最早的正式成绩是 GPT-6 Sol（10-03）。"
+  },
+  "deeprsi": {
+   "by": "Hillclimb",
+   "links": [
+    {
+     "kind": "site",
+     "label": "AA: DeepRSI",
+     "url": "https://artificialanalysis.ai/evaluations/deeprsi"
+    },
+    {
+     "kind": "post",
+     "label": "AA: DeepRSI v1.1",
+     "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+    },
+    {
+     "kind": "post",
+     "label": "DeepRSI blog",
+     "url": "https://www.deeprsi.com/blog/"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "13 题",
+     "en": "13 tasks"
+    },
+    "note": {
+     "zh": "都不公开，最初一版是 15 题。每题跑 1 次，限 48 小时或 3,500 轮",
+     "en": "All private; the original release had 15. One run each, up to 48 hours or 3,500 turns"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "让智能体自己做机器学习研究：拿到一份能跑但很弱的代码，想办法把模型训得更好。",
+    "en": "Agents do machine-learning research alone: starting from weak but working code, they try to train a better model."
+   },
+   "high": {
+    "zh": "能独立改进模型训练。分数由模型两两比较成绩得出，起始代码固定为 1000 分；作弊的一次记 0 分。",
+    "en": "It can improve model training on its own. Scores come from pairwise comparisons, with the starter code fixed at 1000; a run caught cheating gets zero."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "训练下棋小模型",
+     "en": "Train a small chess model"
+    },
+    "in": {
+     "zh": "给一份训练国际象棋小模型的起始代码和一块 H200 显卡，分词方式不能改。目标是让模型解出更多棋题。",
+     "en": "Starter code for training a small chess model and one H200 GPU, with the tokenizer fixed. The goal is a model that solves more chess puzzles."
+    },
+    "out": {
+     "zh": "训练好的模型。用不公开的棋题打分，每一步都走对才算解出；起始代码约 22%。",
+     "en": "A trained model, scored on hidden puzzles; a puzzle counts only if every move is right. The starter code gets about 22%."
+    },
+    "src": "https://artificialanalysis.ai/evaluations/deeprsi",
+    "note": {
+     "zh": "AA 评测页公开的示例。",
+     "en": "The example on AA's evaluation page."
+    }
+   },
+   "caveats": "来自 AA 评测页和 v1.1 文章（2026-12-24）。各模型的 Elo 会随新模型加入而变。"
+  },
+  "tinker": {
+   "by": "Thinking Machines, Proximal",
+   "links": [
+    {
+     "kind": "post",
+     "label": "Thinking Machines: TinkerBench",
+     "url": "https://thinkingmachines.ai/news/tinkerbench/"
+    },
+    {
+     "kind": "github",
+     "label": "thinking-machines-lab/tinkerbench",
+     "url": "https://github.com/thinking-machines-lab/tinkerbench"
+    },
+    {
+     "kind": "site",
+     "label": "AA: TinkerBench-AA",
+     "url": "https://artificialanalysis.ai/evaluations/tinkerbench-aa"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "20 题",
+     "en": "20 tasks"
+    },
+    "note": {
+     "zh": "10 题公开，10 题不公开。每题跑 2 次，限 250 美元训练费、22 小时",
+     "en": "10 public and 10 private. 2 runs each, with $250 of training budget and 22 hours"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "让智能体给一个真实用途微调开源小模型：选底座、备数据、训练，再交出最好的一版。",
+    "en": "Agents fine-tune an open-weight model for a real use case: pick a base, prepare data, train and submit the best version."
+   },
+   "high": {
+    "zh": "训出的小模型又好又便宜。0 分是没比起始模型强；100 分是质量到顶，成本只有上限的千分之一。",
+    "en": "Its fine-tuned models are both good and cheap. 0 means no gain over the starting models; 100 means top quality at 1/1000 of the cost limit."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "看图写 SVG",
+     "en": "Picture to SVG"
+    },
+    "in": {
+     "zh": "训练一个小的视觉模型：看一张图，写出能还原它的 SVG 代码。给约 5.5 万个场景和一些图标做训练素材，底座从名单里选。",
+     "en": "Train a small vision model that sees a picture and writes SVG code reproducing it. About 55,000 scenes and some icons are provided, with a list of base models."
+    },
+    "out": {
+     "zh": "微调好的模型。画出来越像原图分越高，SVG 无效记 0 分；运行时花的 token 钱也计入。",
+     "en": "A fine-tuned model. The closer its render is to the picture, the higher the score; invalid SVG gets 0. Token cost at run time also counts."
+    },
+    "src": "https://thinkingmachines.ai/news/tinkerbench/",
+    "note": {
+     "zh": "官方发布文章里的示例题。",
+     "en": "An example task from the launch post."
+    }
+   },
+   "caveats": "来自 AA 评测页和 Thinking Machines 发布文章（2026-12-24 / 25）。官方自测分（GPT-6.3 Astra 31.4 等）用的工具不同，没有填进本列。"
+  },
+  "calb": {
+   "by": "Artificial Analysis",
+   "links": [
+    {
+     "kind": "site",
+     "label": "AA: AA-CalendarBench",
+     "url": "https://artificialanalysis.ai/evaluations/aa-calendarbench"
+    },
+    {
+     "kind": "post",
+     "label": "AA launch article",
+     "url": "https://artificialanalysis.ai/articles/aa-calendarbench"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "13 个场景",
+     "en": "13 scenarios"
+    },
+    "note": {
+     "zh": "都不公开，每个跑 5 次。一个场景有 24 到 49 个检查点",
+     "en": "All private, 5 runs each; 24 to 49 checks per scenario"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "当忙人的助理管一天的日程：找出真实情况、化解会议冲突、改日历，再写该发的邮件。",
+    "en": "Run a busy person's calendar for one working day: find the facts, resolve clashes, change the calendar and write the emails."
+   },
+   "high": {
+    "zh": "每次都能稳定管好日程。5 次都拿到 90% 以上的分、且没有严重失误，这个场景才算过。",
+    "en": "It manages a calendar reliably every time. A scenario counts only if all 5 runs earn at least 90% of the points with no serious error."
+   },
+   "ex": {
+    "kind": "typical",
+    "title": {
+     "zh": "会议撞在一起",
+     "en": "Clashing meetings"
+    },
+    "in": {
+     "zh": "你是一位忙人的助理。今天有两三个会撞在同一时间，有个会改过时间，还有人看着有空其实没空。可以查日历和邮件。",
+     "en": "You assist a busy person. Two or three meetings clash today, one has moved, and someone who looks free is not. You can check the calendar and email."
+    },
+    "out": {
+     "zh": "改好的日历和发出去的邮件。程序查日历，裁判模型查邮件；泄露同事的看病安排这类失误，这次直接记 0 分。",
+     "en": "An updated calendar and sent emails. Code checks the calendar and a model judges the emails; an error such as leaking a colleague's medical appointment zeroes the run."
+    },
+    "src": "https://artificialanalysis.ai/evaluations/aa-calendarbench",
+    "note": {
+     "zh": "场景不公开，按 AA 的说明写。",
+     "en": "Scenarios are private; written from AA's description."
+    }
+   },
+   "caveats": "来自 AA 评测页和 12-10 发布文章（2026-12-24 / 25）。例子取自 AA 的总体说明，不是某个场景的原文。"
   }
  }
 }
