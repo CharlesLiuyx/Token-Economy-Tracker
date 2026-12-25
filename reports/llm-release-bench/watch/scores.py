@@ -97,6 +97,7 @@ def main():
             if len(r) > len(rows.get(k, {})):
                 rows[k] = r
     need = [s for s in slugs.values() if s and 'terminalBench41' not in rows.get(s, {})]
+    unread = set()  # 模型页没抓到：列表页那行不全，缺的列不能当作「AA 撤下」
     for u, (body, err) in fetch_all([AA_PAGE.format(s) for s in need]).items():
         got = aa_rows(body)
         for k, r in got.items():
@@ -104,6 +105,7 @@ def main():
                 rows[k] = r
         if err or not got:
             failed.append((u, err or '页面里没有数据行'))
+            unread.add(next(s for s in need if AA_PAGE.format(s) == u))
 
     vals = {}
     for key, u in VALS.items():
@@ -127,6 +129,8 @@ def main():
                     continue
                 new, old = aa_value(row, key), sc.get(key)
                 if new is None:
+                    if slugs.get(mid) in unread:
+                        continue  # 抓取失败不是撤下，旧值原样保留
                     # AA 现在没有这一版分数：旧版指数不留在列里，其他列已有的数也不留（口径变了或 AA 撤下）
                     if old:
                         gone.append((mid, key, old['d']))

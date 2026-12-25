@@ -379,7 +379,7 @@ python3 watch/scores.py           # 只比对
 python3 watch/scores.py --apply   # 写进 models.json
 ```
 
-一次更新全部独立列的分数、名次、每题成本。新模型先在 `watch.json` 的 `aa.slugs` / `vals.names` 里加对应名字。AA 指数换版本时，先改 `aa.index_version`、`benches` 里 `aa` 的说明和第 3 章，再整列一起换，不留两个版本。退出码 2＝有页面没抓到，这一天的独立列不算核对过。
+一次更新全部独立列的分数、名次、每题成本。新模型先在 `watch.json` 的 `aa.slugs` / `vals.names` 里加对应名字。AA 指数换版本时，先改 `aa.index_version`、`benches` 里 `aa` 的说明和第 3 章，再整列一起换，不留两个版本。退出码 2＝有页面没抓到，这一天的独立列不算核对过。某模型的 AA 模型页没抓到时，它缺的列保留旧值，不会移进 `blank`（只有页面读到了、确实没有这一项，才当作 AA 撤下）。
 
 然后跑第 3 节全部命令和仓库根目录的 `make test`，提交、推送、确认部署。
 
