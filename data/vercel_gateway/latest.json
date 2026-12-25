@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-24",
- "fetched_at": "2026-12-24T02:43:43+00:00",
+ "snapshot_date": "2026-12-25",
+ "fetched_at": "2026-12-25T02:38:22+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -6452,6 +6452,10 @@
      [
       "GLM 5.3 Flash",
       7.0683
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      0.0016
      ]
     ],
     "others_share": 0
@@ -6520,6 +6524,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      36.3045
+     ],
+     [
       "GLM 5.3 Flash",
       5.8677
      ]
@@ -6556,6 +6564,10 @@
     "day": "2026-09-11",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      53.1812
+     ],
      [
       "GLM 5.3 Flash",
       3.9018
@@ -6594,6 +6606,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      62.5271
+     ],
+     [
       "GLM 5.3 Flash",
       3.487
      ]
@@ -6630,6 +6646,10 @@
     "day": "2026-09-13",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      66.6997
+     ],
      [
       "GLM 5.3 Flash",
       3.4482
@@ -6668,6 +6688,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      56.5363
+     ],
+     [
       "GLM 5.3 Flash",
       4.5534
      ]
@@ -6704,6 +6728,10 @@
     "day": "2026-09-15",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      57.8547
+     ],
      [
       "GLM 5.3 Flash",
       4.1701
@@ -6745,6 +6773,10 @@
     "day": "2026-09-16",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      61.7723
+     ],
      [
       "GLM 5.3 Flash",
       4.1704
@@ -6791,6 +6823,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      60.9949
+     ],
+     [
       "GLM 5.3 Flash",
       6.0814
      ],
@@ -6836,6 +6872,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      60.9205
+     ],
+     [
       "GLM 5.3 Flash",
       7.7405
      ],
@@ -6880,6 +6920,10 @@
     "day": "2026-09-19",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      66.5819
+     ],
      [
       "GLM 5.3 Flash",
       4.1701
@@ -6930,6 +6974,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      67.604
+     ],
+     [
       "GLM 5.3 Flash",
       4.2529
      ],
@@ -6978,6 +7026,10 @@
     "day": "2026-09-21",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      60.5947
+     ],
      [
       "GLM 5.3 Flash",
       4.5733
@@ -7035,6 +7087,10 @@
     "day": "2026-09-22",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      59.348
+     ],
      [
       "GLM 5.3 Flash",
       4.5887
@@ -7101,6 +7157,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      57.8653
+     ],
+     [
       "GLM 5.3 Flash",
       4.4913
      ],
@@ -7165,6 +7225,10 @@
     "day": "2026-09-24",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      55.7884
+     ],
      [
       "GLM 5.3 Flash",
       3.9944
@@ -7231,6 +7295,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      52.6273
+     ],
+     [
       "GLM 5.3 Flash",
       5.5743
      ],
@@ -7296,6 +7364,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      63.402
+     ],
+     [
       "GLM 5.3 Flash",
       5.2611
      ],
@@ -7360,6 +7432,10 @@
     "day": "2026-09-27",
     "metric": "tokens",
     "shares": [
+     [
+      "DeepSeek V4.1 Flash",
+      61.0844
+     ],
      [
       "GLM 5.3 Flash",
       4.7604
@@ -7430,6 +7506,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      32.0571
+     ],
+     [
       "GLM 5.3 Flash",
       7.8867
      ],
@@ -7444,10 +7524,6 @@
      [
       "Jev",
       2.4825
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.1321
      ]
     ],
     "others_share": 0
@@ -7507,6 +7583,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      34.6599
+     ],
+     [
       "GLM 5.3 Flash",
       6.906
      ],
@@ -7521,10 +7601,6 @@
      [
       "Jev",
       2.6091
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.7466
      ]
     ],
     "others_share": 0
@@ -7584,6 +7660,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      35.8376
+     ],
+     [
       "GLM 5.3 Flash",
       6.8535
      ],
@@ -7598,10 +7678,6 @@
      [
       "Jev",
       2.3201
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.8594
      ]
     ],
     "others_share": 0
@@ -7661,6 +7737,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      31.8388
+     ],
+     [
       "GLM 5.3 Flash",
       7.5671
      ],
@@ -7675,10 +7755,6 @@
      [
       "Jev",
       2.6299
-     ],
-     [
-      "Claude Sonnet 5.5",
-      0.9203
      ]
     ],
     "others_share": 0
@@ -7738,6 +7814,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      22.3548
+     ],
+     [
       "GLM 5.3 Flash",
       6.6222
      ],
@@ -7752,10 +7832,6 @@
      [
       "Jev",
       2.781
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.3693
      ]
     ],
     "others_share": 0
@@ -7815,6 +7891,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      32.8525
+     ],
+     [
       "GLM 5.3 Flash",
       7.0146
      ],
@@ -7829,10 +7909,6 @@
      [
       "Jev",
       2.9029
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.341
      ]
     ],
     "others_share": 0
@@ -7892,6 +7968,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      34.4632
+     ],
+     [
       "GLM 5.3 Flash",
       9.3939
      ],
@@ -7906,10 +7986,6 @@
      [
       "Jev",
       2.8632
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.0598
      ]
     ],
     "others_share": 0
@@ -7969,6 +8045,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      21.3435
+     ],
+     [
       "GLM 5.3 Flash",
       9.9541
      ],
@@ -7983,10 +8063,6 @@
      [
       "Jev",
       2.9287
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.9138
      ]
     ],
     "others_share": 0
@@ -8046,6 +8122,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      21.0379
+     ],
+     [
       "GPT-6 Luna",
       7.9346
      ],
@@ -8060,10 +8140,6 @@
      [
       "Jev",
       3.1287
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.091
      ]
     ],
     "others_share": 0
@@ -8127,6 +8203,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      22.602
+     ],
+     [
       "GLM 5.3 Flash",
       8.721
      ],
@@ -8141,10 +8221,6 @@
      [
       "Jev",
       4.2857
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.1048
      ]
     ],
     "others_share": 0
@@ -8208,6 +8284,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      26.0012
+     ],
+     [
       "GLM 5.3 Flash",
       8.3089
      ],
@@ -8222,10 +8302,6 @@
      [
       "Jev",
       4.173
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.1685
      ]
     ],
     "others_share": 0
@@ -8289,6 +8365,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      27.1375
+     ],
+     [
       "GLM 5.3 Flash",
       11.3647
      ],
@@ -8303,10 +8383,6 @@
      [
       "Jev",
       3.5498
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.1644
      ]
     ],
     "others_share": 0
@@ -8370,6 +8446,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      33.6453
+     ],
+     [
       "GLM 5.3 Flash",
       11.6778
      ],
@@ -8384,10 +8464,6 @@
      [
       "Jev",
       3.9782
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8981
      ]
     ],
     "others_share": 0
@@ -8451,6 +8527,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      31.2403
+     ],
+     [
       "GLM 5.3 Flash",
       11.1789
      ],
@@ -8465,10 +8545,6 @@
      [
       "Jev",
       3.0445
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6989
      ]
     ],
     "others_share": 0
@@ -8532,6 +8608,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      28.2428
+     ],
+     [
       "GLM 5.3 Flash",
       10.1915
      ],
@@ -8546,10 +8626,6 @@
      [
       "Jev",
       3.0548
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.4739
      ]
     ],
     "others_share": 0
@@ -8613,6 +8689,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      25.6193
+     ],
+     [
       "GPT-6 Luna",
       7.8971
      ],
@@ -8627,10 +8707,6 @@
      [
       "Jev",
       3.4449
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.7693
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -8698,6 +8774,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      21.8065
+     ],
+     [
       "Claude Opus 5.5",
       8.736
      ],
@@ -8712,10 +8792,6 @@
      [
       "Jev",
       3.5437
-     ],
-     [
-      "Claude Sonnet 5.5",
-      3.2076
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -8787,6 +8863,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      18.6038
+     ],
+     [
       "GLM 5.3 Flash",
       9.7973
      ],
@@ -8801,10 +8881,6 @@
      [
       "Jev",
       3.9805
-     ],
-     [
-      "Claude Sonnet 5.5",
-      3.1584
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -8876,6 +8952,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      25.9745
+     ],
+     [
       "GLM 5.3 Flash",
       8.6281
      ],
@@ -8886,10 +8966,6 @@
      [
       "GPT-6 Luna",
       6.5074
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.9811
      ],
      [
       "Jev",
@@ -8969,6 +9045,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      31.9698
+     ],
+     [
       "GLM 5.3 Flash",
       9.9103
      ],
@@ -8983,10 +9063,6 @@
      [
       "Jev",
       2.6924
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.2241
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9066,6 +9142,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      26.3798
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       11.1991
      ],
@@ -9084,10 +9164,6 @@
      [
       "Jev",
       2.7509
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.9345
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9163,6 +9239,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      21.2469
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       15.3645
      ],
@@ -9181,10 +9261,6 @@
      [
       "Jev",
       2.7285
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.6917
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9264,6 +9340,10 @@
       17.7843
      ],
      [
+      "DeepSeek V4.1 Flash",
+      12.7581
+     ],
+     [
       "Claude Opus 5.5",
       5.0391
      ],
@@ -9274,10 +9354,6 @@
      [
       "GLM 5.3 Flash",
       4.3102
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.2022
      ],
      [
       "Jev",
@@ -9361,6 +9437,10 @@
       17.7347
      ],
      [
+      "DeepSeek V4.1 Flash",
+      12.521
+     ],
+     [
       "GPT-6 Luna",
       5.0364
      ],
@@ -9375,10 +9455,6 @@
      [
       "Jev",
       2.3914
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.2276
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9458,6 +9534,10 @@
       15.871
      ],
      [
+      "DeepSeek V4.1 Flash",
+      9.8253
+     ],
+     [
       "GLM 5.3 Flash",
       8.2282
      ],
@@ -9472,10 +9552,6 @@
      [
       "Jev",
       2.624
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.3456
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9563,6 +9639,10 @@
       13.0785
      ],
      [
+      "DeepSeek V4.1 Flash",
+      11.5843
+     ],
+     [
       "Claude Opus 5.5",
       6.6228
      ],
@@ -9573,10 +9653,6 @@
      [
       "Jev",
       2.822
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.5557
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9664,6 +9740,10 @@
       14.3394
      ],
      [
+      "DeepSeek V4.1 Flash",
+      13.2909
+     ],
+     [
       "Claude Opus 5.5",
       4.2492
      ],
@@ -9678,10 +9758,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.4345
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.7341
      ]
     ],
     "others_share": 0
@@ -9761,6 +9837,10 @@
       19.7272
      ],
      [
+      "DeepSeek V4.1 Flash",
+      14.9828
+     ],
+     [
       "Claude Opus 5.5",
       4.3862
      ],
@@ -9779,10 +9859,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.3963
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.613
      ]
     ],
     "others_share": 0
@@ -9862,6 +9938,10 @@
       19.8577
      ],
      [
+      "DeepSeek V4.1 Flash",
+      13.9784
+     ],
+     [
       "Claude Opus 5.5",
       6.3867
      ],
@@ -9876,10 +9956,6 @@
      [
       "Jev",
       3.2668
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.5459
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -9967,6 +10043,10 @@
       11.0173
      ],
      [
+      "DeepSeek V4.1 Flash",
+      9.4772
+     ],
+     [
       "Claude Opus 5.5",
       5.9193
      ],
@@ -9977,10 +10057,6 @@
      [
       "Jev",
       2.9645
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.4338
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10064,6 +10140,10 @@
       13.2561
      ],
      [
+      "DeepSeek V4.1 Flash",
+      11.1845
+     ],
+     [
       "GLM 5.3 Flash",
       10.1904
      ],
@@ -10078,10 +10158,6 @@
      [
       "Jev",
       2.5645
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.1526
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10169,6 +10245,10 @@
       9.0849
      ],
      [
+      "DeepSeek V4.1 Flash",
+      8.384
+     ],
+     [
       "Claude Opus 5.5",
       6.3676
      ],
@@ -10179,10 +10259,6 @@
      [
       "Jev",
       3.5047
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.2743
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10270,6 +10346,10 @@
       9.5483
      ],
      [
+      "DeepSeek V4.1 Flash",
+      8.4958
+     ],
+     [
       "Claude Opus 5.5",
       5.463
      ],
@@ -10280,10 +10360,6 @@
      [
       "Jev",
       3.0004
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.9832
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10367,6 +10443,10 @@
       16.8525
      ],
      [
+      "DeepSeek V4.1 Flash",
+      12.9433
+     ],
+     [
       "GLM 5.3 Flash",
       6.3871
      ],
@@ -10381,10 +10461,6 @@
      [
       "Jev",
       3.2116
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.8018
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10468,6 +10544,10 @@
       15.7505
      ],
      [
+      "DeepSeek V4.1 Flash",
+      12.9002
+     ],
+     [
       "GLM 5.3 Flash",
       8.7044
      ],
@@ -10486,10 +10566,6 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.9137
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.6718
      ]
     ],
     "others_share": 0
@@ -10565,6 +10641,10 @@
     "metric": "tokens",
     "shares": [
      [
+      "DeepSeek V4.1 Flash",
+      15.1618
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       14.5
      ],
@@ -10583,10 +10663,6 @@
      [
       "Jev",
       2.864
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.1337
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10674,6 +10750,10 @@
       8.7918
      ],
      [
+      "DeepSeek V4.1 Flash",
+      7.9962
+     ],
+     [
       "GPT-6 Luna",
       7.0001
      ],
@@ -10684,10 +10764,6 @@
      [
       "Jev",
       3.5413
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.6842
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10771,6 +10847,10 @@
       15.5482
      ],
      [
+      "DeepSeek V4.1 Flash",
+      8.1339
+     ],
+     [
       "GPT-6 Luna",
       8.0104
      ],
@@ -10785,10 +10865,6 @@
      [
       "Jev",
       3.7345
-     ],
-     [
-      "Claude Sonnet 5.5",
-      3.2704
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10880,16 +10956,16 @@
       6.8673
      ],
      [
+      "DeepSeek V4.1 Flash",
+      4.6799
+     ],
+     [
       "GLM 5.3 Flash",
       4.2287
      ],
      [
       "Jev",
       3.6335
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.6767
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -10977,6 +11053,10 @@
       7.4873
      ],
      [
+      "DeepSeek V4.1 Flash",
+      6.5521
+     ],
+     [
       "GLM 5.3 Flash",
       6.2207
      ],
@@ -10987,10 +11067,6 @@
      [
       "Jev",
       3.9294
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.6907
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11074,6 +11150,10 @@
       20.5939
      ],
      [
+      "DeepSeek V4.1 Flash",
+      6.484
+     ],
+     [
       "Claude Opus 5.5",
       4.8724
      ],
@@ -11088,10 +11168,6 @@
      [
       "Jev",
       3.5615
-     ],
-     [
-      "Claude Sonnet 5.5",
-      1.9161
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11191,8 +11267,8 @@
       3.6262
      ],
      [
-      "Claude Sonnet 5.5",
-      2.1847
+      "DeepSeek V4.1 Flash",
+      2.8138
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11284,8 +11360,8 @@
       6.951
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0381
+      "DeepSeek V4.1 Flash",
+      4.3727
      ],
      [
       "Jev",
@@ -11381,6 +11457,10 @@
       6.5686
      ],
      [
+      "DeepSeek V4.1 Flash",
+      5.6528
+     ],
+     [
       "GPT-6 Luna",
       5.347
      ],
@@ -11391,10 +11471,6 @@
      [
       "Jev",
       2.6341
-     ],
-     [
-      "Claude Sonnet 5.5",
-      2.6079
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11490,12 +11566,12 @@
       5.2533
      ],
      [
-      "Jev",
-      2.5857
+      "DeepSeek V4.1 Flash",
+      4.6687
      ],
      [
-      "Claude Sonnet 5.5",
-      2.5305
+      "Jev",
+      2.5857
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11591,12 +11667,12 @@
       4.7427
      ],
      [
-      "Jev",
-      2.454
+      "DeepSeek V4.1 Flash",
+      4.1302
      ],
      [
-      "Claude Sonnet 5.5",
-      2.4388
+      "Jev",
+      2.454
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11696,8 +11772,8 @@
       3.8991
      ],
      [
-      "Claude Sonnet 5.5",
-      2.4503
+      "DeepSeek V4.1 Flash",
+      2.4907
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11797,8 +11873,8 @@
       3.2811
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8679
+      "DeepSeek V4.1 Flash",
+      2.4686
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11898,8 +11974,8 @@
       4.4244
      ],
      [
-      "Claude Sonnet 5.5",
-      1.8437
+      "DeepSeek V4.1 Flash",
+      3.6989
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -11999,8 +12075,8 @@
       3.7851
      ],
      [
-      "Claude Sonnet 5.5",
-      2.7693
+      "DeepSeek V4.1 Flash",
+      2.8551
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12096,8 +12172,8 @@
       5.2969
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8377
+      "DeepSeek V4.1 Flash",
+      2.3477
      ],
      [
       "Jev",
@@ -12201,12 +12277,12 @@
       5.5994
      ],
      [
-      "Claude Sonnet 5.5",
-      2.5833
-     ],
-     [
       "Jev",
       2.0335
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      1.9992
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12306,8 +12382,8 @@
       5.1552
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0694
+      "DeepSeek V4.1 Flash",
+      2.0031
      ],
      [
       "Jev",
@@ -12411,8 +12487,8 @@
       4.603
      ],
      [
-      "Claude Sonnet 5.5",
-      2.9711
+      "DeepSeek V4.1 Flash",
+      2.1606
      ],
      [
       "Jev",
@@ -12516,8 +12592,8 @@
       3.7706
      ],
      [
-      "Claude Sonnet 5.5",
-      2.5697
+      "DeepSeek V4.1 Flash",
+      2.0789
      ],
      [
       "Jev",
@@ -12621,8 +12697,8 @@
       4.0043
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8549
+      "DeepSeek V4.1 Flash",
+      2.1118
      ],
      [
       "Jev",
@@ -12726,8 +12802,8 @@
       5.5467
      ],
      [
-      "Claude Sonnet 5.5",
-      4.0447
+      "DeepSeek V4.1 Flash",
+      3.3374
      ],
      [
       "Jev",
@@ -12831,12 +12907,12 @@
       5.2002
      ],
      [
-      "Claude Sonnet 5.5",
-      3.2811
-     ],
-     [
       "Jev",
       3.2628
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      3.0514
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12940,12 +13016,12 @@
       4.486
      ],
      [
-      "Claude Sonnet 5.5",
-      3.102
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       2.8912
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.1399
      ]
     ],
     "others_share": 0
@@ -13045,12 +13121,12 @@
       4.783
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0113
-     ],
-     [
       "Jev",
       2.3772
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.2469
      ]
     ],
     "others_share": 0
@@ -13150,8 +13226,8 @@
       4.9172
      ],
      [
-      "Claude Sonnet 5.5",
-      2.892
+      "DeepSeek V4.1 Flash",
+      2.1544
      ],
      [
       "Jev",
@@ -13259,8 +13335,8 @@
       2.9439
      ],
      [
-      "Claude Sonnet 5.5",
-      2.7002
+      "DeepSeek V4.1 Flash",
+      2.6852
      ]
     ],
     "others_share": 0
@@ -13360,8 +13436,8 @@
       5.7709
      ],
      [
-      "Claude Sonnet 5.5",
-      3.0992
+      "DeepSeek V4.1 Flash",
+      4.0062
      ],
      [
       "Jev",
@@ -13461,16 +13537,16 @@
       7.9535
      ],
      [
-      "Claude Sonnet 5.5",
-      4.8136
-     ],
-     [
       "GLM 5.3 Flash",
       3.7067
      ],
      [
       "Jev",
       3.3018
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.5499
      ]
     ],
     "others_share": 0
@@ -13570,16 +13646,16 @@
       6.8513
      ],
      [
-      "Claude Sonnet 5.5",
-      4.2559
-     ],
-     [
       "GLM 5.3 Flash",
       3.1318
      ],
      [
       "Jev",
       2.5839
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.3475
      ],
      [
       "Beam 1.0 Contributor",
@@ -13691,16 +13767,16 @@
       5.8648
      ],
      [
-      "Claude Sonnet 5.5",
-      4.1441
-     ],
-     [
       "Jev",
       2.4875
      ],
      [
       "GLM 5.3 Flash",
       2.4457
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.0108
      ],
      [
       "GLM 5.4",
@@ -13816,8 +13892,8 @@
       6.4081
      ],
      [
-      "Claude Sonnet 5.5",
-      4.5589
+      "DeepSeek V4.1 Flash",
+      2.3943
      ],
      [
       "Jev",
@@ -13937,12 +14013,12 @@
       6.1258
      ],
      [
-      "Claude Sonnet 5.5",
-      4.2577
-     ],
-     [
       "Jev",
       4.2335
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.5468
      ],
      [
       "GLM 5.4",
@@ -14062,8 +14138,8 @@
       3.9859
      ],
      [
-      "Claude Sonnet 5.5",
-      2.4587
+      "DeepSeek V4.1 Flash",
+      2.4259
      ],
      [
       "GLM 5.4",
@@ -14183,8 +14259,8 @@
       4.8072
      ],
      [
-      "Claude Sonnet 5.5",
-      3.033
+      "DeepSeek V4.1 Flash",
+      2.5906
      ],
      [
       "GLM 5.4",
@@ -14300,8 +14376,8 @@
       5.8143
      ],
      [
-      "Claude Sonnet 5.5",
-      4.1113
+      "DeepSeek V4.1 Flash",
+      3.6563
      ],
      [
       "Jev",
@@ -14421,12 +14497,12 @@
       5.7468
      ],
      [
-      "Claude Sonnet 5.5",
-      4.1399
-     ],
-     [
       "Jev",
       3.6551
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      3.0054
      ],
      [
       "GLM 5.4",
@@ -14542,8 +14618,8 @@
       5.6772
      ],
      [
-      "Claude Sonnet 5.5",
-      4.4341
+      "DeepSeek V4.1 Flash",
+      3.1495
      ],
      [
       "Jev",
@@ -14663,8 +14739,8 @@
       5.3767
      ],
      [
-      "Claude Sonnet 5.5",
-      4.0594
+      "DeepSeek V4.1 Flash",
+      2.6731
      ],
      [
       "GLM 5.4",
@@ -14788,12 +14864,12 @@
       5.4414
      ],
      [
-      "Claude Sonnet 5.5",
-      3.9732
-     ],
-     [
       "GLM 5.4",
       3.8505
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.7896
      ],
      [
       "Jev",
@@ -14913,12 +14989,12 @@
       4.2411
      ],
      [
-      "Claude Sonnet 5.5",
-      3.2745
-     ],
-     [
       "GLM 5.4",
       3.0245
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.079
      ],
      [
       "Jev",
@@ -15038,12 +15114,12 @@
       4.0194
      ],
      [
-      "Claude Sonnet 5.5",
-      3.02
-     ],
-     [
       "Jev",
       2.6785
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      1.922
      ],
      [
       "GLM 5.4",
@@ -15167,12 +15243,12 @@
       4.1921
      ],
      [
-      "Claude Sonnet 5.5",
-      4.1097
-     ],
-     [
       "Jev",
       3.1778
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.4392
      ],
      [
       "GLM 5.4",
@@ -15304,12 +15380,12 @@
       5.2156
      ],
      [
-      "Claude Sonnet 5.5",
-      4.695
-     ],
-     [
       "GLM 5.4",
       3.55
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.9127
      ],
      [
       "Jev",
@@ -15445,12 +15521,12 @@
       4.1051
      ],
      [
-      "Claude Sonnet 5.5",
-      3.851
-     ],
-     [
       "GLM 5.4",
       2.912
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.7078
      ]
     ],
     "others_share": 0
@@ -15582,8 +15658,8 @@
       4.9304
      ],
      [
-      "Claude Sonnet 5.5",
-      3.3068
+      "DeepSeek V4.1 Flash",
+      2.628
      ],
      [
       "GLM 5.4",
@@ -15719,8 +15795,8 @@
       5.0472
      ],
      [
-      "Claude Sonnet 5.5",
-      3.7353
+      "DeepSeek V4.1 Flash",
+      2.3933
      ],
      [
       "GLM 5.4",
@@ -15856,8 +15932,8 @@
       4.2239
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8362
+      "DeepSeek V4.1 Flash",
+      2.518
      ],
      [
       "GLM 5.4",
@@ -15993,8 +16069,8 @@
       4.1363
      ],
      [
-      "Claude Sonnet 5.5",
-      2.8611
+      "DeepSeek V4.1 Flash",
+      2.5417
      ],
      [
       "GLM 5.4",
@@ -16134,12 +16210,12 @@
       5.4077
      ],
      [
-      "Claude Sonnet 5.5",
-      3.4442
-     ],
-     [
       "GLM 5.4",
       3.0515
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      2.7662
      ]
     ],
     "others_share": 0
@@ -16279,8 +16355,8 @@
       4.3428
      ],
      [
-      "Claude Sonnet 5.5",
-      3.6921
+      "DeepSeek V4.1 Flash",
+      2.693
      ]
     ],
     "others_share": 0
@@ -16291,7 +16367,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      21.1089
+      21.1088
      ],
      [
       "Claude Sonnet 5.5",
@@ -16385,7 +16461,7 @@
     "shares": [
      [
       "Beam 1.0 Contributor",
-      15.6568
+      15.6567
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -16405,7 +16481,7 @@
      ],
      [
       "GPT-6 Luna",
-      4.9538
+      4.954
      ],
      [
       "Claude Opus 5.5",
@@ -16420,8 +16496,149 @@
       3.9337
      ],
      [
+      "DeepSeek V4.1 Flash",
+      3.2912
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-24",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      18.1151
+     ],
+     [
+      "GLM 5.4",
+      9.2859
+     ],
+     [
+      "GLM 5.3",
+      7.2944
+     ],
+     [
       "Claude Sonnet 5.5",
-      3.4135
+      6.9793
+     ],
+     [
+      "Grok 4.7",
+      5.0946
+     ],
+     [
+      "GPT-6.3 Astra",
+      4.0971
+     ],
+     [
+      "Claude Opus 5.6",
+      3.9917
+     ],
+     [
+      "Gemini 4 Neon",
+      3.8283
+     ],
+     [
+      "GPT-6.1 Sol",
+      3.0065
+     ],
+     [
+      "Kimi K3.1 Pro",
+      2.8141
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-24",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      24.3572
+     ],
+     [
+      "Jev 1.14.0",
+      6.9549
+     ],
+     [
+      "GPT-6 Luna",
+      6.7467
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      5.661
+     ],
+     [
+      "GLM 5.3 Flash",
+      4.6558
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      3.8845
+     ],
+     [
+      "Jev 1.16.0",
+      3.2357
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.5505
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.4163
+     ],
+     [
+      "Beam 1.0 Contributor",
+      2.3418
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-24",
+    "metric": "tokens",
+    "shares": [
+     [
+      "DeepSeek V4.1 Flash 1214",
+      13.7328
+     ],
+     [
+      "Beam 1.0 Contributor",
+      13.5518
+     ],
+     [
+      "GLM 5.3 Flash",
+      9.0214
+     ],
+     [
+      "Jev",
+      8.9982
+     ],
+     [
+      "GLM 5.4",
+      7.2933
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.4249
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      4.9347
+     ],
+     [
+      "GPT-6 Luna",
+      3.8296
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      3.5674
+     ],
+     [
+      "Claude Opus 5.5",
+      3.5449
      ]
     ],
     "others_share": 0

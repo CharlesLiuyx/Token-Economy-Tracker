@@ -1,13 +1,48 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-24",
- "fetched_at": "2026-12-24T02:43:42+00:00",
+ "snapshot_date": "2026-12-25",
+ "fetched_at": "2026-12-25T02:38:20+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-25T02:03:00+00:00"
+   },
+   {
+    "title": "Singapore to Bring Criminal Charges Against Megaspeed - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOak1MdzJEdVFJU0t2Y0tGSDNTR3gzMEhQUUVJN296OGtsSUdwT0pmQXZVdlRwMkoxRmJqTWZyRURiYm04NEpGSnIxTF9RWXRxRVN3MURuMnZmLURReGFGeEp6WGxlckE4dWxOWVJhYTJONE45Z1djQzV6cTd0UzBPQQ?oc=5",
+    "source_name": "The New York Times",
+    "source_url": "https://www.nytimes.com",
+    "published": "2026-12-24T16:45:13+00:00"
+   },
+   {
+    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd2xZb2t5RHlfVlFFVEhDT08wU003SGREUGxwWW1naVBqUmhQZ0dJRWpkRFN6aUdUYUc4LXRlVEJ3eDBXS0lnUGRhcGs0R0NNWUp6b0dENzhNNEdFb0dxcWswZE44SWRxYk03TzdPdVU3WmtMMnpmSWp4bW1RTXd5SVRQSmRSUncwQVBaZ0lvR0xjazNXR3hNaEJmN2ZlS0NfRmoyanpvRDJNWC1jVGctb1dNVE5XNXVGdTVEMm1JZTBsSk04QjF1QkRGOXFSODUwQV9wbmtMREpyVzcxLVhIVzhVVHhKd0lQN1lsNDV1S2N0TlJ5MnBmcUlOS0dpM0hWNmhNQWxQaDFmb1R5b283eEtreklvMFA4c1lWWXY0ekpxNjNjcU1MclJvd0M?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-24T12:00:00+00:00"
+   },
+   {
+    "title": "Megaspeed to face criminal charges in Singapore - report - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjBlZDRIa3hHQURvblFNZnRDY2RRMmJQelR5RTV1dnB0MWU5eE52YXM5YUpsdG5xX0lOXzJ4YmJsbWVNenpRdFN2UzhKNDZlcHRDLXBPc3FydGFYajJMUXF2VlpJMkZHV0dRUlVtV2Z2VHA0dzYyenp0TUpUdTNhN3RtdFoxS1JaOUlxWXhEYjNBSmFjcDExWXYzcDhabm8?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-24T11:20:18+00:00"
+   },
+   {
+    "title": "Data center safety: AI infrastructure risks - Data Center Dynamics",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelBSV25XQnV2REtzQTdpMmo3Yjk4UUhSNkE4X1RxSnBZd2JHQUp3cDNzM1BTQ21qb3hsUXpJbER3MllrSFFwby1PdkxkdEU4bFZFRGNJZTJLdkpYYVZISXE2cHpSR0VYUTVlU1BBVnJRNXUyZFYtZ3U0bHJ6TGV1bkhDdHhxNklVV0JGNFhfSXhFanhlVEotWQ?oc=5",
+    "source_name": "Data Center Dynamics",
+    "source_url": "https://www.datacenterdynamics.com",
+    "published": "2026-12-24T08:07:45+00:00"
+   },
    {
     "title": "After Years of AI Dominance, NVIDIA, AMD and Intel Turn Their Attention Back to Supercomputing - Data Center Frontier",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUUZIMEdGWEM5Y205RGROZm9jTlVGZFpSNF9xRFR5OVVjRTNhVlF5NEpBVG9laC1VcHhpQUk2SFZJdjBpdjhvSE9lM1pWY1l3SWRWZllkaWNUWkdDb3JVM3RDdW1QcHhqT0l6ZjhKTDZFUWdDU2RUNjFTbktQXzhiU2t5NGV4M09QU2FZanllSGpZM0l2VnBOYVNQOHp4QVZ0TFRLTmVBSFhZMkJOYjcyOVE3RFNtWGZDVUw4SzI5cEVVZzNiV2JoMlFMbTY2aGdMZ3VLZ1J6XzJmZlRZZGpLNGJidTBmTzRXSzRQVllEcnY1cHNwLVE?oc=5",
@@ -2072,41 +2107,6 @@
     "source_name": "Bloomberg",
     "source_url": "https://www.bloomberg.com",
     "published": "2026-11-19T00:54:00+00:00"
-   },
-   {
-    "title": "Powering the Next Phase of AI Data Centers: The Changing Role of Batteries - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNlhYMjlNeFJoYTA0WHBjRGlkLW9TeEpudU5uU0UzM3htd2ZkX3JsTmtCUVhYV2ROS29rT0lQdXkwaU5ieTh3bGVnR0habkNsVFI4QktqWEVydGFlcVEzMnk1YzV5VzRNRmQxejZnRVE3cTVCOS13WlhBY2xwWFBSOXNEcnQ5eTUxOVZSYzY4ejNxSGVkXzVBdXpGLW92dnZHV19RajBhd2c4ZTBBbXhUSXNNUzdVbTcwalVHLUVVdkM2eUt3V08tYWJjR3JjOEFF?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-19T00:06:10+00:00"
-   },
-   {
-    "title": "Senate Permitting Bill Authors Seek Data Center Exemption - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS054dkg3N3JBcWNoMVhiM0FmcjRKS1V1WE9OdHhKTWEwNXBtX1cwN21RRTlXcWVFM0dQLUszU1BUMEZSbE9PVXRMYWtQcUc4ZEhyWlR3NHoxb0FUaTdyY0FENTNtRGNLRE53X3hkZUxUek5BU1hxcGVtMV9SclVmTkRROVZsT01uXzlOallxZFBGU1dPaDJDUHhRRU5kejBqV3dYUG9XMUFEU0d1QVE?oc=5",
-    "source_name": "Bloomberg",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T23:48:34+00:00"
-   },
-   {
-    "title": "Microsoft CEO Satya Nadella calls Outlook outage a 'perfect storm.' Here's what went wrong - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzBNWUJudXptZ3JuNGctLTVyQlBUdzRjd1A5ai1Ec1dMbGNKc0h5QkVUd1Jqd2hpV1RtWFB2Zk9ucWEteXY0NmZSc2JSZXNFU0FNU0RqQkFyVkwwTktCeXBfcnBzWTJPM0hKVElGMjdYcElkdWpZU0JlZS1uODdHVzBteHQzZFh3R0NvMWs1b053bm1mUnVnVm5IZnE4eE1GOVFjRm5LTEtPN3PSAbABQVVfeXFMTjJVTUN2QXJUa29MSFhIdFhGdW9JTVhaNVVYaUdQS2FUX1BTTmpocXVYbXE3WHZ0bEZ3N1U2N2ZxYWtqajQ3WWdpUmg2SGhwZkNOVDk2cHA4WXRlN0pnb2pVNW00NDg5X1dOaVFObFVQZWk0T3A3em9iWEVfVWJrTktQd0pJNzJLRlhSYm9DbzQxT3dsUmlfX1R4ME56c1ZRaEo1aXQzb1NXOUViZDkzTHc?oc=5",
-    "source_name": "CNBC",
-    "source_url": "https://www.cnbc.com",
-    "published": "2026-11-18T23:39:21+00:00"
-   },
-   {
-    "title": "CATL CEO Pitches Plan to Power Data Centers as New Growth Engine - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT0NZZ2RwbVF5eHNTMXR1aFRBaVlnS01MTkxDeWU3VFVVX3daM2VlS1IzeGFCbFl2czhXRDROYW5TMjloS0NKaWFCRk9ONmZRR3pPZm5WODRZWFh3RWdDVm1QMGx2MnBoM25neGdna0lBLXVEWWN6dGtWTlUycktpUlB3SkdJM3hlZVNvd3R4NFN0VkROdWRRX1h4cXFCQlJlZ3phUmtnN1VxVUZYQUdocDRuWkE4QQ?oc=5",
-    "source_name": "Bloomberg",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T23:00:01+00:00"
-   },
-   {
-    "title": "Texas Resumes Data Center Environmental Permits After Pause - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRExObFJTUjhqSS1Tc1lJX05wMVFXVGh4el9JX1VxREFIWXBuQ3BvM0EyZ2lkcERJRERqM0RyakUzWnlzVE03My1mdGcxMTZZU053Q21mMXJET3hnMTBOa01wV0V4QUtBSXRFTWtfc1pBVm9pbGlCa2dSUFJva00xSW5kLTVSV0pTd3Uxc3kzcDU5dG9KSlJMTkpLTTR5SEJfVll4YkZLYm4tNU94Q2hF?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-18T22:12:38+00:00"
    }
   ],
   "queries": [
