@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-25
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-25 为 274.5 万亿 token，比前一天的 294.6 万亿低 6.8%，连续第二天回落。DeepSeek V4.1 Flash 1214 版从 124.6 万亿降到 110.7 万亿（−11%），占比 40.3%；DeepSeek 合计占 58.6%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 274.5T tokens on Dec 25, 6.8% below 294.6T a day earlier - a second straight decline. DeepSeek V4.1 Flash 1214 fell from 124.6T to 110.7T (-11%) to a 40.3% share; DeepSeek's combined share is 58.6%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: 腾讯 hy4.1-flash（版本日期 12-24）首次出现在 OpenRouter 用量数据里，首日 1.90 万亿 token、2172 万次请求，几乎全是输入 token（输出仅 118 亿）；上一代 hy4-flash 同期从 6.52 万亿降到 5.84 万亿。
+          en: "Tencent's hy4.1-flash (version dated Dec 24) appeared in OpenRouter usage data for the first time with 1.90T tokens and 21.7M requests on its first day, almost all input (only 11.8B output tokens). The previous hy4-flash fell from 6.52T to 5.84T over the same day."
+        source_url: "#p-or_top"
+      - tag: Model
+        text:
+          zh: 上线第四天，Claude Opus 5.6 的 OpenRouter 滚动 7 天用量从 0.65 万亿升到 0.96 万亿 token（+47%），Sonnet 5.6 从 0.31 万亿升到 0.45 万亿；Opus 5.5 从 7.52 万亿降到 6.77 万亿。Gemini Helium 为 0.50 万亿（前一天 0.39 万亿）。
+          en: "On its fourth day, Claude Opus 5.6's rolling 7-day usage on OpenRouter rose from 0.65T to 0.96T tokens (+47%) and Sonnet 5.6 from 0.31T to 0.45T, while Opus 5.5 fell from 7.52T to 6.77T. Gemini Helium reached 0.50T (0.39T a day earlier)."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: B300 租价中位数一周从 $9.94 降到 $8.76/小时（12-18 → 12-25，−12%），同期报价数从 23 条增到 44 条；H100 中位价 12-25 一天从 $3.40 跌到 $2.36，但样本只有 17 条报价，需再看几天。
+          en: "B300's median rental price fell from $9.94 to $8.76/hr over the week (Dec 18 to Dec 25, -12%) as its offer count rose from 23 to 44. H100's median dropped from $3.40 to $2.36 in one day on Dec 25, but on only 17 offers - worth watching for a few more days."
+        source_url: "#p-gpu_table"
   - date: 2026-12-24
     items:
       - tag: Token
