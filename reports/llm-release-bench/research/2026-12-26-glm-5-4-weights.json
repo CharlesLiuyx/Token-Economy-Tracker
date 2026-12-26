@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-26",
+ "model": "glm-5-4",
+ "sources": {
+  "model card": "https://huggingface.co/zai-org/GLM-5.4",
+  "license": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+  "developer docs (win-rate chart is an image)": "https://docs.z.ai/guides/llm/glm-5.4",
+  "SGLang cookbook": "https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.4",
+  "secondary (vLLM active params, first license version)": "https://dev.to/paullovelace/glm-54-open-weights-are-live-754b-loop-transformer-780gb-download-and-the-1-billion-dollar-1c2f"
+ },
+ "facts": {
+  "first_public_commit": "2026-12-23T11:21:22Z",
+  "license_updated": "2026-12-23T15:32:13Z",
+  "total_params": 753985860610,
+  "loop": {
+   "prelude_layers": 26,
+   "loop_layers": 28,
+   "coda_layers": 24,
+   "cycles": 2
+  },
+  "max_position_embeddings": 1048576,
+  "experts": "256 routed, 8 active"
+ },
+ "win_tie_lose_pct": {
+  "GLM-5.3": [
+   51.1,
+   25.7,
+   23.1
+  ],
+  "Kimi K3.1 Pro": [
+   41.8,
+   26.9,
+   31.3
+  ],
+  "DeepSeek-V4.1-Flash-1017": [
+   36.6,
+   30.2,
+   33.2
+  ]
+ },
+ "30B_ablation_baseline_vs_loop": {
+  "AIME25": [
+   19.17,
+   30.42
+  ],
+  "GPQA-Diamond": [
+   47.58,
+   56.26
+  ],
+  "AA-LCR": [
+   40.33,
+   47.67
+  ],
+  "MMLU-Pro": [
+   71.65,
+   75.05
+  ],
+  "IFBench": [
+   50.2,
+   53.47
+  ]
+ },
+ "caveats": [
+  "Z.ai publishes no absolute benchmark scores for GLM-5.4; the ablation is for a 30B test model, not GLM-5.4.",
+  "Active parameters are not stated by Z.ai: SGLang docs say about 42B, the vLLM recipe reportedly about 32B (not read directly).",
+  "The initial $10B license threshold is from secondary reports; only the current file ($1B) was read."
+ ]
+}

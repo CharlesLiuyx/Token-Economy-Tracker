@@ -97,3 +97,12 @@ def test_aa_values():
 def test_every_bench_column_has_a_card():
     """表头悬停卡片：每列都有题数、测什么、高分说明、例题、官方链接，中英齐全。"""
     assert bench_info_check.problems(*bench_info_check.load()) == []
+
+
+def test_weights_out():
+    """表里标着没开放权重、官方组织下已有同名仓库的，要报出来（GLM-5.4 漏过三天）。"""
+    ms = [{"id": "glm-5-4", "name": "GLM-5.4", "vendor": "zhipu", "open_weights": False},
+          {"id": "glm-5-3", "name": "GLM-5.3", "vendor": "zhipu", "open_weights": True}]
+    repos = {"zhipu": ["zai-org/GLM-5.4-BF16", "zai-org/GLM-5.4", "zai-org/GLM-5.3"]}
+    assert releases.weights_out(ms, repos) == [("zhipu", "glm-5-4", "zai-org/GLM-5.4")]
+    assert releases.weights_out(ms, {}) == []

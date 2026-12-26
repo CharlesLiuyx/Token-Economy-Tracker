@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-25",
+  "snapshot": "2026-12-26",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -18228,12 +18228,12 @@
    "short": "GLM-5.4",
    "vendor": "zhipu",
    "status": "public",
-   "open_weights": false,
+   "open_weights": true,
    "release": "2026-12-02",
    "release_star": true,
    "release_tip": {
-    "zh": "11 月 23 日宣布，同日开放给所有 GLM Coding Plan 用户；12 月 2 日上 Z.ai API。权重仍未放出，没给日期。〔高〕",
-    "en": "Announced Nov 23 and opened to all GLM Coding Plan users the same day; on the Z.ai API from Dec 2. Weights still not released, with no date. [high]"
+    "zh": "11 月 23 日宣布，同日开放给所有 GLM Coding Plan 用户；12 月 2 日上 Z.ai API。12 月 23 日在 Hugging Face 放出权重。〔高〕",
+    "en": "Announced Nov 23 and opened to all GLM Coding Plan users the same day; on the Z.ai API from Dec 2. Weights released on Hugging Face on Dec 23. [high]"
    },
    "price": {
     "in": 1.4,
@@ -18245,24 +18245,24 @@
    },
    "license": {
     "d": {
-     "zh": "未放出",
-     "en": "Not yet"
+     "zh": "自定义",
+     "en": "Custom"
     },
     "tip": {
-     "zh": "权重仍未放出：Z.ai 说安全加固后再放，没给日期；12 月 2 日 Hugging Face 上 zai-org 公开的最新模型仍是 GLM-5.3。API 开放后有几家第三方推理平台也上了它，但没有公开权重。许可证未公布。〔中〕",
-     "en": "Weights still not released: Z.ai says they will follow safety hardening, with no date; as of Dec 2 the newest public checkpoint under zai-org on Hugging Face is still GLM-5.3. Several third-party inference platforms serve it since the API opened, but there are no public weights. No license published. [medium]"
+     "zh": "GLM-5.4 License：MIT 式的自定义许可，可以商用、修改和再分发。但提供模型 API 服务、12 个月收入超过 10 亿美元的公司，商用前要通过 Z.ai 的安全审查（GLM-5.3 的门槛是 100 亿美元）。据报道文件初版也写 100 亿，当天改成 10 亿。〔高〕",
+     "en": "GLM-5.4 License: a custom, MIT-style license that allows commercial use, modification and redistribution. Companies that sell model API access and earn more than $1B over 12 months must first pass a Z.ai security review (the GLM-5.3 threshold is $10B). The first version of the file reportedly also said $10B and was changed the same day. [high]"
     }
    },
    "params": {
-    "d": "~750B / —",
+    "d": "754B / 42B",
     "tip": {
-     "zh": "Z.ai 说是「750B 级」，没给精确值，也没公布激活参数。结构：GLM-5 底座的 28 层在一次前向里跑两遍，权重共享（Loop Transformer）。〔低〕",
-     "en": "Z.ai calls it \"750B-scale\" without an exact figure and does not state active parameters. Design: the 28 layers of the GLM-5 base run twice per forward pass with shared weights (a Loop Transformer). [low]"
+     "zh": "总参数 754B（按 safetensors 算）。激活约 42B 出自 SGLang 的部署文档，Z.ai 没写；据转述 vLLM 的说明是约 32B。中间 28 层在一次前向里跑两遍、共用权重（Loop Transformer），按计算量折算约 56B。〔中〕",
+     "en": "754B total (from the safetensors). The 42B active figure is from SGLang's deployment docs, as Z.ai does not state it; vLLM's recipe reportedly says about 32B. The middle 28 layers run twice per forward pass with shared weights (a Loop Transformer), equal to about 56B of compute. [medium]"
     }
    },
    "row_tip": {
-    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；没填进表的：AA 模型页的 AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%（经 AlphaSignal、Kingy AI 转述，〔低〕）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
-    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table; Not in the table: an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 and 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro (via AlphaSignal and Kingy AI, [low]); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
+    "zh": "智谱的新旗舰，也是它第一个 Loop Transformer。Z.ai 称能力相当 2T–3T 参数的模型，这是厂商说法。Z.ai 没发分数表；没填进表的：AA 模型页的 AA-Omniscience 不幻觉率 88.06%；Z.ai 内部对比，对 GLM-5.3 胜 51.1% / 平 25.7% / 负 23.1%，对 Kimi K3.1 Pro 胜 41.8% / 平 26.9% / 负 31.3%，对 DeepSeek V4.1 Flash 1017 胜 36.6% / 平 30.2% / 负 33.2%（Z.ai 开发文档里的图）；第三方 KingBench 4 得 33.2 / 60（私有榜，口径和任何一列都不一致）。",
+    "en": "Zhipu's new flagship and its first Loop Transformer. Z.ai claims it matches models with 2T–3T parameters; that is the vendor's claim. Z.ai published no benchmark table. Not in the table: an AA-Omniscience non-hallucination rate of 88.06%; Z.ai's internal head-to-heads, 51.1% win / 25.7% tie / 23.1% loss against GLM-5.3 41.8% / 26.9% / 31.3% against Kimi K3.1 Pro and 36.6% / 30.2% / 33.2% against DeepSeek V4.1 Flash 1017 (chart in the Z.ai developer docs); and 33.2 / 60 on the third-party KingBench 4 (a private suite that matches no column)."
    },
    "scores": {
     "aa": {
@@ -22088,10 +22088,10 @@
     "en": "GLM-5.4 API"
    },
    "tip": {
-    "zh": "GLM-5.4 上 Z.ai API，价格同 GLM-5.3：$1.40 / $4.40。权重仍未放出。",
-    "en": "GLM-5.4 on the Z.ai API at GLM-5.3 pricing: $1.40 / $4.40. Weights still not released."
+    "zh": "GLM-5.4 上 Z.ai API，价格同 GLM-5.3：$1.40 / $4.40。权重 12 月 23 日放出。",
+    "en": "GLM-5.4 on the Z.ai API at GLM-5.3 pricing: $1.40 / $4.40. Weights followed on Dec 23."
    },
-   "open_weights": false
+   "open_weights": true
   },
   {
    "lane": "thinkingmachines",
@@ -22348,6 +22348,19 @@
     "en": "Gemini Helium for cyber: the cybersecurity version of Helium, limited to accounts approved for the Fairwind program. No separate price published."
    },
    "open_weights": false
+  },
+  {
+   "lane": "zhipu",
+   "date": "2026-12-23",
+   "label": {
+    "zh": "GLM-5.4 权重",
+    "en": "GLM-5.4 weights"
+   },
+   "tip": {
+    "zh": "GLM-5.4 权重在 Hugging Face 放出，GLM-5.4 License。",
+    "en": "GLM-5.4 weights released on Hugging Face under the GLM-5.4 License."
+   },
+   "open_weights": true
   }
  ],
  "t22": {
@@ -25531,6 +25544,33 @@
       "title": "Artificial Analysis model page: glm-5-4",
       "url": "https://artificialanalysis.ai/models/glm-5-4",
       "date": "2026-12-04",
+      "accessed": false
+     },
+     {
+      "title": {
+       "zh": "Hugging Face：GLM-5.4 模型卡与许可证",
+       "en": "Hugging Face: GLM-5.4 model card and license"
+      },
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "date": "2026-12-23",
+      "accessed": false
+     },
+     {
+      "title": {
+       "zh": "Z.ai 开发文档：GLM-5.4",
+       "en": "Z.ai developer docs: GLM-5.4"
+      },
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "date": "2026-12-02",
+      "accessed": false
+     },
+     {
+      "title": {
+       "zh": "SGLang 部署文档：GLM-5.4",
+       "en": "SGLang cookbook: GLM-5.4"
+      },
+      "url": "https://docs.sglang.io/cookbook/autoregressive/GLM/GLM-5.4",
+      "date": "2026-12-23",
       "accessed": false
      },
      {

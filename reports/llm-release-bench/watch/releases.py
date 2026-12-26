@@ -5,8 +5,9 @@
   python3 watch/releases.py --ignore 名字 原因   人工确认不进表的，记进 data/watch.json
 
 三类信号：厂商官方页面（正文里出现的模型名）、OpenRouter / Vercel 上架、Hugging Face 官方组织的新仓库。
-只报「没见过的名字」：不在 models.json，也不在 data/watch.json 的 ignore 里。候选不等于发布，要打开官方页确认。
-退出码：0＝没有候选；10＝有候选；2＝有来源抓取失败（失败的来源不能当成「没有新模型」，要换别的办法核对）。
+另外报「权重已放出」：表里标着没开放权重的模型，官方组织下出现了同名仓库（GLM-5.4 的权重就这样漏过三天）。
+其余只报「没见过的名字」：不在 models.json，也不在 data/watch.json 的 ignore 里。候选不等于发布，要打开官方页确认。
+退出码：0＝没有候选；10＝有候选或有权重放出；2＝有来源抓取失败（失败的来源不能当成「没有新模型」，要换别的办法核对）。
 """
 import argparse, datetime, html, json, re, sys
 from common import CONFIG, MODELS, fetch_all, load, save
@@ -27,6 +28,17 @@ def known_names(D, cfg):
         out |= {norm(m['id']), norm(m['name']), norm(m['short'])}
     for v in cfg['aliases'].values():
         out |= {norm(x) for x in v}
+    return out
+
+
+def weights_out(models, repos):
+    """表里标着没开放权重、Hugging Face 上却已有同名仓库的模型：[(厂商, 模型 id, 仓库)]。repos: {厂商: [仓库全名]}。"""
+    out = []
+    for m in models:
+        names = {norm(m['id']), norm(m['name'])}
+        for r in repos.get(m['vendor'], []):
+            if not m['open_weights'] and norm(r.split('/')[1]) in names:
+                out.append((m['vendor'], m['id'], r))
     return out
 
 
@@ -67,6 +79,7 @@ def main():
     pages = fetch_all(urls)
     failed = [(u, e) for u, (_, e) in pages.items() if e]
     found = {}   # (厂商, slug) -> [信号]
+    repos = {}   # 厂商 -> [Hugging Face 仓库全名]
 
     def hit(vendor, slug, why):
         slug = strip_variant(slug, suf)
@@ -88,6 +101,7 @@ def main():
         for o in v['hf']:
             body, err = pages[HF_URL.format(o)]
             for m in (json.loads(body) if not err else []):
+                repos.setdefault(k, []).append(m['id'])
                 if m['createdAt'][:10] >= since and re.search(v['name_re'], m['id'].split('/')[1]):
                     hit(k, norm(m['id'].split('/')[1]), f'Hugging Face {o} {m["createdAt"][:10]}')
         for u in v['official'] + v.get('feeds', []):
@@ -103,14 +117,17 @@ def main():
     print(f'扫描日 {datetime.date.today()}，厂商 {len(V)} 家，来源 {len(pages)} 个，失败 {len(failed)} 个')
     for (k, slug), why in sorted(found.items()):
         print(f'候选  {k:16}{slug:34}{" ｜ ".join(sorted(set(why)))}')
+    opened = weights_out(D['models'], repos)
+    for k, mid, repo in opened:
+        print(f'权重已放出  {k:16}{mid:34}{repo}：改 open_weights、许可证、参数量，加时间轴节点')
     for f in failed:
         print('抓取失败：', *f)
     missing = {v['key'] for v in load(MODELS.parent / 'vendors.json')['vendors']} ^ set(V)
     if missing:
         print('watch.json 和 vendors.json 的厂商对不上：', '、'.join(sorted(missing)))
-    if not found and not failed:
+    if not found and not opened and not failed:
         print('没有候选：本表已覆盖这些来源里出现的全部模型')
-    return 2 if failed or missing else 10 if found else 0
+    return 2 if failed or missing else 10 if found or opened else 0
 
 
 if __name__ == '__main__':
