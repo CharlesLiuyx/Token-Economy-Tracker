@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-26
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-26 为 266.7 万亿 token，比前一天的 274.5 万亿低 2.8%，连续第三天回落，比 12-23 的 307.4 万亿累计低 13%。DeepSeek V4.1 Flash 1214 版为 107.2 万亿，占比 40.2%；DeepSeek 合计占 58.0%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 266.7T tokens on Dec 26, 2.8% below 274.5T a day earlier - a third straight decline and 13% below 307.4T on Dec 23. DeepSeek V4.1 Flash 1214 stands at 107.2T, a 40.2% share; DeepSeek's combined share is 58.0%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: 腾讯 hy4.1-flash 进入 OpenRouter 第二天，滚动 7 天用量从 1.90 万亿升到 5.50 万亿 token，排全平台第 8，已超过上一代 hy4-flash（从 5.84 万亿降到 4.89 万亿）；输出仍只有 320 亿 token，几乎全是输入。
+          en: "On its second day in OpenRouter data, Tencent's hy4.1-flash rose from 1.90T to 5.50T tokens of rolling 7-day usage, 8th on the platform and already ahead of the previous hy4-flash (down from 5.84T to 4.89T). Output is still only 32.0B tokens - almost all of it is input."
+        source_url: "#p-or_top"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量从 0.96 万亿升到 1.16 万亿 token（+21%），Sonnet 5.6 从 0.45 万亿升到 0.57 万亿；Opus 5.5 从 6.77 万亿降到 5.86 万亿（−13%），仍约为 Opus 5.6 的 5 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter rose from 0.96T to 1.16T tokens (+21%) and Sonnet 5.6 from 0.45T to 0.57T, while Opus 5.5 fell from 6.77T to 5.86T (-13%), still about 5 times Opus 5.6."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: H200 租价中位数一周从 $4.61 降到 $3.79/小时（12-19 → 12-26，−18%），报价数 17 → 16 条；B200 自 12-20 起一直在 $7.50，B300 与前一天持平于 $8.76。
+          en: "H200's median rental price fell from $4.61 to $3.79/hr over the week (Dec 19 to Dec 26, -18%) on 17 and 16 offers. B200 has held at $7.50 since Dec 20, and B300 was flat from the previous day at $8.76."
+        source_url: "#p-gpu_table"
   - date: 2026-12-25
     items:
       - tag: Token
