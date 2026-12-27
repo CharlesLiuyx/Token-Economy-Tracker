@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-27
+    items:
+      - tag: Model
+        text:
+          zh: 腾讯 hy4.1-flash 进入 OpenRouter 第三天，滚动 7 天用量从 5.50 万亿升到 9.64 万亿 token（+75%），升到全平台第 4，仅次于三个 DeepSeek V4.1 Flash 版本；上一代 hy4-flash 从 4.89 万亿降到 4.17 万亿。输出仍只有 556 亿 token。
+          en: "On its third day in OpenRouter data, Tencent's hy4.1-flash rose from 5.50T to 9.64T tokens of rolling 7-day usage (+75%), now 4th on the platform behind only three DeepSeek V4.1 Flash versions. The previous hy4-flash fell from 4.89T to 4.17T. Output is still only 55.6B tokens."
+        source_url: "#p-or_top"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-27 为 270.1 万亿 token，比前一天的 266.7 万亿高 1.3%，止住连续三天的回落。DeepSeek V4.1 Flash 1214 版为 110.7 万亿，占比 41.0%；DeepSeek 合计占 57.7%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 270.1T tokens on Dec 27, 1.3% above 266.7T a day earlier, ending a three-day decline. DeepSeek V4.1 Flash 1214 stands at 110.7T, a 41.0% share; DeepSeek's combined share is 57.7%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量从 1.16 万亿升到 1.34 万亿 token（+16%），Sonnet 5.6 从 0.57 万亿升到 0.68 万亿；Opus 5.5 从 5.86 万亿降到 5.23 万亿（−11%），差距从约 5 倍缩到约 3.9 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter rose from 1.16T to 1.34T tokens (+16%) and Sonnet 5.6 from 0.57T to 0.68T, while Opus 5.5 fell from 5.86T to 5.23T (-11%), narrowing the gap from about 5x to about 3.9x."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: H100 租价中位数一周从 $3.40 降到 $2.16/小时（12-20 → 12-27，−36%），报价数均为 15 条；B200 结束一周的 $7.50 持平，升到 $7.75（报价 31 → 36 条）。
+          en: "H100's median rental price fell from $3.40 to $2.16/hr over the week (Dec 20 to Dec 27, -36%) on 15 offers both days. B200 ended a week flat at $7.50, rising to $7.75 (offers up from 31 to 36)."
+        source_url: "#p-gpu_table"
   - date: 2026-12-26
     items:
       - tag: Token
