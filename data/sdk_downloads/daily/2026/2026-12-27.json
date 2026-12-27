@@ -1,0 +1,66 @@
+{
+ "schema_version": 1,
+ "source": "sdk_downloads",
+ "snapshot_date": "2026-12-27",
+ "fetched_at": "2026-12-27T01:39:33+00:00",
+ "source_meta": {
+  "kind": "official-api"
+ },
+ "payload": {
+  "npm": {
+   "openai": {
+    "last-day": {
+     "downloads": 7343491,
+     "start": "2026-12-25",
+     "end": "2026-12-25"
+    },
+    "last-week": {
+     "downloads": 61309452,
+     "start": "2026-12-19",
+     "end": "2026-12-25"
+    }
+   },
+   "@anthropic-ai/sdk": {
+    "last-day": {
+     "downloads": 10208633,
+     "start": "2026-12-25",
+     "end": "2026-12-25"
+    },
+    "last-week": {
+     "downloads": 80865854,
+     "start": "2026-12-19",
+     "end": "2026-12-25"
+    }
+   },
+   "@google/genai": {
+    "last-day": {
+     "downloads": 4480492,
+     "start": "2026-12-25",
+     "end": "2026-12-25"
+    },
+    "last-week": {
+     "downloads": 35226238,
+     "start": "2026-12-19",
+     "end": "2026-12-25"
+    }
+   }
+  },
+  "pypi": {
+   "openai": {
+    "last_day": 12172584,
+    "last_month": 414350266,
+    "last_week": 93811004
+   },
+   "anthropic": {
+    "last_day": 5946195,
+    "last_month": 221163073,
+    "last_week": 50026301
+   },
+   "google-genai": {
+    "last_day": 4408598,
+    "last_month": 172014433,
+    "last_week": 38010440
+   }
+  }
+ }
+}

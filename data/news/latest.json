@@ -1,13 +1,27 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-26",
- "fetched_at": "2026-12-26T02:23:51+00:00",
+ "snapshot_date": "2026-12-27",
+ "fetched_at": "2026-12-27T01:39:35+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "This trucker was paid $220,000 in one year to haul data center loads - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWd5aFdWYUpkN3czUC1UcmdYZVZfN2RHRzI5SWZ5bjQtaHFhb3BGaXpmaF9HQzJYS05XbnhobWFQU3cyelhES1pmQ2Z0WDZTc1RzY183dlpRQzBzeUZlZUVoS0xoWGk5VXhfNnFaQmJhOFFwaWg0dkx6ZmZSeF9RNG5qUWozdmc5SUtWMFhYeTNUdUlD?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-26T11:00:00+00:00"
+   },
+   {
+    "title": "Big Tech Will Pay $200K for People Who Can Flip the Data Center NIMBYs - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXAwclI2RG55RTQxZFY4ajhYOGhpWUZUSTVpSHhVVV9WV0d4XzZrWWE5anRiUklZVW9LNVdKczR6eVZSeUtRb0Fac1VMdGJRN04xTXNhSFE0Q1pXTFREVUptSVcxLWVwbTJGVFBzalJlTzRTb0VkWnllQkdQLVI4djh6M1J4Rl95VTZhX1BBZmxBME9ZZmt1b0FqVXF6NUJVZEJvR1NaQnJPa2hOTEFBOE9mdw?oc=5",
+    "source_name": "Business Insider",
+    "source_url": "https://www.businessinsider.com",
+    "published": "2026-12-26T05:00:00+00:00"
+   },
    {
     "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
@@ -2093,20 +2107,6 @@
     "source_name": "markets.businessinsider.com",
     "source_url": "https://markets.businessinsider.com",
     "published": "2026-11-19T10:57:17+00:00"
-   },
-   {
-    "title": "How Nvidia Chips Ended Up Within Reach of China’s Military - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLVc5N1B2V0VEaE01RDFyU3NaYTNiV3pmb2dqRDVMMWpjenVCbGUwNTh6aHhKX3hLNnBEU3dFZWxFU3I2SkJqQUVEUC1TY0IzNkNnRHc5OUU3SEY3R0RGRFE5M0UwOThfQktjVHgtSUhyeW9XNjJlQm1qdnFMcGtJNVBLNzZtX00?oc=5",
-    "source_name": "The New York Times",
-    "source_url": "https://www.nytimes.com",
-    "published": "2026-11-19T01:54:54+00:00"
-   },
-   {
-    "title": "Blue Owl Plans $513 Million CMBS for Amazon-Leased Data Center - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUVaaktqamVpSXJCWjhzSEJrUkRaVUpKNUpEamI3VWpUMW43WlVraDRuY25BV19GUHNId04wNnZnTTVNc1EwNGtSMzcxdVliVXlHOHl1bzd0Wm41T19fa1c5MEI3c2lxMU1FRWlaWXllZmtqUGN3ZW1aQ0s3YjU4OE1vVkJnWlBVTHlhaURjQ0hfeW9KSW51SW9EWEZIX0ppUmtwVXZFM2NNLUJBMERhOU1R?oc=5",
-    "source_name": "Bloomberg",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-19T00:54:00+00:00"
    }
   ],
   "queries": [
