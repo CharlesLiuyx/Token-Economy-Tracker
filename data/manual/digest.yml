@@ -4,6 +4,28 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-28
+    items:
+      - tag: Model
+        text:
+          zh: 腾讯 hy4.1-flash 进入 OpenRouter 第四天，滚动 7 天用量从 9.64 万亿升到 13.89 万亿 token（+44%），升到全平台第 3，仅次于 DeepSeek V4.1 Flash 的 1214 版（118.2 万亿）和 1017 版（29.2 万亿）；上一代 hy4-flash 从 4.17 万亿降到 3.48 万亿。输出仍只有 798 亿 token。
+          en: "On its fourth day in OpenRouter data, Tencent's hy4.1-flash rose from 9.64T to 13.89T tokens of rolling 7-day usage (+44%), now 3rd on the platform behind only DeepSeek V4.1 Flash 1214 (118.2T) and 1017 (29.2T). The previous hy4-flash fell from 4.17T to 3.48T. Output is still only 79.8B tokens."
+        source_url: "#p-or_top"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-28 为 280.1 万亿 token，比前一天的 270.1 万亿高 3.7%，连续第二天回升，但仍比一周前（12-21）的 307.8 万亿低 9%。DeepSeek V4.1 Flash 1214 版为 118.2 万亿，占比 42.2%；DeepSeek 合计占 58.0%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 280.1T tokens on Dec 28, 3.7% above 270.1T a day earlier - a second straight rise, though still 9% below 307.8T a week earlier (Dec 21). DeepSeek V4.1 Flash 1214 stands at 118.2T, a 42.2% share; DeepSeek's combined share is 58.0%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量从 1.34 万亿升到 1.53 万亿 token（+14%），Sonnet 5.6 从 0.68 万亿升到 0.81 万亿；Opus 5.5 从 5.23 万亿降到 5.00 万亿，差距从约 3.9 倍缩到约 3.3 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter rose from 1.34T to 1.53T tokens (+14%) and Sonnet 5.6 from 0.68T to 0.81T, while Opus 5.5 fell from 5.23T to 5.00T, narrowing the gap from about 3.9x to about 3.3x."
+        source_url: "#p-or_tracked"
+      - tag: GPU
+        text:
+          zh: B300 租价中位数一周从 $9.38 降到 $8.75/小时（12-21 → 12-28，−7%），报价从 35 条增到 62 条；A100 同期从 $0.94 降到 $0.80（−15%）。H100 从前一天的 $2.16 回升到 $2.67，但报价只有 11 条，样本偏少。
+          en: "B300's median rental price fell from $9.38 to $8.75/hr over the week (Dec 21 to Dec 28, -7%) as offers rose from 35 to 62; A100 fell from $0.94 to $0.80 (-15%) over the same week. H100 rebounded from $2.16 the previous day to $2.67, but on only 11 offers - a thin sample."
+        source_url: "#p-gpu_table"
   - date: 2026-12-27
     items:
       - tag: Model
