@@ -1,13 +1,34 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-28",
- "fetched_at": "2026-12-28T02:13:07+00:00",
+ "snapshot_date": "2026-12-29",
+ "fetched_at": "2026-12-29T03:46:11+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave - The Information",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZ2Y1hkTG1NbjZ6NEtCelM3UHF3cjlEMTdlN1gzekdkR04zblJRbTRJa1hTXzJ0R0NmTGFjYU10azJHY1VMUk9TRVlVNk5kV215cHR4UlBQLVdQRjZXYjhKOTZxVUFtalRxZWwyaVhlam03ejMyNmt1eG9nY2ptdEVQSk5XSWdDMy1tMDI2SFFIdjU5M1UzbTJMWG8?oc=5",
+    "source_name": "The Information",
+    "source_url": "https://www.theinformation.com",
+    "published": "2026-12-28T15:00:00+00:00"
+   },
+   {
+    "title": "Fluidstack’s Messy Race to Build AI Data Centers - The Information",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFDQmQxZUphMjlYRWhWRXoxd1dQT2hlRkhfOU1BQU1Ycmp4ZGotVmVkLTVEYTVEUXcwekpaV3NGWmlUQWV3a0NpbEI2TVRidGVGREJXdnNJc3NvYlc0ZFJxWEMzZ0w4U0puUXBVZEJVQS1NVElwOEZDaVEyMWV2Q184T1ZEYjE3bUdfSA?oc=5",
+    "source_name": "The Information",
+    "source_url": "https://www.theinformation.com",
+    "published": "2026-12-28T14:00:00+00:00"
+   },
+   {
+    "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVVMzTWxTV0Nzc2hvTUV6bWRMU3Y0dk5VMnhPUFVzMjZYNEdqTzV0NWNwZDRhSWNIUmxuaktFWWZpeDlSLU1pU2FKWWZ4ZVY5SUtVYzMwSHQwNHRjNm8xdDhxQTlIbXc5UlVMOGVJMU5KUXVOSG02MzFfTVdpUXpfcFdqRHNXNjgzbUs5NmRlWTNsTjFzYXZMdnpEOUFDTk9kLWF2UzlVdEpLR3MwMnlHVlBCOENtc1RpamdnVWk4YV9heVpsTXZxUTNBLVNXYnNscXNZVUFGQXk3U0VZLWpjNWt4T3VERjVZV2tfU2pCYnZEVS1VTGFjTlBGNnhKQmJrYWFYQ1hPSE9rNFpnWVpqYlUwVFRaanFEUnlMV2QxNVd6NWQ2R3oyWi0yTlVuSDZhQjB3ZkZueFA?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-28T12:24:33+00:00"
+   },
    {
     "title": "This trucker was paid $220,000 in one year to haul data center loads - Business Insider",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWd5aFdWYUpkN3czUC1UcmdYZVZfN2RHRzI5SWZ5bjQtaHFhb3BGaXpmaF9HQzJYS05XbnhobWFQU3cyelhES1pmQ2Z0WDZTc1RzY183dlpRQzBzeUZlZUVoS0xoWGk5VXhfNnFaQmJhOFFwaWg0dkx6ZmZSeF9RNG5qUWozdmc5SUtWMFhYeTNUdUlD?oc=5",
@@ -2086,27 +2107,6 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-11-19T11:16:24+00:00"
-   },
-   {
-    "title": "Nscale brings Nvidia Vera Rubin NVL72 rack online - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT3Z6RmhOQlF6WE1rVmtuVXVVSW5QbVZqWmhKTjZ4bmk2UWRXejdMUTRmR2RtbW4xQk9oaEtOcXlDRGkzcXR2N21ZVTc3akJzMmxhTWtVMURwcU5qNkd3X2Jibm1feHc4NWF0ZG9DODdLSjRrSUVxNGJwNk1lRXY2QW9RRG8zNVA4SWRqUDlRbEZDTE9zUkMwUQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-19T11:11:24+00:00"
-   },
-   {
-    "title": "IEA Sees Data Center Boom Pushing Power Grids to the Limit - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYjJIYkhXNkJlLWpTaVVEUzdGTW1WNy1yWHFmbkh6SjYzbXM2VVNfaGdpS3VYaXkza1ZNMnJMWUl2R0E3SndMTkxPcVc0aU1aejdRc05KSWdibjhIWV93RGs5MmU4SEFOTEVBU3VRRTZMUE9KSF9XYjVTM2U0bEdtb1BfeEdQaGNEYk84RHhJSDJnaHNKelhrbm9vTWg3SDJfZHlXMnp0U0k2SDZpUWc?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-19T11:03:08+00:00"
-   },
-   {
-    "title": "ElectroIQ Brings Project, Lead-Time and Procurement Intelligence to the Power Transformer Market - markets.businessinsider.com",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbl9Dem4zT3JNbEtmWFR0R0JtRU5PeWJpdXJubUNzOFdzalliU2VWdTRtaVFhVUc3MlhEeXA3a0RYcUhob09hRFBWekxOMnh0Uk5LWnJ5dHN1Rzl6ZlVRUTNtYUt6ZXFkWEpSdjAySTlfTGNZREhvczFtaFdJWnN4U1NpQTluWmxhNTdlUUhoZmtyRFpQV2V0emtKeEFlZzg2OFBqMEo5OFllUXl5MVdmNnJqRzJMRWZTZkYzZXljNW9EMVBFclcwSExNZUNTX2NmbXNrQnQ0aTFtLVlzUzhlVVk5d21TSVpNVVE?oc=5",
-    "source_name": "markets.businessinsider.com",
-    "source_url": "https://markets.businessinsider.com",
-    "published": "2026-11-19T10:57:17+00:00"
    }
   ],
   "queries": [
