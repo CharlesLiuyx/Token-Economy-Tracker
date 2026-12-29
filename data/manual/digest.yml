@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-29
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-29 为 288.2 万亿 token，比前一天的 280.1 万亿高 2.9%，连续第三天回升，比一周前（12-22）的 307.3 万亿低 6%。DeepSeek V4.1 Flash 1214 版为 125.0 万亿，占比 43.4%；DeepSeek 合计占 58.1%。腾讯 hy4.1-flash 从 13.89 万亿升到 18.20 万亿（+31%），仍排第 3。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 288.2T tokens on Dec 29, 2.9% above 280.1T a day earlier - a third straight rise, and 6% below 307.3T a week earlier (Dec 22). DeepSeek V4.1 Flash 1214 stands at 125.0T, a 43.4% share; DeepSeek's combined share is 58.1%. Tencent's hy4.1-flash rose from 13.89T to 18.20T (+31%) and stays 3rd."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: Kimi K3.2 Flash 12-26 起出现在 OpenRouter 数据里，第四天滚动 7 天用量从 0.97 万亿升到 1.69 万亿 token（+74%），排全平台第 27；同厂 Kimi K3.1 Pro 为 5.68 万亿。12-22 发布时 Moonshot 说 API 要在未来几周放出。
+          en: "Kimi K3.2 Flash has appeared in OpenRouter data since Dec 26; on its fourth day its rolling 7-day usage rose from 0.97T to 1.69T tokens (+74%), 27th on the platform, versus 5.68T for Moonshot's Kimi K3.1 Pro. At the Dec 22 launch Moonshot said the API would follow in the coming weeks."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量从 1.53 万亿升到 1.73 万亿 token（+13%），Sonnet 5.6 从 0.81 万亿升到 0.98 万亿（+22%）；Opus 5.5 从 5.00 万亿降到 4.60 万亿，差距从约 3.3 倍缩到约 2.7 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter rose from 1.53T to 1.73T tokens (+13%) and Sonnet 5.6 from 0.81T to 0.98T (+22%), while Opus 5.5 fell from 5.00T to 4.60T, narrowing the gap from about 3.3x to about 2.7x."
+        source_url: "#p-or_tracked"
   - date: 2026-12-28
     items:
       - tag: Model
