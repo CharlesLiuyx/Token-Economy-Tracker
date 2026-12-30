@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-30
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-30 为 285.1 万亿 token，比前一天的 288.2 万亿低 1.1%，结束连续三天回升，比一周前（12-23）的 307.4 万亿低 7%。DeepSeek V4.1 Flash 1214 版从 125.0 万亿降到 121.2 万亿，占比 42.5%；DeepSeek 合计占比从 58.1% 降到 56.9%。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 285.1T tokens on Dec 30, 1.1% below 288.2T a day earlier, ending a three-day rise, and 7% below 307.4T a week earlier (Dec 23). DeepSeek V4.1 Flash 1214 fell from 125.0T to 121.2T, a 42.5% share; DeepSeek's combined share slipped from 58.1% to 56.9%."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: MiniMax M4 在 OpenRouter 的滚动 7 天用量从 2.50 万亿升到 3.55 万亿 token（+42%），排全平台第 10；腾讯 hy4.1-flash 从 18.20 万亿升到 21.58 万亿（+19%），稳居第 3，上一代 hy4-flash 从 2.55 万亿降到 1.58 万亿。
+          en: "MiniMax M4's rolling 7-day usage on OpenRouter rose from 2.50T to 3.55T tokens (+42%), 10th on the platform; Tencent's hy4.1-flash rose from 18.20T to 21.58T (+19%) and holds 3rd, while the previous hy4-flash fell from 2.55T to 1.58T."
+        source_url: "#p-or_top"
+      - tag: Model
+        text:
+          zh: Claude Opus 5.6 在 OpenRouter 的滚动 7 天用量持平（1.73 万亿 → 1.72 万亿 token），Sonnet 5.6 从 0.98 万亿升到 1.10 万亿；Opus 5.5 从 4.60 万亿降到 4.23 万亿，与 Opus 5.6 的差距从约 2.7 倍缩到约 2.5 倍。
+          en: "Claude Opus 5.6's rolling 7-day usage on OpenRouter was flat (1.73T to 1.72T tokens) and Sonnet 5.6 rose from 0.98T to 1.10T, while Opus 5.5 fell from 4.60T to 4.23T, narrowing its lead over Opus 5.6 from about 2.7x to about 2.5x."
+        source_url: "#p-or_tracked"
   - date: 2026-12-29
     items:
       - tag: Token
