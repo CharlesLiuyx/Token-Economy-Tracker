@@ -1,13 +1,34 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-29",
- "fetched_at": "2026-12-29T04:14:47+00:00",
+ "snapshot_date": "2026-12-30",
+ "fetched_at": "2026-12-30T02:46:15+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nomads at the Frontier: What the Data Center Industry Still Has to Figure Out - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ3FNQnpvRTVoYnRJMnYtNFhQWi1HcmZUYWdsM25oWHpmU3NPREtZbkJOS3lTTklMUEJDWW5KVFB1TmNvVkRpR3M2Y0dIRnM3dmxERzZwbG9aTmZFckhBOFNDYmwteEUtS2pwZjBRR251ZVQ5aFpmYjJSNjhQNHFLRzJMc1JTZmhMXzJJQkZKY1lEM2N3ZGpGdkg0RlpGeUZnTlFKWXoxX01objJNMmFsdHh5NzFOSHVEWVRKdlRqOFJnV09BWVMzY0JwcklPS25IcExXbS13?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-29T17:52:22+00:00"
+   },
+   {
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-29T15:06:39+00:00"
+   },
+   {
+    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPQlk3LUxLWlFLSHhBNXRFZHNGWG5aT0RMUDg2eXVCMGt0YzFFOHg1ZU1Wc25FUHZadWY3ZUdhWGt3UFcyZ2hpWjU1eWJxQnhxVWRrV3hfaTdVRzZ3T3VKdnF0ZzRFZ3E5ckM0ZEhWeHNjODJuSWh6S25BaVMxcFdTRFgtUHJLTGZKODUtYVp5a3dycXU3LXZKWjFnbzFETWJuTU45YWc5WldHWUtOeUJUUXJoY2xoLXpQQ2RZRDJvRzRVRUxwNXQ3RnRWZWwybXdVMTdfSFRCNU1HRTFjdHFjWkJEMklheHBuTUJITjNCZVk1S2hqNVRCYTlxdEMybmFXQWxsa2JuVzhQTmEtNHFNVWk0clFJbkZMbkl6UW40NmpOQXk4NXJOOW8zbXFQN25mY0hpbVluMkJicUljR09fOVd2RnZmVUFuU3hSa2ZWV2JGR3BTbTFoTTVSVHA3dHFpR2d4ZXFRNlExVU0?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-29T14:15:49+00:00"
+   },
    {
     "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave - The Information",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZ2Y1hkTG1NbjZ6NEtCelM3UHF3cjlEMTdlN1gzekdkR04zblJRbTRJa1hTXzJ0R0NmTGFjYU10azJHY1VMUk9TRVlVNk5kV215cHR4UlBQLVdQRjZXYjhKOTZxVUFtalRxZWwyaVhlam03ejMyNmt1eG9nY2ptdEVQSk5XSWdDMy1tMDI2SFFIdjU5M1UzbTJMWG8?oc=5",
@@ -2086,27 +2107,6 @@
     "source_name": "The New York Times",
     "source_url": "https://www.nytimes.com",
     "published": "2026-11-19T13:55:56+00:00"
-   },
-   {
-    "title": "Can US Data Centers Ditch the Grid and Supply Their Own Power? - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUlFUlRBZ0VwZjFSN2oyR2t6Ny1LcWlycjJjTW5oWWI0eVBuX3dBVDRpdHVndjBuZEJSMFpZSkhvSzczUWZhb2hZV0MtanNBS0w2a0stNHIwSGtrNTFNWGFRVW1kV3hUekFmanRVZWlxQXVlUDB4QnZSNGxvdXducURWS0MwVFJQQnZzNmlQVEJjaWd6LTNmX2xfZFVUU0s4Z3dHSVZPM1JhV004Y3V4RERSdllfaVBLYVVZM2YxMVQ3QQ?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-19T12:00:00+00:00"
-   },
-   {
-    "title": "Microsoft begins work on Westgate data center in New Zealand - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbG9sMFYwWEkybTB3a0I4WGo5VFYwUEl0b0p5blA0eW5TTWZNMzY3ZllxbGRoX05MVW1rRFRNX1B0elJCaWExNzB1OTRyQUN4dG9YSzdkZGVPT01rUThGLUkxNkE2cV83MVYxRXdrYVdTVTU1cm12dElqX0tSc0wwRVozeVphMW00eXZhMHl2RE8tRDlMNy1oUUlGc1lJV1JsY0tuT1BFTQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-19T11:41:24+00:00"
-   },
-   {
-    "title": "Nvidia sells more than half of Nokia stake - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTDdPX29fYjhPNThGd1VtQWhkR2tHLU54YTRYMXo3SllZX1FwMDZQTjd6U0I3NVlIeVpBODdsRW1ZS05qVUUxXzZpQTA1YXJOUXJ4czI2bnJvM0s1NWU1SmJWbGlIdFZiM2h6V0lBbmFkalpDZWZHeFpVX1YxRk1YZDJMUVJZQVlpdXdfZG9UVQ?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-19T11:16:24+00:00"
    }
   ],
   "queries": [

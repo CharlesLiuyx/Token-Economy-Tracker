@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T04:14:50+00:00",
- "build_date": "2026-12-29",
+ "generated_at": "2026-12-30T02:46:22+00:00",
+ "build_date": "2026-12-30",
  "model": "damped_trend",
  "backtest_horizon_days": 120,
  "companies": {
@@ -29,8 +29,8 @@
       "s_obs": 0.02
      }
     ],
-    "k_per_day": 0.00036259740026161024,
-    "mom_implied": 0.0111,
+    "k_per_day": 0.0003605848185121549,
+    "mom_implied": 0.011,
     "mom_at_last_anchor": 0.0131,
     "backtest_rmse_log": 0.2639,
     "baseline_backtest_rmse_log": 0.3193,
@@ -91,9 +91,9 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 84472697184,
-    "usd_per_hour": 1276242,
-    "mom_implied": 0.0111
+    "arr_at_build": 84503247203,
+    "usd_per_hour": 1269617,
+    "mom_implied": 0.011
    },
    "anchors": [
     {
@@ -1646,8 +1646,8 @@
       "s_obs": 0.02
      }
     ],
-    "k_per_day": 0.001705989180576167,
-    "mom_implied": 0.0533,
+    "k_per_day": 0.0017026476784058628,
+    "mom_implied": 0.0532,
     "mom_at_last_anchor": 0.0565,
     "backtest_rmse_log": 0.1065,
     "baseline_backtest_rmse_log": 0.1349,
@@ -1753,9 +1753,9 @@
     ]
    },
    "realtime": {
-    "arr_at_build": 55108711282,
-    "usd_per_hour": 3917425,
-    "mom_implied": 0.0533
+    "arr_at_build": 55202714123,
+    "usd_per_hour": 3916421,
+    "mom_implied": 0.0532
    },
    "anchors": [
     {
