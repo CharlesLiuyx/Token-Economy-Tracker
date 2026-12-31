@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-30",
- "fetched_at": "2026-12-30T02:45:52+00:00",
+ "snapshot_date": "2026-12-31",
+ "fetched_at": "2026-12-31T02:49:27+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -13,11 +13,11 @@
     "h100_equivalents": 1475492.6730672056,
     "power_mw": 1246.0,
     "capital_cost_busd": 47.200972,
-    "owner": "SpaceXAI",
+    "owner": "SpaceXSI",
     "users": [
      "Anthropic",
      " Cursor",
-     " SpaceXAI",
+     " SpaceXSI",
      " Reflection"
     ],
     "chip_types": [
@@ -229,7 +229,7 @@
     "h100_equivalents": 275795.85649317835,
     "power_mw": 340.0,
     "capital_cost_busd": 12.87988,
-    "owner": "SpaceXAI",
+    "owner": "SpaceXSI",
     "users": [
      "Anthropic"
     ],
@@ -293,6 +293,20 @@
     "owner": "",
     "users": [],
     "chip_types": [],
+    "country": "United States"
+   },
+   {
+    "name": "Anthropic Barber Lake",
+    "h100_equivalents": 234461.84941889843,
+    "power_mw": 168.0,
+    "capital_cost_busd": 6.3641760000000005,
+    "owner": "Cipher Mining",
+    "users": [
+     "Anthropic"
+    ],
+    "chip_types": [
+     "TPU v7"
+    ],
     "country": "United States"
    },
    {
@@ -1118,9 +1132,9 @@
     "h100_equivalents": 11470.43961596766,
     "power_mw": 17.32971,
     "capital_cost_busd": 0.6564840742199999,
-    "owner": "SpaceXAI",
+    "owner": "SpaceXSI",
     "users": [
-     "SpaceXAI"
+     "SpaceXSI"
     ],
     "chip_types": [
      "H100",
@@ -1146,18 +1160,6 @@
     "power_mw": 0.0,
     "capital_cost_busd": 0.0,
     "owner": "AI XPV Platform",
-    "users": [
-     "Anthropic"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "Anthropic Barber Lake",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Cipher Mining",
     "users": [
      "Anthropic"
     ],
@@ -1376,6 +1378,18 @@
     "owner": "Meta",
     "users": [
      "Meta"
+    ],
+    "chip_types": [],
+    "country": "United States"
+   },
+   {
+    "name": "Starbase",
+    "h100_equivalents": 0.0,
+    "power_mw": 0.0,
+    "capital_cost_busd": 0.0,
+    "owner": "SpaceXSI",
+    "users": [
+     "SpaceXSI"
     ],
     "chip_types": [],
     "country": "United States"
@@ -1625,35 +1639,35 @@
     "date": "2027-04-15",
     "it_power_mw": 1059.0,
     "power_mw": 1377.0,
-    "h100_equivalents": 1309072.7640222334
+    "h100_equivalents": 1337744.16371905
    },
    {
     "site": "Meta Prometheus",
     "date": "2027-05-06",
     "it_power_mw": 1213.0,
     "power_mw": 1577.0,
-    "h100_equivalents": 1699629.2572006064
+    "h100_equivalents": 1797222.435573522
    },
    {
     "site": "Meta Prometheus",
     "date": "2027-07-14",
     "it_power_mw": 1277.0,
     "power_mw": 1660.0,
-    "h100_equivalents": 1862100.757958565
+    "h100_equivalents": 1988365.336028297
    },
    {
     "site": "Meta Prometheus",
     "date": "2027-09-30",
     "it_power_mw": 1421.0,
     "power_mw": 1848.0,
-    "h100_equivalents": 2227661.5967660435
+    "h100_equivalents": 2418436.988377969
    },
    {
     "site": "Meta Prometheus",
     "date": "2028-07-01",
     "it_power_mw": 1421.0,
     "power_mw": 1848.0,
-    "h100_equivalents": 2227661.5967660435
+    "h100_equivalents": 2418436.988377969
    },
    {
     "site": "Anthropic-Amazon New Carlisle",
@@ -1947,21 +1961,21 @@
     "date": "2028-09-01",
     "it_power_mw": 737.0,
     "power_mw": 885.0,
-    "h100_equivalents": 1379484.5881758465
+    "h100_equivalents": 1546235.4724608387
    },
    {
     "site": "Microsoft Fairwater Wisconsin",
     "date": "2029-02-01",
     "it_power_mw": 1657.0,
     "power_mw": 1988.0,
-    "h100_equivalents": 4133400.707427994
+    "h100_equivalents": 4300151.591712987
    },
    {
     "site": "Microsoft Fairwater Wisconsin",
     "date": "2030-03-30",
     "it_power_mw": 2347.0,
     "power_mw": 2816.0,
-    "h100_equivalents": 7124810.510358767
+    "h100_equivalents": 7276402.223345124
    },
    {
     "site": "Google Fort Wayne",
@@ -2543,6 +2557,41 @@
     "it_power_mw": 238.0,
     "power_mw": 333.0,
     "h100_equivalents": 242546.7407781708
+   },
+   {
+    "site": "Anthropic Barber Lake",
+    "date": "2025-09-18",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Barber Lake",
+    "date": "2025-11-29",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Barber Lake",
+    "date": "2026-07-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Barber Lake",
+    "date": "2026-12-30",
+    "it_power_mw": 168.0,
+    "power_mw": 244.0,
+    "h100_equivalents": 234461.84941889843
+   },
+   {
+    "site": "Anthropic Barber Lake",
+    "date": "2027-04-30",
+    "it_power_mw": 207.0,
+    "power_mw": 300.0,
+    "h100_equivalents": 288529.5603840323
    },
    {
     "site": "Bridge Data Centres MY06",
@@ -3445,7 +3494,7 @@
     "date": "2028-08-01",
     "it_power_mw": 284.0,
     "power_mw": 389.0,
-    "h100_equivalents": 585421.9302678121
+    "h100_equivalents": 661637.1905002525
    },
    {
     "site": "Meta Eagle Mountain",
@@ -4530,7 +4579,7 @@
     "date": "2027-12-31",
     "it_power_mw": 145.0,
     "power_mw": 196.0,
-    "h100_equivalents": 226233.83274381
+    "h100_equivalents": 257590.57857503791
    },
    {
     "site": "Envision Galaxy Ulanqab",
@@ -4894,7 +4943,7 @@
     "date": "2027-09-30",
     "it_power_mw": 233.0,
     "power_mw": 280.0,
-    "h100_equivalents": 540677.109651339
+    "h100_equivalents": 631632.1374431531
    },
    {
     "site": "xAI QTS Atlanta",
@@ -5002,41 +5051,6 @@
     "h100_equivalents": 234461.84941889843
    },
    {
-    "site": "Anthropic Barber Lake",
-    "date": "2025-09-18",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Anthropic Barber Lake",
-    "date": "2025-11-29",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Anthropic Barber Lake",
-    "date": "2026-07-30",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Anthropic Barber Lake",
-    "date": "2026-12-30",
-    "it_power_mw": 168.0,
-    "power_mw": 244.0,
-    "h100_equivalents": 234461.84941889843
-   },
-   {
-    "site": "Anthropic Barber Lake",
-    "date": "2027-04-30",
-    "it_power_mw": 207.0,
-    "power_mw": 300.0,
-    "h100_equivalents": 288529.5603840323
-   },
-   {
     "site": "Anthropic River Bend",
     "date": "2025-09-01",
     "it_power_mw": 0.0,
@@ -5090,7 +5104,7 @@
     "date": "2027-06-30",
     "it_power_mw": 92.0,
     "power_mw": 124.0,
-    "h100_equivalents": 232945.93228903486
+    "h100_equivalents": 274381.0005053057
    },
    {
     "site": "CoreWeave Muskogee OK",
@@ -5146,14 +5160,14 @@
     "date": "2027-09-17",
     "it_power_mw": 336.0,
     "power_mw": 470.0,
-    "h100_equivalents": 853966.649823143
+    "h100_equivalents": 1005558.3628094997
    },
    {
     "site": "Crusoe Abilene Expansion",
     "date": "2027-11-11",
     "it_power_mw": 672.0,
     "power_mw": 941.0,
-    "h100_equivalents": 1707933.299646286
+    "h100_equivalents": 2006063.6685194543
    },
    {
     "site": "EcoDataCenter 2",
@@ -5181,14 +5195,14 @@
     "date": "2027-06-30",
     "it_power_mw": 24.0,
     "power_mw": 34.0,
-    "h100_equivalents": 69460.58615462355
+    "h100_equivalents": 81716.7761495705
    },
    {
     "site": "EcoDataCenter 2",
     "date": "2028-06-30",
     "it_power_mw": 48.0,
     "power_mw": 67.0,
-    "h100_equivalents": 138912.3294593229
+    "h100_equivalents": 163424.70944921678
    },
    {
     "site": "Goodnight",
@@ -5244,7 +5258,7 @@
     "date": "2027-10-01",
     "it_power_mw": 1006.0,
     "power_mw": 1294.1,
-    "h100_equivalents": 2278928.7518948964
+    "h100_equivalents": 2637695.8059626073
    },
    {
     "site": "Google Cedar Rapids",
@@ -5356,7 +5370,7 @@
     "date": "2028-01-01",
     "it_power_mw": 422.0,
     "power_mw": 570.0,
-    "h100_equivalents": 855159.1712986357
+    "h100_equivalents": 971308.7417887823
    },
    {
     "site": "Meta Hyperion",
@@ -5391,14 +5405,14 @@
     "date": "2028-12-31",
     "it_power_mw": 1117.0,
     "power_mw": 1508.0,
-    "h100_equivalents": 2835795.8564931783
+    "h100_equivalents": 3336230.4194037393
    },
    {
     "site": "Meta Hyperion",
     "date": "2029-12-31",
     "it_power_mw": 2064.0,
     "power_mw": 2786.0,
-    "h100_equivalents": 5239919.151086408
+    "h100_equivalents": 6164386.0535624055
    },
    {
     "site": "Microsoft Narvik Norway",
@@ -5468,7 +5482,7 @@
     "date": "2027-03-01",
     "it_power_mw": 214.0,
     "power_mw": 300.0,
-    "h100_equivalents": 545730.1667508843
+    "h100_equivalents": 641738.2516422436
    },
    {
     "site": "OpenAI Stargate Michigan",
@@ -5587,70 +5601,70 @@
     "date": "2027-08-15",
     "it_power_mw": 140.0,
     "power_mw": 196.0,
-    "h100_equivalents": 355229.9140980293
+    "h100_equivalents": 417887.8221323901
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2027-10-19",
     "it_power_mw": 280.0,
     "power_mw": 392.0,
-    "h100_equivalents": 712481.0510358767
+    "h100_equivalents": 833754.4214249621
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2027-11-18",
     "it_power_mw": 420.0,
     "power_mw": 588.0,
-    "h100_equivalents": 1066195.0480040424
+    "h100_equivalents": 1253158.1606872159
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-02-11",
     "it_power_mw": 560.0,
     "power_mw": 784.0,
-    "h100_equivalents": 1419909.044972208
+    "h100_equivalents": 1672561.8999494694
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-03-08",
     "it_power_mw": 700.0,
     "power_mw": 980.0,
-    "h100_equivalents": 1778676.0990399192
+    "h100_equivalents": 2091965.639211723
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-04-04",
     "it_power_mw": 840.0,
     "power_mw": 1176.0,
-    "h100_equivalents": 2334512.379989894
+    "h100_equivalents": 2748863.0621526022
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-05-12",
     "it_power_mw": 980.0,
     "power_mw": 1372.0,
-    "h100_equivalents": 2890348.6609398685
+    "h100_equivalents": 3400707.427993936
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-10-17",
     "it_power_mw": 1120.0,
     "power_mw": 1568.0,
-    "h100_equivalents": 3451237.998989389
+    "h100_equivalents": 4057604.850934816
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-10-18",
     "it_power_mw": 1260.0,
     "power_mw": 1764.0,
-    "h100_equivalents": 4007074.2799393632
+    "h100_equivalents": 4714502.273875695
    },
    {
     "site": "OpenAI Stargate Shackelford",
     "date": "2028-11-11",
     "it_power_mw": 1400.0,
     "power_mw": 1960.0,
-    "h100_equivalents": 4562910.560889338
+    "h100_equivalents": 5356240.525517939
    },
    {
     "site": "OpenAI Stargate Wisconsin",
@@ -5727,7 +5741,7 @@
     "date": "2027-11-15",
     "it_power_mw": 1133.0,
     "power_mw": 1587.0,
-    "h100_equivalents": 2250548.600358449
+    "h100_equivalents": 2557619.7372479383
    },
    {
     "site": "QTS Eagle Mountain",
@@ -5756,13 +5770,48 @@
     "it_power_mw": 304.0,
     "power_mw": 411.0,
     "h100_equivalents": 346968.16574027285
+   },
+   {
+    "site": "Starbase",
+    "date": "2026-08-15",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Starbase",
+    "date": "2026-09-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Starbase",
+    "date": "2026-10-29",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Starbase",
+    "date": "2027-03-31",
+    "it_power_mw": 288.0,
+    "power_mw": 374.0,
+    "h100_equivalents": 859019.7069226882
+   },
+   {
+    "site": "Starbase",
+    "date": "2027-06-30",
+    "it_power_mw": 575.0,
+    "power_mw": 748.0,
+    "h100_equivalents": 1718039.4138453763
    }
   ],
   "aggregates": {
-   "site_count": 101,
-   "total_power_mw": 16488.5,
-   "total_h100_equivalents": 17513106,
-   "total_capital_cost_busd": 624.62
+   "site_count": 102,
+   "total_power_mw": 16656.5,
+   "total_h100_equivalents": 17747568,
+   "total_capital_cost_busd": 630.98
   }
  }
 }

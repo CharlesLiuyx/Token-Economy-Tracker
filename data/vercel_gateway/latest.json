@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "vercel_gateway",
- "snapshot_date": "2026-12-30",
- "fetched_at": "2026-12-30T02:46:16+00:00",
+ "snapshot_date": "2026-12-31",
+ "fetched_at": "2026-12-31T02:50:36+00:00",
  "source_meta": {
   "kind": "scrape"
  },
@@ -17,7 +17,12 @@
    {
     "day": "2025-10-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1458
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -35,7 +40,12 @@
    {
     "day": "2025-10-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2133
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -53,7 +63,12 @@
    {
     "day": "2025-10-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3866
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -71,7 +86,12 @@
    {
     "day": "2025-10-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0157
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -89,7 +109,12 @@
    {
     "day": "2025-10-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0224
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -107,7 +132,12 @@
    {
     "day": "2025-10-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0271
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -125,7 +155,12 @@
    {
     "day": "2025-10-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.037
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -143,7 +178,12 @@
    {
     "day": "2025-10-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0344
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -161,7 +201,12 @@
    {
     "day": "2025-10-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0556
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -179,7 +224,12 @@
    {
     "day": "2025-10-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.061
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -197,7 +247,12 @@
    {
     "day": "2025-10-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0645
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -215,7 +270,12 @@
    {
     "day": "2025-10-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0619
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -233,7 +293,12 @@
    {
     "day": "2025-10-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0457
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -251,7 +316,12 @@
    {
     "day": "2025-10-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0396
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -269,7 +339,12 @@
    {
     "day": "2025-10-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0333
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -287,7 +362,12 @@
    {
     "day": "2025-10-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0994
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -305,7 +385,12 @@
    {
     "day": "2025-10-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0382
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -323,7 +408,12 @@
    {
     "day": "2025-10-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0693
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -341,7 +431,12 @@
    {
     "day": "2025-10-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0421
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -359,7 +454,12 @@
    {
     "day": "2025-10-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0274
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -377,7 +477,12 @@
    {
     "day": "2025-10-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3698
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -395,7 +500,12 @@
    {
     "day": "2025-10-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.029
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -413,7 +523,12 @@
    {
     "day": "2025-10-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0501
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -431,7 +546,12 @@
    {
     "day": "2025-10-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0225
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -449,7 +569,12 @@
    {
     "day": "2025-10-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0256
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -467,7 +592,12 @@
    {
     "day": "2025-10-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0208
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -485,7 +615,12 @@
    {
     "day": "2025-10-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.026
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -503,7 +638,12 @@
    {
     "day": "2025-10-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0904
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -521,7 +661,12 @@
    {
     "day": "2025-10-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2326
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -539,7 +684,12 @@
    {
     "day": "2025-10-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.022
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -557,7 +707,12 @@
    {
     "day": "2025-10-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0237
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -575,7 +730,12 @@
    {
     "day": "2025-11-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.026
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -593,7 +753,12 @@
    {
     "day": "2025-11-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0377
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -611,7 +776,12 @@
    {
     "day": "2025-11-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1834
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -629,7 +799,12 @@
    {
     "day": "2025-11-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0223
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -647,7 +822,12 @@
    {
     "day": "2025-11-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0561
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -665,7 +845,12 @@
    {
     "day": "2025-11-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0511
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -683,7 +868,12 @@
    {
     "day": "2025-11-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2414
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -701,7 +891,12 @@
    {
     "day": "2025-11-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.036
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -719,7 +914,12 @@
    {
     "day": "2025-11-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0317
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -737,7 +937,12 @@
    {
     "day": "2025-11-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1423
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -755,7 +960,12 @@
    {
     "day": "2025-11-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1763
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -773,7 +983,12 @@
    {
     "day": "2025-11-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2638
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -791,7 +1006,12 @@
    {
     "day": "2025-11-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0682
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -809,7 +1029,12 @@
    {
     "day": "2025-11-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0563
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -827,7 +1052,12 @@
    {
     "day": "2025-11-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0414
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -845,7 +1075,12 @@
    {
     "day": "2025-11-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0294
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -863,7 +1098,12 @@
    {
     "day": "2025-11-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0412
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -881,7 +1121,12 @@
    {
     "day": "2025-11-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0433
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -899,7 +1144,12 @@
    {
     "day": "2025-11-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0437
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -917,7 +1167,12 @@
    {
     "day": "2025-11-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0473
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -935,7 +1190,12 @@
    {
     "day": "2025-11-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0397
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -953,7 +1213,12 @@
    {
     "day": "2025-11-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0538
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -971,7 +1236,12 @@
    {
     "day": "2025-11-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.093
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -989,7 +1259,12 @@
    {
     "day": "2025-11-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0386
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1007,7 +1282,12 @@
    {
     "day": "2025-11-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.038
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1025,7 +1305,12 @@
    {
     "day": "2025-11-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0355
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1043,7 +1328,12 @@
    {
     "day": "2025-11-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0391
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1061,7 +1351,12 @@
    {
     "day": "2025-11-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0418
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1079,7 +1374,12 @@
    {
     "day": "2025-11-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0266
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1097,7 +1397,12 @@
    {
     "day": "2025-11-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0317
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1115,7 +1420,12 @@
    {
     "day": "2025-12-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0366
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1133,7 +1443,12 @@
    {
     "day": "2025-12-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0472
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1151,7 +1466,12 @@
    {
     "day": "2025-12-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.059
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1169,7 +1489,12 @@
    {
     "day": "2025-12-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0841
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1187,7 +1512,12 @@
    {
     "day": "2025-12-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0589
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1205,7 +1535,12 @@
    {
     "day": "2025-12-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.052
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1223,7 +1558,12 @@
    {
     "day": "2025-12-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0585
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1241,7 +1581,12 @@
    {
     "day": "2025-12-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1503
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1259,7 +1604,12 @@
    {
     "day": "2025-12-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3062
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1277,7 +1627,12 @@
    {
     "day": "2025-12-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3638
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1295,7 +1650,12 @@
    {
     "day": "2025-12-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3091
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1313,7 +1673,12 @@
    {
     "day": "2025-12-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3248
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1331,7 +1696,12 @@
    {
     "day": "2025-12-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1349,7 +1719,12 @@
    {
     "day": "2025-12-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1367,7 +1742,12 @@
    {
     "day": "2025-12-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3933
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1385,7 +1765,12 @@
    {
     "day": "2025-12-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2278
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1403,7 +1788,12 @@
    {
     "day": "2025-12-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4596
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1421,7 +1811,12 @@
    {
     "day": "2025-12-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3827
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1439,7 +1834,12 @@
    {
     "day": "2025-12-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3817
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1457,7 +1857,12 @@
    {
     "day": "2025-12-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.167
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1475,7 +1880,12 @@
    {
     "day": "2025-12-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1127
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1493,7 +1903,12 @@
    {
     "day": "2025-12-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4945
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1511,7 +1926,12 @@
    {
     "day": "2025-12-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2865
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1529,7 +1949,12 @@
    {
     "day": "2025-12-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2973
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1547,7 +1972,12 @@
    {
     "day": "2025-12-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0297
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1565,7 +1995,12 @@
    {
     "day": "2025-12-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0862
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1583,7 +2018,12 @@
    {
     "day": "2025-12-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0335
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1601,7 +2041,12 @@
    {
     "day": "2025-12-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1175
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1619,7 +2064,12 @@
    {
     "day": "2025-12-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0894
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1637,7 +2087,12 @@
    {
     "day": "2025-12-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.313
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1655,7 +2110,12 @@
    {
     "day": "2025-12-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3044
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1673,7 +2133,12 @@
    {
     "day": "2026-01-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0348
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1691,7 +2156,12 @@
    {
     "day": "2026-01-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3356
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1709,7 +2179,12 @@
    {
     "day": "2026-01-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0584
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1727,7 +2202,12 @@
    {
     "day": "2026-01-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0408
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1745,7 +2225,12 @@
    {
     "day": "2026-01-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3128
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1763,7 +2248,12 @@
    {
     "day": "2026-01-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2238
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1781,7 +2271,12 @@
    {
     "day": "2026-01-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2213
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1799,7 +2294,12 @@
    {
     "day": "2026-01-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.621
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1817,7 +2317,12 @@
    {
     "day": "2026-01-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4428
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1835,7 +2340,12 @@
    {
     "day": "2026-01-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1853,7 +2363,12 @@
    {
     "day": "2026-01-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2113
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1871,7 +2386,12 @@
    {
     "day": "2026-01-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3381
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1889,7 +2409,12 @@
    {
     "day": "2026-01-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2972
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1907,7 +2432,12 @@
    {
     "day": "2026-01-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2697
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1925,7 +2455,12 @@
    {
     "day": "2026-01-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2988
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1943,7 +2478,12 @@
    {
     "day": "2026-01-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3682
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1961,7 +2501,12 @@
    {
     "day": "2026-01-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3122
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1979,7 +2524,12 @@
    {
     "day": "2026-01-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      8.0853
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -1997,7 +2547,12 @@
    {
     "day": "2026-01-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      6.4713
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2015,7 +2570,12 @@
    {
     "day": "2026-01-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4967
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2033,7 +2593,12 @@
    {
     "day": "2026-01-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2314
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2051,7 +2616,12 @@
    {
     "day": "2026-01-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4699
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2069,7 +2639,12 @@
    {
     "day": "2026-01-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5903
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2087,7 +2662,12 @@
    {
     "day": "2026-01-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0768
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2105,7 +2685,12 @@
    {
     "day": "2026-01-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1177
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2123,7 +2708,12 @@
    {
     "day": "2026-01-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1093
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2141,7 +2731,12 @@
    {
     "day": "2026-01-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.263
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2159,7 +2754,12 @@
    {
     "day": "2026-01-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1737
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2177,7 +2777,12 @@
    {
     "day": "2026-01-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.287
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2195,7 +2800,12 @@
    {
     "day": "2026-01-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1754
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2213,7 +2823,12 @@
    {
     "day": "2026-01-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1325
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2231,7 +2846,12 @@
    {
     "day": "2026-02-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0597
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2249,7 +2869,12 @@
    {
     "day": "2026-02-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3044
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2267,7 +2892,12 @@
    {
     "day": "2026-02-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2335
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2285,7 +2915,12 @@
    {
     "day": "2026-02-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2796
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2303,7 +2938,12 @@
    {
     "day": "2026-02-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2652
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2321,7 +2961,12 @@
    {
     "day": "2026-02-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.356
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2339,7 +2984,12 @@
    {
     "day": "2026-02-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2364
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2357,7 +3007,12 @@
    {
     "day": "2026-02-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2522
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2375,7 +3030,12 @@
    {
     "day": "2026-02-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5172
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2393,7 +3053,12 @@
    {
     "day": "2026-02-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2143
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2411,7 +3076,12 @@
    {
     "day": "2026-02-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3094
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2429,7 +3099,12 @@
    {
     "day": "2026-02-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2234
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2447,7 +3122,12 @@
    {
     "day": "2026-02-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3934
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2465,7 +3145,12 @@
    {
     "day": "2026-02-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1831
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2483,7 +3168,12 @@
    {
     "day": "2026-02-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2062
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2501,7 +3191,12 @@
    {
     "day": "2026-02-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.326
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2519,7 +3214,12 @@
    {
     "day": "2026-02-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.214
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2537,7 +3237,12 @@
    {
     "day": "2026-02-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.153
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2555,7 +3260,12 @@
    {
     "day": "2026-02-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7779
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2573,7 +3283,12 @@
    {
     "day": "2026-02-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1765
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2591,7 +3306,12 @@
    {
     "day": "2026-02-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.172
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2609,7 +3329,12 @@
    {
     "day": "2026-02-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2033
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2627,7 +3352,12 @@
    {
     "day": "2026-02-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2442
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2645,7 +3375,12 @@
    {
     "day": "2026-02-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2223
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2663,7 +3398,12 @@
    {
     "day": "2026-02-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1342
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2681,7 +3421,12 @@
    {
     "day": "2026-02-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0756
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2699,7 +3444,12 @@
    {
     "day": "2026-02-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.117
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2717,7 +3467,12 @@
    {
     "day": "2026-02-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1116
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2735,7 +3490,12 @@
    {
     "day": "2026-03-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0611
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2753,7 +3513,12 @@
    {
     "day": "2026-03-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.284
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2771,7 +3536,12 @@
    {
     "day": "2026-03-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2156
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2789,7 +3559,12 @@
    {
     "day": "2026-03-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0547
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2807,7 +3582,12 @@
    {
     "day": "2026-03-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2749
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2825,7 +3605,12 @@
    {
     "day": "2026-03-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3052
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2843,7 +3628,12 @@
    {
     "day": "2026-03-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1102
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2861,7 +3651,12 @@
    {
     "day": "2026-03-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1033
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2879,7 +3674,12 @@
    {
     "day": "2026-03-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3751
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2897,7 +3697,12 @@
    {
     "day": "2026-03-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5273
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2915,7 +3720,12 @@
    {
     "day": "2026-03-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2799
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2933,7 +3743,12 @@
    {
     "day": "2026-03-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.0617
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2951,7 +3766,12 @@
    {
     "day": "2026-03-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6811
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2969,7 +3789,12 @@
    {
     "day": "2026-03-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      3.69
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -2987,7 +3812,12 @@
    {
     "day": "2026-03-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.4733
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3005,7 +3835,12 @@
    {
     "day": "2026-03-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.0186
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3023,7 +3858,12 @@
    {
     "day": "2026-03-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      22.6857
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3041,7 +3881,12 @@
    {
     "day": "2026-03-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      8.6258
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3059,7 +3904,12 @@
    {
     "day": "2026-03-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      7.0751
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3077,7 +3927,12 @@
    {
     "day": "2026-03-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      3.1263
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3095,7 +3950,12 @@
    {
     "day": "2026-03-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      4.4717
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3113,7 +3973,12 @@
    {
     "day": "2026-03-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      3.8955
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3131,7 +3996,12 @@
    {
     "day": "2026-03-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.5395
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3149,7 +4019,12 @@
    {
     "day": "2026-03-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.9869
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3167,7 +4042,12 @@
    {
     "day": "2026-03-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.8334
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3185,7 +4065,12 @@
    {
     "day": "2026-03-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.56
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3203,7 +4088,12 @@
    {
     "day": "2026-03-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      3.3047
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3221,7 +4111,12 @@
    {
     "day": "2026-03-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      3.014
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3239,7 +4134,12 @@
    {
     "day": "2026-03-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.349
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3257,7 +4157,12 @@
    {
     "day": "2026-03-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.8325
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3275,7 +4180,12 @@
    {
     "day": "2026-03-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.2304
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3293,7 +4203,12 @@
    {
     "day": "2026-04-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.0305
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3311,7 +4226,12 @@
    {
     "day": "2026-04-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.0621
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3329,7 +4249,12 @@
    {
     "day": "2026-04-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.8424
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3347,7 +4272,12 @@
    {
     "day": "2026-04-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.0789
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3365,7 +4295,12 @@
    {
     "day": "2026-04-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.0219
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3383,7 +4318,12 @@
    {
     "day": "2026-04-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.8379
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3401,7 +4341,12 @@
    {
     "day": "2026-04-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.7135
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3419,7 +4364,12 @@
    {
     "day": "2026-04-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.7718
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3437,7 +4387,12 @@
    {
     "day": "2026-04-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.4728
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3455,7 +4410,12 @@
    {
     "day": "2026-04-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.1483
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3473,7 +4433,12 @@
    {
     "day": "2026-04-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2564
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3491,7 +4456,12 @@
    {
     "day": "2026-04-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3834
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3509,7 +4479,12 @@
    {
     "day": "2026-04-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4485
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3527,7 +4502,12 @@
    {
     "day": "2026-04-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2079
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3545,7 +4525,12 @@
    {
     "day": "2026-04-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2259
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3563,7 +4548,12 @@
    {
     "day": "2026-04-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2891
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3581,7 +4571,12 @@
    {
     "day": "2026-04-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2645
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3599,7 +4594,12 @@
    {
     "day": "2026-04-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1643
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3617,7 +4617,12 @@
    {
     "day": "2026-04-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1349
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3635,7 +4640,12 @@
    {
     "day": "2026-04-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3463
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3653,7 +4663,12 @@
    {
     "day": "2026-04-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3191
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3671,7 +4686,12 @@
    {
     "day": "2026-04-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3824
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3689,7 +4709,12 @@
    {
     "day": "2026-04-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2383
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3707,7 +4732,12 @@
    {
     "day": "2026-04-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5368
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3725,7 +4755,12 @@
    {
     "day": "2026-04-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1972
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3743,7 +4778,12 @@
    {
     "day": "2026-04-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.0905
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3761,7 +4801,12 @@
    {
     "day": "2026-04-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1572
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3779,7 +4824,12 @@
    {
     "day": "2026-04-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2003
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3797,7 +4847,12 @@
    {
     "day": "2026-04-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1581
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3815,7 +4870,12 @@
    {
     "day": "2026-04-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2558
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3833,7 +4893,12 @@
    {
     "day": "2026-05-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2469
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3851,7 +4916,12 @@
    {
     "day": "2026-05-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2478
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3869,7 +4939,12 @@
    {
     "day": "2026-05-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2316
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3887,7 +4962,12 @@
    {
     "day": "2026-05-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4355
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3905,7 +4985,12 @@
    {
     "day": "2026-05-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3322
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3923,7 +5008,12 @@
    {
     "day": "2026-05-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3941,7 +5031,12 @@
    {
     "day": "2026-05-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.323
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3959,7 +5054,12 @@
    {
     "day": "2026-05-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3909
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3977,7 +5077,12 @@
    {
     "day": "2026-05-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.295
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -3995,7 +5100,12 @@
    {
     "day": "2026-05-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.315
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4013,7 +5123,12 @@
    {
     "day": "2026-05-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5952
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4031,7 +5146,12 @@
    {
     "day": "2026-05-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2811
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4049,7 +5169,12 @@
    {
     "day": "2026-05-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.301
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4067,7 +5192,12 @@
    {
     "day": "2026-05-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.307
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4085,7 +5215,12 @@
    {
     "day": "2026-05-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3069
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4103,7 +5238,12 @@
    {
     "day": "2026-05-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.1576
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4121,7 +5261,12 @@
    {
     "day": "2026-05-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3003
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4139,7 +5284,12 @@
    {
     "day": "2026-05-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.2346
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4157,7 +5307,12 @@
    {
     "day": "2026-05-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3278
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4175,7 +5330,12 @@
    {
     "day": "2026-05-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3166
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4193,7 +5353,12 @@
    {
     "day": "2026-05-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4083
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4211,7 +5376,12 @@
    {
     "day": "2026-05-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.462
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4229,7 +5399,12 @@
    {
     "day": "2026-05-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3467
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4247,7 +5422,12 @@
    {
     "day": "2026-05-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.453
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4265,7 +5445,12 @@
    {
     "day": "2026-05-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3815
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4283,7 +5468,12 @@
    {
     "day": "2026-05-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4779
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4301,7 +5491,12 @@
    {
     "day": "2026-05-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4053
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4319,7 +5514,12 @@
    {
     "day": "2026-05-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3916
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4337,7 +5537,12 @@
    {
     "day": "2026-05-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3526
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4355,7 +5560,12 @@
    {
     "day": "2026-05-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3814
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4373,7 +5583,12 @@
    {
     "day": "2026-05-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8723
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4391,7 +5606,12 @@
    {
     "day": "2026-06-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5804
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4409,7 +5629,12 @@
    {
     "day": "2026-06-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6297
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4427,7 +5652,12 @@
    {
     "day": "2026-06-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5971
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4445,7 +5675,12 @@
    {
     "day": "2026-06-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8472
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4463,7 +5698,12 @@
    {
     "day": "2026-06-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7339
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4481,7 +5721,12 @@
    {
     "day": "2026-06-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.0805
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4499,7 +5744,12 @@
    {
     "day": "2026-06-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6579
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4517,7 +5767,12 @@
    {
     "day": "2026-06-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6861
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4535,7 +5790,12 @@
    {
     "day": "2026-06-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6459
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4553,7 +5813,12 @@
    {
     "day": "2026-06-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7781
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4571,7 +5836,12 @@
    {
     "day": "2026-06-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.9685
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4589,7 +5859,12 @@
    {
     "day": "2026-06-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.224
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4607,7 +5882,12 @@
    {
     "day": "2026-06-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.7147
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4625,7 +5905,12 @@
    {
     "day": "2026-06-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.651
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4643,7 +5928,12 @@
    {
     "day": "2026-06-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.1872
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4661,7 +5951,12 @@
    {
     "day": "2026-06-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3296
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4679,7 +5974,12 @@
    {
     "day": "2026-06-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8638
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4697,7 +5997,12 @@
    {
     "day": "2026-06-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.0629
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4715,7 +6020,12 @@
    {
     "day": "2026-06-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.2311
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4733,7 +6043,12 @@
    {
     "day": "2026-06-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.6258
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4751,7 +6066,12 @@
    {
     "day": "2026-06-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.1938
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4769,7 +6089,12 @@
    {
     "day": "2026-06-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3232
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4787,7 +6112,12 @@
    {
     "day": "2026-06-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.8263
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4805,7 +6135,12 @@
    {
     "day": "2026-06-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.383
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4823,7 +6158,12 @@
    {
     "day": "2026-06-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.7156
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4841,7 +6181,12 @@
    {
     "day": "2026-06-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.9735
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4859,7 +6204,12 @@
    {
     "day": "2026-06-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.6556
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4877,7 +6227,12 @@
    {
     "day": "2026-06-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.4237
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4895,7 +6250,12 @@
    {
     "day": "2026-06-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.7435
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4913,7 +6273,12 @@
    {
     "day": "2026-06-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.2495
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4931,7 +6296,12 @@
    {
     "day": "2026-07-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3786
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4949,7 +6319,12 @@
    {
     "day": "2026-07-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3686
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4967,7 +6342,12 @@
    {
     "day": "2026-07-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.6164
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -4985,7 +6365,12 @@
    {
     "day": "2026-07-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.8309
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5003,7 +6388,12 @@
    {
     "day": "2026-07-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.1205
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5021,7 +6411,12 @@
    {
     "day": "2026-07-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.6015
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5039,7 +6434,12 @@
    {
     "day": "2026-07-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.2122
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5057,7 +6457,12 @@
    {
     "day": "2026-07-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.1769
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5075,7 +6480,12 @@
    {
     "day": "2026-07-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3027
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5093,7 +6503,12 @@
    {
     "day": "2026-07-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.3661
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5111,7 +6526,12 @@
    {
     "day": "2026-07-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5093
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5129,7 +6549,12 @@
    {
     "day": "2026-07-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4528
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5147,7 +6572,12 @@
    {
     "day": "2026-07-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4254
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5165,7 +6595,12 @@
    {
     "day": "2026-07-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3721
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5183,7 +6618,12 @@
    {
     "day": "2026-07-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.394
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5201,7 +6641,12 @@
    {
     "day": "2026-07-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4503
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5219,7 +6664,12 @@
    {
     "day": "2026-07-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6045
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5237,7 +6687,12 @@
    {
     "day": "2026-07-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8902
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5255,7 +6710,12 @@
    {
     "day": "2026-07-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.0211
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5273,7 +6733,12 @@
    {
     "day": "2026-07-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7992
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5291,7 +6756,12 @@
    {
     "day": "2026-07-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7535
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5309,7 +6779,12 @@
    {
     "day": "2026-07-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.799
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5327,7 +6802,12 @@
    {
     "day": "2026-07-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6389
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5345,7 +6825,12 @@
    {
     "day": "2026-07-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.1481
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5363,7 +6848,12 @@
    {
     "day": "2026-07-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.5214
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5381,7 +6871,12 @@
    {
     "day": "2026-07-26",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      2.3262
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5399,7 +6894,12 @@
    {
     "day": "2026-07-27",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7706
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5417,7 +6917,12 @@
    {
     "day": "2026-07-28",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7667
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5435,7 +6940,12 @@
    {
     "day": "2026-07-29",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6618
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5453,7 +6963,12 @@
    {
     "day": "2026-07-30",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6419
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5471,7 +6986,12 @@
    {
     "day": "2026-07-31",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.693
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5489,7 +7009,12 @@
    {
     "day": "2026-08-01",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8508
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5507,7 +7032,12 @@
    {
     "day": "2026-08-02",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.8978
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5525,7 +7055,12 @@
    {
     "day": "2026-08-03",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6946
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5543,7 +7078,12 @@
    {
     "day": "2026-08-04",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6774
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5561,7 +7101,12 @@
    {
     "day": "2026-08-05",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4927
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5579,7 +7124,12 @@
    {
     "day": "2026-08-06",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.555
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5597,7 +7147,12 @@
    {
     "day": "2026-08-07",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5045
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5615,7 +7170,12 @@
    {
     "day": "2026-08-08",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5261
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5633,7 +7193,12 @@
    {
     "day": "2026-08-09",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5658
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5651,7 +7216,12 @@
    {
     "day": "2026-08-10",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4806
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5669,7 +7239,12 @@
    {
     "day": "2026-08-11",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4715
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5687,7 +7262,12 @@
    {
     "day": "2026-08-12",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6102
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5705,7 +7285,12 @@
    {
     "day": "2026-08-13",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.7038
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5723,7 +7308,12 @@
    {
     "day": "2026-08-14",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.6506
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5741,7 +7331,12 @@
    {
     "day": "2026-08-15",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      1.0521
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5759,7 +7354,12 @@
    {
     "day": "2026-08-16",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5633
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5777,7 +7377,12 @@
    {
     "day": "2026-08-17",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4558
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5795,7 +7400,12 @@
    {
     "day": "2026-08-18",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5196
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5813,7 +7423,12 @@
    {
     "day": "2026-08-19",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5055
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5831,7 +7446,12 @@
    {
     "day": "2026-08-20",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.5164
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5849,7 +7469,12 @@
    {
     "day": "2026-08-21",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4798
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5867,7 +7492,12 @@
    {
     "day": "2026-08-22",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3522
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5885,7 +7515,12 @@
    {
     "day": "2026-08-23",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.3963
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5903,7 +7538,12 @@
    {
     "day": "2026-08-24",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.602
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5921,7 +7561,12 @@
    {
     "day": "2026-08-25",
     "metric": "requests",
-    "shares": [],
+    "shares": [
+     [
+      "GPT OSS 20B",
+      0.4627
+     ]
+    ],
     "others_share": 0
    },
    {
@@ -5941,8 +7586,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      0.6593
+      "GPT OSS 20B",
+      0.6169
      ]
     ],
     "others_share": 0
@@ -5969,8 +7614,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.3343
+      "GPT OSS 20B",
+      0.6331
      ]
     ],
     "others_share": 0
@@ -5997,8 +7642,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      1.5986
+      "GPT OSS 20B",
+      0.4655
      ]
     ],
     "others_share": 0
@@ -6025,8 +7670,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      1.9528
+      "GPT OSS 20B",
+      0.644
      ]
     ],
     "others_share": 0
@@ -6053,8 +7698,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      1.8454
+      "GPT OSS 20B",
+      0.703
      ]
     ],
     "others_share": 0
@@ -6081,8 +7726,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.1175
+      "GPT OSS 20B",
+      0.7917
      ]
     ],
     "others_share": 0
@@ -6109,8 +7754,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.1586
+      "GPT OSS 20B",
+      0.6144
      ]
     ],
     "others_share": 0
@@ -6137,8 +7782,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.0814
+      "GPT OSS 20B",
+      0.4975
      ]
     ],
     "others_share": 0
@@ -6165,8 +7810,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.1335
+      "GPT OSS 20B",
+      0.5323
      ]
     ],
     "others_share": 0
@@ -6193,8 +7838,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.4297
+      "GPT OSS 20B",
+      0.6938
      ]
     ],
     "others_share": 0
@@ -6221,8 +7866,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      3.9548
+      "GPT OSS 20B",
+      0.7584
      ]
     ],
     "others_share": 0
@@ -6249,8 +7894,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.6704
+      "GPT OSS 20B",
+      0.6929
      ]
     ],
     "others_share": 0
@@ -6277,8 +7922,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      3.1481
+      "GPT OSS 20B",
+      0.484
      ]
     ],
     "others_share": 0
@@ -6305,8 +7950,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.9534
+      "GPT OSS 20B",
+      0.446
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -6341,8 +7986,8 @@
     "metric": "requests",
     "shares": [
      [
-      "GLM 5.3 Flash",
-      2.8415
+      "GPT OSS 20B",
+      0.3843
      ]
     ],
     "others_share": 0
@@ -6370,11 +8015,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      10.0453
+      10.0459
      ],
      [
-      "GLM 5.3 Flash",
-      2.8758
+      "GPT OSS 20B",
+      0.5249
      ]
     ],
     "others_share": 0
@@ -6406,11 +8051,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      16.0004
+      16.0008
      ],
      [
-      "GLM 5.3 Flash",
-      2.3092
+      "GPT OSS 20B",
+      0.4492
      ]
     ],
     "others_share": 0
@@ -6442,11 +8087,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      23.6239
+      23.625
      ],
      [
-      "GLM 5.3 Flash",
-      2.2446
+      "GPT OSS 20B",
+      0.6325
      ]
     ],
     "others_share": 0
@@ -6478,11 +8123,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      24.1962
+      24.1968
      ],
      [
-      "GLM 5.3 Flash",
-      2.184
+      "GPT OSS 20B",
+      0.5378
      ]
     ],
     "others_share": 0
@@ -6514,11 +8159,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      17.8212
+      17.8215
      ],
      [
-      "GLM 5.3 Flash",
-      2.3846
+      "GPT OSS 20B",
+      0.4514
      ]
     ],
     "others_share": 0
@@ -6550,11 +8195,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      19.3782
+      19.3814
      ],
      [
-      "GLM 5.3 Flash",
-      2.3552
+      "GPT OSS 20B",
+      0.4623
      ]
     ],
     "others_share": 0
@@ -6586,11 +8231,11 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      20.8665
+      20.8706
      ],
      [
-      "GLM 5.3 Flash",
-      3.2228
+      "GPT OSS 20B",
+      0.4299
      ],
      [
       "Jev",
@@ -6630,15 +8275,15 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      20.2055
+      20.2115
      ],
      [
       "Jev",
-      6.1034
+      6.1052
      ],
      [
-      "GLM 5.3 Flash",
-      5.1582
+      "GPT OSS 20B",
+      0.3608
      ]
     ],
     "others_share": 0
@@ -6674,15 +8319,15 @@
     "shares": [
      [
       "DeepSeek V4.1 Flash",
-      19.2144
+      19.2147
      ],
      [
       "Jev",
-      13.8737
+      13.8738
      ],
      [
-      "GLM 5.3 Flash",
-      6.6432
+      "GPT OSS 20B",
+      0.4476
      ]
     ],
     "others_share": 0
@@ -6725,8 +8370,8 @@
       18.0182
      ],
      [
-      "GLM 5.3 Flash",
-      4.1995
+      "GPT OSS 20B",
+      0.6686
      ]
     ],
     "others_share": 0
@@ -6762,15 +8407,15 @@
     "shares": [
      [
       "Jev",
-      21.3321
+      21.3322
      ],
      [
       "DeepSeek V4.1 Flash",
       18.4158
      ],
      [
-      "GLM 5.3 Flash",
-      4.3398
+      "GPT OSS 20B",
+      0.3199
      ]
     ],
     "others_share": 0
@@ -6806,15 +8451,15 @@
     "shares": [
      [
       "Jev",
-      21.7353
+      21.7354
      ],
      [
       "DeepSeek V4.1 Flash",
-      17.6375
+      17.6376
      ],
      [
-      "GLM 5.3 Flash",
-      4.5121
+      "GPT OSS 20B",
+      0.3716
      ]
     ],
     "others_share": 0
@@ -6855,15 +8500,15 @@
     "shares": [
      [
       "Jev",
-      22.492
+      22.4922
      ],
      [
       "DeepSeek V4.1 Flash",
-      16.4229
+      16.4231
      ],
      [
-      "GLM 5.3 Flash",
-      4.158
+      "GPT OSS 20B",
+      0.3699
      ],
      [
       "GPT-6 Luna",
@@ -6905,7 +8550,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      6.1036
+      6.1037
      ]
     ],
     "others_share": 0
@@ -6916,19 +8561,19 @@
     "shares": [
      [
       "Jev",
-      25.6985
+      25.6988
      ],
      [
       "DeepSeek V4.1 Flash",
-      14.1811
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.9672
+      14.1813
      ],
      [
       "GPT-6 Luna",
       3.2002
+     ],
+     [
+      "GPT OSS 20B",
+      0.2806
      ]
     ],
     "others_share": 0
@@ -6977,19 +8622,19 @@
     "shares": [
      [
       "Jev",
-      27.1768
+      27.177
      ],
      [
       "DeepSeek V4.1 Flash",
-      12.9663
+      12.9664
      ],
      [
       "GPT-6 Luna",
-      4.5243
+      4.5244
      ],
      [
-      "GLM 5.3 Flash",
-      3.6681
+      "GPT OSS 20B",
+      0.2537
      ]
     ],
     "others_share": 0
@@ -7027,7 +8672,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      11.3557
+      11.3558
      ]
     ],
     "others_share": 0
@@ -7038,19 +8683,19 @@
     "shares": [
      [
       "Jev",
-      28.8839
+      28.8848
      ],
      [
       "DeepSeek V4.1 Flash",
-      12.7121
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.3346
+      12.7125
      ],
      [
       "GPT-6 Luna",
-      4.3199
+      4.32
+     ],
+     [
+      "GPT OSS 20B",
+      0.2357
      ]
     ],
     "others_share": 0
@@ -7088,7 +8733,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      11.6727
+      11.6731
      ]
     ],
     "others_share": 0
@@ -7099,19 +8744,19 @@
     "shares": [
      [
       "Jev",
-      27.0416
+      27.0429
      ],
      [
       "DeepSeek V4.1 Flash",
-      18.1683
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.3613
+      18.1692
      ],
      [
       "GPT-6 Luna",
-      4.6209
+      4.6211
+     ],
+     [
+      "GPT OSS 20B",
+      0.3642
      ]
     ],
     "others_share": 0
@@ -7149,7 +8794,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      13.5021
+      13.5024
      ]
     ],
     "others_share": 0
@@ -7160,19 +8805,19 @@
     "shares": [
      [
       "Jev",
-      20.9888
+      20.9897
      ],
      [
       "DeepSeek V4.1 Flash",
-      17.4992
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.0246
+      17.5
      ],
      [
       "GPT-6 Luna",
-      5.0013
+      5.0015
+     ],
+     [
+      "GPT OSS 20B",
+      0.2687
      ]
     ],
     "others_share": 0
@@ -7210,7 +8855,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.5893
+      17.5895
      ],
      [
       "Claude Sonnet 5.5",
@@ -7225,19 +8870,19 @@
     "shares": [
      [
       "Jev",
-      23.2051
+      23.2056
      ],
      [
       "DeepSeek V4.1 Flash",
-      8.0183
+      8.0185
      ],
      [
       "GPT-6 Luna",
-      6.0235
+      6.0236
      ],
      [
-      "GLM 5.3 Flash",
-      5.1202
+      "GPT OSS 20B",
+      0.2722
      ]
     ],
     "others_share": 0
@@ -7265,6 +8910,10 @@
      [
       "Jev",
       2.4831
+     ],
+     [
+      "Claude Sonnet 5.5",
+      0.1321
      ]
     ],
     "others_share": 0
@@ -7294,7 +8943,7 @@
     "shares": [
      [
       "Jev",
-      25.6749
+      25.6752
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -7305,8 +8954,8 @@
       6.2081
      ],
      [
-      "GLM 5.3 Flash",
-      3.7397
+      "GPT OSS 20B",
+      0.3151
      ]
     ],
     "others_share": 0
@@ -7334,6 +8983,10 @@
      [
       "Jev",
       2.6098
+     ],
+     [
+      "Claude Sonnet 5.5",
+      0.7468
      ]
     ],
     "others_share": 0
@@ -7371,11 +9024,11 @@
      ],
      [
       "GPT-6 Luna",
-      6.6846
+      6.6847
      ],
      [
-      "GLM 5.3 Flash",
-      2.8495
+      "GPT OSS 20B",
+      0.3131
      ]
     ],
     "others_share": 0
@@ -7403,6 +9056,10 @@
      [
       "Jev",
       2.3205
+     ],
+     [
+      "Claude Sonnet 5.5",
+      0.8595
      ]
     ],
     "others_share": 0
@@ -7436,15 +9093,15 @@
      ],
      [
       "GPT-6 Luna",
-      8.8368
+      8.8369
      ],
      [
       "DeepSeek V4.1 Flash",
       7.7903
      ],
      [
-      "GLM 5.3 Flash",
-      3.1403
+      "GPT OSS 20B",
+      0.2702
      ]
     ],
     "others_share": 0
@@ -7472,6 +9129,10 @@
      [
       "Jev",
       2.6313
+     ],
+     [
+      "Claude Sonnet 5.5",
+      0.9208
      ]
     ],
     "others_share": 0
@@ -7482,7 +9143,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      12.9521
+      12.9522
      ],
      [
       "Claude Sonnet 5.5",
@@ -7512,8 +9173,8 @@
       6.8636
      ],
      [
-      "GLM 5.3 Flash",
-      2.974
+      "GPT OSS 20B",
+      0.3195
      ]
     ],
     "others_share": 0
@@ -7541,6 +9202,10 @@
      [
       "Jev",
       2.7816
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.3696
      ]
     ],
     "others_share": 0
@@ -7578,11 +9243,11 @@
      ],
      [
       "GPT-6 Luna",
-      8.0806
+      8.0807
      ],
      [
-      "GLM 5.3 Flash",
-      3.1527
+      "GPT OSS 20B",
+      0.318
      ]
     ],
     "others_share": 0
@@ -7610,6 +9275,10 @@
      [
       "Jev",
       2.9038
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.3414
      ]
     ],
     "others_share": 0
@@ -7639,7 +9308,7 @@
     "shares": [
      [
       "Jev",
-      22.1322
+      22.1323
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -7650,8 +9319,8 @@
       8.6017
      ],
      [
-      "GLM 5.3 Flash",
-      4.2723
+      "GPT OSS 20B",
+      0.2765
      ]
     ],
     "others_share": 0
@@ -7679,6 +9348,10 @@
      [
       "Jev",
       2.8644
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.0602
      ]
     ],
     "others_share": 0
@@ -7719,8 +9392,8 @@
       6.1519
      ],
      [
-      "GLM 5.3 Flash",
-      4.0852
+      "GPT OSS 20B",
+      0.2409
      ]
     ],
     "others_share": 0
@@ -7748,6 +9421,10 @@
      [
       "Jev",
       2.9297
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.9144
      ]
     ],
     "others_share": 0
@@ -7788,8 +9465,8 @@
       5.6288
      ],
      [
-      "GLM 5.3 Flash",
-      2.7955
+      "GPT OSS 20B",
+      0.2903
      ]
     ],
     "others_share": 0
@@ -7817,6 +9494,10 @@
      [
       "Jev",
       3.1297
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.0916
      ]
     ],
     "others_share": 0
@@ -7827,7 +9508,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      16.5395
+      16.5396
      ],
      [
       "GPT-6.1 Sol",
@@ -7846,19 +9527,19 @@
     "shares": [
      [
       "Jev",
-      26.9994
+      26.9996
      ],
      [
       "GPT-6 Luna",
-      6.8947
+      6.8948
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.8708
+      5.8709
      ],
      [
-      "GLM 5.3 Flash",
-      3.2428
+      "GPT OSS 20B",
+      0.2959
      ],
      [
       "Claude Haiku 5.5",
@@ -7890,6 +9571,10 @@
      [
       "Jev",
       4.2868
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.1054
      ]
     ],
     "others_share": 0
@@ -7919,23 +9604,23 @@
     "shares": [
      [
       "Jev",
-      26.3076
+      26.3077
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.8297
+      6.8298
      ],
      [
       "GPT-6 Luna",
-      6.7956
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.7573
+      6.7957
      ],
      [
       "Claude Haiku 5.5",
       1.3138
+     ],
+     [
+      "GPT OSS 20B",
+      0.3413
      ]
     ],
     "others_share": 0
@@ -7963,6 +9648,10 @@
      [
       "Jev",
       4.1742
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.1692
      ]
     ],
     "others_share": 0
@@ -8003,12 +9692,12 @@
       7.1688
      ],
      [
-      "GLM 5.3 Flash",
-      4.6772
-     ],
-     [
       "Claude Haiku 5.5",
       1.3014
+     ],
+     [
+      "GPT OSS 20B",
+      0.3397
      ]
     ],
     "others_share": 0
@@ -8036,6 +9725,10 @@
      [
       "Jev",
       3.5507
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.1649
      ]
     ],
     "others_share": 0
@@ -8065,7 +9758,7 @@
     "shares": [
      [
       "Jev",
-      30.9319
+      30.932
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -8073,15 +9766,15 @@
      ],
      [
       "GPT-6 Luna",
-      6.0398
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.2503
+      6.0399
      ],
      [
       "Claude Haiku 5.5",
       0.983
+     ],
+     [
+      "GPT OSS 20B",
+      0.5511
      ]
     ],
     "others_share": 0
@@ -8109,6 +9802,10 @@
      [
       "Jev",
       3.979
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.8985
      ]
     ],
     "others_share": 0
@@ -8138,7 +9835,7 @@
     "shares": [
      [
       "Jev",
-      26.6407
+      26.641
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -8146,15 +9843,15 @@
      ],
      [
       "GPT-6 Luna",
-      5.8122
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.1598
+      5.8123
      ],
      [
       "Claude Haiku 5.5",
       1.0162
+     ],
+     [
+      "GPT OSS 20B",
+      0.4237
      ]
     ],
     "others_share": 0
@@ -8182,6 +9879,10 @@
      [
       "Jev",
       3.0453
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.6994
      ]
     ],
     "others_share": 0
@@ -8192,7 +9893,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      16.9027
+      16.9028
      ],
      [
       "GPT-6.1 Sol",
@@ -8211,7 +9912,7 @@
     "shares": [
      [
       "Jev",
-      22.8832
+      22.8834
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -8222,12 +9923,12 @@
       7.2678
      ],
      [
-      "GLM 5.3 Flash",
-      4.4505
-     ],
-     [
       "Claude Haiku 5.5",
       1.3919
+     ],
+     [
+      "GPT OSS 20B",
+      0.3517
      ]
     ],
     "others_share": 0
@@ -8255,6 +9956,10 @@
      [
       "Jev",
       3.0554
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.4744
      ]
     ],
     "others_share": 0
@@ -8284,7 +9989,7 @@
     "shares": [
      [
       "Jev",
-      25.5023
+      25.5025
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -8295,12 +10000,12 @@
       8.0009
      ],
      [
-      "GLM 5.3 Flash",
-      3.7412
-     ],
-     [
       "Claude Haiku 5.5",
       1.4694
+     ],
+     [
+      "GPT OSS 20B",
+      0.3419
      ]
     ],
     "others_share": 0
@@ -8330,6 +10035,10 @@
       3.4459
      ],
      [
+      "Claude Sonnet 5.5",
+      2.7701
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       0.0014
      ]
@@ -8342,7 +10051,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.6677
+      17.6678
      ],
      [
       "Claude Sonnet 5.5",
@@ -8361,7 +10070,7 @@
     "shares": [
      [
       "Jev",
-      26.2131
+      26.2132
      ],
      [
       "GPT-6 Luna",
@@ -8369,15 +10078,15 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.7801
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.7168
+      6.7802
      ],
      [
       "Claude Haiku 5.5",
       1.4334
+     ],
+     [
+      "GPT OSS 20B",
+      0.3302
      ]
     ],
     "others_share": 0
@@ -8405,6 +10114,10 @@
      [
       "Jev",
       3.5448
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.2086
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -8438,23 +10151,23 @@
     "shares": [
      [
       "Jev",
-      27.9284
+      27.9286
      ],
      [
       "GPT-6 Luna",
-      7.6113
+      7.6114
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.5412
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.1241
+      6.5413
      ],
      [
       "Claude Haiku 5.5",
       1.3653
+     ],
+     [
+      "GPT OSS 20B",
+      0.2897
      ],
      [
       "Jev 1.14.0",
@@ -8488,6 +10201,10 @@
       3.9818
      ],
      [
+      "Claude Sonnet 5.5",
+      3.1594
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       0.5824
      ]
@@ -8519,19 +10236,15 @@
     "shares": [
      [
       "Jev",
-      22.2756
+      22.2758
      ],
      [
       "DeepSeek V4.1 Flash",
-      7.9227
+      7.9228
      ],
      [
       "GPT-6 Luna",
-      7.8851
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.3629
+      7.8852
      ],
      [
       "Jev 1.14.0",
@@ -8540,6 +10253,10 @@
      [
       "Claude Haiku 5.5",
       1.4321
+     ],
+     [
+      "GPT OSS 20B",
+      0.3054
      ]
     ],
     "others_share": 0
@@ -8565,6 +10282,10 @@
       6.5091
      ],
      [
+      "Claude Sonnet 5.5",
+      2.9819
+     ],
+     [
       "Jev",
       2.6628
      ],
@@ -8581,7 +10302,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      15.3672
+      15.3673
      ],
      [
       "Claude Sonnet 5.5",
@@ -8590,6 +10311,10 @@
      [
       "GPT-6.1 Sol",
       3.159
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      0.113
      ]
     ],
     "others_share": 0
@@ -8600,31 +10325,31 @@
     "shares": [
      [
       "Jev",
-      22.3918
+      22.3922
      ],
      [
       "DeepSeek V4.1 Flash",
-      9.5691
+      9.5693
      ],
      [
       "GPT-6 Luna",
-      6.7785
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.4291
+      6.7786
      ],
      [
       "Jev 1.14.0",
-      4.8098
+      4.8099
      ],
      [
       "Claude Haiku 5.5",
-      1.5013
+      1.5014
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       0.55
+     ],
+     [
+      "GPT OSS 20B",
+      0.4049
      ]
     ],
     "others_share": 0
@@ -8654,6 +10379,10 @@
       2.6937
      ],
      [
+      "Claude Sonnet 5.5",
+      2.2252
+     ],
+     [
       "DeepSeek V4.1 Flash 1017",
       2.0202
      ],
@@ -8679,6 +10408,10 @@
      [
       "GPT-6.1 Sol",
       3.1294
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      0.5255
      ]
     ],
     "others_share": 0
@@ -8689,23 +10422,19 @@
     "shares": [
      [
       "Jev",
-      20.0211
+      20.0214
      ],
      [
       "DeepSeek V4.1 Flash",
-      9.3992
+      9.3993
      ],
      [
       "GPT-6 Luna",
-      7.1528
+      7.1529
      ],
      [
       "Jev 1.14.0",
-      6.0894
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.5104
+      6.0895
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -8714,6 +10443,10 @@
      [
       "Claude Haiku 5.5",
       1.366
+     ],
+     [
+      "GPT OSS 20B",
+      0.4639
      ]
     ],
     "others_share": 0
@@ -8747,6 +10480,10 @@
       2.7516
      ],
      [
+      "Claude Sonnet 5.5",
+      1.935
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       0.6331
      ]
@@ -8763,11 +10500,15 @@
      ],
      [
       "Claude Sonnet 5.5",
-      5.6267
+      5.6268
      ],
      [
       "GPT-6.1 Sol",
-      3.6479
+      3.648
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.2318
      ]
     ],
     "others_share": 0
@@ -8778,31 +10519,31 @@
     "shares": [
      [
       "Jev",
-      20.5295
+      20.533
      ],
      [
       "GPT-6 Luna",
-      8.0506
+      8.052
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.9122
+      6.9133
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.2366
+      4.2373
      ],
      [
       "Jev 1.14.0",
-      3.8274
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.3518
+      3.828
      ],
      [
       "Claude Haiku 5.5",
-      1.5096
+      1.5099
+     ],
+     [
+      "GPT OSS 20B",
+      0.3052
      ]
     ],
     "others_share": 0
@@ -8836,6 +10577,10 @@
       2.7295
      ],
      [
+      "Claude Sonnet 5.5",
+      2.6927
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       0.6355
      ]
@@ -8848,15 +10593,19 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      15.5126
+      15.5128
      ],
      [
       "Claude Sonnet 5.5",
-      5.194
+      5.1941
      ],
      [
       "GPT-6.1 Sol",
       3.0725
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.8937
      ]
     ],
     "others_share": 0
@@ -8867,31 +10616,31 @@
     "shares": [
      [
       "Jev",
-      18.9951
+      18.9958
      ],
      [
       "GPT-6 Luna",
-      7.6747
+      7.675
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.6894
+      5.6896
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.5225
+      5.5227
      ],
      [
       "Claude Haiku 5.5",
-      4.1696
+      4.1698
      ],
      [
       "Jev 1.14.0",
-      3.711
+      3.7111
      ],
      [
-      "GLM 5.3 Flash",
-      2.5391
+      "GPT OSS 20B",
+      0.2473
      ]
     ],
     "others_share": 0
@@ -8921,6 +10670,10 @@
       4.3126
      ],
      [
+      "Claude Sonnet 5.5",
+      2.2035
+     ],
+     [
       "Jev",
       2.1015
      ],
@@ -8937,15 +10690,19 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.4454
+      17.4457
      ],
      [
       "Claude Sonnet 5.5",
-      5.2326
+      5.2327
      ],
      [
       "GPT-6.1 Sol",
-      3.9995
+      3.9996
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.6119
      ]
     ],
     "others_share": 0
@@ -8956,31 +10713,31 @@
     "shares": [
      [
       "Jev",
-      20.0658
+      20.0665
      ],
      [
       "GPT-6 Luna",
-      8.0174
+      8.0176
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.3102
+      5.3104
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.1527
+      5.1529
      ],
      [
       "Jev 1.14.0",
-      4.8222
-     ],
-     [
-      "GLM 5.3 Flash",
-      2.51
+      4.8224
      ],
      [
       "Claude Haiku 5.5",
       1.8203
+     ],
+     [
+      "GPT OSS 20B",
+      0.2185
      ]
     ],
     "others_share": 0
@@ -9014,6 +10771,10 @@
       2.3935
      ],
      [
+      "Claude Sonnet 5.5",
+      2.2295
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.2311
      ]
@@ -9026,15 +10787,19 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      18.2663
+      18.2666
      ],
      [
       "Claude Sonnet 5.5",
-      5.5792
+      5.5793
      ],
      [
       "GPT-6.1 Sol",
-      4.3403
+      4.3404
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.4589
      ]
     ],
     "others_share": 0
@@ -9045,31 +10810,31 @@
     "shares": [
      [
       "Jev",
-      19.2149
+      19.2155
      ],
      [
       "GPT-6 Luna",
-      8.8109
+      8.8111
      ],
      [
       "Jev 1.14.0",
-      5.2823
+      5.2825
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.2774
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.8023
+      5.2775
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.349
+      4.3491
      ],
      [
       "Claude Haiku 5.5",
-      1.9494
+      1.9495
+     ],
+     [
+      "GPT OSS 20B",
+      0.2581
      ]
     ],
     "others_share": 0
@@ -9103,6 +10868,10 @@
       2.6246
      ],
      [
+      "Claude Sonnet 5.5",
+      2.3461
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.3725
      ]
@@ -9124,6 +10893,10 @@
      [
       "GPT-6.1 Sol",
       5.0937
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.4812
      ]
     ],
     "others_share": 0
@@ -9134,15 +10907,11 @@
     "shares": [
      [
       "Jev",
-      18.9971
-     ],
-     [
-      "GLM 5.3 Flash",
-      8.7883
+      18.9972
      ],
      [
       "GPT-6 Luna",
-      7.5885
+      7.5886
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9150,7 +10919,7 @@
      ],
      [
       "Jev 1.14.0",
-      5.7296
+      5.7297
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9159,6 +10928,10 @@
      [
       "Claude Haiku 5.5",
       1.8821
+     ],
+     [
+      "GPT OSS 20B",
+      0.2912
      ]
     ],
     "others_share": 0
@@ -9192,6 +10965,10 @@
       2.8229
      ],
      [
+      "Claude Sonnet 5.5",
+      2.5566
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.8089
      ]
@@ -9204,7 +10981,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      16.5981
+      16.5982
      ],
      [
       "Claude Sonnet 5.5",
@@ -9213,6 +10990,10 @@
      [
       "GPT-6.1 Sol",
       3.6537
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.4067
      ]
     ],
     "others_share": 0
@@ -9223,15 +11004,11 @@
     "shares": [
      [
       "Jev",
-      21.057
-     ],
-     [
-      "GLM 5.3 Flash",
-      9.3914
+      21.0572
      ],
      [
       "DeepSeek V4.1 Flash",
-      7.4943
+      7.4944
      ],
      [
       "GPT-6 Luna",
@@ -9243,11 +11020,15 @@
      ],
      [
       "Jev 1.14.0",
-      3.3596
+      3.3597
      ],
      [
       "Claude Haiku 5.5",
-      2.0235
+      2.0236
+     ],
+     [
+      "GPT OSS 20B",
+      0.2721
      ]
     ],
     "others_share": 0
@@ -9283,6 +11064,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.4353
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.7346
      ]
     ],
     "others_share": 0
@@ -9302,6 +11087,10 @@
      [
       "GPT-6.1 Sol",
       3.7514
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.1531
      ]
     ],
     "others_share": 0
@@ -9312,31 +11101,31 @@
     "shares": [
      [
       "Jev",
-      18.4451
+      18.4453
      ],
      [
       "DeepSeek V4.1 Flash",
-      8.9604
+      8.9606
      ],
      [
       "GPT-6 Luna",
-      7.2285
+      7.2286
      ],
      [
       "Jev 1.14.0",
-      5.3394
+      5.3395
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.1052
+      5.1053
      ],
      [
       "Claude Haiku 5.5",
-      2.7936
+      2.7937
      ],
      [
-      "GLM 5.3 Flash",
-      1.8594
+      "GPT OSS 20B",
+      0.2767
      ]
     ],
     "others_share": 0
@@ -9372,6 +11161,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       2.3966
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.6133
      ]
     ],
     "others_share": 0
@@ -9391,6 +11184,10 @@
      [
       "GPT-6.1 Sol",
       5.0525
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.2425
      ]
     ],
     "others_share": 0
@@ -9401,11 +11198,11 @@
     "shares": [
      [
       "Jev",
-      21.3316
+      21.3317
      ],
      [
       "GPT-6 Luna",
-      8.3803
+      8.3804
      ],
      [
       "Jev 1.14.0",
@@ -9424,8 +11221,8 @@
       2.8717
      ],
      [
-      "GLM 5.3 Flash",
-      2.288
+      "GPT OSS 20B",
+      0.1983
      ]
     ],
     "others_share": 0
@@ -9459,6 +11256,10 @@
       3.2679
      ],
      [
+      "Claude Sonnet 5.5",
+      2.5468
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       2.0525
      ]
@@ -9480,6 +11281,10 @@
      [
       "GPT-6.1 Sol",
       4.5036
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.5436
      ]
     ],
     "others_share": 0
@@ -9490,15 +11295,11 @@
     "shares": [
      [
       "Jev",
-      20.2981
+      20.2982
      ],
      [
       "GPT-6 Luna",
-      8.3078
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.6993
+      8.3079
      ],
      [
       "Jev 1.14.0",
@@ -9506,7 +11307,7 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.3208
+      5.3209
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -9514,7 +11315,11 @@
      ],
      [
       "Claude Haiku 5.5",
-      3.4607
+      3.4608
+     ],
+     [
+      "GPT OSS 20B",
+      0.1752
      ]
     ],
     "others_share": 0
@@ -9548,6 +11353,10 @@
       2.9654
      ],
      [
+      "Claude Sonnet 5.5",
+      2.4344
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.6591
      ]
@@ -9569,6 +11378,10 @@
      [
       "GPT-6.1 Sol",
       3.5815
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.3344
      ]
     ],
     "others_share": 0
@@ -9579,19 +11392,15 @@
     "shares": [
      [
       "Jev",
-      18.8606
+      18.8607
      ],
      [
       "GPT-6 Luna",
       8.2145
      ],
      [
-      "GLM 5.3 Flash",
-      6.0197
-     ],
-     [
       "DeepSeek V4.1 Flash",
-      5.8685
+      5.8686
      ],
      [
       "Jev 1.14.0",
@@ -9604,6 +11413,10 @@
      [
       "Claude Haiku 5.5",
       1.9253
+     ],
+     [
+      "GPT OSS 20B",
+      0.1681
      ]
     ],
     "others_share": 0
@@ -9637,6 +11450,10 @@
       2.5649
      ],
      [
+      "Claude Sonnet 5.5",
+      2.153
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.5076
      ]
@@ -9658,6 +11475,10 @@
      [
       "GPT-6.1 Sol",
       4.2408
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.434
      ]
     ],
     "others_share": 0
@@ -9668,15 +11489,11 @@
     "shares": [
      [
       "Jev",
-      20.0949
+      20.095
      ],
      [
       "GPT-6 Luna",
       8.4439
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.227
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9693,6 +11510,10 @@
      [
       "Claude Haiku 5.5",
       2.1332
+     ],
+     [
+      "GPT OSS 20B",
+      0.1778
      ]
     ],
     "others_share": 0
@@ -9726,6 +11547,10 @@
       3.5054
      ],
      [
+      "Claude Sonnet 5.5",
+      2.2748
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.7989
      ]
@@ -9747,6 +11572,10 @@
      [
       "GPT-6.1 Sol",
       4.5767
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.8696
      ]
     ],
     "others_share": 0
@@ -9757,15 +11586,11 @@
     "shares": [
      [
       "Jev",
-      18.9252
+      18.9253
      ],
      [
       "GPT-6 Luna",
       7.2789
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.9539
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9782,6 +11607,10 @@
      [
       "Claude Haiku 5.5",
       2.3178
+     ],
+     [
+      "GPT OSS 20B",
+      0.1767
      ]
     ],
     "others_share": 0
@@ -9815,6 +11644,10 @@
       3.0007
      ],
      [
+      "Claude Sonnet 5.5",
+      1.9833
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.2893
      ]
@@ -9836,6 +11669,10 @@
      [
       "GPT-6.1 Sol",
       3.8949
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.5281
      ]
     ],
     "others_share": 0
@@ -9846,7 +11683,7 @@
     "shares": [
      [
       "Jev",
-      20.3194
+      20.3196
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9854,15 +11691,11 @@
      ],
      [
       "GPT-6 Luna",
-      6.6332
+      6.6333
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.9388
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.2559
+      5.9389
      ],
      [
       "Jev 1.14.0",
@@ -9871,6 +11704,10 @@
      [
       "Claude Haiku 5.5",
       2.0621
+     ],
+     [
+      "GPT OSS 20B",
+      0.289
      ]
     ],
     "others_share": 0
@@ -9904,6 +11741,10 @@
       3.2121
      ],
      [
+      "Claude Sonnet 5.5",
+      1.8022
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.5555
      ]
@@ -9925,6 +11766,10 @@
      [
       "GPT-6.1 Sol",
       3.5706
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.2082
      ]
     ],
     "others_share": 0
@@ -9935,11 +11780,11 @@
     "shares": [
      [
       "Jev",
-      18.1667
+      18.1669
      ],
      [
       "GPT-6 Luna",
-      7.8421
+      7.8422
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -9947,19 +11792,19 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.7444
+      5.7445
      ],
      [
       "Jev 1.14.0",
-      5.4893
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.6186
+      5.4894
      ],
      [
       "Claude Haiku 5.5",
       2.097
+     ],
+     [
+      "GPT OSS 20B",
+      0.2453
      ]
     ],
     "others_share": 0
@@ -9995,6 +11840,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       1.914
+     ],
+     [
+      "Claude Sonnet 5.5",
+      1.6721
      ]
     ],
     "others_share": 0
@@ -10014,6 +11863,10 @@
      [
       "GPT-6.1 Sol",
       4.5628
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.7836
      ]
     ],
     "others_share": 0
@@ -10024,7 +11877,7 @@
     "shares": [
      [
       "Jev",
-      19.9573
+      19.9574
      ],
      [
       "GPT-6 Luna",
@@ -10032,7 +11885,7 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.9968
+      6.9969
      ],
      [
       "Jev 1.14.0",
@@ -10043,12 +11896,12 @@
       4.8242
      ],
      [
-      "GLM 5.3 Flash",
-      4.788
-     ],
-     [
       "Claude Haiku 5.5",
       2.1368
+     ],
+     [
+      "GPT OSS 20B",
+      0.2138
      ]
     ],
     "others_share": 0
@@ -10082,6 +11935,10 @@
       2.8646
      ],
      [
+      "Claude Sonnet 5.5",
+      2.1341
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.6962
      ]
@@ -10103,6 +11960,10 @@
      [
       "GPT-6.1 Sol",
       4.4329
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.5875
      ]
     ],
     "others_share": 0
@@ -10113,31 +11974,31 @@
     "shares": [
      [
       "Jev",
-      21.7875
+      21.7876
      ],
      [
       "GPT-6 Luna",
-      9.7764
+      9.7765
      ],
      [
       "Jev 1.14.0",
-      5.9201
+      5.9202
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.4067
+      4.4068
      ],
      [
       "DeepSeek V4.1 Flash",
       4.3401
      ],
      [
-      "GLM 5.3 Flash",
-      4.206
-     ],
-     [
       "Claude Haiku 5.5",
       2.1605
+     ],
+     [
+      "GPT OSS 20B",
+      0.1905
      ]
     ],
     "others_share": 0
@@ -10171,6 +12032,10 @@
       3.5419
      ],
      [
+      "Claude Sonnet 5.5",
+      2.6847
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.7865
      ]
@@ -10187,11 +12052,15 @@
      ],
      [
       "Claude Sonnet 5.5",
-      8.1604
+      8.1605
      ],
      [
       "GPT-6.1 Sol",
       6.2967
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.9994
      ]
     ],
     "others_share": 0
@@ -10202,11 +12071,11 @@
     "shares": [
      [
       "Jev",
-      22.3669
+      22.367
      ],
      [
       "GPT-6 Luna",
-      10.5606
+      10.5607
      ],
      [
       "Jev 1.14.0",
@@ -10218,15 +12087,15 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      4.2338
-     ],
-     [
-      "GLM 5.3 Flash",
-      2.4747
+      4.2339
      ],
      [
       "Claude Haiku 5.5",
       2.2482
+     ],
+     [
+      "GPT OSS 20B",
+      0.2689
      ]
     ],
     "others_share": 0
@@ -10260,6 +12129,10 @@
       3.7355
      ],
      [
+      "Claude Sonnet 5.5",
+      3.2713
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.854
      ]
@@ -10281,6 +12154,10 @@
      [
       "GPT-6.1 Sol",
       6.1982
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.6544
      ]
     ],
     "others_share": 0
@@ -10295,7 +12172,7 @@
      ],
      [
       "GPT-6 Luna",
-      9.8971
+      9.8972
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -10307,15 +12184,15 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.7016
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.1275
+      3.7017
      ],
      [
       "Claude Haiku 5.5",
       2.5054
+     ],
+     [
+      "GPT OSS 20B",
+      0.2345
      ]
     ],
     "others_share": 0
@@ -10349,6 +12226,10 @@
       3.6344
      ],
      [
+      "Claude Sonnet 5.5",
+      2.6774
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.666
      ]
@@ -10370,6 +12251,10 @@
      [
       "Claude Sonnet 5.5",
       7.1653
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.4112
      ]
     ],
     "others_share": 0
@@ -10380,7 +12265,7 @@
     "shares": [
      [
       "Jev",
-      26.72
+      26.7201
      ],
      [
       "GPT-6 Luna",
@@ -10395,16 +12280,16 @@
       4.4064
      ],
      [
-      "GLM 5.3 Flash",
-      4.0318
-     ],
-     [
       "Jev 1.14.0",
       3.8332
      ],
      [
       "Claude Haiku 5.5",
       2.4125
+     ],
+     [
+      "GPT OSS 20B",
+      0.2781
      ]
     ],
     "others_share": 0
@@ -10438,6 +12323,10 @@
       3.9305
      ],
      [
+      "Claude Sonnet 5.5",
+      2.6914
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.6797
      ]
@@ -10459,6 +12348,10 @@
      [
       "GPT-6.1 Sol",
       5.9396
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      4.002
      ]
     ],
     "others_share": 0
@@ -10469,31 +12362,31 @@
     "shares": [
      [
       "Jev",
-      26.2826
+      26.2829
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      7.849
+      7.8491
      ],
      [
       "GPT-6 Luna",
-      7.0289
+      7.029
      ],
      [
       "Jev 1.14.0",
-      6.4985
+      6.4986
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.1613
-     ],
-     [
-      "GLM 5.3 Flash",
-      2.3769
+      5.1614
      ],
      [
       "Claude Haiku 5.5",
       2.1048
+     ],
+     [
+      "GPT OSS 20B",
+      0.3398
      ]
     ],
     "others_share": 0
@@ -10527,6 +12420,10 @@
       3.5622
      ],
      [
+      "Claude Sonnet 5.5",
+      1.9165
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.7938
      ]
@@ -10548,6 +12445,10 @@
      [
       "GPT-6.1 Sol",
       6.9911
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.9925
      ]
     ],
     "others_share": 0
@@ -10558,31 +12459,31 @@
     "shares": [
      [
       "Jev",
-      27.0587
+      27.0591
      ],
      [
       "GPT-6 Luna",
-      9.0459
+      9.0461
      ],
      [
       "Jev 1.14.0",
-      7.0019
+      7.002
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.0634
+      4.0635
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.5619
+      3.562
      ],
      [
       "Claude Haiku 5.5",
       2.7636
      ],
      [
-      "GLM 5.3 Flash",
-      2.1025
+      "GPT OSS 20B",
+      0.3348
      ]
     ],
     "others_share": 0
@@ -10616,6 +12517,10 @@
       2.8144
      ],
      [
+      "Claude Sonnet 5.5",
+      2.1852
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       2.0611
      ]
@@ -10637,6 +12542,10 @@
      [
       "GPT-6.1 Sol",
       7.5718
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.5708
      ]
     ],
     "others_share": 0
@@ -10647,7 +12556,7 @@
     "shares": [
      [
       "Jev",
-      22.5682
+      22.5683
      ],
      [
       "GPT-6 Luna",
@@ -10659,7 +12568,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.7218
+      5.7219
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -10670,8 +12579,8 @@
       2.2039
      ],
      [
-      "GLM 5.3 Flash",
-      1.8728
+      "GPT OSS 20B",
+      0.2808
      ]
     ],
     "others_share": 0
@@ -10695,6 +12604,10 @@
      [
       "DeepSeek V4.1 Flash",
       4.3735
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.0387
      ],
      [
       "Jev",
@@ -10726,6 +12639,10 @@
      [
       "GPT-6.1 Sol",
       6.2286
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.9672
      ]
     ],
     "others_share": 0
@@ -10759,8 +12676,8 @@
       2.5957
      ],
      [
-      "GLM 5.3 Flash",
-      2.543
+      "GPT OSS 20B",
+      0.1942
      ]
     ],
     "others_share": 0
@@ -10794,6 +12711,10 @@
       2.6346
      ],
      [
+      "Claude Sonnet 5.5",
+      2.6084
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       2.4214
      ]
@@ -10815,6 +12736,10 @@
      [
       "GPT-6.1 Sol",
       5.047
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.8295
      ]
     ],
     "others_share": 0
@@ -10844,12 +12769,12 @@
       4.0302
      ],
      [
-      "GLM 5.3 Flash",
-      3.6306
-     ],
-     [
       "Claude Haiku 5.5",
       3.16
+     ],
+     [
+      "GPT OSS 20B",
+      0.1768
      ]
     ],
     "others_share": 0
@@ -10883,6 +12808,10 @@
       2.5863
      ],
      [
+      "Claude Sonnet 5.5",
+      2.5311
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.6728
      ]
@@ -10899,11 +12828,15 @@
      ],
      [
       "Claude Sonnet 5.5",
-      5.2743
+      5.2744
      ],
      [
       "GPT-6.1 Sol",
       3.9788
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.6369
      ]
     ],
     "others_share": 0
@@ -10914,7 +12847,7 @@
     "shares": [
      [
       "Jev",
-      20.0473
+      20.0474
      ],
      [
       "GPT-6 Luna",
@@ -10929,16 +12862,16 @@
       5.8389
      ],
      [
-      "GLM 5.3 Flash",
-      5.7889
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.3836
      ],
      [
       "Claude Haiku 5.5",
-      3.1236
+      3.1237
+     ],
+     [
+      "GPT OSS 20B",
+      0.1545
      ]
     ],
     "others_share": 0
@@ -10972,6 +12905,10 @@
       2.4546
      ],
      [
+      "Claude Sonnet 5.5",
+      2.4394
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.1959
      ]
@@ -10984,7 +12921,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      26.1264
+      26.1265
      ],
      [
       "Claude Sonnet 5.5",
@@ -10992,7 +12929,11 @@
      ],
      [
       "GPT-6.1 Sol",
-      4.9019
+      4.902
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.2569
      ]
     ],
     "others_share": 0
@@ -11003,15 +12944,11 @@
     "shares": [
      [
       "Jev",
-      23.6152
+      23.6153
      ],
      [
       "GPT-6 Luna",
       7.2209
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.7408
      ],
      [
       "Jev 1.14.0",
@@ -11019,7 +12956,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.2779
+      5.278
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11028,6 +12965,10 @@
      [
       "Claude Haiku 5.5",
       2.8174
+     ],
+     [
+      "GPT OSS 20B",
+      0.1891
      ]
     ],
     "others_share": 0
@@ -11061,6 +13002,10 @@
       2.4914
      ],
      [
+      "Claude Sonnet 5.5",
+      2.451
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.2745
      ]
@@ -11082,6 +13027,10 @@
      [
       "GPT-6.1 Sol",
       5.5942
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.3156
      ]
     ],
     "others_share": 0
@@ -11092,19 +13041,15 @@
     "shares": [
      [
       "Jev",
-      24.0717
+      24.0718
      ],
      [
       "Jev 1.14.0",
-      7.9711
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.712
+      7.9712
      ],
      [
       "GPT-6 Luna",
-      5.768
+      5.7681
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -11117,6 +13062,10 @@
      [
       "Claude Haiku 5.5",
       1.9804
+     ],
+     [
+      "GPT OSS 20B",
+      0.2393
      ]
     ],
     "others_share": 0
@@ -11150,6 +13099,10 @@
       2.4696
      ],
      [
+      "Claude Sonnet 5.5",
+      1.8687
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.3055
      ]
@@ -11162,7 +13115,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      22.3449
+      22.345
      ],
      [
       "GPT-6.1 Sol",
@@ -11171,6 +13124,10 @@
      [
       "Claude Sonnet 5.5",
       6.1989
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.4566
      ]
     ],
     "others_share": 0
@@ -11181,31 +13138,31 @@
     "shares": [
      [
       "Jev",
-      24.0331
+      24.0334
      ],
      [
       "Jev 1.14.0",
-      8.8318
+      8.8319
      ],
      [
       "GPT-6 Luna",
-      6.8593
+      6.8594
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.0487
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.5501
+      5.0488
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.5344
+      3.5345
      ],
      [
       "Claude Haiku 5.5",
       1.9419
+     ],
+     [
+      "GPT OSS 20B",
+      0.2559
      ]
     ],
     "others_share": 0
@@ -11239,6 +13196,10 @@
       3.7009
      ],
      [
+      "Claude Sonnet 5.5",
+      1.8447
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.512
      ]
@@ -11260,6 +13221,10 @@
      [
       "Claude Sonnet 5.5",
       7.8347
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.3912
      ]
     ],
     "others_share": 0
@@ -11270,7 +13235,7 @@
     "shares": [
      [
       "Jev",
-      22.7554
+      22.7555
      ],
      [
       "GPT-6 Luna",
@@ -11278,23 +13243,23 @@
      ],
      [
       "Jev 1.14.0",
-      6.3166
+      6.3167
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.9603
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.0283
+      5.9604
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.2831
+      3.2832
      ],
      [
       "Claude Haiku 5.5",
       2.3949
+     ],
+     [
+      "GPT OSS 20B",
+      0.188
      ]
     ],
     "others_share": 0
@@ -11328,6 +13293,10 @@
       2.8562
      ],
      [
+      "Claude Sonnet 5.5",
+      2.7703
+     ],
+     [
       "Nemotron 3.5 Lightning Free",
       1.3735
      ]
@@ -11344,11 +13313,15 @@
      ],
      [
       "GPT-6.1 Sol",
-      7.7987
+      7.7988
      ],
      [
       "Claude Sonnet 5.5",
       7.5948
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.662
      ],
      [
       "GPT-6.2 Sol",
@@ -11363,7 +13336,7 @@
     "shares": [
      [
       "Jev",
-      19.2182
+      19.2183
      ],
      [
       "GPT-6 Luna",
@@ -11375,11 +13348,7 @@
      ],
      [
       "Jev 1.14.0",
-      6.1769
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.6449
+      6.177
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11388,6 +13357,10 @@
      [
       "Claude Haiku 5.5",
       2.6302
+     ],
+     [
+      "GPT OSS 20B",
+      0.1575
      ]
     ],
     "others_share": 0
@@ -11411,6 +13384,10 @@
      [
       "GPT-6 Luna",
       5.2982
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.8384
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11444,6 +13421,10 @@
       6.5731
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.0357
+     ],
+     [
       "GPT-6.2 Sol",
       1.033
      ],
@@ -11460,11 +13441,7 @@
     "shares": [
      [
       "Jev",
-      18.1307
-     ],
-     [
-      "GLM 5.3 Flash",
-      8.9663
+      18.1308
      ],
      [
       "GPT-6 Luna",
@@ -11472,7 +13449,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      6.5751
+      6.5752
      ],
      [
       "Jev 1.14.0",
@@ -11485,6 +13462,10 @@
      [
       "Claude Haiku 5.5",
       2.4066
+     ],
+     [
+      "GPT OSS 20B",
+      0.1456
      ]
     ],
     "others_share": 0
@@ -11508,6 +13489,10 @@
      [
       "GPT-6 Luna",
       5.6011
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.5841
      ],
      [
       "Jev",
@@ -11545,6 +13530,10 @@
       1.2189
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      1.1342
+     ],
+     [
       "Gemini 4 Neon",
       0.5228
      ]
@@ -11558,10 +13547,6 @@
      [
       "Jev",
       17.057
-     ],
-     [
-      "GLM 5.3 Flash",
-      11.2055
      ],
      [
       "GPT-6 Luna",
@@ -11581,7 +13566,11 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.2725
+      2.2726
+     ],
+     [
+      "GPT OSS 20B",
+      0.1436
      ]
     ],
     "others_share": 0
@@ -11605,6 +13594,10 @@
      [
       "GPT-6 Luna",
       5.1564
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.0701
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11638,6 +13631,10 @@
       5.8296
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      1.977
+     ],
+     [
       "GPT-6.2 Sol",
       1.5677
      ],
@@ -11654,15 +13651,11 @@
     "shares": [
      [
       "Jev",
-      17.8433
+      17.8434
      ],
      [
       "GPT-6 Luna",
       8.4053
-     ],
-     [
-      "GLM 5.3 Flash",
-      7.6438
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -11679,6 +13672,10 @@
      [
       "DeepSeek V4.1 Flash",
       2.5531
+     ],
+     [
+      "GPT OSS 20B",
+      0.1522
      ]
     ],
     "others_share": 0
@@ -11704,6 +13701,10 @@
       4.6042
      ],
      [
+      "Claude Sonnet 5.5",
+      2.9719
+     ],
+     [
       "DeepSeek V4.1 Flash",
       2.1612
      ],
@@ -11724,7 +13725,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      17.0416
+      17.0417
      ],
      [
       "Claude Sonnet 5.5",
@@ -11733,6 +13734,10 @@
      [
       "GPT-6.1 Sol",
       3.4441
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.208
      ],
      [
       "Gemini 4 Neon",
@@ -11751,7 +13756,7 @@
     "shares": [
      [
       "Jev",
-      17.9654
+      17.9655
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -11763,11 +13768,7 @@
      ],
      [
       "Jev 1.14.0",
-      5.9818
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.6157
+      5.9819
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11776,6 +13777,10 @@
      [
       "Claude Haiku 5.5",
       2.2071
+     ],
+     [
+      "GPT OSS 20B",
+      0.1788
      ]
     ],
     "others_share": 0
@@ -11799,6 +13804,10 @@
      [
       "GPT-6 Luna",
       3.7717
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.5704
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11832,6 +13841,10 @@
       4.5132
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      4.0595
+     ],
+     [
       "GPT-6.2 Sol",
       1.1697
      ],
@@ -11848,31 +13861,31 @@
     "shares": [
      [
       "Jev",
-      17.5996
+      17.5997
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      10.5506
+      10.5507
      ],
      [
       "Jev 1.14.0",
-      8.9381
+      8.9382
      ],
      [
       "GPT-6 Luna",
-      7.0758
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.5422
+      7.0759
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.8343
+      2.8344
      ],
      [
       "Claude Haiku 5.5",
       2.0508
+     ],
+     [
+      "GPT OSS 20B",
+      0.1697
      ]
     ],
     "others_share": 0
@@ -11896,6 +13909,10 @@
      [
       "GPT-6 Luna",
       4.0056
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.8559
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -11929,6 +13946,10 @@
       4.5224
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      3.4215
+     ],
+     [
       "Gemini 4 Neon",
       1.5545
      ],
@@ -11945,11 +13966,11 @@
     "shares": [
      [
       "Jev",
-      17.7808
+      17.7809
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      9.4359
+      9.436
      ],
      [
       "GPT-6 Luna",
@@ -11960,16 +13981,16 @@
       7.2383
      ],
      [
-      "GLM 5.3 Flash",
-      5.1562
-     ],
-     [
       "DeepSeek V4.1 Flash",
       3.0431
      ],
      [
       "Claude Haiku 5.5",
       2.3345
+     ],
+     [
+      "GPT OSS 20B",
+      0.1361
      ]
     ],
     "others_share": 0
@@ -11993,6 +14014,10 @@
      [
       "GPT-6 Luna",
       5.5485
+     ],
+     [
+      "Claude Sonnet 5.5",
+      4.0461
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12026,6 +14051,10 @@
       4.1651
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      1.8936
+     ],
+     [
       "Gemini 4 Neon",
       1.632
      ],
@@ -12042,7 +14071,7 @@
     "shares": [
      [
       "Jev",
-      22.942
+      22.9421
      ],
      [
       "GPT-6 Luna",
@@ -12051,10 +14080,6 @@
      [
       "DeepSeek V4.1 Flash 1017",
       7.0354
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.8764
      ],
      [
       "Jev 1.14.0",
@@ -12066,7 +14091,11 @@
      ],
      [
       "Claude Haiku 5.5",
-      2.0728
+      2.0729
+     ],
+     [
+      "GPT OSS 20B",
+      0.1324
      ]
     ],
     "others_share": 0
@@ -12090,6 +14119,10 @@
      [
       "GPT-6 Luna",
       5.2021
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.2823
      ],
      [
       "Jev",
@@ -12129,6 +14162,10 @@
      [
       "Gemini 4 Neon",
       3.2049
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.5848
      ]
     ],
     "others_share": 0
@@ -12139,7 +14176,7 @@
     "shares": [
      [
       "Jev",
-      23.0948
+      23.0949
      ],
      [
       "GPT-6 Luna",
@@ -12147,15 +14184,11 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      7.2405
+      7.2406
      ],
      [
       "Jev 1.14.0",
       6.3288
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.2143
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12164,6 +14197,10 @@
      [
       "Claude Haiku 5.5",
       2.3758
+     ],
+     [
+      "GPT OSS 20B",
+      0.1274
      ]
     ],
     "others_share": 0
@@ -12191,6 +14228,10 @@
      [
       "Jev",
       4.4878
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.1033
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -12226,6 +14267,10 @@
      [
       "GPT-6.2 Sol",
       3.2174
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.3778
      ]
     ],
     "others_share": 0
@@ -12236,15 +14281,11 @@
     "shares": [
      [
       "Jev",
-      17.1316
+      17.1317
      ],
      [
       "GPT-6 Luna",
       8.6614
-     ],
-     [
-      "GLM 5.3 Flash",
-      8.1117
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -12252,7 +14293,7 @@
      ],
      [
       "Jev 1.14.0",
-      6.4889
+      6.489
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12260,7 +14301,11 @@
      ],
      [
       "Claude Haiku 5.5",
-      2.708
+      2.7081
+     ],
+     [
+      "GPT OSS 20B",
+      0.177
      ]
     ],
     "others_share": 0
@@ -12288,6 +14333,10 @@
      [
       "Nemotron 3.5 Lightning Free",
       4.7847
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.0124
      ],
      [
       "Jev",
@@ -12321,6 +14370,10 @@
       2.9546
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.5351
+     ],
+     [
       "Gemini 4 Neon",
       2.0659
      ]
@@ -12333,7 +14386,7 @@
     "shares": [
      [
       "Jev",
-      18.0758
+      18.0759
      ],
      [
       "GPT-6 Luna",
@@ -12342,10 +14395,6 @@
      [
       "DeepSeek V4.1 Flash 1017",
       7.8697
-     ],
-     [
-      "GLM 5.3 Flash",
-      7.6975
      ],
      [
       "Jev 1.14.0",
@@ -12357,7 +14406,11 @@
      ],
      [
       "Claude Haiku 5.5",
-      2.4392
+      2.4393
+     ],
+     [
+      "GPT OSS 20B",
+      0.2166
      ]
     ],
     "others_share": 0
@@ -12387,6 +14440,10 @@
       4.9186
      ],
      [
+      "Claude Sonnet 5.5",
+      2.8928
+     ],
+     [
       "DeepSeek V4.1 Flash",
       2.1551
      ],
@@ -12403,19 +14460,23 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      30.4441
+      30.4442
      ],
      [
       "Claude Sonnet 5.5",
-      8.4119
+      8.412
      ],
      [
       "Gemini 4 Neon",
-      3.4612
+      3.4613
      ],
      [
       "GPT-6.1 Sol",
       2.9188
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.2841
      ],
      [
       "GPT-6.2 Sol",
@@ -12430,31 +14491,31 @@
     "shares": [
      [
       "Jev",
-      18.4867
-     ],
-     [
-      "GLM 5.3 Flash",
-      7.5407
+      18.4871
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      7.5383
+      7.5385
      ],
      [
       "GPT-6 Luna",
-      6.6682
+      6.6684
      ],
      [
       "Jev 1.14.0",
-      5.4262
+      5.4263
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.4641
+      3.4642
      ],
      [
       "Claude Haiku 5.5",
       2.151
+     ],
+     [
+      "GPT OSS 20B",
+      0.2852
      ]
     ],
     "others_share": 0
@@ -12488,6 +14549,10 @@
       2.9453
      ],
      [
+      "Claude Sonnet 5.5",
+      2.7014
+     ],
+     [
       "DeepSeek V4.1 Flash",
       2.6864
      ]
@@ -12517,6 +14582,10 @@
      [
       "GPT-6.2 Sol",
       2.1417
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.0494
      ]
     ],
     "others_share": 0
@@ -12527,23 +14596,19 @@
     "shares": [
      [
       "Jev",
-      18.1036
+      18.1038
      ],
      [
       "GPT-6 Luna",
-      7.8667
+      7.8668
      ],
      [
       "Jev 1.14.0",
-      7.5074
+      7.5075
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       6.5895
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.7954
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12552,6 +14617,10 @@
      [
       "Claude Haiku 5.5",
       2.4438
+     ],
+     [
+      "GPT OSS 20B",
+      0.2687
      ]
     ],
     "others_share": 0
@@ -12585,6 +14654,10 @@
       4.0078
      ],
      [
+      "Claude Sonnet 5.5",
+      3.1004
+     ],
+     [
       "Jev",
       2.3021
      ]
@@ -12614,6 +14687,10 @@
      [
       "GPT-6.2 Sol",
       2.5678
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.4058
      ]
     ],
     "others_share": 0
@@ -12624,11 +14701,11 @@
     "shares": [
      [
       "Jev",
-      18.192
+      18.1921
      ],
      [
       "GPT-6 Luna",
-      10.1565
+      10.1566
      ],
      [
       "Jev 1.14.0",
@@ -12640,15 +14717,15 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.9996
+      2.9997
      ],
      [
       "Claude Haiku 5.5",
       2.268
      ],
      [
-      "GLM 5.3 Flash",
-      1.9712
+      "GPT OSS 20B",
+      0.183
      ]
     ],
     "others_share": 0
@@ -12672,6 +14749,10 @@
      [
       "GPT-6 Luna",
       7.9559
+     ],
+     [
+      "Claude Sonnet 5.5",
+      4.815
      ],
      [
       "GLM 5.3 Flash",
@@ -12709,6 +14790,10 @@
       3.1366
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.5969
+     ],
+     [
       "GPT-6.2 Sol",
       2.5946
      ]
@@ -12721,11 +14806,11 @@
     "shares": [
      [
       "Jev",
-      18.9044
+      18.9045
      ],
      [
       "GPT-6 Luna",
-      10.2386
+      10.2387
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -12733,7 +14818,7 @@
      ],
      [
       "Jev 1.14.0",
-      6.1283
+      6.1284
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -12744,8 +14829,8 @@
       2.6556
      ],
      [
-      "GLM 5.3 Flash",
-      1.5489
+      "GPT OSS 20B",
+      0.1531
      ],
      [
       "Beam 1.0 Contributor",
@@ -12775,6 +14860,10 @@
       6.8538
      ],
      [
+      "Claude Sonnet 5.5",
+      4.2575
+     ],
+     [
       "GLM 5.3 Flash",
       3.1329
      ],
@@ -12799,7 +14888,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      34.6993
+      34.6994
      ],
      [
       "Claude Sonnet 5.5",
@@ -12811,7 +14900,11 @@
      ],
      [
       "Gemini 4 Neon",
-      3.6145
+      3.6146
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.8353
      ],
      [
       "GPT-6.2 Sol",
@@ -12830,35 +14923,35 @@
     "shares": [
      [
       "Jev",
-      20.6519
+      20.6525
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      11.1548
+      11.1551
      ],
      [
       "GPT-6 Luna",
-      10.3893
+      10.3896
      ],
      [
       "Jev 1.14.0",
-      5.4065
+      5.4066
      ],
      [
       "Claude Haiku 5.5",
-      3.0409
+      3.041
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.5144
-     ],
-     [
-      "GLM 5.3 Flash",
-      1.5825
+      2.5145
      ],
      [
       "Beam 1.0 Contributor",
       1.2564
+     ],
+     [
+      "GPT OSS 20B",
+      0.1815
      ]
     ],
     "others_share": 0
@@ -12888,6 +14981,10 @@
       5.8662
      ],
      [
+      "Claude Sonnet 5.5",
+      4.1451
+     ],
+     [
       "Jev",
       2.4881
      ],
@@ -12898,10 +14995,6 @@
      [
       "DeepSeek V4.1 Flash",
       2.0113
-     ],
-     [
-      "GLM 5.4",
-      0.028
      ]
     ],
     "others_share": 0
@@ -12920,15 +15013,19 @@
      ],
      [
       "GPT-6.1 Sol",
-      4.4324
+      4.4325
      ],
      [
       "Gemini 4 Neon",
-      3.5868
+      3.5869
      ],
      [
       "GPT-6.2 Sol",
-      2.3834
+      2.3835
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.7245
      ],
      [
       "GLM 5.4",
@@ -12943,35 +15040,35 @@
     "shares": [
      [
       "Jev",
-      19.1502
+      19.1517
      ],
      [
       "GPT-6 Luna",
-      11.1651
+      11.1659
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      6.6179
+      6.6184
      ],
      [
       "Jev 1.14.0",
-      5.8525
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.3464
+      5.853
      ],
      [
       "Claude Haiku 5.5",
-      3.3424
+      3.3427
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.9624
+      2.9626
      ],
      [
       "Beam 1.0 Contributor",
-      1.6248
+      1.6249
+     ],
+     [
+      "GPT OSS 20B",
+      0.2032
      ]
     ],
     "others_share": 0
@@ -13005,16 +15102,16 @@
       6.4094
      ],
      [
+      "Claude Sonnet 5.5",
+      4.5599
+     ],
+     [
       "DeepSeek V4.1 Flash",
       2.3947
      ],
      [
       "Jev",
       2.3816
-     ],
-     [
-      "GLM 5.4",
-      0.1756
      ]
     ],
     "others_share": 0
@@ -13025,11 +15122,11 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      25.8433
+      25.8434
      ],
      [
       "Claude Sonnet 5.5",
-      10.4987
+      10.4988
      ],
      [
       "GPT-6.1 Sol",
@@ -13044,6 +15141,10 @@
       2.8891
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.4123
+     ],
+     [
       "GLM 5.4",
       0.4448
      ]
@@ -13056,35 +15157,35 @@
     "shares": [
      [
       "Jev",
-      23.029
+      23.0299
      ],
      [
       "GPT-6 Luna",
-      9.1403
+      9.1407
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      7.4549
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.475
+      7.4552
      ],
      [
       "Jev 1.14.0",
-      4.7532
+      4.7534
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.1714
+      3.1716
      ],
      [
       "Claude Haiku 5.5",
-      2.6444
+      2.6445
      ],
      [
       "Beam 1.0 Contributor",
       1.7399
+     ],
+     [
+      "GPT OSS 20B",
+      0.2334
      ]
     ],
     "others_share": 0
@@ -13118,16 +15219,16 @@
       6.1266
      ],
      [
+      "Claude Sonnet 5.5",
+      4.2583
+     ],
+     [
       "Jev",
       4.2341
      ],
      [
       "DeepSeek V4.1 Flash",
       2.5472
-     ],
-     [
-      "GLM 5.4",
-      0.4281
      ]
     ],
     "others_share": 0
@@ -13153,6 +15254,10 @@
       3.2625
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      3.1715
+     ],
+     [
       "GPT-6.2 Sol",
       2.2743
      ],
@@ -13169,27 +15274,23 @@
     "shares": [
      [
       "Jev",
-      46.8726
+      46.874
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.5328
+      5.533
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.4082
+      5.4083
      ],
      [
       "GPT-6 Luna",
-      5.1793
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.4931
+      5.1795
      ],
      [
       "Jev 1.14.0",
-      3.7606
+      3.7607
      ],
      [
       "Claude Haiku 5.5",
@@ -13198,6 +15299,10 @@
      [
       "Beam 1.0 Contributor",
       1.3268
+     ],
+     [
+      "GPT OSS 20B",
+      0.1751
      ]
     ],
     "others_share": 0
@@ -13235,12 +15340,12 @@
       3.9866
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.4263
+      "Claude Sonnet 5.5",
+      2.4591
      ],
      [
-      "GLM 5.4",
-      0.1757
+      "DeepSeek V4.1 Flash",
+      2.4263
      ]
     ],
     "others_share": 0
@@ -13255,7 +15360,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      8.4448
+      8.4449
      ],
      [
       "Gemini 4 Neon",
@@ -13264,6 +15369,10 @@
      [
       "GPT-6.1 Sol",
       3.1418
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.6986
      ],
      [
       "GPT-6.2 Sol",
@@ -13282,35 +15391,35 @@
     "shares": [
      [
       "Jev",
-      35.0158
+      35.0179
      ],
      [
       "GPT-6 Luna",
-      6.8785
+      6.8789
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      6.547
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.5467
+      6.5474
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.119
+      5.1193
      ],
      [
       "Jev 1.14.0",
-      4.5725
+      4.5728
      ],
      [
       "Claude Haiku 5.5",
-      1.9624
+      1.9626
      ],
      [
       "Beam 1.0 Contributor",
-      1.7996
+      1.7997
+     ],
+     [
+      "GPT OSS 20B",
+      0.2505
      ]
     ],
     "others_share": 0
@@ -13348,12 +15457,12 @@
       4.8083
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.5912
+      "Claude Sonnet 5.5",
+      3.0337
      ],
      [
-      "GLM 5.4",
-      0.1858
+      "DeepSeek V4.1 Flash",
+      2.5912
      ]
     ],
     "others_share": 0
@@ -13364,7 +15473,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      23.2632
+      23.2633
      ],
      [
       "Claude Sonnet 5.5",
@@ -13377,6 +15486,10 @@
      [
       "GPT-6.1 Sol",
       3.4688
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.8595
      ],
      [
       "GPT-6.2 Sol",
@@ -13395,35 +15508,35 @@
     "shares": [
      [
       "Jev",
-      16.8888
+      16.8899
      ],
      [
       "GPT-6 Luna",
-      10.9331
+      10.9338
      ],
      [
       "Jev 1.14.0",
-      5.8763
+      5.8767
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      5.6009
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.7224
+      5.6013
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.542
+      3.5422
      ],
      [
       "Claude Haiku 5.5",
-      3.293
+      3.2932
      ],
      [
       "Beam 1.0 Contributor",
-      1.8941
+      1.8943
+     ],
+     [
+      "GPT OSS 20B",
+      0.3166
      ]
     ],
     "others_share": 0
@@ -13457,16 +15570,16 @@
       5.8153
      ],
      [
+      "Claude Sonnet 5.5",
+      4.112
+     ],
+     [
       "DeepSeek V4.1 Flash",
       3.6569
      ],
      [
       "Jev",
       2.1704
-     ],
-     [
-      "GLM 5.4",
-      0.4488
      ]
     ],
     "others_share": 0
@@ -13492,6 +15605,10 @@
       3.832
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.7082
+     ],
+     [
       "GPT-6.2 Sol",
       2.0478
      ],
@@ -13508,35 +15625,35 @@
     "shares": [
      [
       "Jev",
-      23.8927
+      23.8938
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      13.6123
+      13.6129
      ],
      [
       "GPT-6 Luna",
-      8.9302
+      8.9306
      ],
      [
       "Jev 1.14.0",
-      4.9927
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.9262
+      4.9929
      ],
      [
       "Claude Haiku 5.5",
-      2.874
+      2.8741
      ],
      [
       "DeepSeek V4.1 Flash",
-      2.5507
+      2.5508
      ],
      [
       "Beam 1.0 Contributor",
-      1.7749
+      1.775
+     ],
+     [
+      "GPT OSS 20B",
+      0.2328
      ]
     ],
     "others_share": 0
@@ -13570,16 +15687,16 @@
       5.7474
      ],
      [
+      "Claude Sonnet 5.5",
+      4.1404
+     ],
+     [
       "Jev",
       3.6555
      ],
      [
       "DeepSeek V4.1 Flash",
       3.0057
-     ],
-     [
-      "GLM 5.4",
-      0.5945
      ]
     ],
     "others_share": 0
@@ -13590,7 +15707,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      26.8186
+      26.8187
      ],
      [
       "Claude Sonnet 5.5",
@@ -13598,7 +15715,7 @@
      ],
      [
       "Gemini 4 Neon",
-      5.9207
+      5.9208
      ],
      [
       "GPT-6.1 Sol",
@@ -13611,6 +15728,10 @@
      [
       "GPT-6.2 Sol",
       2.3468
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.0496
      ]
     ],
     "others_share": 0
@@ -13621,23 +15742,19 @@
     "shares": [
      [
       "Jev",
-      18.4975
+      18.4976
      ],
      [
       "GPT-6 Luna",
-      10.4396
+      10.4397
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      6.6651
+      6.6652
      ],
      [
       "Jev 1.14.0",
       5.9281
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.4312
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -13650,6 +15767,10 @@
      [
       "Beam 1.0 Contributor",
       2.2141
+     ],
+     [
+      "GPT OSS 20B",
+      0.2725
      ]
     ],
     "others_share": 0
@@ -13683,16 +15804,16 @@
       5.6777
      ],
      [
+      "Claude Sonnet 5.5",
+      4.4345
+     ],
+     [
       "DeepSeek V4.1 Flash",
       3.1498
      ],
      [
       "Jev",
       2.125
-     ],
-     [
-      "GLM 5.4",
-      2.0456
      ]
     ],
     "others_share": 0
@@ -13718,6 +15839,10 @@
       4.0721
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.8841
+     ],
+     [
       "GPT-6.2 Sol",
       2.5368
      ],
@@ -13734,7 +15859,7 @@
     "shares": [
      [
       "Jev",
-      17.9621
+      17.9622
      ],
      [
       "GPT-6 Luna",
@@ -13743,10 +15868,6 @@
      [
       "DeepSeek V4.1 Flash 1017",
       8.4138
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.6157
      ],
      [
       "Jev 1.14.0",
@@ -13763,6 +15884,10 @@
      [
       "Beam 1.0 Contributor",
       1.97
+     ],
+     [
+      "GPT OSS 20B",
+      0.3355
      ]
     ],
     "others_share": 0
@@ -13796,12 +15921,12 @@
       5.3772
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.6734
+      "Claude Sonnet 5.5",
+      4.0598
      ],
      [
-      "GLM 5.4",
-      2.322
+      "DeepSeek V4.1 Flash",
+      2.6734
      ],
      [
       "Jev",
@@ -13835,6 +15960,10 @@
       3.63
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      3.456
+     ],
+     [
       "GPT-6.2 Sol",
       2.2083
      ],
@@ -13862,10 +15991,6 @@
       9.4354
      ],
      [
-      "GLM 5.3 Flash",
-      6.1148
-     ],
-     [
       "Jev 1.14.0",
       4.9832
      ],
@@ -13880,6 +16005,10 @@
      [
       "Beam 1.0 Contributor",
       1.8817
+     ],
+     [
+      "GPT OSS 20B",
+      0.3615
      ]
     ],
     "others_share": 0
@@ -13913,8 +16042,8 @@
       5.4418
      ],
      [
-      "GLM 5.4",
-      3.8507
+      "Claude Sonnet 5.5",
+      3.9735
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -13933,11 +16062,11 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      24.8749
+      24.875
      ],
      [
       "Claude Sonnet 5.5",
-      8.9594
+      8.9595
      ],
      [
       "GPT-6.3 Astra",
@@ -13956,6 +16085,10 @@
       2.6141
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      2.2683
+     ],
+     [
       "GPT-6.2 Sol",
       1.7463
      ]
@@ -13968,19 +16101,15 @@
     "shares": [
      [
       "Jev",
-      17.2972
+      17.2974
      ],
      [
       "GPT-6 Luna",
-      7.6556
+      7.6557
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      7.1103
-     ],
-     [
-      "GLM 5.3 Flash",
-      7.0849
+      7.1104
      ],
      [
       "Jev 1.14.0",
@@ -13988,7 +16117,7 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.5136
+      3.5137
      ],
      [
       "Claude Haiku 5.5",
@@ -13997,6 +16126,10 @@
      [
       "Beam 1.0 Contributor",
       2.4798
+     ],
+     [
+      "GPT OSS 20B",
+      0.4619
      ]
     ],
     "others_share": 0
@@ -14030,8 +16163,8 @@
       4.2414
      ],
      [
-      "GLM 5.4",
-      3.0248
+      "Claude Sonnet 5.5",
+      3.2748
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14061,6 +16194,10 @@
       7.558
      ],
      [
+      "DeepSeek V4.1 Flash 1017",
+      3.7405
+     ],
+     [
       "Gemini 4 Neon",
       2.9926
      ],
@@ -14085,7 +16222,7 @@
     "shares": [
      [
       "Jev",
-      16.9146
+      16.9147
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14100,12 +16237,8 @@
       7.6326
      ],
      [
-      "GLM 5.3 Flash",
-      4.3905
-     ],
-     [
       "DeepSeek V4.1 Flash",
-      4.2126
+      4.2127
      ],
      [
       "Claude Haiku 5.5",
@@ -14114,6 +16247,10 @@
      [
       "Beam 1.0 Contributor",
       2.112
+     ],
+     [
+      "GPT OSS 20B",
+      0.4247
      ]
     ],
     "others_share": 0
@@ -14147,16 +16284,16 @@
       4.0198
      ],
      [
+      "Claude Sonnet 5.5",
+      3.0203
+     ],
+     [
       "Jev",
       2.6788
      ],
      [
       "DeepSeek V4.1 Flash",
       1.9222
-     ],
-     [
-      "GLM 5.4",
-      1.7656
      ]
     ],
     "others_share": 0
@@ -14167,7 +16304,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      30.6918
+      30.6919
      ],
      [
       "Claude Sonnet 5.5",
@@ -14190,12 +16327,12 @@
       2.5441
      ],
      [
-      "GLM 5.4",
-      1.9218
+      "DeepSeek V4.1 Flash 1017",
+      2.1063
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      0.0716
+      "GLM 5.4",
+      1.9218
      ]
     ],
     "others_share": 0
@@ -14206,11 +16343,11 @@
     "shares": [
      [
       "Jev",
-      18.1115
+      18.1116
      ],
      [
       "GPT-6 Luna",
-      10.2823
+      10.2824
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14218,11 +16355,7 @@
      ],
      [
       "Jev 1.14.0",
-      6.6653
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.021
+      6.6654
      ],
      [
       "Claude Haiku 5.5",
@@ -14239,6 +16372,10 @@
      [
       "DeepSeek V4.1 Flash 1214",
       0.3921
+     ],
+     [
+      "GPT OSS 20B",
+      0.3103
      ]
     ],
     "others_share": 0
@@ -14272,16 +16409,16 @@
       4.1926
      ],
      [
+      "Claude Sonnet 5.5",
+      4.1102
+     ],
+     [
       "Jev",
       3.1781
      ],
      [
       "DeepSeek V4.1 Flash",
       2.4395
-     ],
-     [
-      "GLM 5.4",
-      1.7501
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -14323,8 +16460,8 @@
       2.1685
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      0.5134
+      "DeepSeek V4.1 Flash 1017",
+      2.1018
      ]
     ],
     "others_share": 0
@@ -14335,31 +16472,27 @@
     "shares": [
      [
       "Jev",
-      16.7972
+      16.7979
      ],
      [
       "GPT-6 Luna",
-      10.0876
+      10.088
      ],
      [
       "Jev 1.14.0",
-      7.2383
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.8787
+      7.2386
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      4.2581
+      4.2582
      ],
      [
       "DeepSeek V4.1 Flash",
-      3.2631
+      3.2632
      ],
      [
       "Claude Haiku 5.5",
-      3.0016
+      3.0018
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -14368,6 +16501,10 @@
      [
       "Beam 1.0 Contributor",
       1.2888
+     ],
+     [
+      "GPT OSS 20B",
+      0.2784
      ]
     ],
     "others_share": 0
@@ -14405,8 +16542,8 @@
       5.2163
      ],
      [
-      "GLM 5.4",
-      3.5505
+      "Claude Sonnet 5.5",
+      4.6956
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14433,7 +16570,7 @@
      ],
      [
       "GPT-6.3 Astra",
-      7.5927
+      7.5928
      ],
      [
       "Gemini 4 Neon",
@@ -14452,8 +16589,8 @@
       2.24
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      0.7169
+      "DeepSeek V4.1 Flash 1017",
+      2.2195
      ]
     ],
     "others_share": 0
@@ -14464,19 +16601,15 @@
     "shares": [
      [
       "Jev",
-      21.2304
+      21.2307
      ],
      [
       "GPT-6 Luna",
-      9.0817
-     ],
-     [
-      "GLM 5.3 Flash",
-      8.8783
+      9.0818
      ],
      [
       "Jev 1.14.0",
-      5.8103
+      5.8104
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14496,7 +16629,11 @@
      ],
      [
       "Beam 1.0 Contributor",
-      1.5607
+      1.5608
+     ],
+     [
+      "GPT OSS 20B",
+      0.295
      ],
      [
       "Jev 1.16.0",
@@ -14542,8 +16679,8 @@
       4.1056
      ],
      [
-      "GLM 5.4",
-      2.9123
+      "Claude Sonnet 5.5",
+      3.8515
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14581,12 +16718,12 @@
       2.8198
      ],
      [
-      "GPT-6.2 Sol",
-      1.9945
+      "DeepSeek V4.1 Flash 1017",
+      2.2537
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      0.8349
+      "GPT-6.2 Sol",
+      1.9945
      ]
     ],
     "others_share": 0
@@ -14597,15 +16734,11 @@
     "shares": [
      [
       "Jev",
-      34.5278
+      34.5279
      ],
      [
       "GPT-6 Luna",
       6.9214
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.8538
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -14634,6 +16767,10 @@
      [
       "Jev 1.16.0",
       1.1271
+     ],
+     [
+      "GPT OSS 20B",
+      0.2889
      ]
     ],
     "others_share": 0
@@ -14675,12 +16812,12 @@
       4.9307
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.6281
+      "Claude Sonnet 5.5",
+      3.3071
      ],
      [
-      "GLM 5.4",
-      2.5801
+      "DeepSeek V4.1 Flash",
+      2.6281
      ]
     ],
     "others_share": 0
@@ -14711,11 +16848,11 @@
      ],
      [
       "GPT-6.2 Sol",
-      2.2519
+      2.252
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.0764
+      "DeepSeek V4.1 Flash 1017",
+      1.9232
      ],
      [
       "GLM 5.4",
@@ -14730,15 +16867,11 @@
     "shares": [
      [
       "Jev",
-      31.6722
+      31.6723
      ],
      [
       "GPT-6 Luna",
-      7.0301
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.5681
+      7.0302
      ],
      [
       "DeepSeek V4.1 Flash 1017",
@@ -14750,7 +16883,7 @@
      ],
      [
       "Jev 1.14.0",
-      3.1834
+      3.1835
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -14767,6 +16900,10 @@
      [
       "Beam 1.0 Contributor",
       1.781
+     ],
+     [
+      "GPT OSS 20B",
+      0.3866
      ]
     ],
     "others_share": 0
@@ -14808,12 +16945,12 @@
       5.0475
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.3934
+      "Claude Sonnet 5.5",
+      3.7355
      ],
      [
-      "GLM 5.4",
-      0.4898
+      "DeepSeek V4.1 Flash",
+      2.3934
      ]
     ],
     "others_share": 0
@@ -14843,12 +16980,12 @@
       3.7456
      ],
      [
-      "GPT-6.2 Sol",
-      2.0739
+      "DeepSeek V4.1 Flash 1017",
+      2.1116
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.3221
+      "GPT-6.2 Sol",
+      2.0739
      ],
      [
       "GLM 5.4",
@@ -14863,15 +17000,11 @@
     "shares": [
      [
       "Jev",
-      20.6937
+      20.6939
      ],
      [
       "DeepSeek V4.1 Flash",
-      12.494
-     ],
-     [
-      "GLM 5.3 Flash",
-      6.6711
+      12.4941
      ],
      [
       "GPT-6 Luna",
@@ -14900,6 +17033,10 @@
      [
       "Jev 1.16.0",
       1.8675
+     ],
+     [
+      "GPT OSS 20B",
+      0.3983
      ]
     ],
     "others_share": 0
@@ -14941,12 +17078,12 @@
       4.2241
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.5181
+      "Claude Sonnet 5.5",
+      2.8364
      ],
      [
-      "GLM 5.4",
-      0.3648
+      "DeepSeek V4.1 Flash",
+      2.5181
      ]
     ],
     "others_share": 0
@@ -14984,8 +17121,8 @@
       2.3147
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.6709
+      "DeepSeek V4.1 Flash 1017",
+      1.4441
      ]
     ],
     "others_share": 0
@@ -14996,11 +17133,11 @@
     "shares": [
      [
       "Jev",
-      17.8361
+      17.8363
      ],
      [
       "DeepSeek V4.1 Flash",
-      14.5147
+      14.5148
      ],
      [
       "GPT-6 Luna",
@@ -15009,10 +17146,6 @@
      [
       "Jev 1.14.0",
       6.208
-     ],
-     [
-      "GLM 5.3 Flash",
-      5.8829
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15024,7 +17157,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1017",
-      2.3379
+      2.338
      ],
      [
       "Beam 1.0 Contributor",
@@ -15033,6 +17166,10 @@
      [
       "Claude Haiku 5.5",
       1.8669
+     ],
+     [
+      "GPT OSS 20B",
+      0.4405
      ]
     ],
     "others_share": 0
@@ -15074,12 +17211,12 @@
       4.1368
      ],
      [
-      "DeepSeek V4.1 Flash",
-      2.5419
+      "Claude Sonnet 5.5",
+      2.8614
      ],
      [
-      "GLM 5.4",
-      1.5322
+      "DeepSeek V4.1 Flash",
+      2.5419
      ]
     ],
     "others_share": 0
@@ -15094,7 +17231,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      9.7288
+      9.7289
      ],
      [
       "GPT-6.3 Astra",
@@ -15117,8 +17254,8 @@
       3.5477
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.1336
+      "DeepSeek V4.1 Flash 1017",
+      1.6444
      ],
      [
       "Claude Opus 5.6",
@@ -15137,7 +17274,7 @@
     "shares": [
      [
       "Jev",
-      19.546
+      19.5461
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15145,11 +17282,7 @@
      ],
      [
       "GPT-6 Luna",
-      9.0422
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.2708
+      9.0423
      ],
      [
       "Jev 1.14.0",
@@ -15173,7 +17306,11 @@
      ],
      [
       "Beam 1.0 Contributor",
-      1.8158
+      1.8159
+     ],
+     [
+      "GPT OSS 20B",
+      0.564
      ]
     ],
     "others_share": 0
@@ -15215,8 +17352,8 @@
       5.4081
      ],
      [
-      "GLM 5.4",
-      3.0517
+      "Claude Sonnet 5.5",
+      3.4445
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15266,8 +17403,8 @@
       1.4036
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.0574
+      "DeepSeek V4.1 Flash 1017",
+      1.3026
      ]
     ],
     "others_share": 0
@@ -15287,10 +17424,6 @@
      [
       "GPT-6 Luna",
       8.3373
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.7142
      ],
      [
       "Jev 1.14.0",
@@ -15315,6 +17448,10 @@
      [
       "Beam 1.0 Contributor",
       1.922
+     ],
+     [
+      "GPT OSS 20B",
+      0.4322
      ]
     ],
     "others_share": 0
@@ -15340,10 +17477,6 @@
       6.7229
      ],
      [
-      "GLM 5.4",
-      6.3472
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       5.4978
      ],
@@ -15358,6 +17491,10 @@
      [
       "Jev",
       4.343
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.6923
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15407,8 +17544,8 @@
       1.8492
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.0776
+      "DeepSeek V4.1 Flash 1017",
+      1.0237
      ]
     ],
     "others_share": 0
@@ -15423,23 +17560,19 @@
      ],
      [
       "DeepSeek V4.1 Flash",
-      9.439
+      9.4391
      ],
      [
       "GPT-6 Luna",
-      8.806
+      8.8061
      ],
      [
       "Jev 1.16.0",
-      4.4037
+      4.4038
      ],
      [
       "Jev 1.14.0",
       4.1279
-     ],
-     [
-      "GLM 5.3 Flash",
-      3.905
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15455,7 +17588,11 @@
      ],
      [
       "Beam 1.0 Contributor",
-      2.4489
+      2.449
+     ],
+     [
+      "GPT OSS 20B",
+      0.4228
      ]
     ],
     "others_share": 0
@@ -15497,8 +17634,8 @@
       4.3854
      ],
      [
-      "GLM 5.4",
-      3.9343
+      "Claude Sonnet 5.5",
+      3.4141
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -15548,8 +17685,8 @@
       1.5442
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.2146
+      "DeepSeek V4.1 Flash 1017",
+      1.1868
      ]
     ],
     "others_share": 0
@@ -15560,7 +17697,7 @@
     "shares": [
      [
       "Jev",
-      24.3619
+      24.362
      ],
      [
       "Jev 1.14.0",
@@ -15573,10 +17710,6 @@
      [
       "DeepSeek V4.1 Flash",
       5.6621
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.6567
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15597,6 +17730,10 @@
      [
       "Beam 1.0 Contributor",
       2.3422
+     ],
+     [
+      "GPT OSS 20B",
+      0.2793
      ]
     ],
     "others_share": 0
@@ -15622,10 +17759,6 @@
       8.9992
      ],
      [
-      "GLM 5.4",
-      7.2941
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       5.4255
      ],
@@ -15644,6 +17777,10 @@
      [
       "Claude Opus 5.5",
       3.5453
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.7111
      ]
     ],
     "others_share": 0
@@ -15685,12 +17822,12 @@
       2.1143
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.6835
-     ],
-     [
       "Claude Sonnet 5.6",
       1.5083
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.085
      ]
     ],
     "others_share": 0
@@ -15701,7 +17838,7 @@
     "shares": [
      [
       "Jev",
-      21.6027
+      21.6028
      ],
      [
       "Jev 1.14.0",
@@ -15714,10 +17851,6 @@
      [
       "DeepSeek V4.1 Flash",
       5.138
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.1087
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15738,6 +17871,10 @@
      [
       "Claude Haiku 5.5",
       2.2907
+     ],
+     [
+      "GPT OSS 20B",
+      0.2652
      ]
     ],
     "others_share": 0
@@ -15763,10 +17900,6 @@
       7.6924
      ],
      [
-      "GLM 5.4",
-      7.5793
-     ],
-     [
       "Nemotron 3.5 Lightning Free",
       5.8716
      ],
@@ -15785,6 +17918,10 @@
      [
       "Claude Opus 5.5",
       2.9193
+     ],
+     [
+      "Claude Sonnet 5.5",
+      2.4609
      ]
     ],
     "others_share": 0
@@ -15807,7 +17944,7 @@
      ],
      [
       "Gemini 4 Neon",
-      5.2355
+      5.2356
      ],
      [
       "GPT-6.3 Astra",
@@ -15826,12 +17963,12 @@
       3.2496
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.6319
-     ],
-     [
       "Claude Sonnet 5.6",
       1.5232
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.0139
      ]
     ],
     "others_share": 0
@@ -15842,19 +17979,15 @@
     "shares": [
      [
       "Jev",
-      16.0213
+      16.0214
      ],
      [
       "GPT-6 Luna",
-      8.031
+      8.0311
      ],
      [
       "DeepSeek V4.1 Flash",
-      6.025
-     ],
-     [
-      "GLM 5.3 Flash",
-      4.8115
+      6.0251
      ],
      [
       "DeepSeek V4.1 Flash 1214",
@@ -15879,6 +18012,10 @@
      [
       "Claude Haiku 5.5",
       2.4348
+     ],
+     [
+      "GPT OSS 20B",
+      0.4392
      ]
     ],
     "others_share": 0
@@ -15898,10 +18035,6 @@
      [
       "GLM 5.3 Flash",
       11.4258
-     ],
-     [
-      "GLM 5.4",
-      8.9519
      ],
      [
       "Nemotron 3.5 Lightning Free",
@@ -15924,6 +18057,10 @@
       3.2404
      ],
      [
+      "Claude Sonnet 5.5",
+      2.5178
+     ],
+     [
       "Jev",
       2.2435
      ]
@@ -15936,7 +18073,7 @@
     "shares": [
      [
       "Claude Opus 5.5",
-      22.6233
+      22.6234
      ],
      [
       "Claude Sonnet 5.5",
@@ -15952,7 +18089,7 @@
      ],
      [
       "Gemini 4 Neon",
-      5.3526
+      5.3527
      ],
      [
       "GPT-6.1 Sol",
@@ -15960,19 +18097,19 @@
      ],
      [
       "Claude Opus 5.6",
-      4.1925
+      4.1926
      ],
      [
       "GPT-6.2 Sol",
       2.7794
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.9742
-     ],
-     [
       "Claude Sonnet 5.6",
       1.8752
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      1.1163
      ]
     ],
     "others_share": 0
@@ -15983,19 +18120,19 @@
     "shares": [
      [
       "Jev",
-      17.1329
+      17.1331
      ],
      [
       "GPT-6 Luna",
-      9.4681
+      9.4682
      ],
      [
       "DeepSeek V4.1 Flash",
-      5.3753
+      5.3754
      ],
      [
       "DeepSeek V4.1 Flash 1214",
-      5.1904
+      5.1905
      ],
      [
       "Jev 1.14.0",
@@ -16003,23 +18140,23 @@
      ],
      [
       "Beam 1.0 Contributor",
-      3.9476
+      3.9477
      ],
      [
       "Jev 1.16.0",
       3.7765
      ],
      [
-      "GLM 5.3 Flash",
-      3.454
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
-      2.7463
+      2.7464
      ],
      [
       "Claude Haiku 5.5",
       2.449
+     ],
+     [
+      "GPT OSS 20B",
+      0.4229
      ]
     ],
     "others_share": 0
@@ -16045,10 +18182,6 @@
       4.9388
      ],
      [
-      "GLM 5.4",
-      4.0341
-     ],
-     [
       "GPT-6 Luna",
       3.9881
      ],
@@ -16063,6 +18196,10 @@
      [
       "DeepSeek V4.1 Flash 1017",
       3.693
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.1196
      ],
      [
       "Jev",
@@ -16112,8 +18249,8 @@
       1.8977
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.699
+      "DeepSeek V4.1 Flash 1017",
+      1.225
      ]
     ],
     "others_share": 0
@@ -16124,15 +18261,15 @@
     "shares": [
      [
       "Jev",
-      16.5447
+      16.5448
      ],
      [
       "GPT-6 Luna",
-      10.2427
+      10.2428
      ],
      [
       "Jev 1.14.0",
-      4.9975
+      4.9976
      ],
      [
       "DeepSeek V4.1 Flash",
@@ -16151,16 +18288,16 @@
       3.5614
      ],
      [
-      "GLM 5.3 Flash",
-      3.5265
-     ],
-     [
       "DeepSeek V4.1 Flash 1017",
       2.6648
      ],
      [
       "Claude Haiku 5.5",
       2.558
+     ],
+     [
+      "GPT OSS 20B",
+      1.0876
      ]
     ],
     "others_share": 0
@@ -16202,8 +18339,8 @@
       4.3319
      ],
      [
-      "GLM 5.4",
-      4.1219
+      "Claude Sonnet 5.5",
+      3.242
      ],
      [
       "Jev",
@@ -16222,7 +18359,7 @@
      ],
      [
       "Claude Sonnet 5.5",
-      9.461
+      9.4611
      ],
      [
       "GPT-6.3 Astra",
@@ -16253,8 +18390,8 @@
       2.4162
      ],
      [
-      "DeepSeek V4.1 Flash 1214",
-      1.9728
+      "DeepSeek V4.1 Flash 1017",
+      1.0432
      ]
     ],
     "others_share": 0
@@ -16265,11 +18402,11 @@
     "shares": [
      [
       "Jev",
-      18.2542
+      18.2543
      ],
      [
       "GPT-6 Luna",
-      9.5401
+      9.5402
      ],
      [
       "Jev 1.14.0",
@@ -16281,7 +18418,7 @@
      ],
      [
       "DeepSeek V4.1 Flash 1214",
-      4.6294
+      4.6295
      ],
      [
       "Jev 1.16.0",
@@ -16292,16 +18429,16 @@
       3.5436
      ],
      [
-      "GLM 5.3 Flash",
-      3.4338
-     ],
-     [
       "Claude Haiku 5.5",
       2.8042
      ],
      [
       "DeepSeek V4.1 Flash 1017",
       2.4498
+     ],
+     [
+      "GPT OSS 20B",
+      0.4513
      ]
     ],
     "others_share": 0
@@ -16343,12 +18480,153 @@
       4.2448
      ],
      [
+      "Jev",
+      3.2634
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.1392
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-30",
+    "metric": "cost",
+    "shares": [
+     [
+      "Claude Opus 5.5",
+      24.2603
+     ],
+     [
+      "Claude Sonnet 5.5",
+      9.954
+     ],
+     [
+      "Claude Opus 5.6",
+      5.5947
+     ],
+     [
+      "Gemini 4 Neon",
+      5.4124
+     ],
+     [
+      "GPT-6.3 Astra",
+      4.4875
+     ],
+     [
       "GLM 5.4",
-      3.3413
+      4.3745
+     ],
+     [
+      "GPT-6.1 Sol",
+      2.9381
+     ],
+     [
+      "Claude Sonnet 5.6",
+      2.8454
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      2.4587
+     ],
+     [
+      "GPT-6.2 Sol",
+      2.3194
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-30",
+    "metric": "requests",
+    "shares": [
+     [
+      "Jev",
+      14.953
+     ],
+     [
+      "Jev 1.14.0",
+      12.4087
+     ],
+     [
+      "GPT-6 Luna",
+      8.8786
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      5.919
+     ],
+     [
+      "DeepSeek V4.1 Flash 1214",
+      4.1805
+     ],
+     [
+      "Jev 1.16.0",
+      3.6113
+     ],
+     [
+      "Beam 1.0 Contributor",
+      3.2904
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      3.2461
+     ],
+     [
+      "GPT OSS 20B",
+      2.788
+     ],
+     [
+      "Claude Haiku 5.5",
+      2.4824
+     ]
+    ],
+    "others_share": 0
+   },
+   {
+    "day": "2026-12-30",
+    "metric": "tokens",
+    "shares": [
+     [
+      "DeepSeek V4.1 Flash 1214",
+      21.2327
+     ],
+     [
+      "Beam 1.0 Contributor",
+      15.0982
+     ],
+     [
+      "DeepSeek V4.1 Flash 1017",
+      7.9968
+     ],
+     [
+      "Nemotron 3.5 Lightning Free",
+      5.7983
+     ],
+     [
+      "DeepSeek V4.1 Flash",
+      5.1141
+     ],
+     [
+      "GPT-6 Luna",
+      4.6195
+     ],
+     [
+      "Claude Opus 5.5",
+      4.1608
+     ],
+     [
+      "GLM 5.3 Flash",
+      3.7376
+     ],
+     [
+      "Claude Sonnet 5.5",
+      3.1768
      ],
      [
       "Jev",
-      3.2634
+      2.5344
      ]
     ],
     "others_share": 0
