@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2026-12-31
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 12-31 为 292.3 万亿 token，比前一天的 285.1 万亿高 2.5%，比一周前（12-24）的 294.6 万亿低 0.8%，节假日回落基本收窄。DeepSeek V4.1 Flash 1214 版从 121.2 万亿升到 126.0 万亿，DeepSeek 合计占比 57.0%，与前一天持平。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 292.3T tokens on Dec 31, 2.5% above 285.1T a day earlier and 0.8% below 294.6T a week earlier (Dec 24), so the holiday dip has largely closed. DeepSeek V4.1 Flash 1214 rose from 121.2T to 126.0T; DeepSeek's combined share is 57.0%, unchanged from the day before."
+        source_url: "#p-or_weekly_total"
+      - tag: Model
+        text:
+          zh: MiniMax M4 在 OpenRouter 的滚动 7 天用量从 3.55 万亿升到 4.38 万亿 token（+23%），是一周前（1.82 万亿）的 2.4 倍，升到全平台第 9；Kimi K3.2 Flash 从 2.16 万亿升到 2.66 万亿（+23%），排第 16；Perplexity pplx-decider-v1.3 为 3.09 万亿，是一周前的 2.9 倍。
+          en: "MiniMax M4's rolling 7-day usage on OpenRouter rose from 3.55T to 4.38T tokens (+23%), 2.4x the 1.82T of a week earlier, moving up to 9th on the platform; Kimi K3.2 Flash rose from 2.16T to 2.66T (+23%), 16th; Perplexity's pplx-decider-v1.3 reached 3.09T, 2.9x a week earlier."
+        source_url: "#p-or_top"
+      - tag: GPU
+        text:
+          zh: vast.ai 上 B300 按需租价中位数 12-31 为 $8.76/小时，比一周前（12-24）的 $9.75 低 10%，与 B200（$7.50）的溢价从约 30% 缩到约 17%；B200 一周持平，H200 从 $4.21 降到 $3.95（−6%）。
+          en: "The median on-demand B300 rental on vast.ai was $8.76/hr on Dec 31, 10% below $9.75 a week earlier (Dec 24), shrinking its premium over B200 ($7.50) from about 30% to about 17%; B200 was flat on the week and H200 fell from $4.21 to $3.95 (-6%)."
+        source_url: "#p-gpu_table"
   - date: 2026-12-30
     items:
       - tag: Token
