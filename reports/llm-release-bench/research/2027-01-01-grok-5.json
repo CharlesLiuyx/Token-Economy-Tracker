@@ -1,0 +1,43 @@
+{
+ "model": "Grok 5 Beta (grok-5-beta)",
+ "vendor": "xai (SpaceXSI)",
+ "read": "2027-01-01",
+ "sources": [
+  {"url": "https://spacexsi.com/news/grok-5", "what": "官方发布文 Introducing Grok 5（x.ai/news/grok-5 308 跳转至此），2026-12-31；分数表为 HTML 文本"},
+  {"url": "https://docs.grok.com/docs/models", "what": "API 模型页（docs.x.ai 301 跳转至此）：grok-5-beta，576K 上下文，Beta 价 5 折，只开放给选定企业团队"}
+ ],
+ "access": "Beta；API 只给选定企业团队（文档原话：API access is limited to selected enterprise teams during the beta）；个人可申请",
+ "price": {"list": "$2 / cached $0.20 / $6 per 1M", "beta": "50% off", "ge_256k": "x2", "long_context_1m_after_beta": "3x standard"},
+ "params": "1.8T looped transformer, 100T tokens, 220k NVIDIA GPUs, 11 days",
+ "launch_table_columns": ["Grok 5 Beta max", "Grok 4.7 xhigh", "Claude Opus 5.6 max", "Claude Opus 5.5 max", "GPT-6.3 Astra max", "Gemini 4 Neon xhigh"],
+ "launch_table": {
+  "AA Intelligence Index v5.1.1": [60, 34, 65, 55, 61, 59],
+  "GDPx 1.0": [29.9, 3.9, 33.7, 11.9, 29.3, 10.1],
+  "CodeBench 4.1": [67.5, 48.6, 63.9, 58.1, 67.7, 65.4],
+  "TeslaBench": [85.3, 68.9, 82.7, 79.5, 82.0, 81.0],
+  "SWE-Marathon v1.2": [85.0, null, null, 72.5, 81.7, 58.3],
+  "Terminal-Bench 4.1": [67.7, 25.3, 73.7, 59.1, 66.2, 65.2],
+  "FrontierSWE V2": [71.9, 29.5, null, 62.3, null, 62.4],
+  "FrontierRSI v1.2 (max 150)": [83.44, 27.52, 63.45, 51.90, 80.41, 53.76],
+  "APEX-Agents": [84.0, 70.0, null, 73.5, 79.9, 82.9],
+  "OfficeQA Pro V2": [78.9, 51.1, 68.9, null, 74.4, 78.9],
+  "AA-Briefcase v1.1 (Elo)": [1822, 1628, 1756, 1786, 1747, 1691],
+  "DAYJOB: Finance": [51.7, 26.5, 51.2, 42.5, 48.3, 50.5],
+  "DeepFinance": [63.1, 34.1, 77.6, 54.8, 64.7, null],
+  "Harvey LAB 2.0 (Elo)": [2186, 1590, 2219, 2031, 1996, 1719],
+  "LatchBio Suite": [45.1, 34.3, 37.7, null, 41.2, 43.3],
+  "BenchBench-Protocols": [64.3, 53.5, null, 60.5, null, 64.8],
+  "Terminal-Bench-Science": [78.6, 13.3, 80.0, 59.0, 82.9, 71.9],
+  "HLE-Diamond": [60.2, 23.2, 75.9, 67.9, 73.9, 71.3],
+  "DeepCVE": [58.1, 44.6, null, 45.8, null, 50.5]
+ },
+ "other": {"SpaceX GNC (high)": "Grok 5 Beta 94.8% @122k tokens; Grok 4.7 high 33.1% @191k", "cost_per_task": "CodeBench 4.1 $4.27; AA Briefcase $7.93; OfficeQA Pro V2 $3.13"},
+ "filled": "swem12 / fswe2 / apexa / officeqa / harvey（Grok 5、Grok 4.7 及表中其他模型缺的格子）；AA 各列由 watch/scores.py 从 AA 模型页写入",
+ "caveats": [
+  "Terminal-Bench 4.1、Terminal-Bench-Science、HLE-Diamond、AA 指数、AA-Briefcase 六个模型的数字与 AA 模型页逐一吻合，判定为 AA 测值，只走 AA 列，不进 tb41v / tbsci / hledt",
+  "Harvey LAB 2.0 Elo 与 Opus 5.6 System Card 表 8.1.A 给四家模型的值一致，判定同源，可填",
+  "GDPx 1.0 没说明是否只算芯片设计部分，gdpx 列不填",
+  "Model Card 未发（博文：upcoming Grok 5 model card）；发了以后补安全 / 网络攻防列",
+  "图表（成本散点、GNC、训练算力）为图片，除上面列出的标注值外不目测"
+ ]
+}
