@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """无头 Chromium 检查（playwright）：3 种窗口宽 × 深浅主题 × 中英两种语言，每种都断言并截图。
-断言：JS 报错、页面横向溢出、图内元素越出图框、宽表吸顶克隆与原表头逐列对齐（表 2-1 / 2-2 / 2-3）、
+断言：滑动表格时格子不响应悬停、JS 报错、页面横向溢出、图内元素越出图框、宽表吸顶克隆与原表头逐列对齐（表 2-1 / 2-2 / 2-3）、
      时间轴（图 2-1）节点互不重叠且不越出泳道、图 3-4 散点标签互不重叠且不压别的点、不出绘图区、
      语言切换后 <html lang> 正确、表 2-1 行列数、图 3-x 行数、标签筛选（只开「开源」后表 2-1 / 图 2-1 / 图 3-1 只剩开源厂商，恢复后行数还原）。
 截图：每种组合存 top（首屏，含顶栏与语言按钮）、f21、t21（滚到表中间、表头吸顶）、f41、f44、f45、flt（只开「开源」时的表 2-1）。
@@ -61,6 +61,42 @@ FLT = r'''() => {const vis=e=>e.getClientRects().length>0,q=s=>[...document.quer
   t21:[...new Set(q('#t21 tr[class^="v-"]').map(e=>e.className.slice(2)))], nrows:q('#t21 tr[class^="v-"]').length,
   lanes:[...new Set(q('#f21 .hl-lab[data-tags]').map(e=>e.getAttribute('data-key')))],
   f41:[...new Set(q('#f41 .row[data-key]').map(e=>e.getAttribute('data-key')))], err:R};}'''
+HOV = "()=>({tip:getComputedStyle(document.getElementById('tip')).display!=='none',row:!!document.querySelector('.tblwrap tbody tr:hover')})"
+
+
+def scroll_hover(pg):
+    """滑动表格时格子不响应悬停（2027-01-01）：横滑、竖滑途中和停下后都没有提示框、没有行高亮；鼠标再动一下才恢复。"""
+    err = []
+    full = lambda h: h['tip'] and h['row']
+    some = lambda h: h['tip'] or h['row']
+    pg.evaluate(ALIGN, 't21')
+    x, y = 620, 450
+    for k in range(40):                                                  # 从一个会弹提示框的格子开始
+        pg.mouse.move(x, y + k * 5); pg.wait_for_timeout(260)
+        if full(pg.evaluate(HOV)):
+            y += k * 5; break
+    else:
+        return ['滑动前格子就没有悬停反应']
+    pos = "[document.getElementById('t21').scrollLeft,scrollY]"
+    for name, dx, dy in (('横滑', 60, 0), ('竖滑', 0, 60)):
+        a = pg.evaluate(pos)
+        for i in range(8):
+            pg.mouse.wheel(dx, dy); pg.wait_for_timeout(30 if i % 4 == 0 else 110)     # 有快有慢
+            if i and some(pg.evaluate(HOV)):
+                err.append(name + '途中有悬停反应'); break
+        pg.wait_for_timeout(450)
+        if some(pg.evaluate(HOV)): err.append(name + '停下后没动鼠标就有悬停反应')
+        if a == pg.evaluate(pos): err.append(name + '没有滑动')
+        for k in range(1, 30):
+            pg.mouse.move(x + k % 2, y + k * 3); pg.wait_for_timeout(200)
+            if full(pg.evaluate(HOV)): break
+        else:
+            err.append(name + '后移动鼠标，悬停没有恢复')
+        pg.mouse.move(x, y); pg.wait_for_timeout(200)
+    pg.mouse.move(2, 2); pg.wait_for_timeout(250)
+    return err
+
+
 out = {}; bad = 0
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=CH, args=['--no-sandbox']) if CH else p.chromium.launch(args=['--no-sandbox'])
@@ -81,6 +117,7 @@ with sync_playwright() as p:
                 r['sticky'] = {t: pg.evaluate(ALIGN, t) for t in ('t21', 't22', 't23')}
                 pg.evaluate(ALIGN, 't21'); pg.wait_for_timeout(80)
                 pg.screenshot(path=os.path.join(OUT, '%s-t21.png' % tag))
+                r['scroll_hover'] = scroll_hover(pg) if theme == 'light' else []      # 和配色无关，浅色跑一遍就够
                 # 标签筛选：Shift 点「开源」＝只看开源；表 2-1、图 2-1 模型泳道、图 3-1 只剩开源厂商；再点「前沿」「大厂」恢复
                 pg.click('#t21 .flt [data-flt=open]', modifiers=['Shift']); pg.wait_for_timeout(150)
                 r['flt'] = pg.evaluate(FLT)
@@ -98,9 +135,9 @@ with sync_playwright() as p:
                 fl, fb = r['flt'], r['flt_back']   # 图 3-1 只画有 AA 分数的模型：只要求「全开时图 3-1 里有的开源厂商」都还在（2026-12-04：MiniMax M4 还没有 AA）
                 flt_bad = (fl['off'] != 'frontier bigtech' or set(fl['t21']) != OPEN or set(fl['lanes']) - OPEN or set(fl['f41']) != OPEN & set(fb['f41'])
                            or fb['off'] is not None or fb['nrows'] != r['t21_rows'] or fb['err'] or fl['err'])
-                ok = not (r['errors'] or r['errors_layout'] or st_bad or flt_bad or r['switch'][1] != other or r['switch_back'] != lang)
+                ok = not (r['errors'] or r['errors_layout'] or st_bad or flt_bad or r['scroll_hover'] or r['switch'][1] != other or r['switch_back'] != lang)
                 bad += not ok
-                print(tag, 'OK' if ok else 'FAIL', r['lang'], 'rows=%d cols=%d f44=%d 隐藏标签=%s 筛选=%s' % (r['t21_rows'], r['t21_cols'], r['f44_pts'], r['f44_hidden'], 'FAIL' if flt_bad else 'ok'), r['errors_layout'][:3], errs[:2], 'sticky:', {t: (v.get('maxdx'), v.get('top'), v.get('bar')) for t, v in r['sticky'].items()}, r['switch'])
+                print(tag, 'OK' if ok else 'FAIL', r['lang'], 'rows=%d cols=%d f44=%d 隐藏标签=%s 筛选=%s' % (r['t21_rows'], r['t21_cols'], r['f44_pts'], r['f44_hidden'], 'FAIL' if flt_bad else 'ok'), r['errors_layout'][:3], errs[:2], r['scroll_hover'], 'sticky:', {t: (v.get('maxdx'), v.get('top'), v.get('bar')) for t, v in r['sticky'].items()}, r['switch'])
                 out[tag] = r; pg.close()
     b.close()
 json.dump(out, open(os.path.join(OUT, 'browser.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

@@ -193,6 +193,10 @@ td.va{--vc:var(--a)}td.vo{--vc:var(--o)}td.vg{--vc:var(--g)}
 td.num sup{margin-left:1px}
 td[data-tip]{cursor:help}
 tbody tr:hover>td{box-shadow:inset 0 0 0 999px var(--hover)}
+/* while scrolling, a transparent layer over each table body takes the pointer, so cells and rows do not react; no paint, no layout */
+.tblwrap tbody{position:relative}
+.tblwrap tbody::after{content:"";position:absolute;inset:0;z-index:6;pointer-events:none}
+.tblwrap.mute tbody::after{pointer-events:auto}
 tr.grp td{background:var(--soft);font-weight:650;color:var(--ink2);padding:5px 6px}
 .sw{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px;flex:none}
 .k-nvidia{background:var(--n)}.k-google{background:var(--g)}.k-anthropic{background:var(--a)}.k-openai{background:var(--o)}
@@ -1475,13 +1479,30 @@ function aiming(x,y){
   var P=[x,y],A=[ax,ay],d1=sd(P,A,p),d2=sd(P,p,q),d3=sd(P,q,A);
   return !((d1<0||d2<0||d3<0)&&(d1>0||d2>0||d3>0));
 }
+/* scroll mute: scrolling the page or a table switches off hover inside tables; it comes back once the scroll has been idle
+   for MUTE ms and the pointer has really moved (touch: on idle alone), so nothing pops up between two swipes */
+var MUTE=150,mute=false,muteT=0,muteMv=false,mx=-1,my=-1,tbls=$$('.tblwrap'),canHover=!W.matchMedia||W.matchMedia('(hover:hover)').matches;
+function inTbl(el){return !!(el&&el.closest&&el.closest('.tblwrap'))}
+function setMute(on){if(on===mute)return;mute=on;tbls.forEach(function(w){w.classList.toggle('mute',on)})}
+function unmute(){
+  setMute(false);if(!muteMv)return;
+  var o=D.elementFromPoint(mx,my);
+  if(inTbl(o))o.dispatchEvent(new PointerEvent('pointerover',{bubbles:true,clientX:mx,clientY:my}));
+}
+function muteArm(){
+  muteMv=false;setMute(true);
+  if(inTbl(lastT)){lastT=null;clearTimeout(tmr)}
+  clearTimeout(muteT);muteT=setTimeout(function(){muteT=0;if(muteMv||!canHover)unmute()},MUTE);
+}
 function aimArm(){clearTimeout(aimT);aimT=setTimeout(function(){aimT=0;var o=D.elementFromPoint(px,py);if(o&&!(o.closest&&o.closest('#tip'))){aimSkip=true;o.dispatchEvent(new PointerEvent('pointerover',{bubbles:true,clientX:px,clientY:py}))}},AIM)}
 D.addEventListener('pointermove',function(e){px=e.clientX;py=e.clientY;
+  if(px!==mx||py!==my){mx=px;my=py;if(mute){muteMv=true;if(!muteT)unmute()}}
   if(aimT){if(aiming(px,py))aimArm();return}   /* still heading for the tooltip: keep waiting */
   if(lastT&&tipShown&&lastT.contains(e.target)){ax=px;ay=py}},{passive:true});
 D.addEventListener('pointerover',function(e){
   px=e.clientX;py=e.clientY;
   if(e.target.closest&&e.target.closest('#tip')){clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;return}   /* pointer moved into the tooltip: keep it */
+  if(mute&&inTbl(e.target)){lastT=null;clearTimeout(tmr);hideTip();return}
   var t=tipTarget(e.target);
   if(t&&t===lastT){clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;return}
   if(aiming(px,py)){
@@ -1499,7 +1520,7 @@ D.addEventListener('pointerover',function(e){
   if(!scrolling&&(tipShown||now-lastHide<250))showTip(t);
   else{hideTip();tmr=setTimeout(function(){if(lastT===t)showTip(t)},scrolling?90:80)}
 });
-D.addEventListener('scroll',function(e){if(e.target===tip)return;lastScroll=performance.now();clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;hideTip()},{capture:true,passive:true});
+D.addEventListener('scroll',function(e){if(e.target===tip)return;lastScroll=performance.now();clearTimeout(hideT);hideT=0;clearTimeout(aimT);aimT=0;hideTip();if(e.target===D||inTbl(e.target))muteArm()},{capture:true,passive:true});
 D.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('#tip'))return;clearTimeout(tmr);clearTimeout(hideT);hideT=0;hideTip()});
 D.documentElement.addEventListener('pointerleave',function(){clearTimeout(tmr);clearTimeout(hideT);hideT=0;lastT=null;hideTip()});
 
