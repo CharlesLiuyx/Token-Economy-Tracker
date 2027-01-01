@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2027-01-01
+    items:
+      - tag: Model
+        text:
+          zh: SpaceXSI（原 xAI）12-31 发布 Grok 5 Beta：1.8T 参数，标准价 $2 / $6（每百万 token 输入 / 输出），Beta 期间 5 折；API 只开放给选定的企业团队。AA 指数 v5.1.1 为 60，低于 Claude Opus 5.6 的 65 和 GPT-6.3 Astra 的 61，是 Grok 4.7（34）的近两倍。
+          en: "SpaceXSI (formerly xAI) released Grok 5 Beta on Dec 31: 1.8T parameters, standard price $2 / $6 per million input / output tokens, 50% off during the beta; API access is limited to selected enterprise teams. It scores 60 on the AA Intelligence Index v5.1.1, below Claude Opus 5.6 (65) and GPT-6.3 Astra (61) and nearly double Grok 4.7 (34)."
+        source_url: https://spacexsi.com/news/grok-5
+      - tag: DC
+        text:
+          zh: Epoch 前沿数据中心数据 1-1 快照：102 个站点总功率从 16.66 GW 升到 18.01 GW（+8.1%），H100 当量从 1775 万升到 1970 万，累计资本开支从 6310 亿美元升到 6824 亿。增量主要来自首次计入运行容量的站点：Meta 的 QTS Cedar Rapids（448 MW，B300）、QTS Eagle Mountain（203 MW）、Anthropic Abernathy（168 MW，TPU v7）、微软 Narvik（92 MW，Rubin）。
+          en: "Epoch's frontier data center data, Jan 1 snapshot: total power across 102 sites rose from 16.66 GW to 18.01 GW (+8.1%), H100-equivalents from 17.75M to 19.70M, and cumulative capex from $631B to $682B. Most of the gain comes from sites counted with operating capacity for the first time: Meta's QTS Cedar Rapids (448 MW, B300) and QTS Eagle Mountain (203 MW), Anthropic Abernathy (168 MW, TPU v7) and Microsoft Narvik (92 MW, Rubin)."
+        source_url: "#p-epoch_sites"
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 1-1 为 296.0 万亿 token，比前一天高 1.2%，比一周前高 7.8%。Claude Opus 5.5 为 4.05 万亿，一周内降 40.2%；MiniMax M4 升到 4.89 万亿，一周增 130%，排全平台第 9。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 296.0T tokens on Jan 1, up 1.2% on the day and 7.8% on the week. Claude Opus 5.5 fell 40.2% over the week to 4.05T, while MiniMax M4 rose 130% to 4.89T, 9th on the platform."
+        source_url: "#p-or_weekly_total"
   - date: 2026-12-31
     items:
       - tag: Token
