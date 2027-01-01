@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2026-12-31",
- "fetched_at": "2026-12-31T02:49:27+00:00",
+ "snapshot_date": "2027-01-01",
+ "fetched_at": "2027-01-01T02:49:37+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -114,6 +114,20 @@
     "country": "Malaysia"
    },
    {
+    "name": "QTS Cedar Rapids",
+    "h100_equivalents": 510478.8246513189,
+    "power_mw": 448.0,
+    "capital_cost_busd": 16.971136,
+    "owner": "Meta",
+    "users": [
+     "Meta"
+    ],
+    "chip_types": [
+     "B300"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "DayOne Kempas",
     "h100_equivalents": 480638.7064173825,
     "power_mw": 421.691664,
@@ -186,6 +200,32 @@
     "country": "United States"
    },
    {
+    "name": "Google Cedar Rapids",
+    "h100_equivalents": 323001.5159171299,
+    "power_mw": 145.0,
+    "capital_cost_busd": 5.492889999999999,
+    "owner": "Google",
+    "users": [
+     "Google DeepMind"
+    ],
+    "chip_types": [],
+    "country": "United States"
+   },
+   {
+    "name": "CoreWeave Ellendale ND",
+    "h100_equivalents": 300151.59171298635,
+    "power_mw": 88.0,
+    "capital_cost_busd": 3.3336159999999997,
+    "owner": "CoreWeave",
+    "users": [
+     "OpenAI"
+    ],
+    "chip_types": [
+     "B200"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Anthropic Lake Mariner",
     "h100_equivalents": 292829.71197574533,
     "power_mw": 210.0,
@@ -239,6 +279,20 @@
      "B200"
     ],
     "country": "United States"
+   },
+   {
+    "name": "Microsoft Narvik Norway",
+    "h100_equivalents": 265285.4977261243,
+    "power_mw": 92.0,
+    "capital_cost_busd": 3.485144,
+    "owner": "Nscale",
+    "users": [
+     "Microsoft"
+    ],
+    "chip_types": [
+     "Rubin"
+    ],
+    "country": "Norway"
    },
    {
     "name": "Google Council Bluffs (East)",
@@ -296,6 +350,20 @@
     "country": "United States"
    },
    {
+    "name": "Anthropic Abernathy",
+    "h100_equivalents": 234461.84941889843,
+    "power_mw": 168.0,
+    "capital_cost_busd": 6.3641760000000005,
+    "owner": "AI XPV Platform",
+    "users": [
+     "Anthropic"
+    ],
+    "chip_types": [
+     "TPU v7"
+    ],
+    "country": "United States"
+   },
+   {
     "name": "Anthropic Barber Lake",
     "h100_equivalents": 234461.84941889843,
     "power_mw": 168.0,
@@ -306,6 +374,20 @@
     ],
     "chip_types": [
      "TPU v7"
+    ],
+    "country": "United States"
+   },
+   {
+    "name": "QTS Eagle Mountain",
+    "h100_equivalents": 231311.26831733197,
+    "power_mw": 203.0,
+    "capital_cost_busd": 7.690046000000001,
+    "owner": "Meta",
+    "users": [
+     "Meta"
+    ],
+    "chip_types": [
+     "B300"
     ],
     "country": "United States"
    },
@@ -731,6 +813,21 @@
     "country": "United Kingdom"
    },
    {
+    "name": "Huawei Wuhu",
+    "h100_equivalents": 119460.83880747852,
+    "power_mw": 360.0,
+    "capital_cost_busd": 13.637519999999999,
+    "owner": "Huawei",
+    "users": [],
+    "chip_types": [
+     "Ascend 910C",
+     "H20",
+     "Ascend 910B",
+     "Ascend 950PR"
+    ],
+    "country": "China"
+   },
+   {
     "name": "Google Arcola",
     "h100_equivalents": 108135.42193026781,
     "power_mw": 77.0,
@@ -801,20 +898,6 @@
     "country": "United States"
    },
    {
-    "name": "CoreWeave Ellendale ND",
-    "h100_equivalents": 93481.55634158666,
-    "power_mw": 68.0,
-    "capital_cost_busd": 2.5759760000000003,
-    "owner": "CoreWeave",
-    "users": [
-     "OpenAI"
-    ],
-    "chip_types": [
-     "B200"
-    ],
-    "country": "United States"
-   },
-   {
     "name": "Meta Sarpy",
     "h100_equivalents": 91965.63921172309,
     "power_mw": 80.0,
@@ -822,6 +905,33 @@
     "owner": "Meta",
     "users": [
      "Meta"
+    ],
+    "chip_types": [
+     "B300"
+    ],
+    "country": "United States"
+   },
+   {
+    "name": "China Unicom Hohhot",
+    "h100_equivalents": 91411.19403739262,
+    "power_mw": 147.0,
+    "capital_cost_busd": 5.5686539999999995,
+    "owner": "China Unicom",
+    "users": [],
+    "chip_types": [
+     "Ascend 910B",
+     "Ascend 910C"
+    ],
+    "country": "China"
+   },
+   {
+    "name": "CoreWeave Muskogee OK",
+    "h100_equivalents": 90955.02779181405,
+    "power_mw": 70.0,
+    "capital_cost_busd": 2.65174,
+    "owner": "CoreWeave",
+    "users": [
+     "OpenAI"
     ],
     "chip_types": [
      "B300"
@@ -901,19 +1011,6 @@
     "country": "United States"
    },
    {
-    "name": "China Unicom Hohhot",
-    "h100_equivalents": 70976.84133400707,
-    "power_mw": 105.0,
-    "capital_cost_busd": 3.9776099999999994,
-    "owner": "China Unicom",
-    "users": [],
-    "chip_types": [
-     "Ascend 910B",
-     "Ascend 910C"
-    ],
-    "country": "China"
-   },
-   {
     "name": "Microsoft SAT40",
     "h100_equivalents": 64679.13087417888,
     "power_mw": 75.0,
@@ -951,21 +1048,6 @@
      "B300"
     ],
     "country": "United States"
-   },
-   {
-    "name": "Huawei Wuhu",
-    "h100_equivalents": 52830.72258716523,
-    "power_mw": 197.0,
-    "capital_cost_busd": 7.462754,
-    "owner": "Huawei",
-    "users": [],
-    "chip_types": [
-     "Ascend 910C",
-     "H20",
-     "Ascend 910B",
-     "Ascend 950PR"
-    ],
-    "country": "China"
    },
    {
     "name": "CoreWeave Norway",
@@ -1128,6 +1210,18 @@
     "country": "Portugal"
    },
    {
+    "name": "Nscale Keflavik",
+    "h100_equivalents": 11642.243557352198,
+    "power_mw": 10.21,
+    "capital_cost_busd": 0.38677522,
+    "owner": "Nscale",
+    "users": [],
+    "chip_types": [
+     "B300"
+    ],
+    "country": "Iceland"
+   },
+   {
     "name": "xAI QTS Atlanta",
     "h100_equivalents": 11470.43961596766,
     "power_mw": 17.32971,
@@ -1140,30 +1234,6 @@
      "H100",
      "A100"
     ],
-    "country": "United States"
-   },
-   {
-    "name": "Nscale Keflavik",
-    "h100_equivalents": 5821.121778676099,
-    "power_mw": 5.11,
-    "capital_cost_busd": 0.19357702,
-    "owner": "Nscale",
-    "users": [],
-    "chip_types": [
-     "B300"
-    ],
-    "country": "Iceland"
-   },
-   {
-    "name": "Anthropic Abernathy",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "AI XPV Platform",
-    "users": [
-     "Anthropic"
-    ],
-    "chip_types": [],
     "country": "United States"
    },
    {
@@ -1180,18 +1250,6 @@
    },
    {
     "name": "CoreWeave Lancaster Greenfield site",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "CoreWeave",
-    "users": [
-     "OpenAI"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "CoreWeave Muskogee OK",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
     "capital_cost_busd": 0.0,
@@ -1239,18 +1297,6 @@
     "country": "United States"
    },
    {
-    "name": "Google Cedar Rapids",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Google",
-    "users": [
-     "Google DeepMind"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
     "name": "Meta Bowling Green",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
@@ -1273,18 +1319,6 @@
     ],
     "chip_types": [],
     "country": "United States"
-   },
-   {
-    "name": "Microsoft Narvik Norway",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Nscale",
-    "users": [
-     "Microsoft"
-    ],
-    "chip_types": [],
-    "country": "Norway"
    },
    {
     "name": "OpenAI Stargate Lordstown",
@@ -1354,30 +1388,6 @@
     "owner": "Oracle",
     "users": [
      "OpenAI"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "QTS Cedar Rapids",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Meta",
-    "users": [
-     "Meta"
-    ],
-    "chip_types": [],
-    "country": "United States"
-   },
-   {
-    "name": "QTS Eagle Mountain",
-    "h100_equivalents": 0.0,
-    "power_mw": 0.0,
-    "capital_cost_busd": 0.0,
-    "owner": "Meta",
-    "users": [
-     "Meta"
     ],
     "chip_types": [],
     "country": "United States"
@@ -1866,6 +1876,55 @@
     "h100_equivalents": 583836.7862556847
    },
    {
+    "site": "QTS Cedar Rapids",
+    "date": "2024-12-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2025-10-27",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2026-04-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2026-05-07",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2026-10-23",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2026-12-31",
+    "it_power_mw": 448.0,
+    "power_mw": 627.0,
+    "h100_equivalents": 510478.8246513189
+   },
+   {
+    "site": "QTS Cedar Rapids",
+    "date": "2027-11-15",
+    "it_power_mw": 1133.0,
+    "power_mw": 1587.0,
+    "h100_equivalents": 2557619.7372479383
+   },
+   {
     "site": "DayOne Kempas",
     "date": "2023-11-11",
     "it_power_mw": 0.0,
@@ -2174,6 +2233,139 @@
     "h100_equivalents": 323900.9600808489
    },
    {
+    "site": "Google Cedar Rapids",
+    "date": "2024-05-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2025-10-27",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2025-12-29",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2026-04-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2026-08-31",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2026-10-23",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2026-12-31",
+    "it_power_mw": 145.0,
+    "power_mw": 175.0,
+    "h100_equivalents": 323001.5159171299
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2027-08-28",
+    "it_power_mw": 291.0,
+    "power_mw": 349.0,
+    "h100_equivalents": 810914.6033350177
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2027-12-26",
+    "it_power_mw": 436.0,
+    "power_mw": 524.0,
+    "h100_equivalents": 1370742.7993936331
+   },
+   {
+    "site": "Google Cedar Rapids",
+    "date": "2029-03-23",
+    "it_power_mw": 582.0,
+    "power_mw": 698.0,
+    "h100_equivalents": 2484032.339565437
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2023-10-31",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2025-05-28",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2025-08-29",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2025-10-27",
+    "it_power_mw": 50.0,
+    "power_mw": 65.0,
+    "h100_equivalents": 68721.57655381506
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2025-11-24",
+    "it_power_mw": 68.0,
+    "power_mw": 88.0,
+    "h100_equivalents": 93481.55634158666
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2026-03-27",
+    "it_power_mw": 68.0,
+    "power_mw": 88.0,
+    "h100_equivalents": 93481.55634158666
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2026-06-30",
+    "it_power_mw": 68.0,
+    "power_mw": 88.0,
+    "h100_equivalents": 93481.55634158666
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2026-12-31",
+    "it_power_mw": 88.0,
+    "power_mw": 114.0,
+    "h100_equivalents": 300151.59171298635
+   },
+   {
+    "site": "CoreWeave Ellendale ND",
+    "date": "2027-06-01",
+    "it_power_mw": 400.0,
+    "power_mw": 520.0,
+    "h100_equivalents": 505305.7099545225
+   },
+   {
     "site": "Anthropic Lake Mariner",
     "date": "2025-06-11",
     "it_power_mw": 0.0,
@@ -2370,6 +2562,48 @@
     "h100_equivalents": 275795.85649317835
    },
    {
+    "site": "Microsoft Narvik Norway",
+    "date": "2023-07-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Microsoft Narvik Norway",
+    "date": "2025-06-27",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Microsoft Narvik Norway",
+    "date": "2025-08-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Microsoft Narvik Norway",
+    "date": "2026-05-31",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Microsoft Narvik Norway",
+    "date": "2026-07-05",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Microsoft Narvik Norway",
+    "date": "2026-12-31",
+    "it_power_mw": 92.0,
+    "power_mw": 124.0,
+    "h100_equivalents": 265285.4977261243
+   },
+   {
     "site": "Google Council Bluffs (East)",
     "date": "2022-09-06",
     "it_power_mw": 0.0,
@@ -2559,6 +2793,34 @@
     "h100_equivalents": 242546.7407781708
    },
    {
+    "site": "Anthropic Abernathy",
+    "date": "2025-12-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Abernathy",
+    "date": "2026-03-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Abernathy",
+    "date": "2026-05-13",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Anthropic Abernathy",
+    "date": "2026-12-31",
+    "it_power_mw": 168.0,
+    "power_mw": 240.0,
+    "h100_equivalents": 234461.84941889843
+   },
+   {
     "site": "Anthropic Barber Lake",
     "date": "2025-09-18",
     "it_power_mw": 0.0,
@@ -2592,6 +2854,34 @@
     "it_power_mw": 207.0,
     "power_mw": 300.0,
     "h100_equivalents": 288529.5603840323
+   },
+   {
+    "site": "QTS Eagle Mountain",
+    "date": "2024-04-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Eagle Mountain",
+    "date": "2026-05-02",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "QTS Eagle Mountain",
+    "date": "2026-12-31",
+    "it_power_mw": 203.0,
+    "power_mw": 274.0,
+    "h100_equivalents": 231311.26831733197
+   },
+   {
+    "site": "QTS Eagle Mountain",
+    "date": "2027-07-01",
+    "it_power_mw": 304.0,
+    "power_mw": 411.0,
+    "h100_equivalents": 346968.16574027285
    },
    {
     "site": "Bridge Data Centres MY06",
@@ -3763,6 +4053,76 @@
     "h100_equivalents": 123799.89893885801
    },
    {
+    "site": "Huawei Wuhu",
+    "date": "2022-12-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2025-01-01",
+    "it_power_mw": 44.0,
+    "power_mw": 57.0,
+    "h100_equivalents": 7544.871147043961
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2025-03-01",
+    "it_power_mw": 118.0,
+    "power_mw": 153.0,
+    "h100_equivalents": 19815.411824153613
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2025-11-01",
+    "it_power_mw": 156.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 36010.30823648307
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2026-01-24",
+    "it_power_mw": 156.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 36010.30823648307
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2026-06-01",
+    "it_power_mw": 156.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 36010.30823648307
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2026-08-06",
+    "it_power_mw": 156.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 36010.30823648307
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2026-11-01",
+    "it_power_mw": 197.0,
+    "power_mw": 256.0,
+    "h100_equivalents": 52830.72258716523
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2026-12-31",
+    "it_power_mw": 360.0,
+    "power_mw": 468.0,
+    "h100_equivalents": 119460.83880747852
+   },
+   {
+    "site": "Huawei Wuhu",
+    "date": "2027-12-01",
+    "it_power_mw": 453.0,
+    "power_mw": 589.0,
+    "h100_equivalents": 151419.40373926226
+   },
+   {
     "site": "Google Arcola",
     "date": "2024-10-01",
     "it_power_mw": 0.0,
@@ -3994,69 +4354,6 @@
     "h100_equivalents": 99545.22486104093
    },
    {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2023-10-31",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2025-05-28",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2025-08-29",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2025-10-27",
-    "it_power_mw": 50.0,
-    "power_mw": 65.0,
-    "h100_equivalents": 68721.57655381506
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2025-11-24",
-    "it_power_mw": 68.0,
-    "power_mw": 88.0,
-    "h100_equivalents": 93481.55634158666
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2026-03-27",
-    "it_power_mw": 68.0,
-    "power_mw": 88.0,
-    "h100_equivalents": 93481.55634158666
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2026-06-30",
-    "it_power_mw": 68.0,
-    "power_mw": 88.0,
-    "h100_equivalents": 93481.55634158666
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2026-12-31",
-    "it_power_mw": 88.0,
-    "power_mw": 114.0,
-    "h100_equivalents": 300151.59171298635
-   },
-   {
-    "site": "CoreWeave Ellendale ND",
-    "date": "2027-06-01",
-    "it_power_mw": 400.0,
-    "power_mw": 520.0,
-    "h100_equivalents": 505305.7099545225
-   },
-   {
     "site": "Meta Sarpy",
     "date": "2024-08-01",
     "it_power_mw": 0.0,
@@ -4076,6 +4373,104 @@
     "it_power_mw": 80.0,
     "power_mw": 105.0,
     "h100_equivalents": 91965.63921172309
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2023-03-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2024-07-30",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2024-12-31",
+    "it_power_mw": 4.0,
+    "power_mw": 6.0,
+    "h100_equivalents": 22378.97928246589
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2025-08-31",
+    "it_power_mw": 20.0,
+    "power_mw": 25.0,
+    "h100_equivalents": 29978.77716018191
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2025-10-06",
+    "it_power_mw": 21.0,
+    "power_mw": 26.0,
+    "h100_equivalents": 30108.135421930267
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-07-31",
+    "it_power_mw": 105.0,
+    "power_mw": 131.0,
+    "h100_equivalents": 70976.84133400707
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-09-18",
+    "it_power_mw": 105.0,
+    "power_mw": 131.0,
+    "h100_equivalents": 70976.84133400707
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2026-12-31",
+    "it_power_mw": 147.0,
+    "power_mw": 184.0,
+    "h100_equivalents": 91411.19403739262
+   },
+   {
+    "site": "China Unicom Hohhot",
+    "date": "2027-08-15",
+    "it_power_mw": 413.0,
+    "power_mw": 542.0,
+    "h100_equivalents": 143803.18494188983
+   },
+   {
+    "site": "CoreWeave Muskogee OK",
+    "date": "2024-11-18",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Muskogee OK",
+    "date": "2026-04-09",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Muskogee OK",
+    "date": "2026-06-13",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "CoreWeave Muskogee OK",
+    "date": "2026-12-31",
+    "it_power_mw": 70.0,
+    "power_mw": 98.0,
+    "h100_equivalents": 90955.02779181405
+   },
+   {
+    "site": "CoreWeave Muskogee OK",
+    "date": "2027-12-31",
+    "it_power_mw": 153.0,
+    "power_mw": 181.0,
+    "h100_equivalents": 198079.8383021728
    },
    {
     "site": "CoreWeave Chester VA",
@@ -4302,69 +4697,6 @@
     "h100_equivalents": 71753.4108135422
    },
    {
-    "site": "China Unicom Hohhot",
-    "date": "2023-03-30",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2024-07-30",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2024-12-31",
-    "it_power_mw": 4.0,
-    "power_mw": 6.0,
-    "h100_equivalents": 22378.97928246589
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2025-08-31",
-    "it_power_mw": 20.0,
-    "power_mw": 25.0,
-    "h100_equivalents": 29978.77716018191
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2025-10-06",
-    "it_power_mw": 21.0,
-    "power_mw": 26.0,
-    "h100_equivalents": 30108.135421930267
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2026-07-31",
-    "it_power_mw": 105.0,
-    "power_mw": 131.0,
-    "h100_equivalents": 70976.84133400707
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2026-09-18",
-    "it_power_mw": 105.0,
-    "power_mw": 131.0,
-    "h100_equivalents": 70976.84133400707
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2026-12-31",
-    "it_power_mw": 147.0,
-    "power_mw": 184.0,
-    "h100_equivalents": 91411.19403739262
-   },
-   {
-    "site": "China Unicom Hohhot",
-    "date": "2027-08-15",
-    "it_power_mw": 413.0,
-    "power_mw": 542.0,
-    "h100_equivalents": 143803.18494188983
-   },
-   {
     "site": "Microsoft SAT40",
     "date": "2018-12-28",
     "it_power_mw": 0.0,
@@ -4447,76 +4779,6 @@
     "it_power_mw": 50.0,
     "power_mw": 70.0,
     "h100_equivalents": 56846.89236988378
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2022-12-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2025-01-01",
-    "it_power_mw": 44.0,
-    "power_mw": 57.0,
-    "h100_equivalents": 7544.871147043961
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2025-03-01",
-    "it_power_mw": 118.0,
-    "power_mw": 153.0,
-    "h100_equivalents": 19815.411824153613
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2025-11-01",
-    "it_power_mw": 156.0,
-    "power_mw": 202.0,
-    "h100_equivalents": 36010.30823648307
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2026-01-24",
-    "it_power_mw": 156.0,
-    "power_mw": 202.0,
-    "h100_equivalents": 36010.30823648307
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2026-06-01",
-    "it_power_mw": 156.0,
-    "power_mw": 202.0,
-    "h100_equivalents": 36010.30823648307
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2026-08-06",
-    "it_power_mw": 156.0,
-    "power_mw": 202.0,
-    "h100_equivalents": 36010.30823648307
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2026-11-01",
-    "it_power_mw": 197.0,
-    "power_mw": 256.0,
-    "h100_equivalents": 52830.72258716523
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2026-12-31",
-    "it_power_mw": 360.0,
-    "power_mw": 468.0,
-    "h100_equivalents": 119460.83880747852
-   },
-   {
-    "site": "Huawei Wuhu",
-    "date": "2027-12-01",
-    "it_power_mw": 453.0,
-    "power_mw": 589.0,
-    "h100_equivalents": 151419.40373926226
    },
    {
     "site": "CoreWeave Norway",
@@ -4946,34 +5208,6 @@
     "h100_equivalents": 631632.1374431531
    },
    {
-    "site": "xAI QTS Atlanta",
-    "date": "2024-01-23",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "xAI QTS Atlanta",
-    "date": "2025-02-20",
-    "it_power_mw": 17.32971,
-    "power_mw": 24.0,
-    "h100_equivalents": 11470.43961596766
-   },
-   {
-    "site": "xAI QTS Atlanta",
-    "date": "2025-08-21",
-    "it_power_mw": 17.32971,
-    "power_mw": 24.0,
-    "h100_equivalents": 11470.43961596766
-   },
-   {
-    "site": "xAI QTS Atlanta",
-    "date": "2026-07-10",
-    "it_power_mw": 17.32971,
-    "power_mw": 24.0,
-    "h100_equivalents": 11470.43961596766
-   },
-   {
     "site": "Nscale Keflavik",
     "date": "2022-07-08",
     "it_power_mw": 0.0,
@@ -5023,32 +5257,32 @@
     "h100_equivalents": 11642.243557352198
    },
    {
-    "site": "Anthropic Abernathy",
-    "date": "2025-12-01",
+    "site": "xAI QTS Atlanta",
+    "date": "2024-01-23",
     "it_power_mw": 0.0,
     "power_mw": 0.0,
     "h100_equivalents": 0.0
    },
    {
-    "site": "Anthropic Abernathy",
-    "date": "2026-03-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
+    "site": "xAI QTS Atlanta",
+    "date": "2025-02-20",
+    "it_power_mw": 17.32971,
+    "power_mw": 24.0,
+    "h100_equivalents": 11470.43961596766
    },
    {
-    "site": "Anthropic Abernathy",
-    "date": "2026-05-13",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
+    "site": "xAI QTS Atlanta",
+    "date": "2025-08-21",
+    "it_power_mw": 17.32971,
+    "power_mw": 24.0,
+    "h100_equivalents": 11470.43961596766
    },
    {
-    "site": "Anthropic Abernathy",
-    "date": "2026-12-31",
-    "it_power_mw": 168.0,
-    "power_mw": 240.0,
-    "h100_equivalents": 234461.84941889843
+    "site": "xAI QTS Atlanta",
+    "date": "2026-07-10",
+    "it_power_mw": 17.32971,
+    "power_mw": 24.0,
+    "h100_equivalents": 11470.43961596766
    },
    {
     "site": "Anthropic River Bend",
@@ -5105,41 +5339,6 @@
     "it_power_mw": 92.0,
     "power_mw": 124.0,
     "h100_equivalents": 274381.0005053057
-   },
-   {
-    "site": "CoreWeave Muskogee OK",
-    "date": "2024-11-18",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Muskogee OK",
-    "date": "2026-04-09",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Muskogee OK",
-    "date": "2026-06-13",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "CoreWeave Muskogee OK",
-    "date": "2026-12-31",
-    "it_power_mw": 70.0,
-    "power_mw": 98.0,
-    "h100_equivalents": 90955.02779181405
-   },
-   {
-    "site": "CoreWeave Muskogee OK",
-    "date": "2027-12-31",
-    "it_power_mw": 153.0,
-    "power_mw": 181.0,
-    "h100_equivalents": 198079.8383021728
    },
    {
     "site": "Crusoe Abilene Expansion",
@@ -5261,76 +5460,6 @@
     "h100_equivalents": 2637695.8059626073
    },
    {
-    "site": "Google Cedar Rapids",
-    "date": "2024-05-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2025-10-27",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2025-12-29",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2026-04-16",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2026-08-31",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2026-10-23",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2026-12-31",
-    "it_power_mw": 145.0,
-    "power_mw": 175.0,
-    "h100_equivalents": 323001.5159171299
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2027-08-28",
-    "it_power_mw": 291.0,
-    "power_mw": 349.0,
-    "h100_equivalents": 810914.6033350177
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2027-12-26",
-    "it_power_mw": 436.0,
-    "power_mw": 524.0,
-    "h100_equivalents": 1370742.7993936331
-   },
-   {
-    "site": "Google Cedar Rapids",
-    "date": "2029-03-23",
-    "it_power_mw": 582.0,
-    "power_mw": 698.0,
-    "h100_equivalents": 2484032.339565437
-   },
-   {
     "site": "Meta Bowling Green",
     "date": "2024-11-01",
     "it_power_mw": 0.0,
@@ -5415,48 +5544,6 @@
     "h100_equivalents": 6164386.0535624055
    },
    {
-    "site": "Microsoft Narvik Norway",
-    "date": "2023-07-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Microsoft Narvik Norway",
-    "date": "2025-06-27",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Microsoft Narvik Norway",
-    "date": "2025-08-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Microsoft Narvik Norway",
-    "date": "2026-05-31",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Microsoft Narvik Norway",
-    "date": "2026-07-05",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "Microsoft Narvik Norway",
-    "date": "2026-12-31",
-    "it_power_mw": 92.0,
-    "power_mw": 124.0,
-    "h100_equivalents": 265285.4977261243
-   },
-   {
     "site": "OpenAI Stargate Lordstown",
     "date": "2025-10-12",
     "it_power_mw": 0.0,
@@ -5536,9 +5623,9 @@
    {
     "site": "OpenAI Stargate Milam",
     "date": "2028-12-31",
-    "it_power_mw": 857.0,
+    "it_power_mw": 753.0,
     "power_mw": 1200.0,
-    "h100_equivalents": 2496210.207175341
+    "h100_equivalents": 2193026.781202628
    },
    {
     "site": "OpenAI Stargate New Mexico",
@@ -5695,83 +5782,6 @@
     "h100_equivalents": 2627589.691763517
    },
    {
-    "site": "QTS Cedar Rapids",
-    "date": "2024-12-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2025-10-27",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2026-04-16",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2026-05-07",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2026-10-23",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2026-12-31",
-    "it_power_mw": 448.0,
-    "power_mw": 627.0,
-    "h100_equivalents": 510478.8246513189
-   },
-   {
-    "site": "QTS Cedar Rapids",
-    "date": "2027-11-15",
-    "it_power_mw": 1133.0,
-    "power_mw": 1587.0,
-    "h100_equivalents": 2557619.7372479383
-   },
-   {
-    "site": "QTS Eagle Mountain",
-    "date": "2024-04-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Eagle Mountain",
-    "date": "2026-05-02",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "QTS Eagle Mountain",
-    "date": "2026-12-31",
-    "it_power_mw": 203.0,
-    "power_mw": 274.0,
-    "h100_equivalents": 231311.26831733197
-   },
-   {
-    "site": "QTS Eagle Mountain",
-    "date": "2027-07-01",
-    "it_power_mw": 304.0,
-    "power_mw": 411.0,
-    "h100_equivalents": 346968.16574027285
-   },
-   {
     "site": "Starbase",
     "date": "2026-08-15",
     "it_power_mw": 0.0,
@@ -5809,9 +5819,9 @@
   ],
   "aggregates": {
    "site_count": 102,
-   "total_power_mw": 16656.5,
-   "total_h100_equivalents": 17747568,
-   "total_capital_cost_busd": 630.98
+   "total_power_mw": 18012.6,
+   "total_h100_equivalents": 19702617,
+   "total_capital_cost_busd": 682.35
   }
  }
 }

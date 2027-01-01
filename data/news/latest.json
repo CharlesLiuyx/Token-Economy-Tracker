@@ -1,13 +1,55 @@
 {
  "schema_version": 1,
  "source": "news",
- "snapshot_date": "2026-12-31",
- "fetched_at": "2026-12-31T03:44:08+00:00",
+ "snapshot_date": "2027-01-01",
+ "fetched_at": "2027-01-01T02:50:00+00:00",
  "source_meta": {
   "kind": "unofficial-api"
  },
  "payload": {
   "items": [
+   {
+    "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-31T19:17:04+00:00"
+   },
+   {
+    "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+    "source_name": "Reuters",
+    "source_url": "https://www.reuters.com",
+    "published": "2026-12-31T16:31:45+00:00"
+   },
+   {
+    "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGw1WTdjOTJVRDRSbjdmRlhrSVZoUmVNZ2xMUkMzMFlHV0xjR1daU0h3NEZDcjhfdGVJSWRpd2p5V2Rtd2FPU1R2RFd3bHNnUGZiWUFkTXBCM2haLUE3Z3NmU1ZZQlZidHVtc19CVXZmOVVjT254UWQ5OEZkZGt0RjJxS20zM0hSbTY0aDdoYzFvd1hpdzdUN1pNM0dzUDdCVWFpbkplZ1VaQWVwVzljeU1xWQ?oc=5",
+    "source_name": "Bloomberg.com",
+    "source_url": "https://www.bloomberg.com",
+    "published": "2026-12-31T13:49:48+00:00"
+   },
+   {
+    "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail - Tom's Hardware",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTTdhb2FacEYxV0h5RkdLWEhMQ1JtZWJ3My12bGFYUDB2OGtZeVN1ZGZJLWhhRHRwQkxiWXpBcmRGaC1NbTV1QVdqZkN5dU5TQ1R5dTJGcnFqQnloMHdldlVfR2pJWDZtOGN3R2NpYmo1OWc2T1EzZ25BM19La2x6b0phTXFyN180bi1XaFY3UHBLU1BNUjNidHdIdTR4ZkE2V1RBQ0JlS3lwcVlBQVozQ3d2cVBzblJGUjRXNndaN0JCVk41ZzNDNENPelV1OHRESzJjakNQQmFhQXI2RWZKZnpBeTBRWEpsNDVTUnlmNDhkaVB4eDNrVWZJRkxUa2pZMTE1OTROcEZKeHhlRmppVEVSMmNfc1otUmFJcWJLUThaMTFYR2FGendtckEyU0hBQWxpV2s5d0ZNR2x1N1lVUg?oc=5",
+    "source_name": "Tom's Hardware",
+    "source_url": "https://www.tomshardware.com",
+    "published": "2026-12-31T12:44:28+00:00"
+   },
+   {
+    "title": "2026’s biggest power play - The Verge",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUxQQ3BNcGRhajNKVGl6Tm9CblBaa1JwOXBhTHA2VXJhQTIzNk51ckRmNVIzT1hINTNMOGE4Tkx1Z1FTeV83SEw0QWNRY2ctRlFkS1NXd3lucFc2cFd6MnZ1NF9sdzhQMmZnODhrQy1jN2IzSVdNZEZpZTNvOVpscC1GZTBpM0VVTkVNbE1xNHN3eDhvT2pZNE1B?oc=5",
+    "source_name": "The Verge",
+    "source_url": "https://www.theverge.com",
+    "published": "2026-12-31T12:00:00+00:00"
+   },
+   {
+    "title": "The Great Data Center Divergence: 8 Trends That Will Determine Which AI Infrastructure Projects Succeed in 2027 - Data Center Frontier",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkI5VmxPM3dHcmpiSllZTmoxc3dmbjdiYThTdHRKWXlqai1HMnNMZG82eGp2cmhtR1Ntc2ZHdWw3VFZxeDFIZ3JjYnFiRzczTzRKdFI4MkVTMEFUQjMwWFBrVnF4RHp5U0szbHRNY3cySXk4LW9GcEhlYTNaN1BjZFFHUVZ3d0U5MU9FV3lqcHJfTFlVZFdQVFotOWthSUpoa29tc2NvNHFfQnBvYjV3TVpfakw0TE1rVEtXUFFRQ0NWbUV4UVdDSnFDYkxDVG1HY09xVFBfMmZES3FpNWNGZ2NQYUFxLTY5VTR4ejNTdGpvZ2RRblFWM1JFclVncTduSUpoWVpZelBSQk0?oc=5",
+    "source_name": "Data Center Frontier",
+    "source_url": "https://www.datacenterfrontier.com",
+    "published": "2026-12-31T05:09:36+00:00"
+   },
    {
     "title": "This one number explains fears of the AI boom going bust - The Washington Post",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM01COUUxTXpmZ0hYREU4b0RCdUFOamFtTGVNcFBIZm13bjAzY0pSRzQyd3piYlFhRURFVTIwcGdXSUVwZ1JVU2lySDFhdmN0MWtScFZYNTJQVTlYeGJCaTRVTzh3ZlhyX0dTX2piRGIyOWFPbFVJbUcyckxSc2ozakttY1pVNzBzb1lvQnhQR0ktSU56dmhFRV9RVTRqYk5ERWN0NHlB?oc=5",
@@ -2065,48 +2107,6 @@
     "source_name": "Data Center Dynamics",
     "source_url": "https://www.datacenterdynamics.com",
     "published": "2026-11-20T14:07:30+00:00"
-   },
-   {
-    "title": "Power and cooling limits push 100,000+ accelerator AI clusters past single data centers — Google, Cisco, and Marvell target ‘scale-across’ networking across regions - Tom's Hardware",
-    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQX1d5SXpHeERMMXd5UDFGNXJ2eE9tTkhHeW9YQU1nZ0dyOVlQcWxRSWNuSG9zb2RzVEM4NnJZOWpDV3hrRGNZTHNXNE9uNUZJNDRlUV9ETUxDUzBFTmhwSGRqOURhQkhpVUV6RDhGYWVsSTUzS3JOUmJueVFHcmJwZ0NsYVhVN3FhdkhBcnlpSFpvV2J2WDFtNFFHZXdzeGtGeF91MmNIWGFtWWdiQTBEZWNNWWx3eUpSa19xTEtCZ3k1NTc2X25zRXoxYXA5aWJBM3dzUUpDT2Q0NTM5TVQwZ2JrM2dJSTN0MjRrV0wxdldmU0s3SFJvOUM0VjRnU1pjVm96UTBzNF92aG1QcGFQemFBV1VBSW9XdjNVc1ZSdGo4NHppNFpKV3kyUy10T3VCSl9mNWM3TUNmajg?oc=5",
-    "source_name": "Tom's Hardware",
-    "source_url": "https://www.tomshardware.com",
-    "published": "2026-11-20T13:08:27+00:00"
-   },
-   {
-    "title": "California AG issues Nvidia with subpoena as part of probe into Chinese chip exports - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzRLUHNRRm5oOW54eG1nRnlxd1JpTjk0YVFDQU5CaUFyRk5JZ1pDWENLTmo3NVNyVXJxRmdfeElGUnYzeFlQOFhjbVB3Ty1YSUx4WTJ2NFlveHE2YmlIaDJ6YmxGcVVsckZGRjdsZmdjZmZYYzBQVzM0cXBGX1c4eTN4bjhkMTRKWE1uWHJadEFYUWNSQjhna1FxTVNMTE1NRW54elRadXJNZkg5LW8tRS1GaDBfV3hob3MyR3VpaG9NSnhqd3Fv?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-20T12:47:22+00:00"
-   },
-   {
-    "title": "What NVIDIA’s DSX POD Tells Us About the Future of Modular Data Centers - Data Center Frontier",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnlVNDkxaVdFZmFGN09neEc5bFpQOGJnTDFfby1XRURYWHpBVGttdGNGMXVWdGl6cS1nSmtiYVctSlBHSVZ4SFdNM2xmR0xaSFRLX1NjZ3lpU0ZOYnZ2SlZMMjF1V0c3ODVLcG1QN2NZWXpsNFdJLUU0ckIwTklDZFE5cU9aQUZ2dnJ3X2NENURlUEJHN0FyN1FSRDV4ZXpqSUdPbHVGYWNzTkRpQkNoSXg2eS1OenprRWdsd215NWtNSHY1V2JPZlQ0bHY?oc=5",
-    "source_name": "Data Center Frontier",
-    "source_url": "https://www.datacenterfrontier.com",
-    "published": "2026-11-20T11:12:09+00:00"
-   },
-   {
-    "title": "Meta to reevaluate net-zero timeline on the back of record emissions - Data Center Dynamics",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmxCdWMtaThGMmJNczZzS0YzdWxKWG9rSnlsWU9mSmdkR3RlSlJreDlwWU5sbmJaY2hzZU9GM2dOSVFQUlZFNkVRcU92LS1fbWp3NFNOZk5ZbWVRNkoxVDlaYm5mSWdvd2NPNFNNbHU5Xzk2WWFGNE84aEllRVdNbHdjLWltS2lnSGp2SzBrRUJWR3JmVTlzYlpocGplbUVrRWs4NjVQc0M4QUxoTXpyd1Fn?oc=5",
-    "source_name": "Data Center Dynamics",
-    "source_url": "https://www.datacenterdynamics.com",
-    "published": "2026-11-20T10:47:23+00:00"
-   },
-   {
-    "title": "Nvidia Scandal Fallout Creates Opening for India AI Hopefuls - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb2JRb2RoUHlYSWhqd290azdzbUVkMnNRYlBVRW8taDhVMkh3MFRvN3R0cWswaWNDNzNCUHpEaGcyZy1YbUhQMlhiemdNaXJGdnMycklKTlNKMzVFN3l3NzlrNFg0ZGVwekNEa1pacUlKbWMzcjVoWi1JY1BzUDlfSkh2eW16dGo5eG00XzAwb2Ria1F3anpIUEgzTnFTWFNHbjQ0YTB5QjM2ZDJkZjhhX18yTGdSdVF4eXhlR1lsUl9PYXpnc1NLbFl3?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-20T07:50:00+00:00"
-   },
-   {
-    "title": "Singapore-Based DayOne Is Said to Pause US IPO Plans on Data Center, Market Concerns - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVZLWWg4US0wTHJaZjFVUE1XYkpjdEN5YXE4MW1laU5DYlZ0djBNNndsQUVnY042M25rOS16TXdBS0FzSHgxdzFaa2NKYjJZdDBTa19WM1M0aExkcmpNVnhXWE1URkVSdmFlcjdvbUVtZEhFV3VXMjdpWVo4aUVoVGJqaHRrM1E2a24tN3RSejhOaDNhQXZVRWhDZF8tajE5Mk5XX1B5NmlDcjZTVHBoYWU1VFJJU3ZROW8yTERFUXc3VHg5VEY1WGo5QmM1dms?oc=5",
-    "source_name": "Bloomberg.com",
-    "source_url": "https://www.bloomberg.com",
-    "published": "2026-11-20T05:41:00+00:00"
    }
   ],
   "queries": [
