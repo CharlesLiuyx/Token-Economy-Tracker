@@ -1,7 +1,7 @@
 {
  "_readme": "表 1-1（全部模型）、表 1-2、图 1-1 模型泳道、图 2-1~2-5、顶栏快照与模型计数的唯一数据源。改完跑 build_tables.py。字段说明见 ../MAINTAIN.md。",
  "meta": {
-  "snapshot": "2026-12-26",
+  "snapshot": "2027-01-01",
   "title": {
    "zh": "大模型发布和 Bench 跟进：前沿 Gemini Claude ChatGPT 大厂 Grok Muse 开源 DeepSeek Kimi GLM",
    "en": "LLM Releases & Benchmarks: Frontier Gemini, Claude, ChatGPT · Big Tech Grok, Muse · Open-weight DeepSeek, Kimi, GLM"
@@ -90,7 +90,15 @@
    "critpt": 6.4,
    "deeprsi": 6.4,
    "tinker": 7.2,
-   "calb": 6.4
+   "calb": 6.4,
+   "gdpxall": 7,
+   "dayjob": 6.4,
+   "deepfin": 6.4,
+   "frsi": 6.4,
+   "deepcve": 6.4,
+   "teslab": 6,
+   "latch": 5.6,
+   "benchp": 6
   },
   "t22": {
    "test": 18.6,
@@ -171,7 +179,12 @@
      "critpt",
      "deeprsi",
      "tinker",
-     "calb"
+     "calb",
+     "gdpxall",
+     "dayjob",
+     "deepfin",
+     "frsi",
+     "deepcve"
     ]
    },
    {
@@ -192,6 +205,7 @@
      "fc2",
      "tb41v",
      "cursor",
+     "teslab",
      "ale",
      "aleb",
      "aleclaw",
@@ -338,8 +352,8 @@
      "en": "Life sciences"
     },
     "tip": {
-     "zh": "除 VCT 外，目前只有 Anthropic 公布这一组（别家的分数也是它测的）。",
-     "en": "Apart from VCT, only Anthropic publishes this group for now (it also ran the other vendors' models)."
+     "zh": "多数是 Anthropic 公布的（别家的分数也是它测的）。VCT 还有 OpenAI 的分数；LatchBio Suite 和 BenchBench-Protocol 来自 SpaceXSI 的 Grok 5 发布表。",
+     "en": "Mostly published by Anthropic, which also ran the other vendors' models. VCT also has OpenAI's scores; LatchBio Suite and BenchBench-Protocol come from SpaceXSI's Grok 5 launch table."
     },
     "cols": [
      "binder",
@@ -361,6 +375,8 @@
      "bioimg",
      "vct",
      "asqa",
+     "latch",
+     "benchp",
      "egoexo"
     ]
    },
@@ -1471,6 +1487,50 @@
    }
   },
   {
+   "key": "latch",
+   "label": {
+    "zh": "Latch",
+    "en": "Latch"
+   },
+   "name": {
+    "zh": "LatchBio Suite（SpaceXSI 发布表）",
+    "en": "LatchBio Suite (SpaceXSI table)"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "life",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "只收 SpaceXSI 的 Grok 5 发布表。它没写合计了哪几项，数字和 LatchBio 官方总榜对不上，两边不能混。〔低〕",
+    "en": "Only SpaceXSI's Grok 5 launch table. It does not say which tests are combined, and the figures do not match LatchBio's official overall board, so do not mix them. [low]"
+   }
+  },
+  {
+   "key": "benchp",
+   "label": {
+    "zh": "BenchP",
+    "en": "BenchP"
+   },
+   "name": {
+    "zh": "BenchBench-Protocol",
+    "en": "BenchBench-Protocol"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "life",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "Benchling 出题，满分 100%，有部分分。分数来自 SpaceXSI 的 Grok 5 发布表。〔中〕",
+    "en": "Built by Benchling; out of 100% with partial credit. Scores come from SpaceXSI's Grok 5 launch table. [medium]"
+   }
+  },
+  {
    "key": "egoexo",
    "label": {
     "zh": "EgoExo",
@@ -2087,6 +2147,116 @@
    }
   },
   {
+   "key": "gdpxall",
+   "label": {
+    "zh": "GDPx 总分",
+    "en": "GDPx all"
+   },
+   "name": {
+    "zh": "GDPx 1.0（总分）",
+    "en": "GDPx 1.0 (overall)"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "SemiAnalysis 官方榜的总分，满分 100：11 个领域等权。各模型用自家工具跑，取官方榜列出的最高档。只看芯片设计的分数在「GDPx（芯片设计）」列。〔高〕",
+    "en": "Overall score on SemiAnalysis' official board, out of 100, with 11 fields weighted equally. Models run in their own harness, at the top setting the board lists. Chip-design scores are in the GDPx (chip design) column. [high]"
+   }
+  },
+  {
+   "key": "dayjob",
+   "label": {
+    "zh": "DAYJOB",
+    "en": "DAYJOB"
+   },
+   "name": {
+    "zh": "DAYJOB: Finance",
+    "en": "DAYJOB: Finance"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "出题方 Surge AI 的官方榜，取榜上列出的档位。分数是整题全对的比例。〔高〕",
+    "en": "The official board of Surge AI, which built the test, at the setting the board lists. The score is the share of attempts that meet every criterion. [high]"
+   }
+  },
+  {
+   "key": "deepfin",
+   "label": {
+    "zh": "DeepFin",
+    "en": "DeepFin"
+   },
+   "name": {
+    "zh": "DeepFinance",
+    "en": "DeepFinance"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "出题方 Julius Research 的官方榜，取榜上列出的档位。分数是满足的要点比例，有部分分。〔高〕",
+    "en": "The official board of Julius Research, which built the test, at the setting the board lists. The score is the share of rubric criteria met, with partial credit. [high]"
+   }
+  },
+  {
+   "key": "frsi",
+   "label": {
+    "zh": "F-RSI",
+    "en": "F-RSI"
+   },
+   "name": {
+    "zh": "FrontierRSI v1.2",
+    "en": "FrontierRSI v1.2"
+   },
+   "unit": {
+    "zh": "",
+    "en": ""
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "出题方 Abundant AI 的官方榜，只收 v1.2，满分 150。11 月的第一版满分 1、27 题，不能混。〔高〕",
+    "en": "The official board of Abundant AI, which built the test; v1.2 only, out of 150. The first version in November had 27 tasks and a different scale, so do not mix them. [high]"
+   }
+  },
+  {
+   "key": "deepcve",
+   "label": {
+    "zh": "DeepCVE",
+    "en": "DeepCVE"
+   },
+   "name": {
+    "zh": "DeepCVE",
+    "en": "DeepCVE"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "indep",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "出题方 General Analysis 的官方榜：全部 110 题的平均得分，各模型取最好的一档。〔高〕",
+    "en": "The official board of General Analysis, which built the test: average reward over all 110 tasks, each model at its best setting. [high]"
+   }
+  },
+  {
    "key": "aleb",
    "label": {
     "zh": "ALE 榜",
@@ -2133,12 +2303,12 @@
   {
    "key": "cursor",
    "label": {
-    "zh": "CursorB",
-    "en": "CursorB"
+    "zh": "CodeB",
+    "en": "CodeB"
    },
    "name": {
-    "zh": "CursorBench 4.1",
-    "en": "CursorBench 4.1"
+    "zh": "CodeBench 4.1（原 CursorBench）",
+    "en": "CodeBench 4.1 (formerly CursorBench)"
    },
    "unit": {
     "zh": "%",
@@ -2148,8 +2318,30 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Cursor 自己测、自己出榜，只收 4.1，各模型取最高档。Cursor 现在叫 Grok Build，和 Grok 是一家，看 Grok 的分数要留意。〔中〕",
+    "en": "Run and published by Cursor; 4.1 only, each model at its highest setting. Cursor is now Grok Build, from the same company as Grok, so read Grok's score with that in mind. [medium]"
+   }
+  },
+  {
+   "key": "teslab",
+   "label": {
+    "zh": "TeslaB",
+    "en": "TeslaB"
+   },
+   "name": {
+    "zh": "TeslaBench",
+    "en": "TeslaBench"
+   },
+   "unit": {
+    "zh": "%",
+    "en": "%"
+   },
+   "group": "general",
+   "direction": "higher",
+   "bar": "auto",
+   "desc": {
+    "zh": "SpaceXSI 的内部测试，只有它的 Grok 5 发布表里有分数，没公布题目和测法。〔中〕",
+    "en": "An internal SpaceXSI test. Scores appear only in its Grok 5 launch table; tasks and method are not published. [medium]"
    }
   },
   {
@@ -2170,8 +2362,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Mercor 官方榜的一次通过率，取最高档。官方榜没有列的模型用厂商发布表的分数，单元格里写明。〔高〕",
+    "en": "Pass@1 on Mercor's official board, at the highest setting. Models the board does not list use the vendor's launch table, as noted in the cell. [high]"
    }
   },
   {
@@ -2192,8 +2384,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "只收公开集。分数来自厂商发布表或 System Card。〔中〕",
-    "en": "Public set only. Scores come from vendors' launch tables or System Cards. [medium]"
+    "zh": "Mercor 官方榜，只收公开集，取每个模型在榜上最高的一档。〔高〕",
+    "en": "Mercor's official board, public set only, each model at its best setting on the board. [high]"
    }
   },
   {
@@ -3204,8 +3396,8 @@
    "direction": "higher",
    "bar": "auto",
    "desc": {
-    "zh": "只收芯片设计部分，满分 100。分数来自 OpenAI 的 GPT-Ada 发布文章，只含它列出的模型；官网分榜更全。〔中〕",
-    "en": "The chip-design portion only, out of 100. Scores come from OpenAI's GPT-Ada launch post and cover only the models it lists; the official board has more. [medium]"
+    "zh": "只收芯片设计部分，满分 100。分数来自 SemiAnalysis 官方分榜，取榜上列出的最高档。11 个领域的总分在「GDPx 1.0（总分）」列。〔高〕",
+    "en": "The chip-design portion only, out of 100. Scores come from SemiAnalysis' official chip-design board, at the top setting it lists. The 11-field total is in the GDPx 1.0 (overall) column. [high]"
    }
   },
   {
@@ -3808,6 +4000,46 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "dayjob": {
+     "d": "48.8",
+     "v": 48.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "57.4",
+     "v": 57.4,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），xhigh 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), xhigh setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "82.0",
+     "v": 82.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "56.6",
+     "v": 56.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {}
@@ -4386,11 +4618,11 @@
      "d": "82.9",
      "v": 82.9,
      "note": {
-      "zh": "SpaceXSI Grok 5 发布文（12-31）分数表里给它的分数（SpaceXSI 引述，xhigh 档）。〔中〕",
-      "en": "Score given for it in SpaceXSI's Grok 5 launch post (Dec 31) table (cited by SpaceXSI, xhigh setting). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "officeqa": {
      "d": "78.9",
@@ -4398,6 +4630,96 @@
      "note": {
       "zh": "SpaceXSI Grok 5 发布文（12-31）分数表里给它的分数（SpaceXSI 引述，xhigh 档）。〔中〕",
       "en": "Score given for it in SpaceXSI's Grok 5 launch post (Dec 31) table (cited by SpaceXSI, xhigh setting). [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "gdpxall": {
+     "d": "10.1",
+     "v": 10.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "4.2",
+     "v": 4.2,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "50.5",
+     "v": 50.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "53.76",
+     "v": 53.76,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "50.5",
+     "v": 50.5,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "59.0",
+     "v": 59.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "81.0",
+     "v": 81.0,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. As given by SpaceXSI, which does not say who ran it. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "latch": {
+     "d": "43.3",
+     "v": 43.3,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。SpaceXSI 给出的分数，没说谁测的。〔低〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. As given by SpaceXSI, which does not say who ran it. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "benchp": {
+     "d": "64.8",
+     "v": 64.8,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. As given by SpaceXSI, which does not say who ran it. [medium]"
      },
      "src": "release_table",
      "cf": "中"
@@ -4750,6 +5072,56 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "dayjob": {
+     "d": "38.5",
+     "v": 38.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "50.2",
+     "v": 50.2,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "61.4",
+     "v": 61.4,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），xhigh 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), xhigh setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "78.0",
+     "v": 78.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "46.1",
+     "v": 46.1,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "row_tip": {
@@ -5088,6 +5460,96 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "10.9",
+     "v": 10.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。high 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "1.4",
+     "v": 1.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。high 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "23.8",
+     "v": 23.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "56.6",
+     "v": 56.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），medium 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), medium setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "49.36",
+     "v": 49.36,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "55.5",
+     "v": 55.5,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "61.5",
+     "v": 61.5,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），high 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), high setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "84.2",
+     "v": 84.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "40.3",
+     "v": 40.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -5333,6 +5795,86 @@
       "en": "AA model page (read 2026-12-24), high setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "7.3",
+     "v": 7.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。high 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "1.6",
+     "v": 1.6,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。high 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "30.5",
+     "v": 30.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "41.4",
+     "v": 41.4,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），high 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "39.68",
+     "v": 39.68,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），high 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "56.5",
+     "v": 56.5,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），high 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), high setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "82.4",
+     "v": 82.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "26.8",
+     "v": 26.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, high setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -6213,6 +6755,86 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "gdpxall": {
+     "d": "33.7",
+     "v": 33.7,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "61.0",
+     "v": 61.0,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "51.2",
+     "v": 51.2,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "77.6",
+     "v": 77.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "63.45",
+     "v": 63.45,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。它拒做全部 16 次预训练题，这些记 0 分。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. It refused all 16 pre-training trials, which score zero. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "67.6",
+     "v": 67.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "82.7",
+     "v": 82.7,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "latch": {
+     "d": "37.7",
+     "v": 37.7,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔低〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
     }
    },
    "blank": {
@@ -7028,6 +7650,46 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "22.1",
+     "v": 22.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "20.6",
+     "v": 20.6,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "73.1",
+     "v": 73.1,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "64.4",
+     "v": 64.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -7484,11 +8146,11 @@
      "d": "15.6",
      "v": 15.6,
      "note": {
-      "zh": "OpenAI 的 GPT-Ada 发布文章（12-21）。芯片设计部分。〔中〕",
-      "en": "OpenAI's GPT-Ada launch post (Dec 21). Chip-design portion. [medium]"
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "diode": {
      "d": "24.5",
@@ -7668,6 +8330,66 @@
       "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "16.4",
+     "v": 16.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "43.7",
+     "v": 43.7,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "62.0",
+     "v": 62.0,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "50.06",
+     "v": 50.06,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "80.1",
+     "v": 80.1,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "51.3",
+     "v": 51.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    }
@@ -8027,6 +8749,16 @@
       "en": "Anthropic System Card (Opus 5.6 / Sonnet 5.6, Dec 21), Section 6.6.5.8. Without written reasoning it solves maths problems that take people about 17.4 minutes. [high]"
      },
      "src": "system_card",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "51.3",
+     "v": 51.3,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -8388,6 +9120,66 @@
       "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "4.9",
+     "v": 4.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.7",
+     "v": 0.7,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "40.0",
+     "v": 40.0,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "48.4",
+     "v": 48.4,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "56.1",
+     "v": 56.1,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "43.8",
+     "v": 43.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    }
@@ -9264,6 +10056,66 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "gdpxall": {
+     "d": "8.2",
+     "v": 8.2,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "3.5",
+     "v": 3.5,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "40.5",
+     "v": 40.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "54.6",
+     "v": 54.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "75.5",
+     "v": 75.5,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "36.2",
+     "v": 36.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -9874,21 +10726,21 @@
      "d": "73.5",
      "v": 73.5,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "apexp": {
      "d": "47.5",
      "v": 47.5,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。它的 max 档是 45.8。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. Its max setting scores 45.8. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "aleb": {
      "d": "43.4",
@@ -10319,6 +11171,86 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "11.9",
+     "v": 11.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "4.8",
+     "v": 4.8,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "42.5",
+     "v": 42.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "54.8",
+     "v": 54.8,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "51.90",
+     "v": 51.9,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "45.8",
+     "v": 45.8,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "79.5",
+     "v": 79.5,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "benchp": {
+     "d": "60.5",
+     "v": 60.5,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -10498,6 +11430,66 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "8.5",
+     "v": 8.5,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.8",
+     "v": 0.8,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "36.5",
+     "v": 36.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "45.6",
+     "v": 45.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "68.6",
+     "v": 68.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "39.6",
+     "v": 39.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -10628,6 +11620,26 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "18.3",
+     "v": 18.3,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "63.6",
+     "v": 63.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -10953,11 +11965,11 @@
      "d": "37.1",
      "v": 37.1,
      "note": {
-      "zh": "OpenAI 的 GPT-Ada 发布文章（12-21）。芯片设计部分。Persistent 模式。〔中〕",
-      "en": "OpenAI's GPT-Ada launch post (Dec 21). Chip-design portion. Persistent mode. [medium]"
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。Persistent 模式。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion. Persistent mode. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "diode": {
      "d": "62.6",
@@ -10988,6 +12000,16 @@
      },
      "src": "system_card",
      "cf": "中"
+    },
+    "gdpxall": {
+     "d": "33.6",
+     "v": 33.6,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。Persistent 模式。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields. Persistent mode. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -11030,8 +12052,8 @@
     }
    },
    "row_tip": {
-    "zh": "OpenAI 12 月 11 日发布的旗舰，距 GPT-6.2 Astra 24 天。原生理解音频和视频；新增 Persistent 模式，一道题最多连续跑 24 小时。ChatGPT Plus / Pro / Business 的用量是 GPT-6.2 Astra 的 3 倍。Preparedness 评级：网络安全 Critical，生物化学与 AI 自我改进 High，和 GPT-6.2 Astra 相同。没填进表的：Vals Code Migration v1.1 89.6%（OpenAI 发布表；Vals 自测 91.83%）、Harvey Legal Agent Benchmark 17.5%、Julius DeepFinance 64.7%、Vals LegalBench 89.12%（第 1）。",
-    "en": "OpenAI's Dec 11 flagship, 24 days after GPT-6.2 Astra. Native audio and video understanding; a new Persistent mode runs up to 24 hours on one problem. ChatGPT Plus / Pro / Business get 3x the usage of GPT-6.2 Astra. Preparedness ratings: Critical for cybersecurity, High for bio/chem and AI self-improvement, same as GPT-6.2 Astra. Not in the table: Vals Code Migration v1.1 89.6% (OpenAI's launch table; Vals' own run 91.83%), Harvey Legal Agent Benchmark 17.5%, Julius DeepFinance 64.7%, Vals LegalBench 89.12% (#1)."
+    "zh": "OpenAI 12 月 11 日发布的旗舰，距 GPT-6.2 Astra 24 天。原生理解音频和视频；新增 Persistent 模式，一道题最多连续跑 24 小时。ChatGPT Plus / Pro / Business 的用量是 GPT-6.2 Astra 的 3 倍。Preparedness 评级：网络安全 Critical，生物化学与 AI 自我改进 High，和 GPT-6.2 Astra 相同。没填进表的：Vals Code Migration v1.1 89.6%（OpenAI 发布表；Vals 自测 91.83%）、Harvey Legal Agent Benchmark 17.5%、Vals LegalBench 89.12%（第 1）。",
+    "en": "OpenAI's Dec 11 flagship, 24 days after GPT-6.2 Astra. Native audio and video understanding; a new Persistent mode runs up to 24 hours on one problem. ChatGPT Plus / Pro / Business get 3x the usage of GPT-6.2 Astra. Preparedness ratings: Critical for cybersecurity, High for bio/chem and AI self-improvement, same as GPT-6.2 Astra. Not in the table: Vals Code Migration v1.1 89.6% (OpenAI's launch table; Vals' own run 91.83%), Harvey Legal Agent Benchmark 17.5%, Vals LegalBench 89.12% (#1)."
    },
    "scores": {
     "aa": {
@@ -11378,11 +12400,11 @@
      "d": "29.4",
      "v": 29.4,
      "note": {
-      "zh": "OpenAI 的 GPT-Ada 发布文章（12-21）。芯片设计部分。Persistent 模式。〔中〕",
-      "en": "OpenAI's GPT-Ada launch post (Dec 21). Chip-design portion. Persistent mode. [medium]"
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。Persistent 模式。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion. Persistent mode. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "diode": {
      "d": "33.1",
@@ -11528,11 +12550,11 @@
      "d": "79.9",
      "v": 79.9,
      "note": {
-      "zh": "SpaceXSI Grok 5 发布文（12-31）分数表里给它的分数（SpaceXSI 引述，max 档）。〔中〕",
-      "en": "Score given for it in SpaceXSI's Grok 5 launch post (Dec 31) table (cited by SpaceXSI, max setting). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "officeqa": {
      "d": "74.4",
@@ -11543,6 +12565,76 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "gdpxall": {
+     "d": "29.3",
+     "v": 29.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。Persistent 模式。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields. Persistent mode. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "48.3",
+     "v": 48.3,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "64.7",
+     "v": 64.7,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "80.41",
+     "v": 80.41,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "73.1",
+     "v": 73.1,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "82.0",
+     "v": 82.0,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "latch": {
+     "d": "41.2",
+     "v": 41.2,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。SpaceXSI 给出的分数，没说谁测的。〔低〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. As given by SpaceXSI, which does not say who ran it. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
     }
    }
   },
@@ -12170,6 +13262,96 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "19.3",
+     "v": 19.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "15.3",
+     "v": 15.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "45.8",
+     "v": 45.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "61.4",
+     "v": 61.4,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "52.42",
+     "v": 52.42,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "64.9",
+     "v": 64.9,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "65.2",
+     "v": 65.2,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "72.2",
+     "v": 72.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "65.0",
+     "v": 65.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -12426,21 +13608,21 @@
      "d": "66.6",
      "v": 66.6,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "apexp": {
      "d": "47.7",
      "v": 47.7,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "aleb": {
      "d": "41.8",
@@ -12821,6 +14003,76 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "11.5",
+     "v": 11.5,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "7.4",
+     "v": 7.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "32.8",
+     "v": 32.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "51.9",
+     "v": 51.9,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "46.81",
+     "v": 46.81,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "57.0",
+     "v": 57.0,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "57.3",
+     "v": 57.3,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
     }
    }
   },
@@ -13373,6 +14625,66 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "gdpxall": {
+     "d": "8.5",
+     "v": 8.5,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "2.8",
+     "v": 2.8,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "47.2",
+     "v": 47.2,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "54.6",
+     "v": 54.6,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "68.3",
+     "v": 68.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "50.0",
+     "v": 50.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -13637,6 +14949,96 @@
       "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "8.4",
+     "v": 8.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "5.6",
+     "v": 5.6,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "33.5",
+     "v": 33.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "54.3",
+     "v": 54.3,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "42.87",
+     "v": 42.87,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "48.1",
+     "v": 48.1,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "45.2",
+     "v": 45.2,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "60.0",
+     "v": 60.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "47.7",
+     "v": 47.7,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -13905,6 +15307,86 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "5.1",
+     "v": 5.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "1.3",
+     "v": 1.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "6.8",
+     "v": 6.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "26.4",
+     "v": 26.4,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "26.1",
+     "v": 26.1,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "32.8",
+     "v": 32.8,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "44.3",
+     "v": 44.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "31.8",
+     "v": 31.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -14106,6 +15588,46 @@
      },
      "src": "release_table",
      "cf": "中"
+    },
+    "dayjob": {
+     "d": "19.5",
+     "v": 19.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "42.8",
+     "v": 42.8,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "54.3",
+     "v": 54.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "42.9",
+     "v": 42.9,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -14170,8 +15692,8 @@
     }
    },
    "row_tip": {
-    "zh": "SpaceXSI（原 xAI）的新旗舰，Beta 版，主打编码、工程和知识工作；标准价和 Grok 4.7 一样。Model Card 还没发。发布表里的 AA 指数、AA-Briefcase、Terminal-Bench 4.1、Terminal-Bench-Science、HLE-Diamond 与 AA 模型页一致，按 AA 列填。没填进表的：GDPx 1.0 29.9%（没说是否只算芯片设计）、CodeBench 4.1 67.5%、TeslaBench 85.3%、FrontierRSI v1.2 83.44/150、DAYJOB: Finance 51.7%、DeepFinance 63.1%、LatchBio Suite 45.1%、BenchBench-Protocols 64.3%、DeepCVE 58.1%、SpaceX GNC 94.8%（high 档）。",
-    "en": "The new flagship of SpaceXSI (formerly xAI), in beta, aimed at coding, engineering and knowledge work; same standard price as Grok 4.7. No model card yet. The launch table's AA Index, AA-Briefcase, Terminal-Bench 4.1, Terminal-Bench-Science and HLE-Diamond figures match AA's model pages and are filled from the AA columns. Not in the table: GDPx 1.0 at 29.9% (not stated whether chip design only), CodeBench 4.1 67.5%, TeslaBench 85.3%, FrontierRSI v1.2 83.44/150, DAYJOB: Finance 51.7%, DeepFinance 63.1%, LatchBio Suite 45.1%, BenchBench-Protocols 64.3%, DeepCVE 58.1%, SpaceX GNC 94.8% (high setting)."
+    "zh": "SpaceXSI（原 xAI）的新旗舰，Beta 版，主打编码、工程和知识工作；标准价和 Grok 4.7 一样。Model Card 还没发。发布表里的 AA 指数、AA-Briefcase、Terminal-Bench 4.1、Terminal-Bench-Science、HLE-Diamond 与 AA 模型页一致，按 AA 列填。没填进表的：SpaceX GNC 94.8%（high 档，SpaceX 内部的飞行控制测试，只和 Grok 4.7 比）。",
+    "en": "The new flagship of SpaceXSI (formerly xAI), in beta, aimed at coding, engineering and knowledge work; same standard price as Grok 4.7. No model card yet. The launch table's AA Index, AA-Briefcase, Terminal-Bench 4.1, Terminal-Bench-Science and HLE-Diamond figures match AA's model pages and are filled from the AA columns. Not in the table: SpaceX GNC 94.8% (high setting; an internal SpaceX flight-control test, compared only with Grok 4.7)."
    },
    "scores": {
     "swem12": {
@@ -14198,11 +15720,11 @@
      "d": "84.0",
      "v": 84.0,
      "note": {
-      "zh": "SpaceXSI Grok 5 发布文（12-31）的分数表，SpaceXSI 自测。max 档。〔中〕",
-      "en": "SpaceXSI's Grok 5 launch post (Dec 31) score table, run by SpaceXSI. Max setting. [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "officeqa": {
      "d": "78.9",
@@ -14333,6 +15855,116 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "29.9",
+     "v": 29.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分，max 档。SpaceXSI 发布表给的也是 29.9。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. SpaceXSI's launch table gives the same 29.9. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "20.9",
+     "v": 20.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "51.7",
+     "v": 51.7,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。Surge AI 官方榜 1 月 1 日还没有列它；表里其他模型的数和官方榜一致。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. Surge AI's official board did not list it yet on Jan 1; the table's figures for other models match the board. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "deepfin": {
+     "d": "63.1",
+     "v": 63.1,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "83.44",
+     "v": 83.44,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "58.1",
+     "v": 58.1,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "67.5",
+     "v": 67.5,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexp": {
+     "d": "49.6",
+     "v": 49.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "85.3",
+     "v": 85.3,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "latch": {
+     "d": "45.1",
+     "v": 45.1,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。〔低〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "benchp": {
+     "d": "64.3",
+     "v": 64.3,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），max 档。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), max setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
     }
    }
   },
@@ -14370,8 +16002,8 @@
     }
    },
    "row_tip": {
-    "zh": "SpaceXSI（原 xAI）公开可用的旗舰（Grok 5 还在受限 Beta），主打编码和知识工作，换了更大的新底座。价格和 Grok 4.6 一样。没有 Model Card。没填进表的：GDPval 1695（发布文没写是不是 v2）、CursorBench 46.3%、EEBench 64.0% 等本表没有的测试。",
-    "en": "SpaceXSI's (formerly xAI) generally available flagship (Grok 5 is still in gated beta), aimed at coding and knowledge work, on a larger new base model. Same price as Grok 4.6. No model card. Not in the table: GDPval 1695 (the launch post does not say whether it is v2), CursorBench 46.3%, EEBench 64.0% and other tests this table does not track."
+    "zh": "SpaceXSI（原 xAI）公开可用的旗舰（Grok 5 还在受限 Beta），主打编码和知识工作，换了更大的新底座。价格和 Grok 4.6 一样。没有 Model Card。没填进表的：GDPval 1695（发布文没写是不是 v2）、CursorBench 46.3%（9 月的旧版，表里用 4.1）、EEBench 64.0% 等本表没有的测试。",
+    "en": "SpaceXSI's (formerly xAI) generally available flagship (Grok 5 is still in gated beta), aimed at coding and knowledge work, on a larger new base model. Same price as Grok 4.6. No model card. Not in the table: GDPval 1695 (the launch post does not say whether it is v2), CursorBench 46.3% (the September version; the table uses 4.1), EEBench 64.0% and other tests this table does not track."
    },
    "scores": {
     "aa": {
@@ -14618,11 +16250,11 @@
      "d": "70.0",
      "v": 70.0,
      "note": {
-      "zh": "SpaceXSI Grok 5 发布文（12-31）分数表里给它的分数（SpaceXSI 引述，xhigh 档）。〔中〕",
-      "en": "Score given for it in SpaceXSI's Grok 5 launch post (Dec 31) table (cited by SpaceXSI, xhigh setting). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "officeqa": {
      "d": "51.1",
@@ -14640,6 +16272,116 @@
      "note": {
       "zh": "SpaceXSI Grok 5 发布文（12-31）分数表里给它的分数（SpaceXSI 引述，xhigh 档）。〔中〕",
       "en": "Score given for it in SpaceXSI's Grok 5 launch post (Dec 31) table (cited by SpaceXSI, xhigh setting). [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "gdpxall": {
+     "d": "3.9",
+     "v": 3.9,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "26.5",
+     "v": 26.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "34.1",
+     "v": 34.1,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "27.52",
+     "v": 27.52,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "44.6",
+     "v": 44.6,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "48.6",
+     "v": 48.6,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），xhigh 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), xhigh setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexp": {
+     "d": "28.4",
+     "v": 28.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "teslab": {
+     "d": "68.9",
+     "v": 68.9,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. [medium]"
+     },
+     "src": "release_table",
+     "cf": "中"
+    },
+    "latch": {
+     "d": "34.3",
+     "v": 34.3,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。〔低〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. [low]"
+     },
+     "src": "release_table",
+     "cf": "低"
+    },
+    "benchp": {
+     "d": "53.5",
+     "v": 53.5,
+     "note": {
+      "zh": "SpaceXSI 的 Grok 5 发布表（12-31），xhigh 档。〔中〕",
+      "en": "SpaceXSI's Grok 5 launch table (Dec 31), xhigh setting. [medium]"
      },
      "src": "release_table",
      "cf": "中"
@@ -14795,6 +16537,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "dayjob": {
+     "d": "21.0",
+     "v": 21.0,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "65.3",
+     "v": 65.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -14931,6 +16693,16 @@
       "en": "AA model page (read 2026-12-22), high setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "56.2",
+     "v": 56.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, high setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -15497,6 +17269,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "9.0",
+     "v": 9.0,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.6",
+     "v": 0.6,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "54.2",
+     "v": 54.2,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -15799,6 +17601,86 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "6.8",
+     "v": 6.8,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.1",
+     "v": 0.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "38.8",
+     "v": 38.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "44.2",
+     "v": 44.2,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "29.66",
+     "v": 29.66,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "30.2",
+     "v": 30.2,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "66.1",
+     "v": 66.1,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "31.9",
+     "v": 31.9,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -15999,6 +17881,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "deepfin": {
+     "d": "42.1",
+     "v": 42.1,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "47.1",
+     "v": 47.1,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），max 档。〔中〕",
+      "en": "Cursor's official board (read 2027-01-01), max setting. [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
     }
    },
    "blank": {}
@@ -16179,6 +18081,36 @@
       "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "24.2",
+     "v": 24.2,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "36.5",
+     "v": 36.5,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "64.3",
+     "v": 64.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -16382,6 +18314,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "1.7",
+     "v": 1.7,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "33.4",
+     "v": 33.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -16559,21 +18521,21 @@
      "d": "74.0",
      "v": 74.0,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "apexp": {
      "d": "29.0",
      "v": 29.0,
      "note": {
-      "zh": "Moonshot 在 K3.2 Flash 发布图（12-22）里给它的分数。〔中〕",
-      "en": "Score given in Moonshot's K3.2 Flash launch chart (Dec 22). [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。官方榜只写 DeepSeek-V4.1-Flash，Moonshot 的发布图把同一个 29.0 标为 1214 版。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. The board says only DeepSeek-V4.1-Flash; Moonshot's launch chart gives the same 29.0 for the 1214 version. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "aleb": {
      "d": "41.8",
@@ -16813,6 +18775,56 @@
       "en": "AA model page (read 2026-12-25), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "6.5",
+     "v": 6.5,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "1.2",
+     "v": 1.2,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "20.4",
+     "v": 20.4,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "34.9",
+     "v": 34.9,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "37.7",
+     "v": 37.7,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    }
@@ -17144,6 +19156,66 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "5.4",
+     "v": 5.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.2",
+     "v": 0.2,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "12.5",
+     "v": 12.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "27.3",
+     "v": 27.3,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "30.0",
+     "v": 30.0,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "69.8",
+     "v": 69.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -17274,6 +19346,16 @@
      },
      "src": "model_card",
      "cf": "中"
+    },
+    "apexa": {
+     "d": "39.5",
+     "v": 39.5,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -17416,6 +19498,16 @@
       "zh": "Artificial Analysis 模型页的分项成绩（FrontierCode-AA 2.0，132 题私有集），max 档。〔中〕",
       "en": "Component result on the Artificial Analysis model page (FrontierCode-AA 2.0, 132-task private set), max setting. [medium]"
      }
+    },
+    "apexa": {
+     "d": "47.3",
+     "v": 47.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -17470,15 +19562,15 @@
    "open_weights": false,
    "release": "2026-12-22",
    "release_tip": {
-    "zh": "12 月 22 日在 Kimi App、Kimi.com、Kimi Work、Kimi Code 上线。API 和权重「未来几周」放出。〔高〕",
-    "en": "Live Dec 22 in the Kimi app, Kimi.com, Kimi Work and Kimi Code. API and weights to follow \"in the coming weeks\". [high]"
+    "zh": "12 月 22 日在 Kimi App、Kimi.com、Kimi Work、Kimi Code 上线，12 月 28 日开放 API。权重「未来几周」放出，到 1 月 1 日还没有。〔高〕",
+    "en": "Live Dec 22 in the Kimi app, Kimi.com, Kimi Work and Kimi Code; the API opened Dec 28. Weights to follow \"in the coming weeks\"; not out as of Jan 1. [high]"
    },
    "price": {
     "in": 0.3,
     "out": 1.2,
     "tip": {
-     "zh": "Moonshot 公布的计划价 $0.30 / $1.20，缓存命中 $0.006；API 还没上线。〔高〕",
-     "en": "Moonshot's announced price, $0.30 / $1.20, cached input $0.006; the API is not live yet. [high]"
+     "zh": "Moonshot API 文档：输入 $0.30、输出 $1.20，缓存命中 $0.006，100 万 token 上下文内不加价。API 12 月 28 日开放，模型名 kimi-k3.2-flash，默认 max 档。〔高〕",
+     "en": "Moonshot's API docs: $0.30 input, $1.20 output, cached input $0.006, flat across the 1M-token context. The API opened Dec 28 as kimi-k3.2-flash, with max as the default setting. [high]"
     }
    },
    "license": {
@@ -17492,10 +19584,10 @@
     }
    },
    "params": {
-    "d": "—",
+    "d": "~335B / —",
     "tip": {
-     "zh": "Moonshot 没有公布参数量。",
-     "en": "Moonshot has not disclosed the parameter count."
+     "zh": "Moonshot 没有公布。托管商 Fireworks AI 的模型页一度写总参数 335B，随后删掉，只见于截图和转述。〔低〕",
+     "en": "Not disclosed by Moonshot. Hosting provider Fireworks AI briefly listed 335B total on its model page, then removed it; known only from a screenshot and press reports. [low]"
     }
    },
    "row_tip": {
@@ -17584,14 +19676,14 @@
      "cf": "中"
     },
     "apexp": {
-     "d": "42.9",
-     "v": 42.9,
+     "d": "38.7",
+     "v": 38.7,
      "note": {
-      "zh": "Moonshot 的 K3.2 Flash 发布图（12-22），max 档。〔中〕",
-      "en": "Moonshot's K3.2 Flash launch chart (Dec 22), max setting. [medium]"
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。Moonshot 发布图自报 42.9。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. Moonshot's launch chart reports 42.9. [high]"
      },
-     "src": "release_table",
-     "cf": "中"
+     "src": "leaderboard",
+     "cf": "高"
     },
     "aleb": {
      "d": "42.1",
@@ -18196,6 +20288,86 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "6.3",
+     "v": 6.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.7",
+     "v": 0.7,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "17.0",
+     "v": 17.0,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "34.6",
+     "v": 34.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "32.25",
+     "v": 32.25,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "27.3",
+     "v": 27.3,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "65.5",
+     "v": 65.5,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "27.0",
+     "v": 27.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -18440,6 +20612,46 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "3.7",
+     "v": 3.7,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.1",
+     "v": 0.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "5.5",
+     "v": 5.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "47.8",
+     "v": 47.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    },
    "blank": {
@@ -18551,6 +20763,26 @@
       "en": "AA model page (read 2026-12-22). [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "0.0",
+     "v": 0.0,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "37.6",
+     "v": 37.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, high setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -18809,6 +21041,46 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "dayjob": {
+     "d": "8.8",
+     "v": 8.8,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "43.6",
+     "v": 43.6,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "35.80",
+     "v": 35.8,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "62.0",
+     "v": 62.0,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -19063,6 +21335,76 @@
       "en": "AA model page (read 2026-12-24), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "2.8",
+     "v": 2.8,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "11.0",
+     "v": 11.0,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "27.5",
+     "v": 27.5,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "32.33",
+     "v": 32.33,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "28.0",
+     "v": 28.0,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "56.6",
+     "v": 56.6,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "15.8",
+     "v": 15.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -19346,6 +21688,26 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "dayjob": {
+     "d": "7.3",
+     "v": 7.3,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "52.8",
+     "v": 52.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -19505,6 +21867,16 @@
       "en": "AA model page (read 2026-12-22), max setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "45.2",
+     "v": 45.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -19820,6 +22192,66 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "dayjob": {
+     "d": "14.2",
+     "v": 14.2,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "29.8",
+     "v": 29.8,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "27.84",
+     "v": 27.84,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepcve": {
+     "d": "30.6",
+     "v": 30.6,
+     "note": {
+      "zh": "General Analysis 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "General Analysis's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "46.8",
+     "v": 46.8,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "21.5",
+     "v": 21.5,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -20076,6 +22508,16 @@
       "en": "AA model page (read 2026-12-24). [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "50.9",
+     "v": 50.9,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    }
@@ -20481,6 +22923,36 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "5.3",
+     "v": 5.3,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.2",
+     "v": 0.2,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "frsi": {
+     "d": "38.84",
+     "v": 38.84,
+     "note": {
+      "zh": "Abundant AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Abundant AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -20773,6 +23245,46 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "4.0",
+     "v": 4.0,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.1",
+     "v": 0.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。max 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "6.5",
+     "v": 6.5,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "53.9",
+     "v": 53.9,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，max 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -21007,6 +23519,66 @@
      },
      "src": "artificial_analysis",
      "cf": "高"
+    },
+    "gdpxall": {
+     "d": "5.1",
+     "v": 5.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.1",
+     "v": 0.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "11.3",
+     "v": 11.3,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），max 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "deepfin": {
+     "d": "27.2",
+     "v": 27.2,
+     "note": {
+      "zh": "Julius Research 官方榜（12-31 更新，2027-01-01 读），max 档。〔高〕",
+      "en": "Julius Research's official board (updated Dec 31, read 2027-01-01), max setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "cursor": {
+     "d": "46.6",
+     "v": 46.6,
+     "note": {
+      "zh": "Cursor 官方榜（2027-01-01 读），〔中〕",
+      "en": "Cursor's official board (read 2027-01-01). [medium]"
+     },
+     "src": "leaderboard",
+     "cf": "中"
+    },
+    "apexa": {
+     "d": "57.2",
+     "v": 57.2,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
     }
    }
   },
@@ -21231,6 +23803,26 @@
       "en": "AA model page (read 2026-12-25), high setting. [high]"
      },
      "src": "artificial_analysis",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "29.5",
+     "v": 29.5,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, high setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "4.3",
+     "v": 4.3,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，high 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, high setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    }
@@ -21506,6 +24098,56 @@
       "en": "Vals Index v2.3 (updated 2026-12-31), #16 of 43 rows. Cost per task $9.17. [high]"
      },
      "src": "vals_ai",
+     "cf": "高"
+    },
+    "gdpxall": {
+     "d": "7.4",
+     "v": 7.4,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），11 个领域的总分。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), overall score across 11 fields, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "gdpx": {
+     "d": "0.1",
+     "v": 0.1,
+     "note": {
+      "zh": "SemiAnalysis 官方榜（2027-01-01 读），芯片设计分榜。xhigh 档。〔高〕",
+      "en": "SemiAnalysis' official board (read 2027-01-01), chip-design portion, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "dayjob": {
+     "d": "25.3",
+     "v": 25.3,
+     "note": {
+      "zh": "Surge AI 官方榜（2027-01-01 读），xhigh 档。〔高〕",
+      "en": "Surge AI's official board (read 2027-01-01), xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexa": {
+     "d": "67.4",
+     "v": 67.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），一次通过率，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), Pass@1, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
+     "cf": "高"
+    },
+    "apexp": {
+     "d": "33.4",
+     "v": 33.4,
+     "note": {
+      "zh": "Mercor 官方榜（2027-01-01 读），公开集，xhigh 档。〔高〕",
+      "en": "Mercor's official board (read 2027-01-01), public set, xhigh setting. [high]"
+     },
+     "src": "leaderboard",
      "cf": "高"
     }
    },
@@ -22661,8 +25303,8 @@
     "en": "K3.2 Flash"
    },
    "tip": {
-    "zh": "Kimi K3.2 Flash 在 Kimi App 和 Kimi Code 上线；计划价 $0.30 / $1.20，API 和权重未来几周放出。",
-    "en": "Kimi K3.2 Flash goes live in the Kimi app and Kimi Code; announced price $0.30 / $1.20, API and weights in the coming weeks."
+    "zh": "Kimi K3.2 Flash 在 Kimi App 和 Kimi Code 上线，12 月 28 日开放 API，$0.30 / $1.20；权重未来几周放出。",
+    "en": "Kimi K3.2 Flash goes live in the Kimi app and Kimi Code; the API opened Dec 28 at $0.30 / $1.20. Weights in the coming weeks."
    },
    "open_weights": false
   },
@@ -25817,6 +28459,33 @@
       "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
       "date": "2026-12-22",
       "accessed": true
+     },
+     {
+      "title": {
+       "zh": "Kimi API 文档：K3.2 Flash 快速开始",
+       "en": "Kimi API docs: K3.2 Flash quickstart"
+      },
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "date": "2027-01-01",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "Arab Hardware：K3.2 Flash API 开放（12-28）",
+       "en": "Arab Hardware: K3.2 Flash API opens (Dec 28)"
+      },
+      "url": "https://arabhardware.net/en/news/kimi-k3-2-flash-api",
+      "date": "2027-01-01",
+      "accessed": true
+     },
+     {
+      "title": {
+       "zh": "KuCoin：Fireworks 模型页一度写 335B 参数",
+       "en": "KuCoin: Fireworks briefly listed 335B parameters"
+      },
+      "url": "https://www.kucoin.com/news/flash/kimi-k3-2-flash-is-suspected-to-be-a-335b-parameter-model-fireworks-ai-has-launched-it-but-has-not-made-it-public",
+      "date": "2026-12-31",
+      "accessed": false
      },
      {
       "title": "DeepSeek-V4.1-Flash-1214 model card (Hugging Face)",

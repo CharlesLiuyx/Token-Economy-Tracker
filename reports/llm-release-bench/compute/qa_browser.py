@@ -93,7 +93,11 @@ MAG_JS = r'''async ()=>{
  const pin=[...hl.querySelectorAll('.hl-track[data-lane=openai] .pin')].find(p=>(p.getAttribute('data-tip')||'').startsWith('2026-11-17')), dot=pin.querySelector('.pd').getBoundingClientRect(), cx=dot.left+dot.width/2;
  const otr=hl.querySelector('.hl-track[data-lane=internal]').getBoundingClientRect();
  // 1 empty spot (6/20 area, internal lane)
- const tr0=tracks[0].getBoundingClientRect(); await mv(tr0.left+tr0.width*0.10, otr.top+otr.height-3); R.empty=st();
+ // 2027-01-01: probe the widest gap between nodes; a fixed 10% landed on the 8/18 node once the axis moved to start in August
+ const tr0=tracks[0].getBoundingClientRect();
+ const ex=[...hl.querySelectorAll('.pin .pd')].map(d=>{const r=d.getBoundingClientRect();return r.left+r.width/2;}).concat([tr0.left,tr0.right]).sort((a,b)=>a-b);
+ let gi=1; for(let i=2;i<ex.length;i++) if(ex[i]-ex[i-1]>ex[gi]-ex[gi-1]) gi=i;
+ R.emptyGap=ex[gi]-ex[gi-1]; await mv((ex[gi]+ex[gi-1])/2, otr.top+otr.height-3); R.empty=st();
  // 2 up to 3px off the node, in its own lane row. 2026-12-05: 11/16 (Qwen4-Max) now sits 1 day to the left and 11/18 1 day to the right,
  //   so step toward the side with more room and stay under half the gap to the nearest other-date node (otherwise snapping to it is correct)
  const pxs=[...hl.querySelectorAll('.pin .pd')].map(d=>{const r=d.getBoundingClientRect();return r.left+r.width/2;});

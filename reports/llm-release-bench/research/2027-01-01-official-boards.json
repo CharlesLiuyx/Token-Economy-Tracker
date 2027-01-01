@@ -1,0 +1,27 @@
+{
+ "read": "2027-01-01",
+ "why": "补跑：复核 Grok 5 发布表，逐项打开官方榜",
+ "sources": {
+  "gdpx": "https://gdpx.semianalysis.com/",
+  "cursor": "https://cursor.com/cursorbench",
+  "dayjob": "https://surgehq.ai/benchmarks/dayjob-finance",
+  "deepfin": "https://www.juliusresearch.ai/",
+  "frsi": "https://frontier-rsi.org/",
+  "deepcve": "https://deepcve.generalanalysis.com/",
+  "apexa": "https://www.mercor.com/apex/apex-agents-leaderboard/",
+  "apexp": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/",
+  "latch_official": "https://benchmarks.bio/biobench",
+  "grok5_table": "https://spacexsi.com/news/grok-5"
+ },
+ "findings": [
+  "CodeBench 4.1 就是 CursorBench 4.1：网址不变，页面改名，发布表的数和官方榜一致",
+  "LatchBio Suite 和 benchmarks.bio 总榜对不上（GPT-6.3 Astra 41.2 对 61.7），单独成列，不混",
+  "Kimi K3.2 Flash 在 APEX-Agents Pro 公开集：Mercor 38.7，Moonshot 自报 42.9，用官方",
+  "Kimi K3.2 Flash API 12-28 开放（platform.kimi.ai 文档、Arab Hardware、IT之家）；参数 335B 只见于 Fireworks 删掉的页面截图（KuCoin 转述）",
+  "Hugging Face 仍为 404：MiniMax-M4、Kimi-K3.2-Flash、Qwen4-27B、Qwen4-Max、GLM-5.5"
+ ],
+ "not_added": [
+  "River-1-Base（River AI，12-31，2.66T / 52.8B 开放权重）：只是底座模型，没有对话版，也不在跟踪厂商内",
+  "TeslaBench 之外的 SpaceX GNC：只有自家两代模型"
+ ]
+}

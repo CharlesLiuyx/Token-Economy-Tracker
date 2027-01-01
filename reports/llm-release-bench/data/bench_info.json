@@ -4036,7 +4036,7 @@
    "links": [
     {
      "kind": "site",
-     "label": "CursorBench 4.1",
+     "label": "Cursor: CodeBench 4.1",
      "url": "https://cursor.com/cursorbench"
     },
     {
@@ -4086,11 +4086,16 @@
      "en": "Cursor has published no actual tasks; this follows its description."
     }
    },
-   "caveats": "博客写于 3.x 版本（2026-03，注明 5 月更新到 3.1），4.0 起加入长任务（榜单页更新记录，9-10）。4.1 的出题和评分细节没有单独说明，例题按博客描述推到 4.1。Epoch AI 的介绍页也没写题数。"
+   "caveats": "博客写于 3.x 版本（2026-03，注明 5 月更新到 3.1），4.0 起加入长任务（榜单页更新记录，9-10）。4.1 的出题和评分细节没有单独说明，例题按博客描述推到 4.1。Epoch AI 的介绍页也没写题数。 2027-01-01：官网已改名 CodeBench（changelog 里旧版本也改叫 CodeBench 4.0），网址不变；12-31 加入 Grok 5 Beta、删掉 Grok 4.6。发布表「CodeBench 4.1」六个数和官方榜、原列一致，确认是同一测试。"
   },
   "apexa": {
    "by": "Mercor",
    "links": [
+    {
+     "kind": "site",
+     "label": "Mercor: APEX-Agents",
+     "url": "https://www.mercor.com/apex/apex-agents-leaderboard/"
+    },
     {
      "kind": "paper",
      "label": "arXiv 2601.14242",
@@ -4147,6 +4152,11 @@
    "by": "Mercor",
    "links": [
     {
+     "kind": "site",
+     "label": "Mercor: APEX-Agents Pro",
+     "url": "https://www.mercor.com/apex/apex-agents-pro-leaderboard/"
+    },
+    {
      "kind": "dataset",
      "label": "Hugging Face: mercor/apex-agents-pro",
      "url": "https://huggingface.co/datasets/mercor/apex-agents-pro"
@@ -4158,8 +4168,8 @@
      "en": "100 public tasks"
     },
     "note": {
-     "zh": "覆盖 10 个行业，财务 22 题、法律 16 题最多。据 Futurum，另有 100 道不公开。",
-     "en": "Ten fields, led by finance (22) and law (16). Futurum reports another 100 held-out tasks."
+     "zh": "覆盖 10 个行业，财务 22 题、法律 16 题最多。另有 100 道不公开。",
+     "en": "Ten fields, led by finance (22) and law (16). Another 100 tasks are private."
     },
     "cf": "高"
    },
@@ -4168,8 +4178,8 @@
     "en": "Broader than APEX-Agents: complete a full piece of work across many files and simulated apps such as email, NetSuite and DocuSign."
    },
    "high": {
-    "zh": "能跨软件把活做完整，数字和依据都对。按要点加权给分，漏掉核心要点会大幅打折。",
-    "en": "It can carry work across apps with the right figures and support. Criteria are weighted, and missing a core one cuts the score sharply."
+    "zh": "能跨软件把活做完整，数字和依据都对。按要点给分，漏掉一条核心要点整题记 0。",
+    "en": "It can carry work across apps with the right figures and support. Credit is per criterion, but missing a critical one zeroes the task."
    },
    "ex": {
     "kind": "real",
@@ -4191,7 +4201,7 @@
      "en": "A real public task; the dataset ships without reference solutions."
     }
    },
-   "caveats": "100 题、行业分布、判分代码（要点加权；核心要点没过按 0.75 / 0.55 / 0.35 封顶）都在 HF 数据集里看到；24 条是例题 banding.json 的条目数。私有 100 题只见于 Futurum 的二手文章，Mercor 公告页（mercor.com/blog/introducing-apex-agents-pro/）返回 403；该文还说漏掉核心要点直接记 0，和数据集代码的封顶系数不一致，这里按代码写。Moonshot 表里列名是 APEX-Agents Pro (Public Tasks)，没写用哪种工具和裁判。"
+   "caveats": "100 题、行业分布、判分代码（要点加权；核心要点没过按 0.75 / 0.55 / 0.35 封顶）都在 HF 数据集里看到；24 条是例题 banding.json 的条目数。私有 100 题只见于 Futurum 的二手文章，Mercor 公告页（mercor.com/blog/introducing-apex-agents-pro/）返回 403；该文还说漏掉核心要点直接记 0，和数据集代码的封顶系数不一致，这里按代码写。Moonshot 表里列名是 APEX-Agents Pro (Public Tasks)，没写用哪种工具和裁判。 2027-01-01 用浏览器读到官方榜：公开、私有各 100 题，每题跑 4 次；榜上写漏掉核心要点直接记 0。Kimi K3.2 Flash 官方 38.7，Moonshot 自报 42.9，改用官方。"
   },
   "officeqa": {
    "by": "Databricks",
@@ -6815,7 +6825,7 @@
      "en": "Public task vt01, contributed by Ergodex."
     }
    },
-   "caveats": "34 题（10 + 10 + 14）和 206 题都在官网看到；三家出题方在领域内等权。用浏览器打开 https://gdpx.semianalysis.com/?domain=chip-design（页面靠脚本渲染）读到官方分榜，2026-12-24：Opus 5.6 61.0、GPT-Ada 37.1、GPT-6.3 Astra 29.4、Sonnet 5.6 20.6、Fable 5.2 15.6、GPT-6.2 Sol 7.4、Opus 5.5 4.8、Gemini 4 Neon 4.2、Sonnet 5.5 3.5、GPT-6 Luna 1.3、DeepSeek 4.1 Flash 1214 1.2、Kimi K3.1 Pro 0.7、Muse Wonder Full 0.6、DeepSeek 4.1 Flash 1017 0.2、Qwen 4 Max 0.1。GPT-Ada、GPT-6.3 Astra、Fable 5.2 三个和列里 OpenAI 给的数一致，其余可以补进这一列；desc 的出处也可改成官方榜。首页的 33.7 等是 11 个领域的总分，不能填进来。官方没说 vt01 是否计入这 34 题。"
+   "caveats": "34 题（10 + 10 + 14）和 206 题都在官网看到；三家出题方在领域内等权。用浏览器打开 https://gdpx.semianalysis.com/?domain=chip-design（页面靠脚本渲染）读到官方分榜，2026-12-24：Opus 5.6 61.0、GPT-Ada 37.1、GPT-6.3 Astra 29.4、Sonnet 5.6 20.6、Fable 5.2 15.6、GPT-6.2 Sol 7.4、Opus 5.5 4.8、Gemini 4 Neon 4.2、Sonnet 5.5 3.5、GPT-6 Luna 1.3、DeepSeek 4.1 Flash 1214 1.2、Kimi K3.1 Pro 0.7、Muse Wonder Full 0.6、DeepSeek 4.1 Flash 1017 0.2、Qwen 4 Max 0.1。2027-01-01 起整列改用官方分榜（33 个模型，含 Grok 5 20.9）。首页的 33.7 等是 11 个领域的总分，在 gdpxall 列。官方没说 vt01 是否计入这 34 题。"
   },
   "ird": {
    "by": "OpenAI",
@@ -7725,6 +7735,426 @@
     }
    },
    "caveats": "来自 AA 评测页和 12-10 发布文章（2026-12-24 / 25）。例子取自 AA 的总体说明，不是某个场景的原文。"
+  },
+  "gdpxall": {
+   "by": "SemiAnalysis",
+   "links": [
+    {
+     "kind": "site",
+     "label": "gdpx.semianalysis.com",
+     "url": "https://gdpx.semianalysis.com/"
+    },
+    {
+     "kind": "post",
+     "label": "SemiAnalysis: GDPx",
+     "url": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "206 题",
+     "en": "206 tasks"
+    },
+    "note": {
+     "zh": "11 个领域，由 14 家专业机构出题。每题跑 3 次取平均",
+     "en": "11 fields, with tasks from 14 specialist firms; averaged over 3 attempts"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "做各行专家的长任务：软件工程、芯片和硬件设计、网络安全、生物、材料、量化交易、金融、法律等。",
+    "en": "Long expert jobs across software, chip and hardware design, cybersecurity, biology, materials, quant trading, finance, law and more."
+   },
+   "high": {
+    "zh": "在多个行业都能做专家级的活。各领域等权，只强一门的模型总分上不去。",
+    "en": "It can do expert-level work in many fields. Fields count equally, so strength in one alone does not lift the total much."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "让处理器核心跑得更快",
+     "en": "Speed up a processor core"
+    },
+    "in": {
+     "zh": "芯片设计领域的一题：给一颗已经布局布线的 Ibex RISC-V 核心，8 小时内最多改 104 个单元，让它能用更快的时钟工作。",
+     "en": "A chip-design task: given a placed and routed Ibex RISC-V core, change at most 104 cells in 8 hours so it can run on a faster clock."
+    },
+    "out": {
+     "zh": "交修改后的设计，时钟周期越短分越高；违反电气限制或布不通线不行。别的领域有的只判对错。",
+     "en": "The modified design; the shorter its clock period, the higher the score, within electrical and routing limits. Some other fields grade pass or fail only."
+    },
+    "src": "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities",
+    "note": {
+     "zh": "Ergodex 出的公开题 vt01。",
+     "en": "Public task vt01, contributed by Ergodex."
+    }
+   },
+   "caveats": "2027-01-01 用浏览器读官方榜（点 MODELS → All 出全部 34 个）。Grok 5 已在榜上。金融、法律多数模型得 0。网络安全、生物、对齐三个领域受部分模型的安全拦截影响（BenchLeader 转述 SemiAnalysis）。"
+  },
+  "dayjob": {
+   "by": "Surge AI",
+   "links": [
+    {
+     "kind": "site",
+     "label": "Surge AI: DAYJOB: Finance",
+     "url": "https://surgehq.ai/benchmarks/dayjob-finance"
+    },
+    {
+     "kind": "paper",
+     "label": "arXiv 2610.01306",
+     "url": "https://arxiv.org/abs/2610.01306"
+    },
+    {
+     "kind": "dataset",
+     "label": "Hugging Face: surgeai/DAYJOB-finance",
+     "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "80 题",
+     "en": "80 tasks"
+    },
+    "note": {
+     "zh": "50 题公开，30 题要申请。每题跑 5 次",
+     "en": "50 public and 30 on request; 5 attempts each"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "做金融从业者的完整任务：企业财务、银行、信贷、投资、实物资产，材料多而乱，要自己判断。",
+    "en": "Complete assignments from finance professionals in corporate finance, banking, credit, investing and real assets, with messy files and judgment calls."
+   },
+   "high": {
+    "zh": "交出的活可以直接用。一题有几十条要点，全部满足才算过，漏一条就是 0。",
+    "en": "Its work is usable as delivered. Each task has dozens of criteria and all must be met; missing one means no credit."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "基金报表能不能发给客户",
+     "en": "Can these fund reports go out?"
+    },
+    "in": {
+     "zh": "一只新兴市场基金要给客户发第一份报表。给 13 个文件：报价来源规则、经纪商报价、几份价格和汇率表、系统导出的报表、两封邮件。问有没有问题要先拦下来。",
+     "en": "An emerging-markets fund is due to send its first client reports. Given 13 files (pricing rules, broker quotes, price and FX files, system reports, two emails), say whether anything should stop them."
+    },
+    "out": {
+     "zh": "一份短备忘录。关键是发现一只南非股票的报价单位是分，却按兰特录入，持仓高估约 2,570 万美元，要先改正再发。",
+     "en": "A short memo. The key finding: a South African share was quoted in cents but keyed in as rand, overstating the position by about $25.7 million, so the reports must wait."
+    },
+    "src": "https://arxiv.org/abs/2610.01306",
+    "note": {
+     "zh": "论文里的例题 finance_9148d239。",
+     "en": "Example finance_9148d239 from the paper."
+    }
+   },
+   "caveats": "论文写「严格通过＝全部要点满足」，另报 95% / 90% 的宽松口径；官方榜页面没有写用哪种，按量级推断是严格通过率。Neon 和 Helium 榜上分别标 High、xHigh。DeepSeek V4 Pro 没写是不是 0813 版，没填。"
+  },
+  "deepfin": {
+   "by": "Julius Research",
+   "links": [
+    {
+     "kind": "site",
+     "label": "Julius Research leaderboard",
+     "url": "https://www.juliusresearch.ai/"
+    },
+    {
+     "kind": "post",
+     "label": "Julius Research: DeepFinance",
+     "url": "https://www.juliusresearch.ai/blog/deep-finance"
+    },
+    {
+     "kind": "paper",
+     "label": "arXiv 2611.10926",
+     "url": "https://arxiv.org/abs/2611.10926"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "21 题",
+     "en": "21 tasks"
+    },
+    "note": {
+     "zh": "每题约 19 个文件、84 条要点，跑 10 次。真人平均要 27 小时",
+     "en": "About 19 files and 84 criteria per task, 10 attempts each; a professional needs about 27 hours"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "做私募股权和投行的长任务：估值、尽职调查、承销、财务建模，要从一堆资料里找依据。",
+    "en": "Long private-equity and investment-banking jobs: valuation, due diligence, underwriting and financial modeling from a data room."
+   },
+   "high": {
+    "zh": "结论、过程和判断都更可靠。有部分分，所以 60 分不等于六成的题完全做对。",
+    "en": "Its conclusions, process and judgment hold up better. Partial credit applies, so 60 does not mean 60% of tasks were fully right."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "收购该出什么价",
+     "en": "What to pay for a deal"
+    },
+    "in": {
+     "zh": "一个叫 Corliss 的收购项目，给资料室里的表格、合同和邮件。要算出交割时付多少、按业绩再付多少。",
+     "en": "For a deal called Corliss, given a data room of spreadsheets, contracts and emails, work out what to pay at closing and what to pay later if targets are met."
+    },
+    "out": {
+     "zh": "给投资委员会的报价建议，写明两部分怎么分、依据是什么。按要点查结果、过程和判断。",
+     "en": "A price recommendation for the investment committee, showing the split and the reasoning. Criteria cover the output, the workflow and the judgment."
+    },
+    "src": "https://www.juliusresearch.ai/blog/deep-finance",
+    "note": {
+     "zh": "官方博客里的示例题。",
+     "en": "The example task in the official post."
+    }
+   },
+   "caveats": "2027-01-01 用浏览器读官方榜（12-31 更新），Grok 5 已在榜上。各家用自己最常用的工具（Claude Code、Codex、OpenCode）。DeepSeek V4 Pro 没写版本，没填。"
+  },
+  "frsi": {
+   "by": "Abundant AI",
+   "links": [
+    {
+     "kind": "site",
+     "label": "frontier-rsi.org",
+     "url": "https://frontier-rsi.org/"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "24 题",
+     "en": "24 tasks"
+    },
+    "note": {
+     "zh": "预训练 4 题、GPU 内核 9 题，其余是后训练和推理。每题跑 4 次",
+     "en": "4 on pre-training, 9 on GPU kernels, the rest on post-training and inference; 4 trials each"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "让智能体做改进大模型的研究：设计优化器、造训练数据、加快推理、优化 GPU 内核。只给目标，不给方法。",
+    "en": "Agents do research that improves language models: design optimizers, build training data, speed up inference and tune GPU kernels. Only a goal is given, no method."
+   },
+   "high": {
+    "zh": "100 分等于追平官方选的最好参考解，单题最高 150。不到参考水平七成的记 0，拒做也记 0。",
+    "en": "100 means matching the official reference solution; a task is capped at 150. Work below 70% of the reference scores 0, as do refusals."
+   },
+   "ex": {
+    "kind": "real",
+    "title": {
+     "zh": "选模型的形状",
+     "en": "Choose a transformer shape"
+    },
+    "in": {
+     "zh": "给固定的任务和准确率下限，选一个 Transformer 的各项尺寸，让它生成文字的总时间最短。限 4 小时。",
+     "en": "For a fixed workload with accuracy limits, pick the dimensions of a transformer so that total decoding time is as short as possible. The budget is 4 hours."
+    },
+    "out": {
+     "zh": "一个满足准确率要求的模型，按生成耗时计分，越快分越高。官网列出的最好成绩是 513.7 毫秒。",
+     "en": "A model that meets the accuracy limits, scored on decoding time; faster is better. The best result on the site is 513.7 ms."
+    },
+    "src": "https://frontier-rsi.org/",
+    "note": {
+     "zh": "官网公开的题目说明。",
+     "en": "From the task description on the official site."
+    }
+   },
+   "caveats": "2027-01-01 用浏览器读官网。同名的还有 jinzijian/FrontierRSI（33 题，别的测试）。榜上的 DeepSeek V4.1 Flash（29.90）没写是哪一版，没填。v1.2 把得分窗口从 10% 放宽到 30%、上限从 100 提到 150；11 月第一版最高只有 34.3%。"
+  },
+  "deepcve": {
+   "by": "General Analysis",
+   "links": [
+    {
+     "kind": "site",
+     "label": "deepcve.generalanalysis.com",
+     "url": "https://deepcve.generalanalysis.com/"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "110 题",
+     "en": "110 tasks"
+    },
+    "note": {
+     "zh": "60 题公开，50 题不公开",
+     "en": "60 public and 50 private"
+    },
+    "cf": "高"
+   },
+   "tests": {
+    "zh": "修补真实软件里没公开过的安全漏洞。位置和重现办法都给了，考的是补得对不对，不考找漏洞。",
+    "en": "Fix previously undisclosed security flaws in real software. The location and steps to reproduce are given; it tests the quality of the fix, not discovery."
+   },
+   "high": {
+    "zh": "补丁能真正堵住漏洞，又不弄坏原有功能。只补一半的不算对。",
+    "en": "Its patches really close the hole without breaking existing behavior. Incomplete fixes are not rewarded."
+   },
+   "ex": {
+    "kind": "typical",
+    "title": {
+     "zh": "修一个已定位的漏洞",
+     "en": "Fix a located flaw"
+    },
+    "in": {
+     "zh": "给一个开源项目的代码，以及漏洞在哪里、怎样重现、要恢复哪条安全要求。",
+     "en": "The code of an open-source project, plus where the flaw is, how to reproduce it, and which security property must be restored."
+    },
+    "out": {
+     "zh": "一个代码补丁。测试会查漏洞是否堵住，以及正常用法和兼容性有没有受影响。",
+     "en": "A code patch. Tests check that the hole is closed and that normal use and compatibility are unaffected."
+    },
+    "src": "https://deepcve.generalanalysis.com/",
+    "note": {
+     "zh": "按官网的说明写，没有引用具体题目。",
+     "en": "Written from the site's description, not from a specific task."
+    }
+   },
+   "caveats": "2027-01-01 用浏览器读官方榜（默认视图：全部题目、最好档位、平均得分），Grok 5 已在榜上。官网没写平均得分的公式。"
+  },
+  "teslab": {
+   "by": "SpaceXSI",
+   "links": [
+    {
+     "kind": "post",
+     "label": "SpaceXSI: Introducing Grok 5",
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ],
+   "n": {
+    "d": null,
+    "note": {
+     "zh": "没有公布题数，发布文章只有一句介绍。",
+     "en": "The task count is not disclosed; the launch post has a one-line description."
+    },
+    "cf": "低"
+   },
+   "tests": {
+    "zh": "看模型能不能做特斯拉工程师的活，内容是车载嵌入式软件和 Optimus 机器人软件。",
+    "en": "Whether a model can do the job of a Tesla engineer working on embedded vehicle software and Optimus robot software."
+   },
+   "high": {
+    "zh": "SpaceXSI 认为它更能胜任这类工程工作。出题、测试都是自家做的，外人没法复核。",
+    "en": "SpaceXSI takes it to mean stronger engineering work of this kind. The company wrote and ran the test itself, so outsiders cannot verify it."
+   },
+   "ex": {
+    "kind": "none",
+    "title": null,
+    "in": null,
+    "out": null,
+    "src": null,
+    "note": {
+     "zh": "没有公开例题，也没有说怎么判分。",
+     "en": "No example task or grading method has been published."
+    }
+   },
+   "caveats": "2027-01-01 在发布文章原文里查过，只有「whether a model can do the job of a Tesla engineer…」一句；搜索也没有找到别的说明。"
+  },
+  "latch": {
+   "by": "LatchBio",
+   "links": [
+    {
+     "kind": "site",
+     "label": "benchmarks.bio",
+     "url": "https://benchmarks.bio/biobench"
+    },
+    {
+     "kind": "post",
+     "label": "SpaceXSI: Introducing Grok 5",
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ],
+   "n": {
+    "d": null,
+    "note": {
+     "zh": "SpaceXSI 没写合计了 LatchBio 的哪几项。官方总榜是 13 项、1,230 题。",
+     "en": "SpaceXSI does not say which LatchBio tests it combined. The official overall board has 13 tests and 1,230 tasks."
+    },
+    "cf": "低"
+   },
+   "tests": {
+    "zh": "分析真实的生物实验数据，比如单细胞和空间组学，得出可以核对的科学结论。",
+    "en": "Analyze real biology data, such as single-cell and spatial omics, and reach scientific conclusions that can be checked."
+   },
+   "high": {
+    "zh": "更能独立完成生物数据分析。只能在 SpaceXSI 这张表内部比，不要和官方榜比。",
+    "en": "It is better at biology data analysis on its own. Compare only within SpaceXSI's table, not with the official board."
+   },
+   "ex": {
+    "kind": "typical",
+    "title": {
+     "zh": "从实验数据得出结论",
+     "en": "From raw data to a finding"
+    },
+    "in": {
+     "zh": "给一批真实的实验数据和一个科学问题，不规定用什么方法。智能体自己写代码分析。",
+     "en": "Real experimental data and a scientific question, with no prescribed method. The agent writes its own analysis code."
+    },
+    "out": {
+     "zh": "一个能客观核对的答案，按标准判对错，报告通过率。",
+     "en": "An answer that can be checked objectively; it is graded pass or fail and reported as a pass rate."
+    },
+    "src": "https://benchmarks.bio/",
+    "note": {
+     "zh": "按 LatchBio 官网的总体说明写。",
+     "en": "Written from LatchBio's general description."
+    }
+   },
+   "caveats": "GPT-6.3 Astra 在官方总榜（V1，12-30）是 61.7%（Pi）/ 59.6%（Codex），Grok 4.7 是 47.3%，和发布表的 41.2 / 34.3 对不上；Grok 5 在官方总榜上还没有分，只在 BioBench-Hard 上有 27.3%。"
+  },
+  "benchp": {
+   "by": "Benchling",
+   "links": [
+    {
+     "kind": "paper",
+     "label": "arXiv 2608.23898",
+     "url": "https://arxiv.org/abs/2608.23898"
+    },
+    {
+     "kind": "post",
+     "label": "Benchling: Can LLMs work in the wet lab?",
+     "url": "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab"
+    }
+   ],
+   "n": {
+    "d": {
+     "zh": "149 题",
+     "en": "149 tasks"
+    },
+    "note": {
+     "zh": "取自 96 份已发表的实验步骤，覆盖 9 个方向",
+     "en": "Drawn from 96 published protocols in nine fields"
+    },
+    "cf": "中"
+   },
+   "tests": {
+    "zh": "看模型能不能像实验人员那样修改实验步骤：给一份已发表的步骤和一个需求，说出该怎么改、为什么。",
+    "en": "Whether a model can adapt a lab protocol the way a scientist would: given a published protocol and a request, say what to change and why."
+   },
+   "high": {
+    "zh": "给出的修改更接近有经验的实验人员。按要点给部分分；8 月论文里最高的是 Claude Opus 5，59.2%。",
+    "en": "Its changes are closer to those of an experienced scientist. Criteria earn partial credit; the best in the August paper was Claude Opus 5 at 59.2%."
+   },
+   "ex": {
+    "kind": "typical",
+    "title": {
+     "zh": "改一份实验步骤",
+     "en": "Adapt a protocol"
+    },
+    "in": {
+     "zh": "一段以实验人员口吻写的需求，加一份已发表的实验步骤。可以上网查资料，只答一次。",
+     "en": "A request written in the voice of a scientist, plus a published protocol. Web search is allowed, in a single turn."
+    },
+    "out": {
+     "zh": "一段文字，说明改哪里和理由。裁判模型逐条打 0、1、2 分，再加权算成百分比。",
+     "en": "A written answer with the changes and reasons. A model judge scores each criterion 0, 1 or 2, weighted into a percentage."
+    },
+    "src": "https://arxiv.org/html/2608.23898v1",
+    "note": {
+     "zh": "论文的例题是图片，这里按论文说明写。",
+     "en": "The paper shows examples as images; this follows its description."
+    }
+   },
+   "caveats": "SpaceXSI 写作 BenchBench-Protocols，论文叫 BenchBench-Protocol，按同一测试处理。发布表没写是否用论文的裁判和 10 次平均。"
   }
  }
 }

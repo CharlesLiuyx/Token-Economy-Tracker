@@ -402,6 +402,11 @@ python3 watch/scores.py --apply   # 写进 models.json
 | `auto` / `auto15` | 厂商 / Zapier | v1.0.6（600 道公开题）/ v1.5 的 Pass^5 | AA 的部分分和严格计分版 |
 | `deepswe` | 厂商 | v1.1 | v1.0、没写版本的 |
 | `progb` / `progs` | 厂商 | 「几乎做对」（一题 ≥95% 测试通过才算）/ 测试通过率（Anthropic 报的是这种） | 两列互填；没写算法又没旁证的 |
+| `gdpxall` / `gdpx` | SemiAnalysis | 官方榜总分（11 个领域等权）/ 芯片设计分榜，各取最高档 | 两列互填 |
+| `dayjob` `deepfin` `frsi` `deepcve` | 出题方官方榜（Surge AI、Julius Research、Abundant AI、General Analysis） | 官方榜现值；`frsi` 只收 v1.2（满分 150） | FrontierRSI 11 月第一版；没写是哪一版的 DeepSeek V4.1 Flash、V4 Pro |
+| `cursor` | Cursor | CodeBench 4.1（就是原来的 CursorBench 4.1，2026-12 底改名），官方榜最高档 | 4.0 及更早 |
+| `apexa` / `apexp` | Mercor | 官方榜：一次通过率 / Pro 的公开集。官方榜没有的才用厂商发布表 | 两列互填；Pro 的全部题或私有集 |
+| `teslab` `latch` `benchp` | SpaceXSI | 只有 Grok 5 发布表的数 | `latch` 不收 benchmarks.bio 官方总榜（对不上） |
 | `swem` / `swem12` | 厂商 | SWE-Marathon v1.1 / v1.2 | 没写版本的 |
 | `swesw` | 厂商 | mini-SWE-agent 口径 | 用 Claude Code 等自家工具测的 |
 | `hle` / `hledt` | 厂商 | HLE 全集带工具 / HLE-Diamond 带工具 | 不带工具、纯文本子集 |
