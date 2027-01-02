@@ -4,6 +4,23 @@
 # 本站自有数据写站内锚点如 "#p-gpu_table"）。
 # 收录门槛：今天才知道的增量信息；数字必须在来源里能核对到；没有新信息就不写当天条目。
 digest:
+  - date: 2027-01-02
+    items:
+      - tag: Token
+        text:
+          zh: OpenRouter 全平台滚动 7 天用量 1-2 为 292.6 万亿 token，比前一天的 296.0 万亿低 1.1%，比一周前（12-26）的 266.7 万亿高 9.7%。Anthropic 几款跟踪模型一周内继续走低：Claude Opus 5.5 为 4.07 万亿（−30.5%），Claude Fable 5.2 为 4800 亿（−44.2%）。
+          en: "OpenRouter's platform-wide rolling 7-day volume was 292.6T tokens on Jan 2, 1.1% below 296.0T a day earlier and 9.7% above 266.7T a week earlier (Dec 26). Anthropic's tracked models kept sliding over the week: Claude Opus 5.5 at 4.07T (-30.5%) and Claude Fable 5.2 at 480B (-44.2%)."
+        source_url: "#p-or_weekly_total"
+      - tag: Token
+        text:
+          zh: Vercel AI Gateway 上 DeepSeek V4.1 Flash 1214 的 token 份额 1-1 为 25.2%，一周前（12-25）为 16.0%，前一天为 21.7%；第二名 Beam 1.0 Contributor 为 17.7%。
+          en: "DeepSeek V4.1 Flash 1214 took 25.2% of tokens on Vercel AI Gateway on Jan 1, up from 16.0% a week earlier (Dec 25) and 21.7% the day before; second-placed Beam 1.0 Contributor had 17.7%."
+        source_url: "#p-vercel_tokens"
+      - tag: GPU
+        text:
+          zh: vast.ai 上 A100 SXM4 按需租价中位数 1-2 为 $0.94/小时，此前三天都是 $0.79，单日涨 18%；同日 H100 SXM 从 $2.40 降到 $2.27（−5.6%），B200 持平在 $7.49。
+          en: "The median on-demand A100 SXM4 rental on vast.ai was $0.94/hr on Jan 2, up 18% in a day after three days at $0.79; H100 SXM fell from $2.40 to $2.27 (-5.6%) and B200 was flat at $7.49."
+        source_url: "#p-gpu_table"
   - date: 2027-01-01
     items:
       - tag: Model
