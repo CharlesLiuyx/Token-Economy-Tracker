@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "source": "epoch_datacenters",
- "snapshot_date": "2027-01-01",
- "fetched_at": "2027-01-01T02:49:37+00:00",
+ "snapshot_date": "2027-01-02",
+ "fetched_at": "2027-01-02T02:43:46+00:00",
  "source_meta": {
   "kind": "official-download"
  },
@@ -324,20 +324,6 @@
      "B200"
     ],
     "country": "United States"
-   },
-   {
-    "name": "OpenAI Stargate UAE",
-    "h100_equivalents": 252652.85497726125,
-    "power_mw": 200.0,
-    "capital_cost_busd": 7.5764,
-    "owner": "G42",
-    "users": [
-     "OpenAI"
-    ],
-    "chip_types": [
-     "B300"
-    ],
-    "country": "United Arab Emirates"
    },
    {
     "name": "QTS Richmond 1",
@@ -959,14 +945,27 @@
     "power_mw": 72.0,
     "capital_cost_busd": 2.7275039999999997,
     "owner": "Oracle",
-    "users": [
-     "Tencent"
-    ],
+    "users": [],
     "chip_types": [
      "B200",
      "B300"
     ],
     "country": "Indonesia"
+   },
+   {
+    "name": "China Mobile Horinger",
+    "h100_equivalents": 82870.1364325417,
+    "power_mw": 216.0,
+    "capital_cost_busd": 8.182512,
+    "owner": "China Mobile",
+    "users": [],
+    "chip_types": [
+     "Ascend 910C",
+     "Ascend 910B",
+     "Ascend 950PR",
+     "Ascend 950DT"
+    ],
+    "country": "China"
    },
    {
     "name": "AWS Berwick",
@@ -1139,19 +1138,6 @@
      "B200"
     ],
     "country": "United States"
-   },
-   {
-    "name": "China Mobile Horinger",
-    "h100_equivalents": 34916.6245578575,
-    "power_mw": 72.0,
-    "capital_cost_busd": 2.7275039999999997,
-    "owner": "China Mobile",
-    "users": [],
-    "chip_types": [
-     "Ascend 910C",
-     "Ascend 910B"
-    ],
-    "country": "China"
    },
    {
     "name": "Mistral BruyÃ¨res-le-ChÃ¢tel",
@@ -1381,11 +1367,35 @@
     "country": "United States"
    },
    {
+    "name": "OpenAI Stargate UAE",
+    "h100_equivalents": 0.0,
+    "power_mw": 0.0,
+    "capital_cost_busd": 0.0,
+    "owner": "G42",
+    "users": [
+     "OpenAI"
+    ],
+    "chip_types": [],
+    "country": "United Arab Emirates"
+   },
+   {
     "name": "OpenAI Stargate Wisconsin",
     "h100_equivalents": 0.0,
     "power_mw": 0.0,
     "capital_cost_busd": 0.0,
     "owner": "Oracle",
+    "users": [
+     "OpenAI"
+    ],
+    "chip_types": [],
+    "country": "United States"
+   },
+   {
+    "name": "PORTS-Pike Technology Campus",
+    "h100_equivalents": 0.0,
+    "power_mw": 0.0,
+    "capital_cost_busd": 0.0,
+    "owner": "OpenAI",
     "users": [
      "OpenAI"
     ],
@@ -2700,34 +2710,6 @@
     "it_power_mw": 282.0,
     "power_mw": 395.0,
     "h100_equivalents": 271854.4719555331
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2025-06-09",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2025-11-16",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2026-12-01",
-    "it_power_mw": 200.0,
-    "power_mw": 280.0,
-    "h100_equivalents": 252652.85497726125
-   },
-   {
-    "site": "OpenAI Stargate UAE",
-    "date": "2028-01-01",
-    "it_power_mw": 1000.0,
-    "power_mw": 1400.0,
-    "h100_equivalents": 2021222.83981809
    },
    {
     "site": "QTS Richmond 1",
@@ -4564,6 +4546,97 @@
     "h100_equivalents": 84386.05356240526
    },
    {
+    "site": "China Mobile Horinger",
+    "date": "2023-03-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2024-08-19",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-02-24",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-06-11",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2025-08-01",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-03-05",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-06-07",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2026-08-18",
+    "it_power_mw": 72.0,
+    "power_mw": 93.8,
+    "h100_equivalents": 34916.6245578575
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-01-01",
+    "it_power_mw": 216.0,
+    "power_mw": 281.0,
+    "h100_equivalents": 82870.1364325417
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-04-01",
+    "it_power_mw": 269.0,
+    "power_mw": 350.0,
+    "h100_equivalents": 100555.83628094998
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2027-07-01",
+    "it_power_mw": 360.0,
+    "power_mw": 468.3,
+    "h100_equivalents": 130368.8731682668
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2028-01-01",
+    "it_power_mw": 451.0,
+    "power_mw": 586.5,
+    "h100_equivalents": 160687.21576553816
+   },
+   {
+    "site": "China Mobile Horinger",
+    "date": "2029-07-01",
+    "it_power_mw": 754.0,
+    "power_mw": 980.7,
+    "h100_equivalents": 283981.80899444164
+   },
+   {
     "site": "AWS Berwick",
     "date": "2021-07-01",
     "it_power_mw": 0.0,
@@ -5003,97 +5076,6 @@
     "it_power_mw": 128.0,
     "power_mw": 179.2,
     "h100_equivalents": 154623.54724608388
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2023-03-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2024-08-19",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2025-02-24",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2025-06-11",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2025-08-01",
-    "it_power_mw": 0.0,
-    "power_mw": 0.0,
-    "h100_equivalents": 0.0
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2026-03-05",
-    "it_power_mw": 72.0,
-    "power_mw": 93.8,
-    "h100_equivalents": 34916.6245578575
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2026-06-07",
-    "it_power_mw": 72.0,
-    "power_mw": 93.8,
-    "h100_equivalents": 34916.6245578575
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2026-08-18",
-    "it_power_mw": 72.0,
-    "power_mw": 93.8,
-    "h100_equivalents": 34916.6245578575
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2027-01-01",
-    "it_power_mw": 216.0,
-    "power_mw": 281.0,
-    "h100_equivalents": 82870.1364325417
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2027-04-01",
-    "it_power_mw": 269.0,
-    "power_mw": 350.0,
-    "h100_equivalents": 100555.83628094998
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2027-07-01",
-    "it_power_mw": 360.0,
-    "power_mw": 468.3,
-    "h100_equivalents": 130368.8731682668
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2028-01-01",
-    "it_power_mw": 451.0,
-    "power_mw": 586.5,
-    "h100_equivalents": 160687.21576553816
-   },
-   {
-    "site": "China Mobile Horinger",
-    "date": "2029-07-01",
-    "it_power_mw": 754.0,
-    "power_mw": 980.7,
-    "h100_equivalents": 283981.80899444164
    },
    {
     "site": "Mistral BruyÃ¨res-le-ChÃ¢tel",
@@ -5622,10 +5604,31 @@
    },
    {
     "site": "OpenAI Stargate Milam",
+    "date": "2026-12-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate Milam",
+    "date": "2027-12-31",
+    "it_power_mw": 154.0,
+    "power_mw": 202.0,
+    "h100_equivalents": 459828.19605861546
+   },
+   {
+    "site": "OpenAI Stargate Milam",
+    "date": "2028-06-30",
+    "it_power_mw": 308.0,
+    "power_mw": 405.0,
+    "h100_equivalents": 843860.5356240525
+   },
+   {
+    "site": "OpenAI Stargate Milam",
     "date": "2028-12-31",
     "it_power_mw": 753.0,
-    "power_mw": 1200.0,
-    "h100_equivalents": 2193026.781202628
+    "power_mw": 990.0,
+    "h100_equivalents": 2137443.15310763
    },
    {
     "site": "OpenAI Stargate New Mexico",
@@ -5754,6 +5757,41 @@
     "h100_equivalents": 5356240.525517939
    },
    {
+    "site": "OpenAI Stargate UAE",
+    "date": "2025-06-09",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2025-11-16",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2026-12-08",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2027-03-08",
+    "it_power_mw": 200.0,
+    "power_mw": 280.0,
+    "h100_equivalents": 252652.85497726125
+   },
+   {
+    "site": "OpenAI Stargate UAE",
+    "date": "2028-12-31",
+    "it_power_mw": 1000.0,
+    "power_mw": 1400.0,
+    "h100_equivalents": 2905507.8322385047
+   },
+   {
     "site": "OpenAI Stargate Wisconsin",
     "date": "2026-01-02",
     "it_power_mw": 0.0,
@@ -5780,6 +5818,55 @@
     "it_power_mw": 902.0,
     "power_mw": 1300.0,
     "h100_equivalents": 2627589.691763517
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2026-10-25",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2026-12-09",
+    "it_power_mw": 0.0,
+    "power_mw": 0.0,
+    "h100_equivalents": 0.0
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2028-12-31",
+    "it_power_mw": 642.0,
+    "power_mw": 800.0,
+    "h100_equivalents": 1869631.1268317332
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2029-12-31",
+    "it_power_mw": 2360.0,
+    "power_mw": 2941.0,
+    "h100_equivalents": 8741788.782213239
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2030-12-31",
+    "it_power_mw": 4248.0,
+    "power_mw": 5294.0,
+    "h100_equivalents": 19151086.4072764
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2031-12-31",
+    "it_power_mw": 6136.0,
+    "power_mw": 7647.0,
+    "h100_equivalents": 33400707.42799394
+   },
+   {
+    "site": "PORTS-Pike Technology Campus",
+    "date": "2032-12-31",
+    "it_power_mw": 8024.0,
+    "power_mw": 10000.0,
+    "h100_equivalents": 53057099.54522487
    },
    {
     "site": "Starbase",
@@ -5818,10 +5905,10 @@
    }
   ],
   "aggregates": {
-   "site_count": 102,
-   "total_power_mw": 18012.6,
-   "total_h100_equivalents": 19702617,
-   "total_capital_cost_busd": 682.35
+   "site_count": 103,
+   "total_power_mw": 17956.6,
+   "total_h100_equivalents": 19497918,
+   "total_capital_cost_busd": 680.23
   }
  }
 }
